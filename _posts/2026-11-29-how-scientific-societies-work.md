@@ -6,17 +6,17 @@ date: 2026-11-29
 categories: ["Industry"]
 tags: ["history", "royal-society", "scientific-societies", "history-of-science", "peer-review", "scientific-journals"]
 excerpt: "How scientific societies work: witnessed experiments, a dated register of claims and a printed journal turn private assertion into knowledge strangers trust."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-82.webp"
 reading_time: 87
-author: "Insight Crunch Team"
+author: "david-thornton"
 last_updated: 2026-11-29
+lang: en
 ---
-
 ## A Claim Nobody Has to Take on Trust
 
 A scientific society is best understood as a machine for manufacturing trust. It takes a private assertion, made by one person in one room, and puts it through witnessed demonstration, a dated register, and a printed journal, until the assertion becomes public knowledge that strangers can check, cite, and build on without ever meeting its maker. That conversion, not any single discovery, is the achievement at the heart of the Royal Society of London. A claim that survives the machine has been seen, recorded, and printed under rules that other people can inspect. Trust, in this design, is not a feeling about a person. Trust is a product of procedure.
 
-![Meeting room and instruments of an early scientific society - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Meeting room and instruments of an early scientific society - Insight Crunch](/assets/images/blog/blog-82.webp)
 
 The problem the machine had to solve was simple and stubborn. In the middle of the seventeenth century, a natural philosopher who reported a strange result had few ways to make distant readers believe him. Letters traveled slowly and could be altered, lost, or read by rivals first. A book carried the authority of its author and its patron, which meant that a reader who doubted the man had little reason to accept the claim. Craft knowledge sat inside workshops, guarded by guild habit and commercial interest. University teaching, built around commentary on established texts, rewarded mastery of what was already accepted more than the reporting of what had never been seen before.
 
