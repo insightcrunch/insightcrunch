@@ -6,15 +6,15 @@ date: 2026-11-28
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "requisition-chain"]
 excerpt: "Nine officers, nine movement logs and one night that will not reconcile, and the officer sent to find the gap is one of the nine under suspicion herself."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-07.webp"
 reading_time: 96
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-11-28
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Nine Movements and One Unaccounted Night - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Nine Movements and One Unaccounted Night - Insight Crunch](/assets/images/blog/blog-07.webp)
 
 The log room at the end of the night shift smelled of lamp oil, damp paper and the iron tang of the stamp drawer, and Jonis Vare had the nine movement logs open across the long table in the order she always used, seniority down the left side, juniors to the right, her own round book squared against the table edge where her hand could find it without looking. Rain worked at the small high window. The canal below the building made its usual slow sounds against the lock gates, a rope creaking somewhere, water shouldering stone. She had reconciled the movements of the Ninth Office for eleven years, through three controllers and two buildings, and the work still pleased her in the plain way that sums pleasing a bookkeeper please her: every officer accounted for, every hour witnessed, every page stamped by the duty clock as its owner passed her room on round. A night that reconciled was a night the Office could prove it had behaved. A night that did not was a letter she would have to write, and she disliked letters, because letters were read by people who had never stood in this room at four in the morning with ink on their cuffs.
 
