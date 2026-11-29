@@ -402,6 +402,12 @@ rewritten.
 
 026 Henrik Dall, the bonded chain assessor of the first case, by this installment working a requisitions desk with a narrow bonded raising grant, was arrested in the sweep on Mira Kovac's own initialed decision, on the evidence of a desk read that gave a year of waiting and relief, and was released the same day as a witness when his private note of an irregular instruction aligned with the read. Deputy supervisor Cassian Dray, a processor with the widest access on the floor and custody of the junction room day books, fought to burn the middle day book during the sweep and was taken intact; the book survived, scorched at one corner.
 
+027 The authorising ledger that would have named the third step of the requisition chain was kept in a Melora strongroom, concealed behind a false back panel on its recorded shelf, where the gap left in the row was of the right width and the wrong depth, too shallow for the ledger ever to have stood there. Mira Kovac recovered it and opened it in the room rather than carry it out sealed into Melora custody first, and a destructive binding laid into the ledger's own spine fired on the opening and destroyed the book. The only copy of the third step was lost in the recovery, and nobody present, officer, registrar, warden or court custody officer, was to blame.
+
+027 In that recovery Mira Kovac's right hand and forearm were burned, and two fingers of her right hand are permanently stiff from this installment onward. The cost is carried as cost: grip that arrives late, a hand that does not close properly, dressings she cannot fasten alone.
+
+027 The Melora strongroom where the ledger was kept remembered, by weight, three visits in a week in which its log recorded one entry. Registrar Sella Brandt's evidence, given after the loss, is standing Office knowledge from this installment: a prepared volume weighs what a volume weighs and shelves what a volume shelves, and cannot be told from the volume described in its deposit record by weight, shelf or seal, so a ledger may already be prepared on the day it is deposited.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

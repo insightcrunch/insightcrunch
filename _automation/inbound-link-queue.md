@@ -316,3 +316,7 @@
 ## how-orbital-data-centers-work
 - _posts/2026-10-07-how-data-centers-work.md — could carry: "A terrestrial hall sheds heat into air and water; for the version of the same problem where heat can leave only by radiation, see how orbital data centers work."
 - _posts/2026-10-19-how-sample-return-missions-work.md — could carry: "A capsule that brings material home is one answer to working in orbit; for machines that stay in orbit and send only data home, see how orbital data centers work."
+
+## nightjar-recovered-and-lost-027
+- _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain stopped two steps short of the Office and nobody could say who took the third; for the ledger that would have named that step, and the night it burned in a Melora strongroom, see recovered, and lost again in the same hour."
+- _posts/2026-11-25-nightjar-unowned-signature-025.md — could carry: "The signature belonged to nobody when four departments denied it; for the book that would have named the hand behind it, and why that book is ash, see recovered, and lost again in the same hour."
