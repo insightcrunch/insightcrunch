@@ -1155,6 +1155,28 @@ back-false-identifi-panel-registry-shelv | nightjar-recovered-and-lost-027 | How
 log-not-register-show-strongroom-that-visit | nightjar-recovered-and-lost-027 | What does a visit register show that a strongroom log does not?
 about-chain-file-office-record-requisition | nightjar-recovered-and-lost-027 | What does the Office file record about the requisition chain?
 
+### nightjar-nine-movements-028
+kept-logs-movement-ninth-office | nightjar-nine-movements-028 | How are Ninth Office movement logs kept?
+cycle-logs-movement-reconcil | nightjar-nine-movements-028 | Who reconciles the movement logs, and on what cycle?
+hold-ninth-office-over-oversight-power | nightjar-nine-movements-028 | What power does oversight hold over the Ninth Office?
+be-correct-entry-lawfully-log-movement | nightjar-nine-movements-028 | How may a movement log entry be lawfully corrected?
+be-dur-inquiry-into-office-officer-subject-told | nightjar-nine-movements-028 | What may a subject officer be told during an inquiry into the Office?
+clock-duty-not-witnes | nightjar-nine-movements-028 | What does the duty clock witness, and what can it not witness?
+clock-duty-fault-officer-report | nightjar-nine-movements-028 | How does a duty officer report a fault in the duty clock?
+kept-original-reconciliation-sheet | nightjar-nine-movements-028 | What is a reconciliation sheet, and where is the original kept?
+arrang-night-operational-round | nightjar-nine-movements-028 | How are the rounds arranged on an operational night?
+duty-paper-take-tray | nightjar-nine-movements-028 | What is the duty tray, and who may take papers from it?
+controller'-overnight-packet-sign-witness | nightjar-nine-movements-028 | How is a controller's overnight packet signed and witnessed?
+find-formal-happen-name-spoken | nightjar-nine-movements-028 | What happens when a name is spoken in a formal finding?
+controllers'-logs-mirror-movement-officers'-other-seldom-so | nightjar-nine-movements-028 | Why are controllers' movements so seldom mirrored in other officers' logs?
+absence-book-must-officer-sign | nightjar-nine-movements-028 | What is the absence book, and when must an officer sign it?
+bond-book-enter-pouch-room-round-seal | nightjar-nine-movements-028 | How are sealed pouches from the rounds entered in the bonded room book?
+duty-her-home-keep-officer-work | nightjar-nine-movements-028 | What may a duty officer keep at home from her work?
+distinguish-hand-log-machine-room-stamp | nightjar-nine-movements-028 | How are machine stamps distinguished from hand stamps in the log room?
+copy-official-sheet-stand-work | nightjar-nine-movements-028 | What is the standing of a working copy of an official sheet?
+keep-log-long-night-reconcil-room | nightjar-nine-movements-028 | How long does the log room keep its reconciled nights?
+about-asks-her-home-inquiry-must-officer-visitor | nightjar-nine-movements-028 | What must an officer do when a visitor asks about an inquiry at her home?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

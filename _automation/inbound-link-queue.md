@@ -320,3 +320,7 @@
 ## nightjar-recovered-and-lost-027
 - _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain stopped two steps short of the Office and nobody could say who took the third; for the ledger that would have named that step, and the night it burned in a Melora strongroom, see recovered, and lost again in the same hour."
 - _posts/2026-11-25-nightjar-unowned-signature-025.md — could carry: "The signature belonged to nobody when four departments denied it; for the book that would have named the hand behind it, and why that book is ash, see recovered, and lost again in the same hour."
+
+## nightjar-nine-movements-028
+- _posts/2026-11-27-nightjar-recovered-and-lost-027.md — could carry: "The strongroom's own log recorded one visit in a week when the room remembered three; for the night the warning was carried out of the Office itself, and the nine logs that would not reconcile, see nine movements and one unaccounted night."
+- _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain stopped two steps short of the Office and nobody could say who took the third; for the officer who was not where his log said on the strongroom night, see nine movements and one unaccounted night."

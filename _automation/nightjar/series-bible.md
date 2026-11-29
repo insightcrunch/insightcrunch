@@ -408,6 +408,12 @@ rewritten.
 
 027 The Melora strongroom where the ledger was kept remembered, by weight, three visits in a week in which its log recorded one entry. Registrar Sella Brandt's evidence, given after the loss, is standing Office knowledge from this installment: a prepared volume weighs what a volume weighs and shelves what a volume shelves, and cannot be told from the volume described in its deposit record by weight, shelf or seal, so a ledger may already be prepared on the day it is deposited.
 
+028 The movement logs of the Ninth Office are witnessed by the duty clock in the Carrowmere log room and reconciled by the duty officer against her own round book. On the night of the strongroom warning the clock's minute wheel had slipped from the fourth round, stamping twelve minutes late with a double struck hour figure, as the duty officer recorded on the night. Eight of the nine pages carry the flaw only from the fourth round. Arvo Leyden's page carries it on every entry, because the page was stamped in a single pass after the slip began; his claimed meeting in the junction room is mirrored in no other page, and the strongroom readiness copy he recorded as received at his desk waited unread in the duty tray until morning, his office found dark by the night porter at the hour of the claimed receiving.
+
+028 Mira Kovac, herself one of the nine and a subject of the inquiry, named Arvo Leyden aloud in front of Commissioner Ilse Harrand as the officer who made the unaccounted movement on the night of the strongroom warning. The naming is on the oversight record and cannot be unsaid. His keys and his roster were taken into oversight custody the same evening. What he carried the warning to, and for whom, is not established, and his own account of the night is still to be given.
+
+028 Jonis Vare is the duty officer of the Carrowmere log room and has reconciled the Ninth Office's nights for eleven years; she found the discrepancy in the nine logs, ruled the red line, and held to her reconciliation sheet after being visited twice at her flat. A movement entry corrected openly in the officer's own hand, initialled by the officer and countersigned by the duty officer, is a lawful and true entry and not a falsification, as Reni Vosk's correction, which moved her to the strongroom stair at the warning hour and was vindicated in full, establishes for the Office from this installment.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
