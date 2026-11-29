@@ -324,3 +324,7 @@
 ## nightjar-nine-movements-028
 - _posts/2026-11-27-nightjar-recovered-and-lost-027.md — could carry: "The strongroom's own log recorded one visit in a week when the room remembered three; for the night the warning was carried out of the Office itself, and the nine logs that would not reconcile, see nine movements and one unaccounted night."
 - _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain stopped two steps short of the Office and nobody could say who took the third; for the officer who was not where his log said on the strongroom night, see nine movements and one unaccounted night."
+
+## how-scientific-societies-work
+- _posts/2015-08-28-scientific-revolution-history-explained.md — could carry: "The revolution had no single room where its claims were tested; for the fellowship whose weekly meetings, register book and journal turned private assertion into knowledge strangers could trust, see how scientific societies work."
+- _posts/2026-10-10-how-medieval-monasteries-worked.md — could carry: "The monastery kept knowledge by copying it inside a corporation that outlived its members; for the later fellowship that kept knowledge by witnessing, registering and printing it, see how scientific societies work."

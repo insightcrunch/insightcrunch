@@ -1998,3 +1998,27 @@ about-comput-infrastructure-orbit-outer-say-space-treaty | how-orbital-data-cent
 between-center-data-earth-orbital-travel-user | how-orbital-data-centers-work | How does data travel between an orbital data center and users on Earth?
 collide-comput-happen-orbit-satellit-two | how-orbital-data-centers-work | What happens when two computing satellites collide in orbit?
 before-center-data-long-orbital-remain-replacement-satellite-useful | how-orbital-data-centers-work | How long does an orbital data center satellite remain useful before replacement?
+
+## history-royal-society
+
+### how-scientific-societies-work
+scientific-society | how-scientific-societies-work | What is a scientific society and what does it do?
+found-royal-society | how-scientific-societies-work | When was the Royal Society founded and who founded it?
+mean-motto-nulliu-verba | how-scientific-societies-work | What does the motto Nullius in verba mean?
+discover-first-record-royal-society-someth | how-scientific-societies-work | How did the Royal Society record who discovered something first?
+first-journal-scientific | how-scientific-societies-work | What was the first scientific journal?
+change-philosophical-publish-science-transaction | how-scientific-societies-work | How did Philosophical Transactions change how science was published?
+between-difference-scientific-society-university | how-scientific-societies-work | What is the difference between a scientific society and a university?
+elect-fellow-scientific-society | how-scientific-societies-work | How are fellows of a scientific society elected?
+correspondence-early-network-play-role-science | how-scientific-societies-work | What role did correspondence networks play in early science?
+experiment-keep-minut-register-scientific-societi | how-scientific-societies-work | Why did scientific societies keep experiment registers and minutes?
+century-cost-pay-royal-seventeenth-society | how-scientific-societies-work | How did the Royal Society pay its costs in the seventeenth century?
+before-college-invisible-royal-society | how-scientific-societies-work | What was the invisible college before the Royal Society?
+copy-countri-model-other-royal-society | how-scientific-societies-work | How did other countries copy the Royal Society model?
+academy-differently-pari-scienc | how-scientific-societies-work | What did the Paris Academy of Sciences do differently?
+discoveri-disput-handle-scientific-societi | how-scientific-societies-work | How did scientific societies handle disputed discoveries?
+disput-early-matter-much-priority-scientist-so | how-scientific-societies-work | Why did priority disputes matter so much to early scientists?
+between-book-difference-journal-register | how-scientific-societies-work | What is the difference between a journal and a register book?
+become-part-publish-referee-scientific | how-scientific-societies-work | How did refereeing become part of scientific publishing?
+as-first-henry-oldenburg-secretary | how-scientific-societies-work | What did Henry Oldenburg do as the first secretary?
+age-internet-matter-scientific-societi-still | how-scientific-societies-work | Why do scientific societies still matter in the age of the internet?
