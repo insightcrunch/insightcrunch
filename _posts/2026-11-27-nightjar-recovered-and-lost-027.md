@@ -6,15 +6,15 @@ date: 2026-11-27
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "melora", "requisition-chain"]
 excerpt: "The ledger that would name the third step waits in a Melora strongroom, and three parties reach for it on the same night before its spine burns shut at last."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-77.webp"
 reading_time: 92
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-11-27
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Recovered, and Lost Again in the Same Hour - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Recovered, and Lost Again in the Same Hour - Insight Crunch](/assets/images/blog/blog-77.webp)
 
 The strongroom smelled of cold iron and lamp oil before Idrik Sall had the outer door fully open, and under both smells there was the dry breath of paper that had not been disturbed in a long while, and under that again the stone itself, which in Melora held the night in its walls long after the corridors above had warmed. He stood on the threshold with his lamp raised and let the room give him its first account of itself, the way he had been taught as a junior warden and the way he had taught every junior since. Cold on the left cheek where the stairwell draught reached him. Warmth on the right hand from the lamp glass. Dust on his tongue, faint and flat, the taste of a sealed place. The tick of cooling metal somewhere in the dark, regular as a clock that had decided to keep its own hours. He counted the tick three times before he moved, because a room that was settling was a room that had been left alone, and a room that was not settling was a question he would rather meet standing still.
 
