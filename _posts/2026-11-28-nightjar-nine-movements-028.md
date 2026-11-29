@@ -9,7 +9,7 @@ excerpt: "Nine officers, nine movement logs and one night that will not reconcil
 image: "/assets/images/blog/blog-07.webp"
 reading_time: 96
 author: "chloe-martin"
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 lang: en
 ---
 ## Cold Open

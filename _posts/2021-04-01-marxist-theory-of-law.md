@@ -9,7 +9,7 @@ excerpt: "The Marxist theory of law is five positions, not one slogan about a ru
 image: "/assets/images/blog/blog-94.webp"
 reading_time: 189
 author: "amanda-ross"
-last_updated: 2021-04-01
+last_updated: 2026-11-29
 lang: en
 ---
 Ask a room of students what the Marxist theory of law holds and most will give the same answer in nearly the same words. Law, they will say, is a tool of the ruling class, a set of rules written by those who own property to protect what they own and to discipline those who own nothing. The answer has the ring of a slogan because it began life as one, compressed from a pamphlet written for a revolutionary league and repeated so often since that it now passes for the whole tradition. It is not the whole tradition. It is one position among several, held in its pure form by fewer Marxist writers than the textbooks suggest, and regarded inside the tradition itself as the weakest of the accounts on offer. The sharpest objection to it came not from a liberal defender of legality but from a Marxist historian, working from the records of eighteenth-century prosecutions, who concluded that the rule of law was a genuine achievement that restrained the powerful as well as serving them. His conclusion scandalised colleagues who shared his politics. That scandal, and the argument underneath it, is the most instructive episode in the whole field, because it forces every other position to say exactly what it claims and what it cannot explain.

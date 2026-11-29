@@ -9,7 +9,7 @@ excerpt: "Low-cost long-haul airlines work by stripping cost from every seat on 
 image: "/assets/images/blog/blog-68.webp"
 reading_time: 78
 author: "gregory-marsh"
-last_updated: 2026-11-27
+last_updated: 2026-11-29
 lang: en
 ---
 ## The Cheap Seat Across an Ocean: How Low-Cost Long-Haul Airlines Work

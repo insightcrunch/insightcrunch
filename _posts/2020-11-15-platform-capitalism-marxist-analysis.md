@@ -9,7 +9,7 @@ excerpt: "Platform capitalism is graded by asking whether users produce value at
 image: "/assets/images/blog/blog-99.webp"
 reading_time: 186
 author: "rachel-foster"
-last_updated: 2020-11-15
+last_updated: 2026-11-29
 lang: en
 ---
 Almost everyone who writes about platform capitalism begins from an experience so ordinary that it barely registers as an experience at all. A person searches, scrolls, books, orders, messages, watches, or rides, and an intermediary that owns neither the goods being sold nor, very often, the labour being coordinated takes a share of the transaction or sells the attention the transaction gathered. The person doing the scrolling has usually heard two things said about this arrangement. The first is that the intermediary is a marvel of efficiency, a piece of neutral plumbing that matches supply with demand at a scale no earlier institution could manage. The second, heard from the critical side, is that the user is the real product and the real worker, labouring without wages to generate the data and the audiences from which the intermediary grows rich. Marxist analysis enters this conversation with an embarrassment that its popular summaries rarely admit. Marxists disagree with each other, sharply and on the record, about whether the scrolling person produces anything of economic significance at all.

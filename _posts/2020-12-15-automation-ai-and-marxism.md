@@ -9,7 +9,7 @@ excerpt: "Automation is tested against the labour theory of value it is said to 
 image: "/assets/images/blog/blog-82.webp"
 reading_time: 186
 author: "diana-patel"
-last_updated: 2020-12-15
+last_updated: 2026-11-29
 lang: en
 ---
 Claims that mechanised production will abolish work altogether rest on an assumption so familiar that it seldom gets examined: the assumption that equipment creates wealth in the same sense and by the same process through which wealth gets measured under capitalism. Marxist analysis denies precisely that assumption, and the denial is neither a quirk nor a defensive manoeuvre bolted onto an older doctrine. It sits at the centre of the account of value developed across the mature writings, and everything distinctive in the Marxist treatment of automation follows from it. Machines, on this account, create no value at all. A machine contributes its own previously embodied worth to the goods it helps produce, surrendering that worth gradually as friction, heat, and time consume its working life, yet the stream of finished articles leaving a highly mechanised workplace carries no increment of value attributable to the equipment itself. New value enters production through one door only, the expenditure of living human effort during the working day, and the quantity of new value corresponds to the duration and intensity of that effort rather than to the sophistication of the apparatus surrounding it.

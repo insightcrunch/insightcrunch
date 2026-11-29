@@ -9,7 +9,7 @@ excerpt: "Marxist criminology is four positions arguing with each other, not one
 image: "/assets/images/blog/blog-54.webp"
 reading_time: 201
 author: "rachel-foster"
-last_updated: 2021-06-15
+last_updated: 2026-11-29
 lang: en
 ---
 Marxist criminology explains crime and its control by reference to capitalist social relations, treating law making, law enforcement and the definition of crime itself as reflecting class interests, and treating criminal behaviour as produced by inequality, competition and material need. That shared starting point conceals deep division. Within the tradition sit four distinguishable positions that disagree substantially about how directly power shapes law, about whether the state merely serves owners or enjoys a measure of independence, about whether ordinary offending deserves condemnation or explanation, and about whose suffering should count as the central harm in the first place.

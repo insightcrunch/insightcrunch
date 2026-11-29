@@ -9,7 +9,7 @@ excerpt: "The requisition number traces into the Accord's own chain, and taking 
 image: "/assets/images/blog/blog-17.webp"
 reading_time: 102
 author: "rachel-foster"
-last_updated: 2026-11-26
+last_updated: 2026-11-29
 lang: en
 ---
 ## Cold Open

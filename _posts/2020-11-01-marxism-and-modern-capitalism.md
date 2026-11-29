@@ -9,7 +9,7 @@ excerpt: "Modern capitalism is tested against the tendencies Marx named: the ten
 image: "/assets/images/blog/blog-62.webp"
 reading_time: 185
 author: "rachel-foster"
-last_updated: 2020-11-01
+last_updated: 2026-11-29
 lang: en
 ---
 Ask whether Marx still explains modern capitalism and the answers arrive prepackaged, in two flavours that have changed little across generations of argument. One camp treats the present order as a vindication so complete that only wilful blindness could miss it. The other treats the same order as a refutation so complete that only nostalgia could deny it. Both camps share a method, and the method is the problem. Each selects the features of the present that suit its verdict, arranges them into a portrait, and invites the reader to mistake the portrait for a test. A serious assessment cannot proceed that way. Marx did not issue one prediction about capitalism. He identified a set of distinct tendencies within a mode of production, stated at differing levels of confidence, resting on differing mechanisms, and open to differing kinds of evidence. The honest question is therefore plural. Which tendencies were borne out, which were not, which were framed too loosely to be tested at all, and what follows for the framework when the answers are laid side by side rather than averaged into a slogan?

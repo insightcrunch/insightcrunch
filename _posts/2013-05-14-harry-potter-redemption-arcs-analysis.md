@@ -9,7 +9,7 @@ excerpt: "Redemption arcs in Harry Potter decoded: why Snape and Regulus earned 
 image: "/assets/images/blog/blog-10.webp"
 reading_time: 58
 author: "victoria-stone"
-last_updated: 2026-07-09
+last_updated: 2026-11-29
 lang: en
 ---
 ## Introduction: The Ledger That Only Counts What You Do

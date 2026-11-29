@@ -9,7 +9,7 @@ excerpt: "Public policy is analysed here as constrained choice rather than consp
 image: "/assets/images/blog/blog-19.webp"
 reading_time: 192
 author: "rachel-foster"
-last_updated: 2021-07-15
+last_updated: 2026-11-29
 lang: en
 ---
 A reader arrives holding a policy and a question about it, and the honest service an article can perform is to hand over a procedure rather than a verdict. Public policy, in the pages that follow, is treated as something to be taken apart in a fixed order, by questions that can be asked of a measure sight unseen, in ignorance of its sponsors, its slogans, and its press coverage. The procedure supplied here has seven steps. It assumes no conspiracy, requires no hidden director, and asks for no prior loyalty to the tradition that assembled it. A sceptic can run every step, dispute the weighting at each stage, and still leave with a sharper account than the one carried in. That portability is the point. Methods earn their keep by surviving transfer into unfriendly hands, and a framework that only persuades the converted has confessed its own weakness before the argument begins.

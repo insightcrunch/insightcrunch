@@ -11,7 +11,7 @@ tags: ["theodore-roosevelt", "decision-reconstruction", "us-presidents", "panama
 framework: decision-reconstruction
 author: "insight-crunch-team"
 lang: en
-last_updated: 2026-07-09
+last_updated: 2026-11-29
 ---
 ## The 1911 Confession
 

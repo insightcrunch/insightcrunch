@@ -9,7 +9,7 @@ excerpt: "Rent is rising as a share of income, and the question is whether it ca
 image: "/assets/images/blog/blog-103.webp"
 reading_time: 188
 author: "chloe-martin"
-last_updated: 2021-02-15
+last_updated: 2026-11-29
 lang: en
 ---
 Rent, in the analysis this article examines, is income obtained because someone owns a condition that others need and cannot freely reproduce, and it is paid for access to that condition rather than for anything the owner has produced. Profit, by contrast, is income arising where capital organises production, employs wage labour, and appropriates part of the new value that labour creates. Holding those two definitions apart is the entire starting point, because a debate that blurs them at the outset cannot be settled later by any quantity of evidence. A reader who has met the claim that a new feudalism has arrived has usually met it as a mood before meeting it as an argument, a sense that access charges, tolls, and permissions now stand where buying and selling once stood. Moods deserve respect as symptoms. They do not deserve surrender as conclusions.

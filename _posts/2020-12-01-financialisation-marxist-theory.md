@@ -9,7 +9,7 @@ excerpt: "Financialisation is tested against one constraint: profit must trace b
 image: "/assets/images/blog/blog-69.webp"
 reading_time: 186
 author: "amanda-ross"
-last_updated: 2020-12-01
+last_updated: 2026-11-29
 lang: en
 ---
 Financialisation is the word a generation of economists, sociologists, and political commentators reached for when they tried to name a change they could all see and none of them could quite measure: money appeared to be making money at a distance from the making of things. Profits gathered in lending, trading, and the management of claims. Households carried debts that earlier generations would have found unthinkable. Firms whose names were attached to factories, ships, and mines earned growing portions of their income from advances, holdings, and fees. Yet the word conceals a difficulty that this article places at its centre. The term carries several definitions that do not coincide, and Marxist analysis, which possesses the most developed theory of where profit comes from, faces a specific problem in accommodating the phenomenon at all. If profit originates in production, in the surplus value created there, then a swelling financial sector cannot be manufacturing new profit out of its own activity. It can only be receiving profit made elsewhere, extracting income from some source outside production, or appearing to grow because of the way profits are recorded. Every Marxist account of financialisation is, whether its author says so or not, an answer to that single constraint. Naming the constraint, and the three answers the tradition has given to it, converts a sprawling literature into an intelligible argument.

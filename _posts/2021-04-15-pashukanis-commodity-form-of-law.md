@@ -9,7 +9,7 @@ excerpt: "The commodity form theory derives law from exchange between property o
 image: "/assets/images/blog/blog-96.webp"
 reading_time: 190
 author: "rachel-foster"
-last_updated: 2021-04-15
+last_updated: 2026-11-29
 lang: en
 ---
 A Soviet jurist named Evgeny Pashukanis published a short book in 1924 that asked a question no legal philosopher had posed with comparable precision: where does the commodity form leave its imprint upon law itself, not upon the content of particular statutes but upon the very shape that legal relations take? His answer rearranged the map of Marxist thinking about law. Legal relations, he argued, mirror relations between owners meeting in exchange, each recognised as free, equal, and entitled to dispose of property held as private. Because that mirroring runs deep, law in its developed sense belongs to societies organised around commodity production, flourishes most completely where exchange becomes general, and loses its foundation once production for exchange disappears. The political consequence of holding such a view inside a state that was busy constructing courts, codes, and a doctrine to legitimate them proved fatal for the author, who recanted under pressure, was denounced by rivals, and was arrested and shot in 1937. A reader meeting the name for the first time deserves those facts at the outset, since the theory and the biography illuminate one another at every stage, and since the calm abstraction of the argument can otherwise disguise the stakes its author paid for defending it.

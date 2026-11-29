@@ -9,7 +9,7 @@ excerpt: "The labour share is a ratio of money incomes, not a measure of exploit
 image: "/assets/images/blog/blog-74.webp"
 reading_time: 188
 author: "rachel-foster"
-last_updated: 2021-03-01
+last_updated: 2026-11-29
 lang: en
 ---
 The labour share is among the most quoted magnitudes in arguments about who gets what under modern capitalism, and among the least examined. It names the portion of national income paid out as compensation to those who work for a living, set against the portion recorded as income from property, and a long movement in that portion, downward across most advanced economies over the decades since the closing years of the postwar settlement, is among the more robust findings in contemporary macroeconomics. The finding is real. It has been reached by different researchers, working with different datasets and different conventions, and it survives an impressive range of challenges to its construction. A reader who has encountered the claim in a speech, a headline, or a pamphlet can accept the direction of the movement with reasonable confidence.

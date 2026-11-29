@@ -9,7 +9,7 @@ excerpt: "Contemporary capitalism dates every answer written about it, unless th
 image: "/assets/images/blog/blog-27.webp"
 reading_time: 189
 author: "diana-patel"
-last_updated: 2021-03-15
+last_updated: 2026-11-29
 lang: en
 ---
 Contemporary capitalism is the one topic in the syllabus family where the subject moves while the candidate writes about it, and that single fact reorganises everything an examiner can reward. A question on rent, on the falling share of income going to labour, on machine systems and the work they displace, or on whether the economy has changed its fundamental character is not really asking what has happened lately. It is asking whether the candidate can reason about a moving object without pretending the object has stopped. The candidate who answers with a catalogue of happenings has described the weather. The candidate who answers with mechanisms has described the climate, and climates are what the analysis of a mode of production is about. This guide exists to teach the second kind of answer, and it begins from a blunt observation: on this material, the level at which an answer argues matters more than the quantity of material the answer contains.

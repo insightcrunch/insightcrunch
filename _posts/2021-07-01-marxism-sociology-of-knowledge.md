@@ -9,7 +9,7 @@ excerpt: "The sociology of knowledge begins with a claim Marxism must answer abo
 image: "/assets/images/blog/blog-95.webp"
 reading_time: 192
 author: "diana-patel"
-last_updated: 2021-07-01
+last_updated: 2026-11-29
 lang: en
 ---
 Every ambitious theory of society eventually faces a question about itself, and Marxism faces that question in an unusually sharp form. The sociology of knowledge grows out of a single claim, that the ideas available in a society are conditioned by its social relations, and the claim carries an obvious consequence for whoever asserts it. If consciousness is shaped by social being, then the consciousness of the Marxist is shaped by social being too. A doctrine that explains the beliefs of everyone else by their position in the world must expect the same explanation to be turned, politely or otherwise, upon its own beliefs. The problem is not a debating trick invented by opponents. It follows from the founding claim itself, stated honestly and without exemptions, and the tradition has known about it from the beginning.

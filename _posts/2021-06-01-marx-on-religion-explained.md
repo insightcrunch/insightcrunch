@@ -9,7 +9,7 @@ excerpt: "The opium of the people line is the most quoted and least read sentenc
 image: "/assets/images/blog/blog-108.webp"
 reading_time: 191
 author: "rachel-foster"
-last_updated: 2021-06-01
+last_updated: 2026-11-29
 lang: en
 ---
 The sentence nearly everyone can quote is the fourth of four, and the three that precede it change its meaning. Religious suffering, the passage begins, is at one and the same time an expression of real suffering and a protest against real suffering. Religion, it continues, is the sigh of the oppressed creature, the heart of a heartless world, the soul of soulless conditions. Only after those three movements does the famous clause arrive: religion is the opium of the people. A reader who meets the opium of the people as a free-standing verdict has met a quarter of an argument, and the missing three quarters are not decoration. They are sympathetic in register, diagnostic in intent, and directed at the world that makes consolation necessary rather than at the sufferers who reach for it.

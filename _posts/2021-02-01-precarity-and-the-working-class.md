@@ -9,7 +9,7 @@ excerpt: "Precarity is graded against the historical baseline rather than agains
 image: "/assets/images/blog/blog-15.webp"
 reading_time: 188
 author: "chloe-martin"
-last_updated: 2021-02-01
+last_updated: 2026-11-29
 lang: en
 ---
 Precarity names a condition that millions of workers recognise from the inside: work that arrives irregularly, pays unpredictably, carries no benefits worth the name, and can be withdrawn at short notice by an employer who owes the worker nothing beyond the hours already worked. The word has gathered a literature around itself, complete with a proposed new class, a diagnosis of an age, and a quarrel about whether anything genuinely unprecedented is being described. That quarrel turns, more than its participants usually admit, on a question of comparison. To call work newly insecure is to measure it against some earlier state in which work was secure, and everything depends on which earlier state is chosen, how long it lasted, where it held, and whom it covered. Choose the baseline carelessly and the conclusion is built into the measurement before the evidence is even consulted.

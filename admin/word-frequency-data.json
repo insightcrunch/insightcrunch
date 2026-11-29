@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-25T16:58:39Z",
+  "generated": "2026-11-29T15:18:41Z",
   "threshold": 50,
-  "totalPosts": 5937,
-  "flaggedPosts": 3434,
+  "totalPosts": 5964,
+  "flaggedPosts": 3437,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
   "worstCount": 787,
   "worstPost": "What Analytical Marxism Got Wrong",
-  "avgTopCount": 173.9,
+  "avgTopCount": 174.3,
   "posts": [
     {
       "filename": "1995-10-24-sat-master-strategy-complete-plan.md",
@@ -221279,6 +221279,24 @@
       ]
     },
     {
+      "filename": "2020-11-01-marxism-and-modern-capitalism.md",
+      "slug": "marxism-and-modern-capitalism",
+      "title": "Marxism and Modern Capitalism",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 20898,
+      "topWord": "wage",
+      "topCount": 162,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2020-11-01-marxism-and-modern-capitalism.md"
+    },
+    {
       "filename": "2020-11-01-the-social-network-digital-age-themes.md",
       "slug": "the-social-network-digital-age-themes",
       "title": "The Social Network: Themes of the Digital Age",
@@ -221987,6 +222005,24 @@
           "count": 25
         }
       ]
+    },
+    {
+      "filename": "2020-11-15-platform-capitalism-marxist-analysis.md",
+      "slug": "platform-capitalism-marxist-analysis",
+      "title": "Platform Capitalism: A Marxist Analysis",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21599,
+      "topWord": "labour",
+      "topCount": 253,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2020-11-15-platform-capitalism-marxist-analysis.md"
     },
     {
       "filename": "2020-11-15-sat-bluebook-app-complete-guide.md",
@@ -222809,6 +222845,24 @@
       ]
     },
     {
+      "filename": "2020-12-01-financialisation-marxist-theory.md",
+      "slug": "financialisation-marxist-theory",
+      "title": "Financialisation and Marxist Theory",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21473,
+      "topWord": "financial",
+      "topCount": 256,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2020-12-01-financialisation-marxist-theory.md"
+    },
+    {
       "filename": "2020-12-01-stopping-thierry-henry.md",
       "slug": "stopping-thierry-henry",
       "title": "How Defenders Stopped Thierry Henry",
@@ -223059,6 +223113,24 @@
           "count": 31
         }
       ]
+    },
+    {
+      "filename": "2020-12-15-automation-ai-and-marxism.md",
+      "slug": "automation-ai-and-marxism",
+      "title": "Automation, AI and the Labour Theory",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22102,
+      "topWord": "value",
+      "topCount": 216,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2020-12-15-automation-ai-and-marxism.md"
     },
     {
       "filename": "2020-12-15-consumer-protection-1986-vs-2019.md",
@@ -224023,6 +224095,24 @@
       ]
     },
     {
+      "filename": "2021-01-01-logistics-and-value-theory.md",
+      "slug": "logistics-and-value-theory",
+      "title": "Logistics, Supply Chains and Value",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 20052,
+      "topWord": "labour",
+      "topCount": 236,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-01-01-logistics-and-value-theory.md"
+    },
+    {
       "filename": "2021-01-01-stopping-samuel-etoo.md",
       "slug": "stopping-samuel-etoo",
       "title": "How Defenders Stopped Samuel Eto'o",
@@ -224599,6 +224689,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-01-15-farm-subsidy-policy-impact.md"
+    },
+    {
+      "filename": "2021-01-15-general-intellect-explained.md",
+      "slug": "general-intellect-explained",
+      "title": "The General Intellect Explained",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21043,
+      "topWord": "reading",
+      "topCount": 277,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-01-15-general-intellect-explained.md"
     },
     {
       "filename": "2021-01-15-insurance-act-1938-reform-india.md",
@@ -225531,6 +225639,24 @@
       ]
     },
     {
+      "filename": "2021-02-01-precarity-and-the-working-class.md",
+      "slug": "precarity-and-the-working-class",
+      "title": "Precarity and the Modern Working Class",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21459,
+      "topWord": "labour",
+      "topCount": 253,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-02-01-precarity-and-the-working-class.md"
+    },
+    {
       "filename": "2021-02-01-stopping-gabriel-batistuta.md",
       "slug": "stopping-gabriel-batistuta",
       "title": "How Defenders Stopped Gabriel Batistuta",
@@ -226335,6 +226461,112 @@
       ]
     },
     {
+      "filename": "2021-02-15-rent-versus-profit-debate.md",
+      "slug": "rent-versus-profit-debate",
+      "title": "Is Rent the New Profit?",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22136,
+      "topWord": "rent",
+      "topCount": 478,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-02-15-rent-versus-profit-debate.md",
+      "flaggedWords": [
+        {
+          "word": "rent",
+          "count": 478
+        }
+      ],
+      "top20": [
+        {
+          "word": "rent",
+          "count": 478
+        },
+        {
+          "word": "production",
+          "count": 200
+        },
+        {
+          "word": "debate",
+          "count": 169
+        },
+        {
+          "word": "position",
+          "count": 159
+        },
+        {
+          "word": "phase",
+          "count": 147
+        },
+        {
+          "word": "surplus",
+          "count": 136
+        },
+        {
+          "word": "framework",
+          "count": 124
+        },
+        {
+          "word": "income",
+          "count": 120
+        },
+        {
+          "word": "mode",
+          "count": 118
+        },
+        {
+          "word": "claim",
+          "count": 116
+        },
+        {
+          "word": "article",
+          "count": 105
+        },
+        {
+          "word": "condition",
+          "count": 103
+        },
+        {
+          "word": "access",
+          "count": 99
+        },
+        {
+          "word": "labour",
+          "count": 99
+        },
+        {
+          "word": "itself",
+          "count": 97
+        },
+        {
+          "word": "whose",
+          "count": 96
+        },
+        {
+          "word": "evidence",
+          "count": 87
+        },
+        {
+          "word": "value",
+          "count": 84
+        },
+        {
+          "word": "owners",
+          "count": 74
+        },
+        {
+          "word": "wage",
+          "count": 73
+        }
+      ]
+    },
+    {
       "filename": "2021-02-15-stopping-marco-van-basten.md",
       "slug": "stopping-marco-van-basten",
       "title": "How Defenders Stopped Marco van Basten",
@@ -226731,6 +226963,24 @@
           "count": 51
         }
       ]
+    },
+    {
+      "filename": "2021-03-01-labour-share-evidence.md",
+      "slug": "labour-share-evidence",
+      "title": "Wages, Profits and the Labour Share",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21421,
+      "topWord": "share",
+      "topCount": 296,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-03-01-labour-share-evidence.md"
     },
     {
       "filename": "2021-03-01-organic-foods-production-act-1990.md",
@@ -227321,6 +227571,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-03-15-legal-metrology-act-2009-explained.md"
     },
     {
+      "filename": "2021-03-15-modern-capitalism-exam-answers.md",
+      "slug": "modern-capitalism-exam-answers",
+      "title": "Modern Capitalism: Exam Answer Guide",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 20947,
+      "topWord": "candidate",
+      "topCount": 365,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-03-15-modern-capitalism-exam-answers.md"
+    },
+    {
       "filename": "2021-03-15-poacher-vs-complete-forward.md",
       "slug": "poacher-vs-complete-forward",
       "title": "Poacher or Complete Forward: Which Is Harder",
@@ -227895,6 +228163,24 @@
       ]
     },
     {
+      "filename": "2021-04-01-marxist-theory-of-law.md",
+      "slug": "marxist-theory-of-law",
+      "title": "The Marxist Theory of Law",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 20640,
+      "topWord": "legal",
+      "topCount": 362,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-04-01-marxist-theory-of-law.md"
+    },
+    {
       "filename": "2021-04-01-stopping-elite-wingers-complete-guide.md",
       "slug": "stopping-elite-wingers-complete-guide",
       "title": "Stopping Elite Wingers: The Complete Guide",
@@ -228283,6 +228569,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-04-15-how-to-stop-vinicius-junior.md"
     },
     {
+      "filename": "2021-04-15-pashukanis-commodity-form-of-law.md",
+      "slug": "pashukanis-commodity-form-of-law",
+      "title": "Pashukanis and the Commodity Form of Law",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22533,
+      "topWord": "law",
+      "topCount": 313,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-04-15-pashukanis-commodity-form-of-law.md"
+    },
+    {
       "filename": "2021-04-16-sat-advanced-math-domain-complete-guide.md",
       "slug": "sat-advanced-math-domain-complete-guide",
       "title": "SAT Advanced Math: Quadratics, Polynomials, and Beyond",
@@ -228665,6 +228969,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-05-01-federal-assault-weapons-ban-1994.md"
+    },
+    {
+      "filename": "2021-05-01-marxism-and-education-theory.md",
+      "slug": "marxism-and-education-theory",
+      "title": "Marxism and Education Theory",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 24374,
+      "topWord": "schooling",
+      "topCount": 202,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-05-01-marxism-and-education-theory.md"
     },
     {
       "filename": "2021-05-01-vinicius-junior-weaknesses-explained.md",
@@ -229217,6 +229539,24 @@
           "count": 43
         }
       ]
+    },
+    {
+      "filename": "2021-05-15-bowles-gintis-schooling-in-capitalism.md",
+      "slug": "bowles-gintis-schooling-in-capitalism",
+      "title": "Bowles, Gintis and Schooling",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23523,
+      "topWord": "correspondence",
+      "topCount": 323,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-05-15-bowles-gintis-schooling-in-capitalism.md"
     },
     {
       "filename": "2021-05-15-how-to-stop-mohamed-salah.md",
@@ -229815,6 +230155,24 @@
       ]
     },
     {
+      "filename": "2021-06-01-marx-on-religion-explained.md",
+      "slug": "marx-on-religion-explained",
+      "title": "Marx on Religion: Beyond the Opium Line",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21407,
+      "topWord": "passage",
+      "topCount": 352,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-06-01-marx-on-religion-explained.md"
+    },
+    {
       "filename": "2021-06-01-mohamed-salah-weaknesses-explained.md",
       "slug": "mohamed-salah-weaknesses-explained",
       "title": "Mohamed Salah's Weaknesses Explained",
@@ -230295,6 +230653,24 @@
       ]
     },
     {
+      "filename": "2021-06-15-marxist-criminology-explained.md",
+      "slug": "marxist-criminology-explained",
+      "title": "Marxist Criminology Explained",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 26053,
+      "topWord": "crime",
+      "topCount": 181,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-06-15-marxist-criminology-explained.md"
+    },
+    {
       "filename": "2021-06-15-nics-background-check-law.md",
       "slug": "nics-background-check-law",
       "title": "How the NICS Background Check Law Works: A Complete Guide",
@@ -230475,6 +230851,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-07-01-how-to-stop-son-heung-min.md"
+    },
+    {
+      "filename": "2021-07-01-marxism-sociology-of-knowledge.md",
+      "slug": "marxism-sociology-of-knowledge",
+      "title": "Marxism and the Sociology of Knowledge",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21653,
+      "topWord": "claim",
+      "topCount": 250,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-07-01-marxism-sociology-of-knowledge.md"
     },
     {
       "filename": "2021-07-01-mediation-act-2023-explained.md",
@@ -231385,6 +231779,24 @@
       ]
     },
     {
+      "filename": "2021-07-15-marxist-analysis-public-policy.md",
+      "slug": "marxist-analysis-public-policy",
+      "title": "A Marxist Analysis of Public Policy",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22004,
+      "topWord": "step",
+      "topCount": 338,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-07-15-marxist-analysis-public-policy.md"
+    },
+    {
       "filename": "2021-07-21-infosys-mysore-training.md",
       "slug": "infosys-mysore-training",
       "title": "Infosys Mysore Training: What to Expect",
@@ -231819,6 +232231,24 @@
           "count": 34
         }
       ]
+    },
+    {
+      "filename": "2021-08-01-marxism-vs-functionalism.md",
+      "slug": "marxism-vs-functionalism",
+      "title": "Marxism vs Functionalism in Sociology",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23776,
+      "topWord": "comparison",
+      "topCount": 160,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-08-01-marxism-vs-functionalism.md"
     },
     {
       "filename": "2021-08-01-njac-act-collegium-judgment.md",
@@ -232397,6 +232827,24 @@
           "count": 54
         }
       ]
+    },
+    {
+      "filename": "2021-08-15-marxist-sociology-exam-answers.md",
+      "slug": "marxist-sociology-exam-answers",
+      "title": "Marxist Sociology: Exam Answer Guide",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23024,
+      "topWord": "tradition",
+      "topCount": 266,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-08-15-marxist-sociology-exam-answers.md"
     },
     {
       "filename": "2021-08-15-north-by-northwest-spy-thriller-template.md",
@@ -382173,6 +382621,60 @@
       ]
     },
     {
+      "filename": "2026-11-25-nightjar-unowned-signature-025.md",
+      "slug": "nightjar-unowned-signature-025",
+      "title": "Nightjar: The Signature That Nobody At All Will Own",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8146,
+      "topWord": "mira",
+      "topCount": 103,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-25-nightjar-unowned-signature-025.md"
+    },
+    {
+      "filename": "2026-11-26-how-production-design-works.md",
+      "slug": "how-production-design-works",
+      "title": "How Production Design Works: Sets, Space and Story",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9689,
+      "topWord": "design",
+      "topCount": 123,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-26-how-production-design-works.md"
+    },
+    {
+      "filename": "2026-11-26-nightjar-requisition-chain-026.md",
+      "slug": "nightjar-requisition-chain-026",
+      "title": "Nightjar: The Requisition Chain and the Warm Chair",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9431,
+      "topWord": "floor",
+      "topCount": 105,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-26-nightjar-requisition-chain-026.md"
+    },
+    {
       "filename": "2026-11-27-granville-barker-preface-analysis.md",
       "slug": "granville-barker-preface-analysis",
       "title": "Granville-Barker's Preface to the Play, Read as a Script",
@@ -382189,6 +382691,254 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-27-granville-barker-preface-analysis.md"
+    },
+    {
+      "filename": "2026-11-27-how-low-cost-long-haul-airlines-work.md",
+      "slug": "how-low-cost-long-haul-airlines-work",
+      "title": "How Low-Cost Long-Haul Airlines Work and Why They Fail",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10056,
+      "topWord": "cost",
+      "topCount": 238,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-27-how-low-cost-long-haul-airlines-work.md",
+      "flaggedWords": [
+        {
+          "word": "cost",
+          "count": 238
+        }
+      ],
+      "top20": [
+        {
+          "word": "cost",
+          "count": 238
+        },
+        {
+          "word": "aircraft",
+          "count": 176
+        },
+        {
+          "word": "carrier",
+          "count": 126
+        },
+        {
+          "word": "haul",
+          "count": 124
+        },
+        {
+          "word": "low",
+          "count": 105
+        },
+        {
+          "word": "seat",
+          "count": 95
+        },
+        {
+          "word": "flight",
+          "count": 81
+        },
+        {
+          "word": "fuel",
+          "count": 80
+        },
+        {
+          "word": "fare",
+          "count": 79
+        },
+        {
+          "word": "routes",
+          "count": 75
+        },
+        {
+          "word": "revenue",
+          "count": 71
+        },
+        {
+          "word": "short",
+          "count": 67
+        },
+        {
+          "word": "passengers",
+          "count": 66
+        },
+        {
+          "word": "seats",
+          "count": 60
+        },
+        {
+          "word": "model",
+          "count": 58
+        },
+        {
+          "word": "costs",
+          "count": 55
+        },
+        {
+          "word": "widebody",
+          "count": 55
+        },
+        {
+          "word": "passenger",
+          "count": 53
+        },
+        {
+          "word": "route",
+          "count": 52
+        },
+        {
+          "word": "crew",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "filename": "2026-11-27-nightjar-recovered-and-lost-027.md",
+      "slug": "nightjar-recovered-and-lost-027",
+      "title": "Nightjar: Recovered, and Lost Again in the Same Hour",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7928,
+      "topWord": "room",
+      "topCount": 164,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-27-nightjar-recovered-and-lost-027.md",
+      "flaggedWords": [
+        {
+          "word": "room",
+          "count": 164
+        }
+      ],
+      "top20": [
+        {
+          "word": "room",
+          "count": 164
+        },
+        {
+          "word": "shelf",
+          "count": 98
+        },
+        {
+          "word": "door",
+          "count": 91
+        },
+        {
+          "word": "melora",
+          "count": 74
+        },
+        {
+          "word": "registry",
+          "count": 73
+        },
+        {
+          "word": "ledger",
+          "count": 72
+        },
+        {
+          "word": "officer",
+          "count": 68
+        },
+        {
+          "word": "book",
+          "count": 65
+        },
+        {
+          "word": "office",
+          "count": 59
+        },
+        {
+          "word": "stood",
+          "count": 55
+        },
+        {
+          "word": "read",
+          "count": 54
+        },
+        {
+          "word": "object",
+          "count": 49
+        },
+        {
+          "word": "strongroom",
+          "count": 48
+        },
+        {
+          "word": "itself",
+          "count": 47
+        },
+        {
+          "word": "mira",
+          "count": 44
+        },
+        {
+          "word": "nothing",
+          "count": 39
+        },
+        {
+          "word": "volume",
+          "count": 39
+        },
+        {
+          "word": "court",
+          "count": 39
+        },
+        {
+          "word": "seal",
+          "count": 37
+        },
+        {
+          "word": "step",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "filename": "2026-11-28-how-orbital-data-centers-work.md",
+      "slug": "how-orbital-data-centers-work",
+      "title": "How Orbital Data Centers Work: Power, Heat and Light",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 11133,
+      "topWord": "orbital",
+      "topCount": 114,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-28-how-orbital-data-centers-work.md"
+    },
+    {
+      "filename": "2026-11-28-nightjar-nine-movements-028.md",
+      "slug": "nightjar-nine-movements-028",
+      "title": "Nightjar: Nine Movements and One Unaccounted Night",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8878,
+      "topWord": "page",
+      "topCount": 168,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-28-nightjar-nine-movements-028.md"
     },
     {
       "filename": "2026-11-30-long-island-real-west-egg.md",

@@ -9,7 +9,7 @@ excerpt: "The correspondence principle claims schooling's social relations mirro
 image: "/assets/images/blog/blog-15.webp"
 reading_time: 190
 author: "diana-patel"
-last_updated: 2021-05-15
+last_updated: 2026-11-29
 lang: en
 ---
 The correspondence principle is a claim about the shape of a school day rather than about anything written in a textbook, and grasping that distinction at the outset changes how every later detail should be read. Samuel Bowles and Herbert Gintis argued that pupils learn obedience, punctuality, deference toward authority, and willingness to labour for rewards handed down from outside mainly because the organisation surrounding them rehearses those habits hour after hour. A bell decides when activity starts and stops. A teacher allocates tasks, judges performance, and controls movement between rooms. Marks arrive as an external verdict on effort, much as wages arrive for an employee who never sees the finished product and holds no claim upon it. None of this requires a lesson whose stated topic is compliance. Formation happens through arrangement, repetition, and sanction, which is why the authors insisted that analysts should study relations inside educational institutions instead of cataloguing syllabus content alone.

@@ -9,7 +9,7 @@ excerpt: "How orbital data centers work: computers in Earth orbit draw solar pow
 image: "/assets/images/blog/blog-101.webp"
 reading_time: 83
 author: "kevin-reeves"
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 lang: en
 ---
 ## What an Orbital Data Center Is and What It Is Not

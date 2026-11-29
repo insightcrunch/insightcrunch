@@ -9,7 +9,7 @@ excerpt: "Complete literary analysis of Arthur Weasley in Harry Potter - the Mug
 image: "/assets/images/blog/blog-04.webp"
 reading_time: 57
 author: "elena-wright"
-last_updated: 2026-07-09
+last_updated: 2026-11-29
 lang: en
 ---
 ## Introduction: The Wizard Who Loved Plugs

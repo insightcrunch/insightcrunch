@@ -9,7 +9,7 @@ excerpt: "The general intellect rests on a few lines in unpublished notebooks, a
 image: "/assets/images/blog/blog-84.webp"
 reading_time: 188
 author: "chloe-martin"
-last_updated: 2021-01-15
+last_updated: 2026-11-29
 lang: en
 ---
 The general intellect is a phrase that a reader can meet in a lecture, a journal article, or a book about the direction of modern production, presented as though it were one of the settled concepts of Marxist theory, a term with a definition, a history of use by its author, and a place in a finished system. Almost none of that presentation survives a visit to the source. The phrase comes from notebooks that Marx filled in the winter of 1857 and 1858 while drafting the groundwork of his critique of political economy, notebooks he never published, never revised for publication, and never mentioned as the home of a concept he wished his readers to adopt. He wrote the two words in English, inside a manuscript otherwise written in German. He used them on a handful of occasions only. Nothing he published in his lifetime contains them. Yet an entire account of where capitalism has arrived, complete with claims about the law of value and its fate, the migration of production beyond the workplace, and the identity of the decisive productive force in modern economies, has been constructed on those few lines, and the construction is routinely credited to Marx himself, as though the theory were his and the passage merely its clearest statement.

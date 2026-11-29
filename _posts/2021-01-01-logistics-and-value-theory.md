@@ -9,7 +9,7 @@ excerpt: "Logistics is where circulation meets production, and the meeting is gr
 image: "/assets/images/blog/blog-112.webp"
 reading_time: 187
 author: "rachel-foster"
-last_updated: 2021-01-01
+last_updated: 2026-11-29
 lang: en
 ---
 Logistics is usually discussed as a matter of efficiency, as though the movement of goods were a technical problem that better planning might one day solve outright. A Marxist analysis begins somewhere else entirely. It asks what kind of activity the movement of goods actually is, and it answers that question by dividing the work gathered under the single word logistics into kinds that do different things to value. Some of that work produces value in the strict sense the tradition gives the term. Some of it produces nothing of the kind and is paid for out of value produced elsewhere. The division is not a pedantic refinement. It decides how the industry is understood, where its costs truly fall, and what sort of power the people who perform the work can plausibly claim.

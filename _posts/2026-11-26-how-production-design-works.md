@@ -9,7 +9,7 @@ excerpt: "Production design works by building the physical world a camera photog
 image: "/assets/images/blog/blog-45.webp"
 reading_time: 79
 author: "chloe-martin"
-last_updated: 2026-11-26
+last_updated: 2026-11-29
 lang: en
 ---
 ## The World Is Built Before It Is Photographed

@@ -29791,12 +29791,6 @@ historical-materialism-vs-idealism:
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
-- slug: german-ideology-readers-guide
-  title: 'The German Ideology: A Reader''s Guide'
-  url: /2010/03/01/german-ideology-readers-guide/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
-  lang: en
 how-egypt-became-arabic-speaking:
 - slug: how-arab-conquest-reshaped-egypt
   title: How the Arab Conquest Reshaped Egypt for a Thousand Years
@@ -40274,6 +40268,12 @@ althusser-ideology-state-apparatuses:
   category: leisure
   image: /assets/images/blog/blog-03.webp
   lang: en
+- slug: marx-on-religion-explained
+  title: 'Marx on Religion: Beyond the Opium Line'
+  url: /2021/06/01/marx-on-religion-explained/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
 ayyubid-economy-spice-trade:
 - slug: fatimid-trade-and-wealth-of-egypt
   title: How Fatimid Egypt Grew Rich as the Crossroads of Three Seas
@@ -41161,11 +41161,11 @@ marxist-media-theory-explained:
   category: leisure
   image: /assets/images/blog/blog-14.webp
   lang: en
-- slug: false-consciousness-explained
-  title: False Consciousness Explained
-  url: /2012/02/15/false-consciousness-explained/
+- slug: marxist-theory-of-law
+  title: The Marxist Theory of Law
+  url: /2021/04/01/marxist-theory-of-law/
   category: leisure
-  image: /assets/images/blog/blog-60.webp
+  image: /assets/images/blog/blog-94.webp
   lang: en
 pathankot-airbase-attack-explained:
 - slug: pulwama-attack-2019-explained
@@ -43996,11 +43996,11 @@ marxist-theory-of-the-state-guide:
   category: leisure
   image: /assets/images/blog/blog-01.webp
   lang: en
-- slug: marxist-state-theory-today
-  title: Marxist State Theory and Modern Politics
-  url: /2013/04/01/marxist-state-theory-today/
+- slug: marxist-criminology-explained
+  title: Marxist Criminology Explained
+  url: /2021/06/15/marxist-criminology-explained/
   category: leisure
-  image: /assets/images/blog/blog-93.webp
+  image: /assets/images/blog/blog-54.webp
   lang: en
 rbi-act-1934-explained:
 - slug: minimum-wages-act-1948-explained
@@ -45777,29 +45777,29 @@ harry-potter-class-wealth-blood-status-analysis:
   image: /assets/images/blog/blog-45.webp
   lang: en
 marxist-state-theory-today:
+- slug: marxist-theory-of-law
+  title: The Marxist Theory of Law
+  url: /2021/04/01/marxist-theory-of-law/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
 - slug: marxist-state-theory-exam-answers
   title: 'The Marxist State: Exam Answer Guide'
   url: /2013/04/15/marxist-state-theory-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-85.webp
   lang: en
+- slug: marxist-analysis-public-policy
+  title: A Marxist Analysis of Public Policy
+  url: /2021/07/15/marxist-analysis-public-policy/
+  category: leisure
+  image: /assets/images/blog/blog-19.webp
+  lang: en
 - slug: crisis-of-capitalism-today
   title: Are We in a Crisis of Capitalism?
   url: /2014/01/01/crisis-of-capitalism-today/
   category: leisure
   image: /assets/images/blog/blog-65.webp
-  lang: en
-- slug: marxist-crisis-theory-guide
-  title: 'Marxist Crisis Theory: A Complete Guide'
-  url: /2013/10/01/marxist-crisis-theory-guide/
-  category: leisure
-  image: /assets/images/blog/blog-59.webp
-  lang: en
-- slug: withering-away-of-the-state
-  title: The Withering Away of the State
-  url: /2013/01/15/withering-away-of-the-state/
-  category: leisure
-  image: /assets/images/blog/blog-56.webp
   lang: en
 ottoman-conquest-of-mamluk-egypt:
 - slug: mamluk-war-machine-explained
@@ -46026,6 +46026,12 @@ fera-vs-fema-comparison:
   image: /assets/images/blog/blog-16.webp
   lang: en
 marxist-state-theory-exam-answers:
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
 - slug: leninism-exam-answers
   title: 'Lenin and Leninism: Exam Guide'
   url: /2014/07/15/leninism-exam-answers/
@@ -46043,12 +46049,6 @@ marxist-state-theory-exam-answers:
   url: /2013/01/15/withering-away-of-the-state/
   category: leisure
   image: /assets/images/blog/blog-56.webp
-  lang: en
-- slug: marxism-vs-anarchism-on-the-state
-  title: Marxism vs Anarchism on the State
-  url: /2013/03/01/marxism-vs-anarchism-on-the-state/
-  category: leisure
-  image: /assets/images/blog/blog-62.webp
   lang: en
 us-immigration-law-myths:
 - slug: how-deportation-united-states-works
@@ -48553,6 +48553,12 @@ marxist-crisis-theory-guide:
   category: leisure
   image: /assets/images/blog/blog-97.webp
   lang: en
+- slug: financialisation-marxist-theory
+  title: Financialisation and Marxist Theory
+  url: /2020/12/01/financialisation-marxist-theory/
+  category: leisure
+  image: /assets/images/blog/blog-69.webp
+  lang: en
 napoleon-invasion-of-egypt:
 - slug: battle-of-the-pyramids
   title: 'The Battle of the Pyramids: How Squares Broke the Mamluks'
@@ -49116,17 +49122,17 @@ falling-rate-of-profit-debate:
   category: leisure
   image: /assets/images/blog/blog-85.webp
   lang: en
+- slug: rent-versus-profit-debate
+  title: Is Rent the New Profit?
+  url: /2021/02/15/rent-versus-profit-debate/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
 - slug: marxist-crisis-theory-exam-answers
   title: 'Crisis Theory: Exam Answer Guide'
   url: /2014/02/15/marxist-crisis-theory-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-03.webp
-  lang: en
-- slug: grundrisse-readers-guide
-  title: 'The Grundrisse: A Reader''s Guide'
-  url: /2013/08/01/grundrisse-readers-guide/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
   lang: en
 gramm-leach-bliley-act-1999-guide:
 - slug: glass-steagall-repeal-vs-dodd-frank
@@ -56635,12 +56641,6 @@ gramsci-and-modern-politics:
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
-- slug: organic-intellectuals-explained
-  title: Organic Intellectuals Explained
-  url: /2015/03/01/organic-intellectuals-explained/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
-  lang: en
 iim-act-2017-autonomy-explained:
 - slug: ugc-act-1956-explained
   title: 'UGC Act 1956 Explained: Degrees, Powers and Reform Debate'
@@ -62662,12 +62662,6 @@ sraffa-and-marxist-economics:
   category: leisure
   image: /assets/images/blog/blog-55.webp
   lang: en
-- slug: bohm-bawerk-critique-of-marx
-  title: Bohm-Bawerk's Critique of Marx
-  url: /2019/09/15/bohm-bawerk-critique-of-marx/
-  category: leisure
-  image: /assets/images/blog/blog-50.webp
-  lang: en
 trail-ridge-road-driving-guide:
 - slug: where-to-stay-rocky-mountain-np
   title: Where to Stay Near Rocky Mountain National Park
@@ -65696,6 +65690,12 @@ federici-wages-for-housework:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
+- slug: labour-share-evidence
+  title: Wages, Profits and the Labour Share
+  url: /2021/03/01/labour-share-evidence/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
+  lang: en
 hindu-succession-amendment-2005:
 - slug: pocso-amendment-act-2019-explained
   title: 'The POCSO Amendment Act 2019: Higher Sentences Explained'
@@ -66783,6 +66783,12 @@ marxist-feminism-exam-answers:
   category: leisure
   image: /assets/images/blog/blog-55.webp
   lang: en
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
 - slug: marxism-imperialism-exam-answers
   title: 'Marxism and Imperialism: Exam Guide'
   url: /2017/06/15/marxism-imperialism-exam-answers/
@@ -66794,12 +66800,6 @@ marxist-feminism-exam-answers:
   url: /2020/10/15/marxist-literary-criticism-exam-guide/
   category: leisure
   image: /assets/images/blog/blog-13.webp
-  lang: en
-- slug: ecological-marxism-exam-answers
-  title: 'Ecological Marxism: Exam Guide'
-  url: /2017/11/15/ecological-marxism-exam-answers/
-  category: leisure
-  image: /assets/images/blog/blog-100.webp
   lang: en
 orlando-central-florida-hidden-gems:
 - slug: florida-with-kids
@@ -66998,12 +66998,6 @@ marxism-and-imperialism-guide:
   url: /2017/02/15/frantz-fanon-and-marxism/
   category: leisure
   image: /assets/images/blog/blog-44.webp
-  lang: en
-- slug: imperialism-and-global-supply-chains
-  title: Imperialism and Global Supply Chains
-  url: /2017/06/01/imperialism-and-global-supply-chains/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
   lang: en
 national-aeronautics-space-act-1958:
 - slug: chips-and-science-act-2022-guide
@@ -68186,17 +68180,17 @@ marxism-vs-postcolonial-theory:
   category: leisure
   image: /assets/images/blog/blog-50.webp
   lang: en
+- slug: marxism-vs-functionalism
+  title: Marxism vs Functionalism in Sociology
+  url: /2021/08/01/marxism-vs-functionalism/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
+  lang: en
 - slug: marxism-and-democracy-critique
   title: Does Marxism Have a Theory of Democracy?
   url: /2013/03/15/marxism-and-democracy-critique/
   category: leisure
   image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: marxist-vs-formalist-criticism
-  title: Marxist vs Formalist Criticism
-  url: /2020/10/01/marxist-vs-formalist-criticism/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
   lang: en
 nyc-5-day-first-time-itinerary:
 - slug: nyc-family-activities
@@ -68323,11 +68317,11 @@ imperialism-and-global-supply-chains:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: marxism-and-the-financial-crash
-  title: Marxism and the Global Financial Crash
-  url: /2013/12/15/marxism-and-the-financial-crash/
+- slug: logistics-and-value-theory
+  title: Logistics, Supply Chains and Value
+  url: /2021/01/01/logistics-and-value-theory/
   category: leisure
-  image: /assets/images/blog/blog-103.webp
+  image: /assets/images/blog/blog-112.webp
   lang: en
 mel-brooks-blazing-saddles-young-frankenstein:
 - slug: trouble-in-paradise-lubitsch-touch
@@ -69997,11 +69991,11 @@ rocky-underdog-myth-best-picture:
   category: leisure
   image: /assets/images/blog/blog-18.webp
   lang: en
-- slug: blade-runner-what-is-human-deckard
-  title: 'Blade Runner: What It Means to Be Human'
-  url: /2017/12/01/blade-runner-what-is-human-deckard/
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
   category: leisure
-  image: /assets/images/blog/blog-14.webp
+  image: /assets/images/blog/blog-45.webp
   lang: en
 transgender-persons-act-2019-explained:
 - slug: nalsa-judgment-transgender-rights
@@ -72771,11 +72765,11 @@ marxism-for-upsc-guide:
   category: leisure
   image: /assets/images/blog/blog-63.webp
   lang: en
-- slug: soviet-marxism-exam-answers
-  title: 'Soviet Marxism: Exam Guide'
-  url: /2019/07/15/soviet-marxism-exam-answers/
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
   category: leisure
-  image: /assets/images/blog/blog-29.webp
+  image: /assets/images/blog/blog-01.webp
   lang: en
 sophies-choice-meryl-streep-performance:
 - slug: whiplash-simmons-mentor-performance
@@ -78377,12 +78371,6 @@ soviet-planning-how-it-worked:
   category: leisure
   image: /assets/images/blog/blog-106.webp
   lang: en
-- slug: actually-existing-socialism-europe
-  title: Actually Existing Socialism in Europe
-  url: /2019/06/01/actually-existing-socialism-europe/
-  category: leisure
-  image: /assets/images/blog/blog-27.webp
-  lang: en
 targeted-killing-legal-debate:
 - slug: global-targeted-killing-legal-debate
   title: Global Targeted Killing Legal Debate
@@ -78994,6 +78982,12 @@ was-the-ussr-socialist:
   url: /2019/06/15/socialist-states-economic-record/
   category: leisure
   image: /assets/images/blog/blog-15.webp
+  lang: en
+- slug: pashukanis-commodity-form-of-law
+  title: Pashukanis and the Commodity Form of Law
+  url: /2021/04/15/pashukanis-commodity-form-of-law/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
   lang: en
 turkey-pkk-cross-border-ops:
 - slug: afghan-border-terror-spillover
@@ -80330,6 +80324,12 @@ future-covert-ops-technology:
   url: /2023/12/16/tcs-email-writing/
   category: industry
   image: /assets/images/blog/blog-51.webp
+  lang: en
+- slug: how-low-cost-long-haul-airlines-work
+  title: How Low-Cost Long-Haul Airlines Work and Why They Fail
+  url: /2026/11/27/how-low-cost-long-haul-airlines-work/
+  category: industry
+  image: /assets/images/blog/blog-68.webp
   lang: en
 article-370-abrogation-august-2019:
 - slug: jammu-kashmir-reorganisation-act-2019
@@ -82862,6 +82862,12 @@ critiques-of-marxism-exam-answers:
   category: leisure
   image: /assets/images/blog/blog-63.webp
   lang: en
+- slug: soviet-marxism-exam-answers
+  title: 'Soviet Marxism: Exam Guide'
+  url: /2019/07/15/soviet-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-29.webp
+  lang: en
 - slug: ecological-marxism-exam-answers
   title: 'Ecological Marxism: Exam Guide'
   url: /2017/11/15/ecological-marxism-exam-answers/
@@ -82873,12 +82879,6 @@ critiques-of-marxism-exam-answers:
   url: /2017/06/15/marxism-imperialism-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-93.webp
-  lang: en
-- slug: marxism-in-india-exam-answers
-  title: 'Marxism in India: Exam Answer Guide'
-  url: /2018/04/15/marxism-in-india-exam-answers/
-  category: leisure
-  image: /assets/images/blog/blog-59.webp
   lang: en
 memento-nolan-backward-structure:
 - slug: inception-nolan-auteur-analysis
@@ -88145,6 +88145,12 @@ black-panther-representation-blockbuster:
   image: /assets/images/blog/blog-79.webp
   lang: en
 marxist-literary-criticism-exam-guide:
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
 - slug: marxist-feminism-exam-answers
   title: 'Marxist Feminism: Exam Guide'
   url: /2017/01/15/marxist-feminism-exam-answers/
@@ -88162,12 +88168,6 @@ marxist-literary-criticism-exam-guide:
   url: /2017/11/15/ecological-marxism-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-100.webp
-  lang: en
-- slug: marxism-imperialism-exam-answers
-  title: 'Marxism and Imperialism: Exam Guide'
-  url: /2017/06/15/marxism-imperialism-exam-answers/
-  category: leisure
-  image: /assets/images/blog/blog-93.webp
   lang: en
 mmdr-act-mining-law-india:
 - slug: article-370-supreme-court-judgment
@@ -88487,6 +88487,31 @@ greatest-strikers-how-defenders-coped:
   category: leisure
   image: /assets/images/blog/blog-14.webp
   lang: en
+marxism-and-modern-capitalism:
+- slug: modern-capitalism-exam-answers
+  title: 'Modern Capitalism: Exam Answer Guide'
+  url: /2021/03/15/modern-capitalism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-27.webp
+  lang: en
+- slug: crisis-of-capitalism-today
+  title: Are We in a Crisis of Capitalism?
+  url: /2014/01/01/crisis-of-capitalism-today/
+  category: leisure
+  image: /assets/images/blog/blog-65.webp
+  lang: en
+- slug: marxist-crisis-theory-guide
+  title: 'Marxist Crisis Theory: A Complete Guide'
+  url: /2013/10/01/marxist-crisis-theory-guide/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
+- slug: platform-capitalism-marxist-analysis
+  title: 'Platform Capitalism: A Marxist Analysis'
+  url: /2020/11/15/platform-capitalism-marxist-analysis/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
 the-social-network-digital-age-themes:
 - slug: godfather-part-ii-sequel-debate
   title: 'The Godfather Part II: Better Than the Original?'
@@ -88711,6 +88736,31 @@ interstellar-zimmer-score-space:
   url: /2018/01/01/terminator-robocop-cyborg-automation/
   category: leisure
   image: /assets/images/blog/blog-37.webp
+  lang: en
+platform-capitalism-marxist-analysis:
+- slug: rent-versus-profit-debate
+  title: Is Rent the New Profit?
+  url: /2021/02/15/rent-versus-profit-debate/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+- slug: marxism-and-modern-capitalism
+  title: Marxism and Modern Capitalism
+  url: /2020/11/01/marxism-and-modern-capitalism/
+  category: leisure
+  image: /assets/images/blog/blog-62.webp
+  lang: en
+- slug: marxist-crisis-theory-guide
+  title: 'Marxist Crisis Theory: A Complete Guide'
+  url: /2013/10/01/marxist-crisis-theory-guide/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
+- slug: marxist-analysis-public-policy
+  title: A Marxist Analysis of Public Policy
+  url: /2021/07/15/marxist-analysis-public-policy/
+  category: leisure
+  image: /assets/images/blog/blog-19.webp
   lang: en
 sat-bluebook-app-complete-guide:
 - slug: digital-sat-bluebook-app-complete-guide
@@ -88962,6 +89012,31 @@ digital-sat-complete-guide-format-bluebook-adaptive:
   category: industry
   image: /assets/images/blog/blog-112.webp
   lang: en
+financialisation-marxist-theory:
+- slug: marxist-crisis-theory-exam-answers
+  title: 'Crisis Theory: Exam Answer Guide'
+  url: /2014/02/15/marxist-crisis-theory-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
+- slug: marx-vs-keynes-on-crisis
+  title: Marx vs Keynes on Crisis
+  url: /2014/01/15/marx-vs-keynes-on-crisis/
+  category: leisure
+  image: /assets/images/blog/blog-78.webp
+  lang: en
+- slug: marxist-state-theory-today
+  title: Marxist State Theory and Modern Politics
+  url: /2013/04/01/marxist-state-theory-today/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: marxist-economics-complete-guide
+  title: 'Marxist Economics: The Complete Guide'
+  url: /2016/04/01/marxist-economics-complete-guide/
+  category: leisure
+  image: /assets/images/blog/blog-27.webp
+  lang: en
 stopping-thierry-henry:
 - slug: stopping-neymar
   title: How Defenders Stopped Neymar
@@ -89067,6 +89142,31 @@ how-many-times-should-you-take-the-sat:
   url: /2019/06/22/2004-upa-shock-verdict-explained/
   category: industry
   image: /assets/images/blog/blog-81.webp
+  lang: en
+automation-ai-and-marxism:
+- slug: labour-theory-of-value-criticisms
+  title: Criticisms of the Labour Theory of Value
+  url: /2010/09/01/labour-theory-of-value-criticisms/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
+  lang: en
+- slug: labour-theory-of-value-evidence
+  title: Does the Labour Theory of Value Fit Data?
+  url: /2010/10/01/labour-theory-of-value-evidence/
+  category: leisure
+  image: /assets/images/blog/blog-80.webp
+  lang: en
+- slug: general-intellect-explained
+  title: The General Intellect Explained
+  url: /2021/01/15/general-intellect-explained/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
+- slug: marx-vs-marginalist-theory-of-value
+  title: Marx vs Marginalism on Value
+  url: /2010/09/15/marx-vs-marginalist-theory-of-value/
+  category: leisure
+  image: /assets/images/blog/blog-18.webp
   lang: en
 consumer-protection-1986-vs-2019:
 - slug: consumer-protection-act-2019-explained
@@ -89393,6 +89493,31 @@ inception-nolan-auteur-analysis:
   category: leisure
   image: /assets/images/blog/blog-37.webp
   lang: en
+logistics-and-value-theory:
+- slug: imperialism-and-global-supply-chains
+  title: Imperialism and Global Supply Chains
+  url: /2017/06/01/imperialism-and-global-supply-chains/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: bohm-bawerk-critique-of-marx
+  title: Bohm-Bawerk's Critique of Marx
+  url: /2019/09/15/bohm-bawerk-critique-of-marx/
+  category: leisure
+  image: /assets/images/blog/blog-50.webp
+  lang: en
+- slug: domestic-labour-debate
+  title: The Domestic Labour Debate
+  url: /2016/10/01/domestic-labour-debate/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
+  lang: en
+- slug: marxist-economics-complete-guide
+  title: 'Marxist Economics: The Complete Guide'
+  url: /2016/04/01/marxist-economics-complete-guide/
+  category: leisure
+  image: /assets/images/blog/blog-27.webp
+  lang: en
 stopping-samuel-etoo:
 - slug: stopping-didier-drogba
   title: How Defenders Stopped Didier Drogba
@@ -89573,6 +89698,31 @@ farm-subsidy-policy-impact:
   url: /2020/08/01/trade-expansion-act-1962-guide/
   category: industry
   image: /assets/images/blog/blog-89.webp
+  lang: en
+general-intellect-explained:
+- slug: grundrisse-readers-guide
+  title: 'The Grundrisse: A Reader''s Guide'
+  url: /2013/08/01/grundrisse-readers-guide/
+  category: leisure
+  image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: automation-ai-and-marxism
+  title: Automation, AI and the Labour Theory
+  url: /2020/12/15/automation-ai-and-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+- slug: dictatorship-of-the-proletariat
+  title: Dictatorship of the Proletariat Explained
+  url: /2013/01/01/dictatorship-of-the-proletariat/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
+- slug: marxist-literary-criticism-explained
+  title: Marxist Literary Criticism Explained
+  url: /2020/07/01/marxist-literary-criticism-explained/
+  category: leisure
+  image: /assets/images/blog/blog-75.webp
   lang: en
 insurance-act-1938-reform-india:
 - slug: irdai-act-1999-explained
@@ -89861,6 +90011,31 @@ irdai-act-1999-explained:
   category: industry
   image: /assets/images/blog/blog-09.webp
   lang: en
+precarity-and-the-working-class:
+- slug: does-the-working-class-still-exist
+  title: Does the Working Class Still Exist?
+  url: /2011/11/01/does-the-working-class-still-exist/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: class-in-itself-and-for-itself
+  title: Class in Itself and Class for Itself
+  url: /2011/10/01/class-in-itself-and-for-itself/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: marx-vs-weber-on-class
+  title: Marx vs Weber on Class
+  url: /2011/12/15/marx-vs-weber-on-class/
+  category: leisure
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+- slug: class-analysis-gig-economy
+  title: A Class Analysis of the Gig Economy
+  url: /2012/01/01/class-analysis-gig-economy/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
 stopping-gabriel-batistuta:
 - slug: stopping-gerd-muller
   title: How Defenders Stopped Gerd Muller
@@ -90117,6 +90292,31 @@ pfrda-act-2013-pension-reform:
   category: industry
   image: /assets/images/blog/blog-22.webp
   lang: en
+rent-versus-profit-debate:
+- slug: falling-rate-of-profit-debate
+  title: 'The Falling Rate of Profit: Does It Hold?'
+  url: /2013/11/15/falling-rate-of-profit-debate/
+  category: leisure
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: platform-capitalism-marxist-analysis
+  title: 'Platform Capitalism: A Marxist Analysis'
+  url: /2020/11/15/platform-capitalism-marxist-analysis/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: tendency-rate-of-profit-to-fall
+  title: The Tendency of the Rate of Profit to Fall
+  url: /2013/10/15/tendency-rate-of-profit-to-fall/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
+  lang: en
+- slug: rate-of-profit-empirical-evidence
+  title: Evidence on the Rate of Profit
+  url: /2013/12/01/rate-of-profit-empirical-evidence/
+  category: leisure
+  image: /assets/images/blog/blog-85.webp
+  lang: en
 stopping-marco-van-basten:
 - slug: stopping-ronaldo-nazario
   title: How Defenders Stopped Ronaldo Nazario
@@ -90291,6 +90491,31 @@ epf-act-1952-explained:
   url: /2017/04/15/manual-scavenging-act-2013-explained/
   category: industry
   image: /assets/images/blog/blog-44.webp
+  lang: en
+labour-share-evidence:
+- slug: federici-wages-for-housework
+  title: Federici and Wages for Housework
+  url: /2016/10/15/federici-wages-for-housework/
+  category: leisure
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: rate-of-profit-empirical-evidence
+  title: Evidence on the Rate of Profit
+  url: /2013/12/01/rate-of-profit-empirical-evidence/
+  category: leisure
+  image: /assets/images/blog/blog-85.webp
+  lang: en
+- slug: automation-ai-and-marxism
+  title: Automation, AI and the Labour Theory
+  url: /2020/12/15/automation-ai-and-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+- slug: precarity-and-the-working-class
+  title: Precarity and the Modern Working Class
+  url: /2021/02/01/precarity-and-the-working-class/
+  category: leisure
+  image: /assets/images/blog/blog-15.webp
   lang: en
 organic-foods-production-act-1990:
 - slug: agricultural-act-1949-permanent-law
@@ -90498,6 +90723,31 @@ legal-metrology-act-2009-explained:
   category: industry
   image: /assets/images/blog/blog-38.webp
   lang: en
+modern-capitalism-exam-answers:
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: marxism-in-india-exam-answers
+  title: 'Marxism in India: Exam Answer Guide'
+  url: /2018/04/15/marxism-in-india-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
+- slug: marxism-and-modern-capitalism
+  title: Marxism and Modern Capitalism
+  url: /2020/11/01/marxism-and-modern-capitalism/
+  category: leisure
+  image: /assets/images/blog/blog-62.webp
+  lang: en
+- slug: ecological-marxism-exam-answers
+  title: 'Ecological Marxism: Exam Guide'
+  url: /2017/11/15/ecological-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-100.webp
+  lang: en
 poacher-vs-complete-forward:
 - slug: cristiano-ronaldo-weaknesses-explained
   title: Cristiano Ronaldo's Weaknesses Explained
@@ -90673,6 +90923,31 @@ judicial-system-laws-india-guide:
   category: industry
   image: /assets/images/blog/blog-82.webp
   lang: en
+marxist-theory-of-law:
+- slug: marxist-state-theory-today
+  title: Marxist State Theory and Modern Politics
+  url: /2013/04/01/marxist-state-theory-today/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: marxist-media-theory-explained
+  title: Marxist Media Theory and Its Rivals
+  url: /2012/05/15/marxist-media-theory-explained/
+  category: leisure
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: marxist-theory-of-exploitation
+  title: Exploitation in Marxist Theory
+  url: /2010/12/01/marxist-theory-of-exploitation/
+  category: leisure
+  image: /assets/images/blog/blog-42.webp
+  lang: en
 stopping-elite-wingers-complete-guide:
 - slug: stopping-elite-strikers-complete-guide
   title: 'Stopping Elite Strikers: The Complete Guide'
@@ -90822,6 +91097,31 @@ how-to-stop-vinicius-junior:
   url: /2021/05/15/how-to-stop-mohamed-salah/
   category: leisure
   image: /assets/images/blog/blog-53.webp
+  lang: en
+pashukanis-commodity-form-of-law:
+- slug: was-the-ussr-socialist
+  title: Was the USSR Socialist?
+  url: /2019/05/15/was-the-ussr-socialist/
+  category: leisure
+  image: /assets/images/blog/blog-45.webp
+  lang: en
+- slug: marxist-theory-of-law
+  title: The Marxist Theory of Law
+  url: /2021/04/01/marxist-theory-of-law/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: socialism-in-one-country
+  title: Socialism in One Country Explained
+  url: /2019/04/01/socialism-in-one-country/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: actually-existing-socialism-europe
+  title: Actually Existing Socialism in Europe
+  url: /2019/06/01/actually-existing-socialism-europe/
+  category: leisure
+  image: /assets/images/blog/blog-27.webp
   lang: en
 sat-advanced-math-domain-complete-guide:
 - slug: sat-math-polynomial-zeros-factors
@@ -90973,6 +91273,31 @@ federal-assault-weapons-ban-1994:
   category: industry
   image: /assets/images/blog/blog-110.webp
   lang: en
+marxism-and-education-theory:
+- slug: bowles-gintis-schooling-in-capitalism
+  title: Bowles, Gintis and Schooling
+  url: /2021/05/15/bowles-gintis-schooling-in-capitalism/
+  category: leisure
+  image: /assets/images/blog/blog-15.webp
+  lang: en
+- slug: marxist-theory-of-law
+  title: The Marxist Theory of Law
+  url: /2021/04/01/marxist-theory-of-law/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: marxism-vs-functionalism
+  title: Marxism vs Functionalism in Sociology
+  url: /2021/08/01/marxism-vs-functionalism/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
+  lang: en
+- slug: marxist-media-theory-explained
+  title: Marxist Media Theory and Its Rivals
+  url: /2012/05/15/marxist-media-theory-explained/
+  category: leisure
+  image: /assets/images/blog/blog-20.webp
+  lang: en
 vinicius-junior-weaknesses-explained:
 - slug: erling-haaland-weaknesses-explained
   title: Erling Haaland's Weaknesses Explained
@@ -91122,6 +91447,31 @@ arbitration-act-amendments-india:
   url: /2015/08/15/mtp-amendment-act-2021-explained/
   category: industry
   image: /assets/images/blog/blog-66.webp
+  lang: en
+bowles-gintis-schooling-in-capitalism:
+- slug: marxism-and-education-theory
+  title: Marxism and Education Theory
+  url: /2021/05/01/marxism-and-education-theory/
+  category: leisure
+  image: /assets/images/blog/blog-52.webp
+  lang: en
+- slug: organic-intellectuals-explained
+  title: Organic Intellectuals Explained
+  url: /2015/03/01/organic-intellectuals-explained/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: play-in-global-classrooms
+  title: 'The Play in Global Classrooms Today: The World Evidence'
+  url: /2030/06/28/play-in-global-classrooms/
+  category: leisure
+  image: /assets/images/blog/blog-22.webp
+  lang: en
+- slug: rent-versus-profit-debate
+  title: Is Rent the New Profit?
+  url: /2021/02/15/rent-versus-profit-debate/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
   lang: en
 how-to-stop-mohamed-salah:
 - slug: mohamed-salah-weaknesses-explained
@@ -91323,6 +91673,31 @@ lady-bird-gerwig-coming-of-age:
   category: leisure
   image: /assets/images/blog/blog-104.webp
   lang: en
+marx-on-religion-explained:
+- slug: althusser-ideology-state-apparatuses
+  title: Althusser on Ideology and the ISAs
+  url: /2012/03/01/althusser-ideology-state-apparatuses/
+  category: leisure
+  image: /assets/images/blog/blog-42.webp
+  lang: en
+- slug: german-ideology-readers-guide
+  title: 'The German Ideology: A Reader''s Guide'
+  url: /2010/03/01/german-ideology-readers-guide/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: hegel-dialectic-vs-marx-dialectic
+  title: Hegel's Dialectic vs Marx's Dialectic
+  url: /2012/08/15/hegel-dialectic-vs-marx-dialectic/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: habermas-and-marxism
+  title: Habermas and the Turn From Marx
+  url: /2015/09/15/habermas-and-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 mohamed-salah-weaknesses-explained:
 - slug: how-to-stop-mohamed-salah
   title: How to Stop Mohamed Salah
@@ -91473,6 +91848,31 @@ legal-services-authorities-act-1987:
   category: industry
   image: /assets/images/blog/blog-93.webp
   lang: en
+marxist-criminology-explained:
+- slug: class-consciousness-explained
+  title: Class Consciousness Explained
+  url: /2011/09/15/class-consciousness-explained/
+  category: leisure
+  image: /assets/images/blog/blog-02.webp
+  lang: en
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: marxist-theory-of-law
+  title: The Marxist Theory of Law
+  url: /2021/04/01/marxist-theory-of-law/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: marxist-literary-criticism-explained
+  title: Marxist Literary Criticism Explained
+  url: /2020/07/01/marxist-literary-criticism-explained/
+  category: leisure
+  image: /assets/images/blog/blog-75.webp
+  lang: en
 nics-background-check-law:
 - slug: gun-control-act-1968-complete-guide
   title: 'Gun Control Act of 1968: The Complete Federal Guide'
@@ -91597,6 +91997,31 @@ how-to-stop-son-heung-min:
   url: /2021/05/15/how-to-stop-mohamed-salah/
   category: leisure
   image: /assets/images/blog/blog-53.webp
+  lang: en
+marxism-sociology-of-knowledge:
+- slug: marxism-vs-functionalism
+  title: Marxism vs Functionalism in Sociology
+  url: /2021/08/01/marxism-vs-functionalism/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
+  lang: en
+- slug: marxist-media-theory-explained
+  title: Marxist Media Theory and Its Rivals
+  url: /2012/05/15/marxist-media-theory-explained/
+  category: leisure
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: false-consciousness-criticisms
+  title: Is False Consciousness Condescending?
+  url: /2012/05/01/false-consciousness-criticisms/
+  category: leisure
+  image: /assets/images/blog/blog-104.webp
   lang: en
 mediation-act-2023-explained:
 - slug: commercial-courts-act-2015-explained
@@ -91848,6 +92273,31 @@ jurassic-park-cgi-creature-revolution:
   category: leisure
   image: /assets/images/blog/blog-01.webp
   lang: en
+marxist-analysis-public-policy:
+- slug: marxist-state-theory-today
+  title: Marxist State Theory and Modern Politics
+  url: /2013/04/01/marxist-state-theory-today/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: platform-capitalism-marxist-analysis
+  title: 'Platform Capitalism: A Marxist Analysis'
+  url: /2020/11/15/platform-capitalism-marxist-analysis/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: marxist-economics-exam-answers
+  title: 'Marxist Economics: Exam Guide'
+  url: /2016/08/15/marxist-economics-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
+- slug: marxist-analysis-climate-crisis
+  title: A Marxist Reading of the Climate Crisis
+  url: /2017/09/15/marxist-analysis-climate-crisis/
+  category: leisure
+  image: /assets/images/blog/blog-110.webp
+  lang: en
 infosys-mysore-training:
 - slug: infosys-mysore-training-complete-guide
   title: 'Infosys Mysore Training: Ground-Level Reality for New Joiners'
@@ -91947,6 +92397,31 @@ how-to-stop-kvaratskhelia:
   url: /2020/01/15/how-to-stop-erling-haaland/
   category: leisure
   image: /assets/images/blog/blog-49.webp
+  lang: en
+marxism-vs-functionalism:
+- slug: marxism-sociology-of-knowledge
+  title: Marxism and the Sociology of Knowledge
+  url: /2021/07/01/marxism-sociology-of-knowledge/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
+- slug: marxism-vs-postcolonial-theory
+  title: Marxism vs Postcolonial Theory
+  url: /2017/05/15/marxism-vs-postcolonial-theory/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
+- slug: marxist-sociology-exam-answers
+  title: 'Marxist Sociology: Exam Answer Guide'
+  url: /2021/08/15/marxist-sociology-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: marxist-vs-formalist-criticism
+  title: Marxist vs Formalist Criticism
+  url: /2020/10/01/marxist-vs-formalist-criticism/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
   lang: en
 njac-act-collegium-judgment:
 - slug: judicial-system-laws-india-guide
@@ -92122,6 +92597,31 @@ federal-gun-law-myths:
   url: /2021/05/01/federal-assault-weapons-ban-1994/
   category: industry
   image: /assets/images/blog/blog-35.webp
+  lang: en
+marxist-sociology-exam-answers:
+- slug: marxist-state-theory-exam-answers
+  title: 'The Marxist State: Exam Answer Guide'
+  url: /2013/04/15/marxist-state-theory-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-85.webp
+  lang: en
+- slug: marxist-literary-criticism-exam-guide
+  title: 'Marxist Literary Theory: Exam Guide'
+  url: /2020/10/15/marxist-literary-criticism-exam-guide/
+  category: leisure
+  image: /assets/images/blog/blog-13.webp
+  lang: en
+- slug: marxism-latin-america-exam-answers
+  title: 'Marxism in Latin America: Exam Guide'
+  url: /2019/02/15/marxism-latin-america-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-16.webp
+  lang: en
+- slug: marxist-feminism-exam-answers
+  title: 'Marxist Feminism: Exam Guide'
+  url: /2017/01/15/marxist-feminism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-02.webp
   lang: en
 north-by-northwest-spy-thriller-template:
 - slug: rear-window-hitchcock-pov-craft
@@ -135850,6 +136350,12 @@ how-vote-by-mail-works:
   image: /assets/images/blog/blog-96.webp
   lang: en
 how-data-centers-work:
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: how-neoclouds-work
   title: 'How Neoclouds Work: Renting GPU Capacity by the Cluster'
   url: /2026/11/07/how-neoclouds-work/
@@ -135867,12 +136373,6 @@ how-data-centers-work:
   url: /2022/01/31/azure-storage-accounts-complete-guide/
   category: technology
   image: /assets/images/blog/blog-101.webp
-  lang: en
-- slug: azure-serverless-architecture
-  title: Serverless Architecture with Azure Functions
-  url: /2024/05/06/azure-serverless-architecture/
-  category: technology
-  image: /assets/images/blog/blog-02.webp
   lang: en
 chirality-molecular-handedness:
 - slug: drm-batch-client-credentials-configuration
@@ -136430,11 +136930,11 @@ how-film-restoration-works:
   category: leisure
   image: /assets/images/blog/blog-100.webp
   lang: en
-- slug: marxist-film-theory-explained
-  title: Marxist Film Theory in Practice
-  url: /2020/08/15/marxist-film-theory-explained/
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
   category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-45.webp
   lang: en
 how-ransomware-recovery-works:
 - slug: how-sovereign-cloud-works
@@ -136442,6 +136942,12 @@ how-ransomware-recovery-works:
   url: /2026/11/03/how-sovereign-cloud-works/
   category: technology
   image: /assets/images/blog/blog-107.webp
+  lang: en
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
   lang: en
 - slug: azure-disaster-recovery-architecture
   title: Disaster Recovery Architecture on Azure
@@ -136454,12 +136960,6 @@ how-ransomware-recovery-works:
   url: /2026/11/07/how-neoclouds-work/
   category: technology
   image: /assets/images/blog/blog-43.webp
-  lang: en
-- slug: configure-azure-site-recovery
-  title: Set Up Azure Site Recovery for DR
-  url: /2023/07/10/configure-azure-site-recovery/
-  category: technology
-  image: /assets/images/blog/blog-68.webp
   lang: en
 coleridge-lectures-romeo-and-juliet:
 - slug: hazlitt-characters-romeo-and-juliet
@@ -136562,6 +137062,12 @@ how-universal-service-fund-works:
   image: /assets/images/blog/blog-52.webp
   lang: en
 how-sample-return-missions-work:
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: how-digital-cinema-packages-work
   title: How Digital Cinema Packages and Their Movie Keys Work
   url: /2026/10/21/how-digital-cinema-packages-work/
@@ -136579,12 +137085,6 @@ how-sample-return-missions-work:
   url: /2025/12/26/best-ai-research-tools/
   category: technology
   image: /assets/images/blog/blog-43.webp
-  lang: en
-- slug: how-x-rays-work
-  title: 'How X-Rays Work: Seeing Inside the Body Without Opening It'
-  url: /2026/11/09/how-x-rays-work/
-  category: technology
-  image: /assets/images/blog/blog-61.webp
   lang: en
 jazz-age-great-gatsby:
 - slug: 1920s-explain-gatsby
@@ -137105,6 +137605,12 @@ how-pans-labyrinth-was-made:
   category: leisure
   image: /assets/images/blog/blog-100.webp
   lang: en
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
+  category: leisure
+  image: /assets/images/blog/blog-45.webp
+  lang: en
 - slug: how-film-restoration-works
   title: 'How Film Restoration Works: Saving Movies From Decay'
   url: /2026/10/14/how-film-restoration-works/
@@ -137116,12 +137622,6 @@ how-pans-labyrinth-was-made:
   url: /2020/08/15/marxist-film-theory-explained/
   category: leisure
   image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: princess-bride-cult-fantasy-adaptation
-  title: 'The Princess Bride: A Cult Fairy Tale Adaptation'
-  url: /2021/11/01/princess-bride-cult-fantasy-adaptation/
-  category: leisure
-  image: /assets/images/blog/blog-82.webp
   lang: en
 nightjar-lever-at-melora-003:
 - slug: nightjar-false-provenance-007
@@ -137180,6 +137680,12 @@ how-sovereign-cloud-works:
   category: technology
   image: /assets/images/blog/blog-79.webp
   lang: en
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: how-cascading-failures-work-in-cloud-systems
   title: How Cascading Failures Work Inside Large Cloud Systems
   url: /2026/11/14/how-cascading-failures-work-in-cloud-systems/
@@ -137191,12 +137697,6 @@ how-sovereign-cloud-works:
   url: /2024/02/05/azure-zero-trust-architecture/
   category: technology
   image: /assets/images/blog/blog-57.webp
-  lang: en
-- slug: how-neoclouds-work
-  title: 'How Neoclouds Work: Renting GPU Capacity by the Cluster'
-  url: /2026/11/07/how-neoclouds-work/
-  category: technology
-  image: /assets/images/blog/blog-43.webp
   lang: en
 nightjar-bonded-cargo-004:
 - slug: nightjar-nine-officers-008
@@ -137230,6 +137730,12 @@ how-persona-was-made:
   category: leisure
   image: /assets/images/blog/blog-81.webp
   lang: en
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
+  category: leisure
+  image: /assets/images/blog/blog-45.webp
+  lang: en
 - slug: marxist-film-theory-explained
   title: Marxist Film Theory in Practice
   url: /2020/08/15/marxist-film-theory-explained/
@@ -137241,12 +137747,6 @@ how-persona-was-made:
   url: /2029/07/06/letters-to-juliet-film-tradition/
   category: leisure
   image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: how-film-restoration-works
-  title: 'How Film Restoration Works: Saving Movies From Decay'
-  url: /2026/10/14/how-film-restoration-works/
-  category: leisure
-  image: /assets/images/blog/blog-95.webp
   lang: en
 nightjar-standing-detail-005:
 - slug: nightjar-lever-at-melora-003
@@ -137374,6 +137874,12 @@ nightjar-charge-that-failed-006:
   image: /assets/images/blog/blog-42.webp
   lang: en
 how-neoclouds-work:
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: how-data-centers-work
   title: 'How Data Centers Work: Power, Cooling, and the Internet'
   url: /2026/10/07/how-data-centers-work/
@@ -137391,12 +137897,6 @@ how-neoclouds-work:
   url: /2026/11/14/how-cascading-failures-work-in-cloud-systems/
   category: technology
   image: /assets/images/blog/blog-90.webp
-  lang: en
-- slug: how-ransomware-recovery-works
-  title: 'How Ransomware Recovery Works: Backups That Survive Attack'
-  url: /2026/10/15/how-ransomware-recovery-works/
-  category: technology
-  image: /assets/images/blog/blog-79.webp
   lang: en
 nightjar-false-provenance-007:
 - slug: nightjar-lever-at-melora-003
@@ -137699,6 +138199,12 @@ how-business-development-companies-work:
   image: /assets/images/blog/blog-19.webp
   lang: en
 nightjar-slow-fade-012:
+- slug: nightjar-recovered-and-lost-027
+  title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
+  url: /2026/11/27/nightjar-recovered-and-lost-027/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
   url: /2026/11/20/nightjar-badge-and-burn-020/
@@ -137716,12 +138222,6 @@ nightjar-slow-fade-012:
   url: /2026/11/16/nightjar-scour-crossing-016/
   category: leisure
   image: /assets/images/blog/blog-65.webp
-  lang: en
-- slug: nightjar-courier-not-maker-021
-  title: 'Nightjar: The Courier Who Had Never Met Any Maker At All'
-  url: /2026/11/21/nightjar-courier-not-maker-021/
-  category: leisure
-  image: /assets/images/blog/blog-63.webp
   lang: en
 how-presidential-removal-power-works:
 - slug: how-government-speech-doctrine-works
@@ -137805,6 +138305,12 @@ how-cascading-failures-work-in-cloud-systems:
   category: technology
   image: /assets/images/blog/blog-43.webp
   lang: en
+- slug: how-orbital-data-centers-work
+  title: 'How Orbital Data Centers Work: Power, Heat and Light'
+  url: /2026/11/28/how-orbital-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: how-sovereign-cloud-works
   title: How Sovereign Cloud Works and Who Really Controls Data
   url: /2026/11/03/how-sovereign-cloud-works/
@@ -137817,18 +138323,18 @@ how-cascading-failures-work-in-cloud-systems:
   category: technology
   image: /assets/images/blog/blog-79.webp
   lang: en
-- slug: azure-well-architected-framework
-  title: Azure Well-Architected Framework Explained
-  url: /2024/06/10/azure-well-architected-framework/
-  category: technology
-  image: /assets/images/blog/blog-27.webp
-  lang: en
 nightjar-carrowmere-run-014:
 - slug: nightjar-foundry-list-015
   title: 'Nightjar: Four Foundries and the One That Sells Quietly'
   url: /2026/11/15/nightjar-foundry-list-015/
   category: leisure
   image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
   lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
@@ -137842,13 +138348,13 @@ nightjar-carrowmere-run-014:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
-- slug: nightjar-taken-first-022
-  title: 'Nightjar: The Man That Somebody Else Took First of All'
-  url: /2026/11/22/nightjar-taken-first-022/
-  category: leisure
-  image: /assets/images/blog/blog-76.webp
-  lang: en
 how-cinematography-works:
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
+  category: leisure
+  image: /assets/images/blog/blog-45.webp
+  lang: en
 - slug: how-training-montages-work
   title: 'How Training Montages Work: Time, Music and the Cut'
   url: /2026/11/21/how-training-montages-work/
@@ -137866,12 +138372,6 @@ how-cinematography-works:
   url: /2015/04/01/the-third-man-cinematography-noir-style/
   category: leisure
   image: /assets/images/blog/blog-71.webp
-  lang: en
-- slug: citizen-kane-genre-form-style
-  title: 'Citizen Kane: Genre, Form, and Style'
-  url: /2010/06/15/citizen-kane-genre-form-style/
-  category: leisure
-  image: /assets/images/blog/blog-97.webp
   lang: en
 nightjar-foundry-list-015:
 - slug: nightjar-carrowmere-run-014
@@ -138111,29 +138611,29 @@ how-optical-discs-work:
   image: /assets/images/blog/blog-87.webp
   lang: en
 nightjar-living-example-019:
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
   url: /2026/11/20/nightjar-badge-and-burn-020/
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
-- slug: nightjar-taken-first-022
-  title: 'Nightjar: The Man That Somebody Else Took First of All'
-  url: /2026/11/22/nightjar-taken-first-022/
+- slug: nightjar-unowned-signature-025
+  title: 'Nightjar: The Signature That Nobody At All Will Own'
+  url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
-  image: /assets/images/blog/blog-76.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
-  lang: en
-- slug: nightjar-clean-room-001
-  title: 'Nightjar: The Clean Room in the Carrowmere Warehouse'
-  url: /2026/11/01/nightjar-clean-room-001/
-  category: leisure
-  image: /assets/images/blog/blog-64.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 ac-bradley-excluded-romeo-and-juliet:
 - slug: romeo-and-juliet-shakespeare-first-tragedy
@@ -138192,29 +138692,23 @@ nightjar-badge-and-burn-020:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
-- slug: nightjar-taken-first-022
-  title: 'Nightjar: The Man That Somebody Else Took First of All'
-  url: /2026/11/22/nightjar-taken-first-022/
+- slug: nightjar-unowned-signature-025
+  title: 'Nightjar: The Signature That Nobody At All Will Own'
+  url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
-  image: /assets/images/blog/blog-76.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: nightjar-clean-room-001
-  title: 'Nightjar: The Clean Room in the Carrowmere Warehouse'
-  url: /2026/11/01/nightjar-clean-room-001/
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
   category: leisure
-  image: /assets/images/blog/blog-64.webp
-  lang: en
-- slug: nightjar-slow-fade-012
-  title: 'Nightjar: The Slow Fade in a Locked Melora Reading Room'
-  url: /2026/11/12/nightjar-slow-fade-012/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 boeing-layoffs:
 - slug: pepsico-layoffs
@@ -138273,6 +138767,12 @@ how-training-montages-work:
   category: leisure
   image: /assets/images/blog/blog-03.webp
   lang: en
+- slug: how-production-design-works
+  title: 'How Production Design Works: Sets, Space and Story'
+  url: /2026/11/26/how-production-design-works/
+  category: leisure
+  image: /assets/images/blog/blog-45.webp
+  lang: en
 - slug: letters-to-juliet-film-tradition
   title: 'Letters to Juliet: The Film and the Letter Tradition'
   url: /2029/07/06/letters-to-juliet-film-tradition/
@@ -138284,12 +138784,6 @@ how-training-montages-work:
   url: /2019/07/01/marxism-and-authoritarianism/
   category: leisure
   image: /assets/images/blog/blog-67.webp
-  lang: en
-- slug: frankfurt-school-complete-guide
-  title: 'The Frankfurt School: A Complete Guide'
-  url: /2015/06/01/frankfurt-school-complete-guide/
-  category: leisure
-  image: /assets/images/blog/blog-45.webp
   lang: en
 nightjar-courier-not-maker-021:
 - slug: nightjar-marked-hands-018
@@ -138310,11 +138804,11 @@ nightjar-courier-not-maker-021:
   category: leisure
   image: /assets/images/blog/blog-49.webp
   lang: en
-- slug: nightjar-living-example-019
-  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
-  url: /2026/11/19/nightjar-living-example-019/
+- slug: nightjar-unowned-signature-025
+  title: 'Nightjar: The Signature That Nobody At All Will Own'
+  url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
-  image: /assets/images/blog/blog-47.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
 pepsico-layoffs:
 - slug: boeing-layoffs
@@ -138385,11 +138879,11 @@ nightjar-taken-first-022:
   category: leisure
   image: /assets/images/blog/blog-70.webp
   lang: en
-- slug: nightjar-nine-officers-008
-  title: 'Nightjar: Nine Officers and Two Pages Cleanly Removed'
-  url: /2026/11/08/nightjar-nine-officers-008/
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
   category: leisure
-  image: /assets/images/blog/blog-64.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 fitzgerald-life-shaped-gatsby:
 - slug: gatsby-vs-tender-is-the-night
@@ -138466,11 +138960,11 @@ nightjar-paper-origin-023:
   category: leisure
   image: /assets/images/blog/blog-65.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-unowned-signature-025
+  title: 'Nightjar: The Signature That Nobody At All Will Own'
+  url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
 how-app-store-commissions-work:
 - slug: how-restaurant-franchising-works
@@ -138516,11 +139010,11 @@ nightjar-lawful-purchase-024:
   category: leisure
   image: /assets/images/blog/blog-49.webp
   lang: en
-- slug: nightjar-scour-crossing-016
-  title: 'Nightjar: The Scour Crossing and a Country Made of Paper'
-  url: /2026/11/16/nightjar-scour-crossing-016/
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
-  image: /assets/images/blog/blog-65.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
 how-public-trust-doctrine-works:
 - slug: how-government-speech-doctrine-works
@@ -138547,6 +139041,81 @@ how-public-trust-doctrine-works:
   category: industry
   image: /assets/images/blog/blog-68.webp
   lang: en
+nightjar-unowned-signature-025:
+- slug: nightjar-badge-and-burn-020
+  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
+  url: /2026/11/20/nightjar-badge-and-burn-020/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: nightjar-living-example-019
+  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
+  url: /2026/11/19/nightjar-living-example-019/
+  category: leisure
+  image: /assets/images/blog/blog-47.webp
+  lang: en
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+how-production-design-works:
+- slug: how-cinematography-works
+  title: 'How Cinematography Works: Light, Lens, Position and Motion'
+  url: /2026/11/15/how-cinematography-works/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
+- slug: how-training-montages-work
+  title: 'How Training Montages Work: Time, Music and the Cut'
+  url: /2026/11/21/how-training-montages-work/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
+  lang: en
+- slug: how-persona-was-made
+  title: How Persona Was Made and Why It Refuses Every Answer
+  url: /2026/11/04/how-persona-was-made/
+  category: leisure
+  image: /assets/images/blog/blog-100.webp
+  lang: en
+- slug: lawrence-of-arabia-desert-epic-production
+  title: 'Lawrence of Arabia: Mounting the Desert Epic'
+  url: /2016/11/15/lawrence-of-arabia-desert-epic-production/
+  category: leisure
+  image: /assets/images/blog/blog-36.webp
+  lang: en
+nightjar-requisition-chain-026:
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: nightjar-recovered-and-lost-027
+  title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
+  url: /2026/11/27/nightjar-recovered-and-lost-027/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: nightjar-living-example-019
+  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
+  url: /2026/11/19/nightjar-living-example-019/
+  category: leisure
+  image: /assets/images/blog/blog-47.webp
+  lang: en
+- slug: nightjar-badge-and-burn-020
+  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
+  url: /2026/11/20/nightjar-badge-and-burn-020/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
 granville-barker-preface-analysis:
 - slug: coleridge-lectures-romeo-and-juliet
   title: 'Coleridge''s Lectures on Romeo and Juliet: A Romantic Reading'
@@ -138571,6 +139140,106 @@ granville-barker-preface-analysis:
   url: /2027/05/21/german-criticism-romeo-and-juliet/
   category: leisure
   image: /assets/images/blog/blog-54.webp
+  lang: en
+how-low-cost-long-haul-airlines-work:
+- slug: future-covert-ops-technology
+  title: Future of Covert Operations Technology
+  url: /2019/07/29/future-covert-ops-technology/
+  category: industry
+  image: /assets/images/blog/blog-89.webp
+  lang: en
+- slug: ap-classes-for-business-finance
+  title: AP Classes for Business and Finance Careers
+  url: /2006/04/12/ap-classes-for-business-finance/
+  category: industry
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+- slug: ap-macro-vs-micro
+  title: AP Macro vs Micro
+  url: /2007/05/22/ap-macro-vs-micro/
+  category: industry
+  image: /assets/images/blog/blog-06.webp
+  lang: en
+- slug: ap-macroeconomics-phillips-loanable-funds
+  title: 'AP Macro: Phillips Curve, Loanable Funds'
+  url: /2006/06/23/ap-macroeconomics-phillips-loanable-funds/
+  category: industry
+  image: /assets/images/blog/blog-51.webp
+  lang: en
+nightjar-recovered-and-lost-027:
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: nightjar-slow-fade-012
+  title: 'Nightjar: The Slow Fade in a Locked Melora Reading Room'
+  url: /2026/11/12/nightjar-slow-fade-012/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: nightjar-courier-not-maker-021
+  title: 'Nightjar: The Courier Who Had Never Met Any Maker At All'
+  url: /2026/11/21/nightjar-courier-not-maker-021/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
+  lang: en
+how-orbital-data-centers-work:
+- slug: how-sample-return-missions-work
+  title: 'How Sample Return Missions Work: Bringing Space Home'
+  url: /2026/10/19/how-sample-return-missions-work/
+  category: technology
+  image: /assets/images/blog/blog-56.webp
+  lang: en
+- slug: how-data-centers-work
+  title: 'How Data Centers Work: Power, Cooling, and the Internet'
+  url: /2026/10/07/how-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: how-neoclouds-work
+  title: 'How Neoclouds Work: Renting GPU Capacity by the Cluster'
+  url: /2026/11/07/how-neoclouds-work/
+  category: technology
+  image: /assets/images/blog/blog-43.webp
+  lang: en
+- slug: how-sovereign-cloud-works
+  title: How Sovereign Cloud Works and Who Really Controls Data
+  url: /2026/11/03/how-sovereign-cloud-works/
+  category: technology
+  image: /assets/images/blog/blog-107.webp
+  lang: en
+nightjar-nine-movements-028:
+- slug: nightjar-living-example-019
+  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
+  url: /2026/11/19/nightjar-living-example-019/
+  category: leisure
+  image: /assets/images/blog/blog-47.webp
+  lang: en
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: nightjar-recovered-and-lost-027
+  title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
+  url: /2026/11/27/nightjar-recovered-and-lost-027/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: nightjar-badge-and-burn-020
+  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
+  url: /2026/11/20/nightjar-badge-and-burn-020/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
   lang: en
 long-island-real-west-egg:
 - slug: long-island-old-money

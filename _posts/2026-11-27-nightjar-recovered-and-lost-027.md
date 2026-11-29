@@ -9,7 +9,7 @@ excerpt: "The ledger that would name the third step waits in a Melora strongroom
 image: "/assets/images/blog/blog-77.webp"
 reading_time: 92
 author: "amanda-ross"
-last_updated: 2026-11-27
+last_updated: 2026-11-29
 lang: en
 ---
 ## Cold Open
