@@ -6,19 +6,19 @@ date: 2026-11-30
 categories: ["Technology"]
 tags: ["science", "jagadish-chandra-bose", "radio-waves", "plant-physiology", "history-of-science", "semiconductors"]
 excerpt: "Jagadish Chandra Bose contributions span two fields: the shortest radio waves of his era, the first crystal detector and a measured science of plant response."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-58.webp"
 reading_time: 86
-author: "Insight Crunch Team"
+author: "thomas-reid"
 last_updated: 2026-11-30
+lang: en
 ---
-
 ## The Instrument Maker Who Measured the Invisible
 
 Jagadish Chandra Bose discovered how to generate and detect millimeter waves with a crystal detector, and he built instruments that measured the growth and response of plants with a precision no earlier apparatus had reached. His lasting achievement was not a single invention but a method: he built instruments sensitive enough to make two invisible things measurable, the shortest electric waves of his era and the growth and response of plants, and the documented record of that measurement work survives every deflation of the legend built around it. The instruments, the published papers and the patent record carry the weight of the claim, and each can be checked against sources written during his lifetime.
 
 Jagadish Chandra Bose was born on November 30, 1858, in Mymensingh in Bengal, and he died on November 23, 1937, at Giridih. Between those dates he pursued two research careers inside one working life, and the second grew directly out of the habits formed in the first. The physicist who learned to coax a response from a reluctant receiver of electric waves became the investigator who asked whether a plant stem gave a comparable response to touch, to light and to electric stimulation, and who then built a machine delicate enough to record the answer.
 
-![Jagadish Chandra Bose laboratory instruments and crescograph - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Jagadish Chandra Bose laboratory instruments and crescograph - Insight Crunch](/assets/images/blog/blog-58.webp)
 
 The first career occupied roughly the years from 1894 to 1900 and dealt with electric waves far shorter than any in regular use elsewhere. Working in Calcutta with apparatus made to his design by local craftsmen, Bose produced waves about five millimeters long, bent them through prisms, polarized them, guided them down metal tubes and detected them with devices of his own construction. Patrick Geddes set out the sequence of that work in The Life and Work of Sir Jagadis C. Bose, published in 1920, and Bose presented the core of it himself in papers read before the Royal Society in London during the closing years of the nineteenth century.
 
