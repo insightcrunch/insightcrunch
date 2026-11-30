@@ -2044,3 +2044,27 @@ between-book-difference-journal-register | how-scientific-societies-work | What 
 become-part-publish-referee-scientific | how-scientific-societies-work | How did refereeing become part of scientific publishing?
 as-first-henry-oldenburg-secretary | how-scientific-societies-work | What did Henry Oldenburg do as the first secretary?
 age-internet-matter-scientific-societi-still | how-scientific-societies-work | Why do scientific societies still matter in the age of the internet?
+
+## persons-bose
+
+### jagadish-chandra-bose-contributions
+bose-chandra-discover-jagadish | jagadish-chandra-bose-contributions | What did Jagadish Chandra Bose discover?
+born-bose-chandra-die-jagadish | jagadish-chandra-bose-contributions | When and where was Jagadish Chandra Bose born and when did he die?
+bose-millimeter-them-wav-with-work | jagadish-chandra-bose-contributions | What are millimeter waves and why did Bose work with them?
+bose-coherer-improve | jagadish-chandra-bose-contributions | What is a coherer and how did Bose improve it?
+bose-connect-device-first-semiconductor | jagadish-chandra-bose-contributions | What was the first semiconductor device and how is Bose connected to it?
+before-bose-chandra-invent-jagadish-marconi-radio | jagadish-chandra-bose-contributions | Did Jagadish Chandra Bose invent radio before Marconi?
+bose-invention-most-patent-refuse | jagadish-chandra-bose-contributions | Why did Bose refuse to patent most of his inventions?
+bose-found-institute | jagadish-chandra-bose-contributions | What is the Bose Institute and when was it founded?
+about-bose-crescograph-discover-growth-plant-with | jagadish-chandra-bose-contributions | What did Bose discover about plant growth with the crescograph?
+accord-bose-have-nervou-plant-system | jagadish-chandra-bose-contributions | Do plants have a nervous system according to Bose?
+bose'-criticize-plant-research-scientist | jagadish-chandra-bose-contributions | Why did scientists criticize Bose's plant research?
+book-bose'-chandra-famou-jagadish-most | jagadish-chandra-bose-contributions | What is Jagadish Chandra Bose's most famous book?
+at-bose-college-pay-presidency-protest-unequal | jagadish-chandra-bose-contributions | How did Bose protest unequal pay at Presidency College?
+award-bose-chandra-honour-jagadish-receive | jagadish-chandra-bose-contributions | What awards and honours did Jagadish Chandra Bose receive?
+kahini-matter-niruddesher-story | jagadish-chandra-bose-contributions | What is the story Niruddesher Kahini and why does it matter?
+bose'-calcutta-demonstration-wireles-work | jagadish-chandra-bose-contributions | How did Bose's wireless demonstration in Calcutta work?
+1997-about-bose'-find-ieee-reassessment-research-wave | jagadish-chandra-bose-contributions | What did the IEEE reassessment of 1997 find about Bose's wave research?
+bose-chandra-instrument-invent-jagadish | jagadish-chandra-bose-contributions | Which instruments did Jagadish Chandra Bose invent?
+bose'-curv-interpret-metal-plant-response | jagadish-chandra-bose-contributions | How are Bose's response curves in metals and plants interpreted?
+bose-botany-both-chandra-jagadish-physic-remember | jagadish-chandra-bose-contributions | Why is Jagadish Chandra Bose remembered in both physics and botany?
