@@ -328,3 +328,7 @@
 ## how-scientific-societies-work
 - _posts/2015-08-28-scientific-revolution-history-explained.md — could carry: "The revolution had no single room where its claims were tested; for the fellowship whose weekly meetings, register book and journal turned private assertion into knowledge strangers could trust, see how scientific societies work."
 - _posts/2026-10-10-how-medieval-monasteries-worked.md — could carry: "The monastery kept knowledge by copying it inside a corporation that outlived its members; for the later fellowship that kept knowledge by witnessing, registering and printing it, see how scientific societies work."
+
+## nightjar-innocent-account-029
+- _posts/2026-11-28-nightjar-nine-movements-028.md — could carry: "The name she said aloud bought one question its own file: an account, in writing, within four days; for the innocent account of the unrecorded night, and the woman it was given to protect, see the innocent account of an unrecorded night."
+- _posts/2026-11-01-nightjar-edge-of-nothing-002.md — could carry: "Her service was told she defected, and the Accord let the finding stand; for the year she lived under another name in a Melora bookshop, and the night her protection contact came himself to warn her, see the innocent account of an unrecorded night."

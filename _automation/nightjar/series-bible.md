@@ -414,6 +414,12 @@ rewritten.
 
 028 Jonis Vare is the duty officer of the Carrowmere log room and has reconciled the Ninth Office's nights for eleven years; she found the discrepancy in the nine logs, ruled the red line, and held to her reconciliation sheet after being visited twice at her flat. A movement entry corrected openly in the officer's own hand, initialled by the officer and countersigned by the duty officer, is a lawful and true entry and not a falsification, as Reni Vosk's correction, which moved her to the strongroom stair at the warning hour and was vindicated in full, establishes for the Office from this installment.
 
+029 Arvo Leyden's unaccounted movement on the night of the strongroom warning is established, on independent paper, as innocent and true. He travelled to Melora on an unnamed courier warrant, out and back inside the unaccounted hours, to warn Inez Calloway that the Office was entering the strongroom in her quarter. The account he first offered, a meeting with his undeclared Teshkar source Dain Ostra, was a protective falsehood: Ostra is real, the channel was real, and the Teshkar pass register places Ostra at sea that night, a fact Leyden never checked because he was not thinking about being believed.
+
+029 Inez Calloway, the auditor extracted from Melora whose service was told she had defected, is alive in Melora under the protection name Ruth Calder, managing a bookshop in the strongroom quarter. Arvo Leyden has been her undeclared protection contact since the extraction, visiting rarely in person and writing by the harbour channel; a grey envelope in his hand is her standing instruction letter, to be opened only if a full day passes and he has not come himself or sent word. Her new life is now known to one more person, Mira Kovac, who asked her the account directly in the bookshop.
+
+029 The account of Leyden's night given to oversight by Mira Kovac is true and incomplete: the journey and its protective purpose are verified and filed, and the protected person is unnamed and unlocated in any Office book. The controller question was closed on that account before the Teshkar inspection sitting opened, and the price of the closing, pulled as a lever against the Accord, was the signature of Teshkar's inspection terms as Teshkar had drafted them, unamended.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
