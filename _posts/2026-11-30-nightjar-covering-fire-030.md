@@ -6,15 +6,15 @@ date: 2026-11-30
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "requisition-chain"]
 excerpt: "Leyden asks for the first time instead of ordering, and the person he has hidden for eighteen years is waiting in a house the local service is about to enter."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-56.webp"
 reading_time: 92
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-11-30
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Covering Fire for Somebody Else Entirely - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Covering Fire for Somebody Else Entirely - Insight Crunch](/assets/images/blog/blog-56.webp)
 
 Ottilie Varn sets out five cups before she fills the kettle, because the number has to be settled while her hands are still empty and cannot be argued with afterwards. Five. She counts them the way she counts everything in the house, by touch first and by sight second, the rim of each cup cool under her thumb, the handles turned the same way, the saucers laid in a row along the narrow table by the window that looks onto the lane. One cup has a hairline crack that shows only when it is warm. One is heavier than the others and sits with a small, satisfied sound when she puts it down. None of them matches, and that is correct, because a matched set would say something about a household, and this house has spent a very long time saying as little as possible. She knows people are coming. She has known since the light changed at the top of the lane and the ordinary sounds of the morning rearranged themselves around a presence that had not yet declared its shape, and the knowing sits in her not as alarm but as an instruction she gave herself many years ago and has never since had to revise: when they come, there will be tea, and the tea will be made properly, and nobody who crosses her threshold will be able to say afterwards that she had not been expecting them.
 
