@@ -1199,6 +1199,28 @@ accord-account-inside-lie-otherwise-told-treat-true | nightjar-innocent-account-
 boat-courier-create-night-ordinary-passenger-record-train | nightjar-innocent-account-029 | What records does a night boat or courier train create for an ordinary passenger?
 discourag-keep-letter-person-protect | nightjar-innocent-account-029 | Why are protected persons discouraged from keeping letters?
 
+### nightjar-covering-fire-030
+accord-any-be-book-entry-officer-ordinary-retir-without | nightjar-covering-fire-030 | How can an Accord officer be retired without any entry in the ordinary books?
+ought-provision-publish-receive-retir-scale-under-weigher | nightjar-covering-fire-030 | What provision ought a retired Weigher to receive under the published scale?
+barrow-hous-land-record-search-stat | nightjar-covering-fire-030 | How are houses and land recorded in the Barrow States, and how is a record searched?
+accord-both-claim-first-heard-house-interest-local-service | nightjar-covering-fire-030 | When an Accord interest and a local service both claim a house, which claim is heard first?
+about-describe-fil-office-old-people-singly-survive-tak-word | nightjar-covering-fire-030 | Where does the wording about taking people singly survive in old Office files, and what did it describe?
+all-be-file-no-open-person-protect-protection | nightjar-covering-fire-030 | How is a person protected when no protection file may be opened at all?
+be-bought-house-outright-rather-rent-serve-shelter-than | nightjar-covering-fire-030 | Why would a house be bought outright to serve as shelter rather than rented?
+bank-both-follow-hold-one-payment-period-property-purchase-same-service | nightjar-covering-fire-030 | What follows when one bank holds both a service payment and a property purchase from the same period?
+absence-be-empty-later-made-read-room-so-that | nightjar-covering-fire-030 | How can an absence be made in a room so that the room later reads as empty?
+house-largely-life-liv-one-part-play-tea-within | nightjar-covering-fire-030 | What part does tea play in a life lived largely within one house?
+arrang-attach-concern-inquiry-no-officer-quietly-resignation-want | nightjar-covering-fire-030 | How is a resignation arranged quietly when the officer concerned wants no inquiry attached to it?
+authority-carry-exist-instruction-no-task-telephone-written | nightjar-covering-fire-030 | What authority does a telephone instruction carry where no written tasking exists?
+agree-before-count-enter-house-period-service-wait | nightjar-covering-fire-030 | Why would a service agree to wait for a counted period before entering a house?
+any-before-door-force-inside-open-signify-used | nightjar-covering-fire-030 | What does it signify when a door is opened from inside before any force is used?
+after-be-confess-down-hidden-past-person-properly-written | nightjar-covering-fire-030 | What may properly be written down after a person confesses to a hidden past?
+cups-house-lay-more-out-people-present-pressure-than-there-under | nightjar-covering-fire-030 | Why lay out more cups than there are people present in a house under pressure?
+controller-differ-effect-formal-officer-personal-request-task | nightjar-covering-fire-030 | How does a personal request from a controller differ from formal tasking in its effect on an officer?
+carry-entry-first-out-proportion-register-size-weight | nightjar-covering-fire-030 | Why does the first entry in a register carry weight out of proportion to its size?
+end-lane-lawfully-local-service-wait-while | nightjar-covering-fire-030 | What may a local service lawfully do while it waits at the end of a lane?
+be-has-hidden-house-out-person-refuse-shelter-taken-that-them | nightjar-covering-fire-030 | Why might a hidden person refuse to be taken out of the house that has sheltered them?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

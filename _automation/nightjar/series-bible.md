@@ -420,6 +420,12 @@ rewritten.
 
 029 The account of Leyden's night given to oversight by Mira Kovac is true and incomplete: the journey and its protective purpose are verified and filed, and the protected person is unnamed and unlocated in any Office book. The controller question was closed on that account before the Teshkar inspection sitting opened, and the price of the closing, pulled as a lever against the Accord, was the signature of Teshkar's inspection terms as Teshkar had drafted them, unamended.
 
+030 Ottilie Varn is a former Weigher of the Accord who was retired off the books eighteen years ago, in the year Corwen Ash was paid, and has been hidden ever since by Arvo Leyden in a house in the Barrow States. The house was bought in that same year, in the same bank that held Ash's payment, and is held in the name of Leyden's wife as a paper shelter only. Varn remains in the house, a standing person in the record from this installment.
+
+030 Ottilie Varn made the absence in the front room of her own house herself, across eighteen years of deliberate emptying, so that the room reads as nothing to a Weigher who tries to read it; she learned to make absences before Mira Kovac was born, and no reading in this installment recovers what the room would have held. Her kitchen, by contrast, reads plainly as eighteen years of one woman not going out.
+
+030 Arvo Leyden's career has ended, quietly, by his own arrangement, in consequence of the covering of Ottilie Varn being spoken aloud; the ground of his going is true and incomplete, as his account was. Varn's single sentence about why she was hidden is recorded as spoken and unresolved: they were taking us one at a time.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

@@ -336,3 +336,7 @@
 ## jagadish-chandra-bose-contributions
 - _posts/2026-11-29-how-scientific-societies-work.md — could carry: "A fellowship could register a claim, but a claim about a plant or a wave still needed an instrument fine enough to test it; for the instrument maker whose detectors and crescograph made two invisible things measurable, see Jagadish Chandra Bose."
 - _posts/2026-11-09-how-x-rays-work.md — could carry: "Radiation at one end of the spectrum entered medicine through the X-ray tube; at the short-wave end of the radio spectrum, another experimenter was putting electric waves through the tests of optics, see Jagadish Chandra Bose."
+
+## nightjar-covering-fire-030
+- _posts/2026-11-29-nightjar-innocent-account-029.md — could carry: "The account was true and incomplete, and the incomplete part was a person; for the house in the Barrow States, the woman who had been hidden in it for eighteen years, and the confession she made when the local service stood outside her lane, see covering fire for somebody else entirely."
+- _posts/2026-11-09-nightjar-last-interview-009.md — could carry: "A single payment in a single year was the whole of what that record would bear; for the house bought in the same year and in the same bank, and the retirement that never reached the books, see covering fire for somebody else entirely."
