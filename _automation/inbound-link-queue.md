@@ -340,3 +340,6 @@
 ## nightjar-covering-fire-030
 - _posts/2026-11-29-nightjar-innocent-account-029.md — could carry: "The account was true and incomplete, and the incomplete part was a person; for the house in the Barrow States, the woman who had been hidden in it for eighteen years, and the confession she made when the local service stood outside her lane, see covering fire for somebody else entirely."
 - _posts/2026-11-09-nightjar-last-interview-009.md — could carry: "A single payment in a single year was the whole of what that record would bear; for the house bought in the same year and in the same bank, and the retirement that never reached the books, see covering fire for somebody else entirely."
+## how-implied-causes-of-action-work
+- _posts/2026-10-11-how-alien-tort-statute-works.md — could carry: "The closing of that door is one instance of a general doctrine; for how federal courts decide whether any silent statute lets a private plaintiff sue at all, see the implied cause of action account."
+- _posts/2026-11-22-how-service-of-process-works.md — could carry: "Service begins a suit that must first exist; for the prior question of whether a statute gives a plaintiff a suit to begin, see the implied cause of action account."

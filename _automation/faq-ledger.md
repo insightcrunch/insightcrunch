@@ -2090,3 +2090,27 @@ bose'-calcutta-demonstration-wireles-work | jagadish-chandra-bose-contributions 
 bose-chandra-instrument-invent-jagadish | jagadish-chandra-bose-contributions | Which instruments did Jagadish Chandra Bose invent?
 bose'-curv-interpret-metal-plant-response | jagadish-chandra-bose-contributions | How are Bose's response curves in metals and plants interpreted?
 bose-botany-both-chandra-jagadish-physic-remember | jagadish-chandra-bose-contributions | Why is Jagadish Chandra Bose remembered in both physics and botany?
+
+## law-implied-cause-of-action
+
+### how-implied-causes-of-action-work
+action-cause-impli-simple-term | how-implied-causes-of-action-work | What is an implied cause of action in simple terms?
+action-between-cause-difference-jurisdiction | how-implied-causes-of-action-work | What is the difference between jurisdiction and a cause of action?
+case-court-creat-factor-four-impli-modern-right-supreme-test | how-implied-causes-of-action-work | Which Supreme Court case created the modern four-factor test for implied rights?
+borak-case-co-i-j-law-matter-securiti-v | how-implied-causes-of-action-work | Why did J.I. Case Co. v. Borak matter for securities law?
+about-alexander-decide-private-right-sandoval-v | how-implied-causes-of-action-work | What did Alexander v. Sandoval decide about private rights?
+action-create-federal-own-private-regulation-right | how-implied-causes-of-action-work | Can a federal regulation create a private right of action on its own?
+10b-5-abett-aid-liability-rule-there | how-implied-causes-of-action-work | Why is there no aiding-and-abetting liability under Rule 10b-5?
+action-biven-claim-different-impli-statutory | how-implied-causes-of-action-work | What is a Bivens action and how is it different from an implied statutory claim?
+almost-biven-court-extend-never-new-setting | how-implied-causes-of-action-work | Why do courts almost never extend Bivens to new settings?
+1983-action-cause-differ-impli-section | how-implied-causes-of-action-work | How does section 1983 differ from an implied cause of action?
+creat-enforceable-individual-kind-language-right-statutory | how-implied-causes-of-action-work | What kind of statutory language creates an enforceable individual right?
+about-doe-fund-gonzaga-hold-statut-university-v | how-implied-causes-of-action-work | What did Gonzaga University v. Doe hold about funding statutes?
+cannon-get-impli-ix-lawsuit-private-title | how-implied-causes-of-action-work | Why did Title IX get an implied private lawsuit in Cannon?
+claim-court-happen-imply-private-refus-right | how-implied-causes-of-action-work | What happens to a claim when a court refuses to imply a private right?
+action-court-imply-private-state-statut | how-implied-causes-of-action-work | Can state courts imply private actions under state statutes?
+against-claim-extraterritoriality-impli-presumption-relate | how-implied-causes-of-action-work | What is the presumption against extraterritoriality and how does it relate to implied claims?
+alien-alvarez-claim-limit-machain-sosa-statute-tort-v | how-implied-causes-of-action-work | How did Sosa v. Alvarez-Machain limit claims under the Alien Tort Statute?
+history-imply-legislative-play-private-right-role | how-implied-causes-of-action-work | What role does legislative history play in implying a private right?
+against-argue-enforcement-expres-implication-schem-statute | how-implied-causes-of-action-work | Why do express enforcement schemes in a statute argue against implication?
+agency-court-enforce-giv-power-statute-that-treat | how-implied-causes-of-action-work | How do courts treat a statute that gives an agency power to enforce it?
