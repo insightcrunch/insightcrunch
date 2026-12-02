@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29T15:18:41Z",
+  "generated": "2026-12-02T01:44:24Z",
   "threshold": 50,
-  "totalPosts": 5964,
-  "flaggedPosts": 3437,
+  "totalPosts": 5969,
+  "flaggedPosts": 3439,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
@@ -377510,9 +377510,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8363,
-      "topWord": "austin",
-      "topCount": 110,
+      "wordCount": 8524,
+      "topWord": "december",
+      "topCount": 166,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377528,9 +377528,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8909,
+      "wordCount": 9449,
       "topWord": "dating",
-      "topCount": 127,
+      "topCount": 137,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377546,9 +377546,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8494,
+      "wordCount": 8955,
       "topWord": "dallas",
-      "topCount": 154,
+      "topCount": 163,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377564,9 +377564,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8793,
+      "wordCount": 8700,
       "topWord": "singles",
-      "topCount": 119,
+      "topCount": 128,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377582,9 +377582,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8469,
-      "topWord": "singles",
-      "topCount": 138,
+      "wordCount": 8374,
+      "topWord": "houston",
+      "topCount": 139,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377600,9 +377600,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8403,
+      "wordCount": 8329,
       "topWord": "dating",
-      "topCount": 176,
+      "topCount": 179,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -377612,49 +377612,49 @@
       "flaggedWords": [
         {
           "word": "dating",
-          "count": 176
+          "count": 179
+        },
+        {
+          "word": "december",
+          "count": 173
         }
       ],
       "top20": [
         {
           "word": "dating",
-          "count": 176
+          "count": 179
+        },
+        {
+          "word": "december",
+          "count": 173
         },
         {
           "word": "singles",
-          "count": 132
+          "count": 149
         },
         {
           "word": "room",
-          "count": 113
+          "count": 129
         },
         {
-          "word": "rooms",
-          "count": 112
-        },
-        {
-          "word": "night",
-          "count": 112
+          "word": "speed",
+          "count": 107
         },
         {
           "word": "city",
           "count": 101
         },
         {
-          "word": "november",
-          "count": 99
-        },
-        {
-          "word": "speed",
-          "count": 99
+          "word": "rooms",
+          "count": 100
         },
         {
           "word": "events",
           "count": 89
         },
         {
-          "word": "december",
-          "count": 81
+          "word": "night",
+          "count": 85
         },
         {
           "word": "ages",
@@ -377662,39 +377662,43 @@
         },
         {
           "word": "fortnight",
-          "count": 72
-        },
-        {
-          "word": "thanksgiving",
-          "count": 66
+          "count": 68
         },
         {
           "word": "guide",
-          "count": 64
-        },
-        {
-          "word": "dedicated",
-          "count": 62
+          "count": 63
         },
         {
           "word": "miami",
-          "count": 54
+          "count": 57
+        },
+        {
+          "word": "dedicated",
+          "count": 56
         },
         {
           "word": "chicago",
-          "count": 53
+          "count": 55
         },
         {
-          "word": "san",
-          "count": 52
-        },
-        {
-          "word": "francisco",
-          "count": 52
+          "word": "austin",
+          "count": 47
         },
         {
           "word": "denver",
-          "count": 46
+          "count": 47
+        },
+        {
+          "word": "nights",
+          "count": 47
+        },
+        {
+          "word": "houston",
+          "count": 45
+        },
+        {
+          "word": "las",
+          "count": 45
         }
       ]
     },
@@ -377706,9 +377710,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8761,
-      "topWord": "vegas",
-      "topCount": 134,
+      "wordCount": 9264,
+      "topWord": "singles",
+      "topCount": 141,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377724,9 +377728,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8311,
+      "wordCount": 8303,
       "topWord": "event",
-      "topCount": 156,
+      "topCount": 163,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377742,15 +377746,103 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9301,
+      "wordCount": 9800,
       "topWord": "miami",
-      "topCount": 184,
-      "flagged": false,
+      "topCount": 199,
+      "flagged": true,
       "suppressed": false,
       "suppressReason": "",
       "suppressSnapshot": null,
       "suppressStale": false,
-      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md"
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md",
+      "flaggedWords": [
+        {
+          "word": "miami",
+          "count": 199
+        }
+      ],
+      "top20": [
+        {
+          "word": "miami",
+          "count": 199
+        },
+        {
+          "word": "december",
+          "count": 137
+        },
+        {
+          "word": "dating",
+          "count": 129
+        },
+        {
+          "word": "singles",
+          "count": 118
+        },
+        {
+          "word": "pm",
+          "count": 93
+        },
+        {
+          "word": "art",
+          "count": 91
+        },
+        {
+          "word": "week",
+          "count": 90
+        },
+        {
+          "word": "fortnight",
+          "count": 89
+        },
+        {
+          "word": "night",
+          "count": 84
+        },
+        {
+          "word": "room",
+          "count": 78
+        },
+        {
+          "word": "event",
+          "count": 68
+        },
+        {
+          "word": "festival",
+          "count": 65
+        },
+        {
+          "word": "sunday",
+          "count": 64
+        },
+        {
+          "word": "second",
+          "count": 63
+        },
+        {
+          "word": "speed",
+          "count": 59
+        },
+        {
+          "word": "beach",
+          "count": 59
+        },
+        {
+          "word": "social",
+          "count": 59
+        },
+        {
+          "word": "person",
+          "count": 55
+        },
+        {
+          "word": "free",
+          "count": 54
+        },
+        {
+          "word": "events",
+          "count": 52
+        }
+      ]
     },
     {
       "filename": "2026-10-14-best-singles-events-new-york-city.md",
@@ -377760,9 +377852,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 7979,
-      "topWord": "room",
-      "topCount": 141,
+      "wordCount": 7888,
+      "topWord": "dating",
+      "topCount": 137,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -377778,9 +377870,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8072,
-      "topWord": "dating",
-      "topCount": 104,
+      "wordCount": 8076,
+      "topWord": "singles",
+      "topCount": 115,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -382941,6 +383033,148 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-28-nightjar-nine-movements-028.md"
     },
     {
+      "filename": "2026-11-29-how-scientific-societies-work.md",
+      "slug": "how-scientific-societies-work",
+      "title": "How Scientific Societies Work: Witness, Record, Print",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10169,
+      "topWord": "society",
+      "topCount": 190,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-29-how-scientific-societies-work.md"
+    },
+    {
+      "filename": "2026-11-29-nightjar-innocent-account-029.md",
+      "slug": "nightjar-innocent-account-029",
+      "title": "Nightjar: The Innocent Account of an Unrecorded Night",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7840,
+      "topWord": "file",
+      "topCount": 82,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-29-nightjar-innocent-account-029.md"
+    },
+    {
+      "filename": "2026-11-30-jagadish-chandra-bose-contributions.md",
+      "slug": "jagadish-chandra-bose-contributions",
+      "title": "Jagadish Chandra Bose: Waves, Crystals and Living Plants",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 10296,
+      "topWord": "bose",
+      "topCount": 307,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-30-jagadish-chandra-bose-contributions.md",
+      "flaggedWords": [
+        {
+          "word": "bose",
+          "count": 307
+        }
+      ],
+      "top20": [
+        {
+          "word": "bose",
+          "count": 307
+        },
+        {
+          "word": "plant",
+          "count": 96
+        },
+        {
+          "word": "waves",
+          "count": 80
+        },
+        {
+          "word": "response",
+          "count": 75
+        },
+        {
+          "word": "record",
+          "count": 62
+        },
+        {
+          "word": "wave",
+          "count": 56
+        },
+        {
+          "word": "apparatus",
+          "count": 52
+        },
+        {
+          "word": "electric",
+          "count": 51
+        },
+        {
+          "word": "published",
+          "count": 51
+        },
+        {
+          "word": "patent",
+          "count": 51
+        },
+        {
+          "word": "instruments",
+          "count": 48
+        },
+        {
+          "word": "detector",
+          "count": 47
+        },
+        {
+          "word": "research",
+          "count": 46
+        },
+        {
+          "word": "calcutta",
+          "count": 46
+        },
+        {
+          "word": "geddes",
+          "count": 44
+        },
+        {
+          "word": "living",
+          "count": 39
+        },
+        {
+          "word": "institute",
+          "count": 39
+        },
+        {
+          "word": "claim",
+          "count": 38
+        },
+        {
+          "word": "chandra",
+          "count": 35
+        },
+        {
+          "word": "crystal",
+          "count": 35
+        }
+      ]
+    },
+    {
       "filename": "2026-11-30-long-island-real-west-egg.md",
       "slug": "long-island-real-west-egg",
       "title": "Long Island and the Real West Egg",
@@ -383047,6 +383281,24 @@
       ]
     },
     {
+      "filename": "2026-11-30-nightjar-covering-fire-030.md",
+      "slug": "nightjar-covering-fire-030",
+      "title": "Nightjar: Covering Fire for Somebody Else Entirely",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7645,
+      "topWord": "mira",
+      "topCount": 120,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-11-30-nightjar-covering-fire-030.md"
+    },
+    {
       "filename": "2026-12-01-cost-of-arming-ukraine-from-poland.md",
       "slug": "cost-of-arming-ukraine-from-poland",
       "title": "The Cost of Arming Ukraine From Poland",
@@ -383151,6 +383403,24 @@
           "count": 29
         }
       ]
+    },
+    {
+      "filename": "2026-12-01-how-implied-causes-of-action-work.md",
+      "slug": "how-implied-causes-of-action-work",
+      "title": "How Implied Causes of Action Work in Federal Courts",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10699,
+      "topWord": "statute",
+      "topCount": 174,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-01-how-implied-causes-of-action-work.md"
     },
     {
       "filename": "2026-12-04-harry-levin-form-and-formality.md",

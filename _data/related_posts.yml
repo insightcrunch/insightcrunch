@@ -8955,6 +8955,12 @@ upsc-gs1-indian-history-ancient-modern-mains:
   category: industry
   image: /assets/images/blog/blog-58.webp
   lang: en
+- slug: how-scientific-societies-work
+  title: 'How Scientific Societies Work: Witness, Record, Print'
+  url: /2026/11/29/how-scientific-societies-work/
+  category: industry
+  image: /assets/images/blog/blog-82.webp
+  lang: en
 upsc-mains-gs-paper-1-heritage-history-geography-society:
 - slug: upsc-gs1-indian-history-ancient-modern-mains
   title: 'UPSC GS1 Indian History Ancient to Modern: Mains Strategy'
@@ -95615,6 +95621,12 @@ veto-and-override-explained:
   category: industry
   image: /assets/images/blog/blog-45.webp
   lang: en
+- slug: how-congressional-quorum-works
+  title: 'How a Congressional Quorum Works: Presence and Power'
+  url: /2026/11/23/how-congressional-quorum-works/
+  category: industry
+  image: /assets/images/blog/blog-85.webp
+  lang: en
 azure-api-management-explained:
 - slug: azure-strangler-fig-pattern
   title: The Strangler Fig Migration Pattern on Azure
@@ -136606,6 +136618,12 @@ how-chiplets-work:
   category: technology
   image: /assets/images/blog/blog-19.webp
   lang: en
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: fix-azure-quota-exceeded
   title: Fix Azure Quota Exceeded and vCPU Limits
   url: /2022/11/07/fix-azure-quota-exceeded/
@@ -136618,12 +136636,6 @@ how-chiplets-work:
   category: technology
   image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: how-digital-cinema-packages-work
-  title: How Digital Cinema Packages and Their Movie Keys Work
-  url: /2026/10/21/how-digital-cinema-packages-work/
-  category: technology
-  image: /assets/images/blog/blog-113.webp
-  lang: en
 best-singles-events-austin:
 - slug: best-singles-events-denver
   title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136631,23 +136643,23 @@ best-singles-events-austin:
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
+- slug: best-singles-events-los-angeles
+  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-los-angeles/
+  category: leisure
+  image: /assets/images/blog/blog-53.webp
+  lang: en
+- slug: best-singles-events-dallas
+  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-dallas/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-houston/
   category: leisure
   image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
-  category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
   lang: en
 - slug: best-singles-events-san-francisco
   title: 'Best Singles Events in San Francisco: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136656,23 +136668,23 @@ best-singles-events-austin:
   image: /assets/images/blog/blog-114.webp
   lang: en
 best-singles-events-chicago:
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-austin/
   category: leisure
   image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136681,17 +136693,23 @@ best-singles-events-chicago:
   image: /assets/images/blog/blog-31.webp
   lang: en
 best-singles-events-dallas:
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-miami
   title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-miami/
   category: leisure
   image: /assets/images/blog/blog-40.webp
+  lang: en
+- slug: best-singles-events-austin
+  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-austin/
+  category: leisure
+  image: /assets/images/blog/blog-83.webp
   lang: en
 - slug: best-singles-events-in-america
   title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
@@ -136699,24 +136717,12 @@ best-singles-events-dallas:
   category: leisure
   image: /assets/images/blog/blog-117.webp
   lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
 best-singles-events-denver:
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
+- slug: best-singles-events-dallas
+  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-dallas/
   category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
+  image: /assets/images/blog/blog-77.webp
   lang: en
 - slug: best-singles-events-miami
   title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136724,11 +136730,17 @@ best-singles-events-denver:
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
-- slug: best-singles-events-los-angeles
-  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-los-angeles/
+- slug: best-singles-events-austin
+  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-austin/
   category: leisure
-  image: /assets/images/blog/blog-53.webp
+  image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
   lang: en
 best-singles-events-houston:
 - slug: best-singles-events-denver
@@ -136737,23 +136749,29 @@ best-singles-events-houston:
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
-- slug: best-singles-events-las-vegas
-  title: 'Best Singles Events in Las Vegas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-las-vegas/
-  category: leisure
-  image: /assets/images/blog/blog-33.webp
-  lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-austin/
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
+- slug: best-singles-events-las-vegas
+  title: 'Best Singles Events in Las Vegas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-las-vegas/
   category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-33.webp
+  lang: en
+- slug: best-singles-events-in-america
+  title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-in-america/
+  category: leisure
+  image: /assets/images/blog/blog-117.webp
+  lang: en
+- slug: best-singles-events-new-york-city
+  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-new-york-city/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
   lang: en
 best-singles-events-in-america:
 - slug: best-singles-events-houston
@@ -136762,23 +136780,23 @@ best-singles-events-in-america:
   category: leisure
   image: /assets/images/blog/blog-31.webp
   lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
+- slug: best-singles-events-austin
+  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-austin/
   category: leisure
-  image: /assets/images/blog/blog-77.webp
+  image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-chicago
   title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-chicago/
   category: leisure
   image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
   lang: en
 best-singles-events-las-vegas:
 - slug: best-singles-events-houston
@@ -136787,17 +136805,11 @@ best-singles-events-las-vegas:
   category: leisure
   image: /assets/images/blog/blog-31.webp
   lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136805,19 +136817,13 @@ best-singles-events-las-vegas:
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
-best-singles-events-los-angeles:
-- slug: best-singles-events-denver
-  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-denver/
-  category: leisure
-  image: /assets/images/blog/blog-30.webp
-  lang: en
 - slug: best-singles-events-miami
   title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-miami/
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
+best-singles-events-los-angeles:
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-austin/
@@ -136830,12 +136836,49 @@ best-singles-events-los-angeles:
   category: leisure
   image: /assets/images/blog/blog-31.webp
   lang: en
-best-singles-events-miami:
 - slug: best-singles-events-chicago
   title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-chicago/
   category: leisure
   image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+best-singles-events-miami:
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-dallas
+  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-dallas/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+best-singles-events-new-york-city:
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
   lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -136849,42 +136892,11 @@ best-singles-events-miami:
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
+- slug: best-singles-events-los-angeles
+  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-los-angeles/
   category: leisure
-  image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-new-york-city
-  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-new-york-city/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
-  lang: en
-best-singles-events-new-york-city:
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
-  category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-53.webp
   lang: en
 best-singles-events-san-francisco:
 - slug: best-singles-events-austin
@@ -136893,23 +136905,23 @@ best-singles-events-san-francisco:
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-houston/
   category: leisure
   image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: best-singles-events-los-angeles
+  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-los-angeles/
+  category: leisure
+  image: /assets/images/blog/blog-53.webp
   lang: en
 how-film-restoration-works:
 - slug: letters-to-juliet-film-tradition
@@ -137068,6 +137080,12 @@ how-sample-return-missions-work:
   category: technology
   image: /assets/images/blog/blog-101.webp
   lang: en
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: how-digital-cinema-packages-work
   title: How Digital Cinema Packages and Their Movie Keys Work
   url: /2026/10/21/how-digital-cinema-packages-work/
@@ -137079,12 +137097,6 @@ how-sample-return-missions-work:
   url: /2026/10/23/how-ancient-dna-works/
   category: technology
   image: /assets/images/blog/blog-73.webp
-  lang: en
-- slug: best-ai-research-tools
-  title: Best AI Research Tools for Deep Work
-  url: /2025/12/26/best-ai-research-tools/
-  category: technology
-  image: /assets/images/blog/blog-43.webp
   lang: en
 jazz-age-great-gatsby:
 - slug: 1920s-explain-gatsby
@@ -137237,6 +137249,12 @@ hazlitt-characters-romeo-and-juliet:
   image: /assets/images/blog/blog-106.webp
   lang: en
 how-ancient-dna-works:
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: how-ransomware-recovery-works
   title: 'How Ransomware Recovery Works: Backups That Survive Attack'
   url: /2026/10/15/how-ransomware-recovery-works/
@@ -137254,12 +137272,6 @@ how-ancient-dna-works:
   url: /2026/11/03/how-sovereign-cloud-works/
   category: technology
   image: /assets/images/blog/blog-107.webp
-  lang: en
-- slug: how-x-rays-work
-  title: 'How X-Rays Work: Seeing Inside the Body Without Opening It'
-  url: /2026/11/09/how-x-rays-work/
-  category: technology
-  image: /assets/images/blog/blog-61.webp
   lang: en
 how-copyright-termination-rights-work:
 - slug: patent-copyright-trademark-comparison
@@ -137312,6 +137324,12 @@ how-literary-retranslation-works:
   image: /assets/images/blog/blog-70.webp
   lang: en
 how-purcell-principle-works:
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
+  category: industry
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 - slug: how-government-speech-doctrine-works
   title: How the Government Speech Doctrine Works in US Law
   url: /2026/11/18/how-government-speech-doctrine-works/
@@ -137329,12 +137347,6 @@ how-purcell-principle-works:
   url: /2026/11/05/how-federal-grant-conditions-work/
   category: industry
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: how-supreme-court-overrules-precedent
-  title: How the Supreme Court Overrules Its Own Precedents
-  url: /2026/11/08/how-supreme-court-overrules-precedent/
-  category: industry
-  image: /assets/images/blog/blog-68.webp
   lang: en
 prohibition-bootlegging-gatsby:
 - slug: speakeasies-nightlife-gatsby
@@ -137380,17 +137392,17 @@ how-ai-accelerators-work:
   category: technology
   image: /assets/images/blog/blog-43.webp
   lang: en
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: how-data-centers-work
   title: 'How Data Centers Work: Power, Cooling, and the Internet'
   url: /2026/10/07/how-data-centers-work/
   category: technology
   image: /assets/images/blog/blog-28.webp
-  lang: en
-- slug: azure-resource-manager-arm-explained
-  title: Azure Resource Manager (ARM) Explained
-  url: /2022/05/16/azure-resource-manager-arm-explained/
-  category: technology
-  image: /assets/images/blog/blog-113.webp
   lang: en
 how-gateway-arch-was-built:
 - slug: constitutional-reservation-framework
@@ -137774,6 +137786,12 @@ nightjar-standing-detail-005:
   image: /assets/images/blog/blog-49.webp
   lang: en
 how-federal-grant-conditions-work:
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
+  category: industry
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 - slug: how-government-speech-doctrine-works
   title: How the Government Speech Doctrine Works in US Law
   url: /2026/11/18/how-government-speech-doctrine-works/
@@ -137791,12 +137809,6 @@ how-federal-grant-conditions-work:
   url: /2026/11/08/how-supreme-court-overrules-precedent/
   category: industry
   image: /assets/images/blog/blog-68.webp
-  lang: en
-- slug: mmdr-act-mining-law-india
-  title: The MMDR Act 1957 and Mining Law in India Explained
-  url: /2020/10/15/mmdr-act-mining-law-india/
-  category: industry
-  image: /assets/images/blog/blog-09.webp
   lang: en
 anna-jameson-victorian-juliet:
 - slug: mary-cowden-clarke-juliet-girlhood
@@ -137936,17 +137948,17 @@ how-supreme-court-overrules-precedent:
   category: industry
   image: /assets/images/blog/blog-02.webp
   lang: en
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
+  category: industry
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 - slug: how-federal-grant-conditions-work
   title: 'How Federal Grant Conditions Work: The Law of Strings'
   url: /2026/11/05/how-federal-grant-conditions-work/
   category: industry
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: immigration-law-supreme-court-cases
-  title: 'Immigration Law in the Supreme Court: Decisions Guide'
-  url: /2013/03/15/immigration-law-supreme-court-cases/
-  category: industry
-  image: /assets/images/blog/blog-29.webp
   lang: en
 nightjar-nine-officers-008:
 - slug: nightjar-bonded-cargo-004
@@ -137999,6 +138011,12 @@ f-scott-fitzgerald-biography:
   image: /assets/images/blog/blog-87.webp
   lang: en
 how-x-rays-work:
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: how-cascading-failures-work-in-cloud-systems
   title: How Cascading Failures Work Inside Large Cloud Systems
   url: /2026/11/14/how-cascading-failures-work-in-cloud-systems/
@@ -138016,12 +138034,6 @@ how-x-rays-work:
   url: /2026/10/21/how-digital-cinema-packages-work/
   category: technology
   image: /assets/images/blog/blog-113.webp
-  lang: en
-- slug: how-data-centers-work
-  title: 'How Data Centers Work: Power, Cooling, and the Internet'
-  url: /2026/10/07/how-data-centers-work/
-  category: technology
-  image: /assets/images/blog/blog-28.webp
   lang: en
 nightjar-last-interview-009:
 - slug: nightjar-private-register-010
@@ -138236,17 +138248,17 @@ how-presidential-removal-power-works:
   category: industry
   image: /assets/images/blog/blog-68.webp
   lang: en
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
+  category: industry
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 - slug: how-federal-grant-conditions-work
   title: 'How Federal Grant Conditions Work: The Law of Strings'
   url: /2026/11/05/how-federal-grant-conditions-work/
   category: industry
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: how-congressional-quorum-works
-  title: 'How a Congressional Quorum Works: Presence and Power'
-  url: /2026/11/23/how-congressional-quorum-works/
-  category: industry
-  image: /assets/images/blog/blog-85.webp
   lang: en
 mary-cowden-clarke-juliet-girlhood:
 - slug: anna-jameson-victorian-juliet
@@ -138548,17 +138560,11 @@ how-government-speech-doctrine-works:
   category: industry
   image: /assets/images/blog/blog-63.webp
   lang: en
-- slug: how-public-trust-doctrine-works
-  title: 'How the Public Trust Doctrine Works: Tidelands and Access'
-  url: /2026/11/25/how-public-trust-doctrine-works/
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
   category: industry
-  image: /assets/images/blog/blog-21.webp
-  lang: en
-- slug: how-purcell-principle-works
-  title: 'Purcell Principle Explained: Courts and Election Timing'
-  url: /2026/10/26/how-purcell-principle-works/
-  category: industry
-  image: /assets/images/blog/blog-81.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 nightjar-marked-hands-018:
 - slug: nightjar-courier-not-maker-021
@@ -138861,6 +138867,12 @@ how-service-of-process-works:
   image: /assets/images/blog/blog-68.webp
   lang: en
 nightjar-taken-first-022:
+- slug: nightjar-covering-fire-030
+  title: 'Nightjar: Covering Fire for Somebody Else Entirely'
+  url: /2026/11/30/nightjar-covering-fire-030/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
 - slug: nightjar-living-example-019
   title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
   url: /2026/11/19/nightjar-living-example-019/
@@ -138873,17 +138885,11 @@ nightjar-taken-first-022:
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-innocent-account-029
+  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
+  url: /2026/11/29/nightjar-innocent-account-029/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
-  lang: en
-- slug: nightjar-requisition-chain-026
-  title: 'Nightjar: The Requisition Chain and the Warm Chair'
-  url: /2026/11/26/nightjar-requisition-chain-026/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
+  image: /assets/images/blog/blog-03.webp
   lang: en
 fitzgerald-life-shaped-gatsby:
 - slug: gatsby-vs-tender-is-the-night
@@ -139023,6 +139029,12 @@ how-public-trust-doctrine-works:
   category: industry
   image: /assets/images/blog/blog-108.webp
   lang: en
+- slug: how-implied-causes-of-action-work
+  title: How Implied Causes of Action Work in Federal Courts
+  url: /2026/12/01/how-implied-causes-of-action-work/
+  category: industry
+  image: /assets/images/blog/blog-30.webp
+  lang: en
 - slug: how-presidential-removal-power-works
   title: How Presidential Removal Power Works in American Law
   url: /2026/11/13/how-presidential-removal-power-works/
@@ -139034,12 +139046,6 @@ how-public-trust-doctrine-works:
   url: /2026/11/22/how-service-of-process-works/
   category: industry
   image: /assets/images/blog/blog-23.webp
-  lang: en
-- slug: how-supreme-court-overrules-precedent
-  title: How the Supreme Court Overrules Its Own Precedents
-  url: /2026/11/08/how-supreme-court-overrules-precedent/
-  category: industry
-  image: /assets/images/blog/blog-68.webp
   lang: en
 nightjar-unowned-signature-025:
 - slug: nightjar-badge-and-burn-020
@@ -139098,23 +139104,23 @@ nightjar-requisition-chain-026:
   category: leisure
   image: /assets/images/blog/blog-07.webp
   lang: en
+- slug: nightjar-innocent-account-029
+  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
+  url: /2026/11/29/nightjar-innocent-account-029/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
+- slug: nightjar-covering-fire-030
+  title: 'Nightjar: Covering Fire for Somebody Else Entirely'
+  url: /2026/11/30/nightjar-covering-fire-030/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
 - slug: nightjar-recovered-and-lost-027
   title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
   url: /2026/11/27/nightjar-recovered-and-lost-027/
   category: leisure
   image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: nightjar-living-example-019
-  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
-  url: /2026/11/19/nightjar-living-example-019/
-  category: leisure
-  image: /assets/images/blog/blog-47.webp
-  lang: en
-- slug: nightjar-badge-and-burn-020
-  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
-  url: /2026/11/20/nightjar-badge-and-burn-020/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
   lang: en
 granville-barker-preface-analysis:
 - slug: coleridge-lectures-romeo-and-juliet
@@ -139173,23 +139179,29 @@ nightjar-recovered-and-lost-027:
   category: leisure
   image: /assets/images/blog/blog-07.webp
   lang: en
+- slug: nightjar-innocent-account-029
+  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
+  url: /2026/11/29/nightjar-innocent-account-029/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
 - slug: nightjar-requisition-chain-026
   title: 'Nightjar: The Requisition Chain and the Warm Chair'
   url: /2026/11/26/nightjar-requisition-chain-026/
   category: leisure
   image: /assets/images/blog/blog-17.webp
   lang: en
+- slug: nightjar-covering-fire-030
+  title: 'Nightjar: Covering Fire for Somebody Else Entirely'
+  url: /2026/11/30/nightjar-covering-fire-030/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
 - slug: nightjar-slow-fade-012
   title: 'Nightjar: The Slow Fade in a Locked Melora Reading Room'
   url: /2026/11/12/nightjar-slow-fade-012/
   category: leisure
   image: /assets/images/blog/blog-72.webp
-  lang: en
-- slug: nightjar-courier-not-maker-021
-  title: 'Nightjar: The Courier Who Had Never Met Any Maker At All'
-  url: /2026/11/21/nightjar-courier-not-maker-021/
-  category: leisure
-  image: /assets/images/blog/blog-63.webp
   lang: en
 how-orbital-data-centers-work:
 - slug: how-sample-return-missions-work
@@ -139217,6 +139229,12 @@ how-orbital-data-centers-work:
   image: /assets/images/blog/blog-107.webp
   lang: en
 nightjar-nine-movements-028:
+- slug: nightjar-innocent-account-029
+  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
+  url: /2026/11/29/nightjar-innocent-account-029/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
 - slug: nightjar-living-example-019
   title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
   url: /2026/11/19/nightjar-living-example-019/
@@ -139235,11 +139253,80 @@ nightjar-nine-movements-028:
   category: leisure
   image: /assets/images/blog/blog-77.webp
   lang: en
-- slug: nightjar-badge-and-burn-020
-  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
-  url: /2026/11/20/nightjar-badge-and-burn-020/
+how-scientific-societies-work:
+- slug: upsc-gs1-indian-history-ancient-modern-mains
+  title: 'UPSC GS1 Indian History Ancient to Modern: Mains Strategy'
+  url: /2002/12/02/upsc-gs1-indian-history-ancient-modern-mains/
+  category: industry
+  image: /assets/images/blog/blog-98.webp
+  lang: en
+- slug: ap-history-dbq-writing-framework
+  title: 'AP History DBQ Writing: A Universal Framework'
+  url: /2006/05/09/ap-history-dbq-writing-framework/
+  category: industry
+  image: /assets/images/blog/blog-15.webp
+  lang: en
+- slug: us-labor-legislation-since-1950
+  title: 'US Labor Legislation: From Unions to Individual Rights'
+  url: /2015/05/15/us-labor-legislation-since-1950/
+  category: industry
+  image: /assets/images/blog/blog-15.webp
+  lang: en
+- slug: how-to-get-a-5-on-ap-us-history
+  title: How to Get a 5 on AP US History
+  url: /2007/03/07/how-to-get-a-5-on-ap-us-history/
+  category: industry
+  image: /assets/images/blog/blog-70.webp
+  lang: en
+nightjar-innocent-account-029:
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: nightjar-recovered-and-lost-027
+  title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
+  url: /2026/11/27/nightjar-recovered-and-lost-027/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: nightjar-covering-fire-030
+  title: 'Nightjar: Covering Fire for Somebody Else Entirely'
+  url: /2026/11/30/nightjar-covering-fire-030/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
+jagadish-chandra-bose-contributions:
+- slug: how-ai-accelerators-work
+  title: 'How AI Accelerators Work: Chips Built for Matrix Math'
+  url: /2026/10/28/how-ai-accelerators-work/
+  category: technology
+  image: /assets/images/blog/blog-19.webp
+  lang: en
+- slug: how-chiplets-work
+  title: 'How Chiplets Work: Big Chips Built From Small Dies'
+  url: /2026/10/13/how-chiplets-work/
+  category: technology
+  image: /assets/images/blog/blog-38.webp
+  lang: en
+- slug: how-ancient-dna-works
+  title: 'How Ancient DNA Works: Reading Genomes From Old Bones'
+  url: /2026/10/23/how-ancient-dna-works/
+  category: technology
+  image: /assets/images/blog/blog-73.webp
+  lang: en
+- slug: how-x-rays-work
+  title: 'How X-Rays Work: Seeing Inside the Body Without Opening It'
+  url: /2026/11/09/how-x-rays-work/
+  category: technology
+  image: /assets/images/blog/blog-61.webp
   lang: en
 long-island-real-west-egg:
 - slug: long-island-old-money
@@ -139266,6 +139353,31 @@ long-island-real-west-egg:
   category: leisure
   image: /assets/images/blog/blog-96.webp
   lang: en
+nightjar-covering-fire-030:
+- slug: nightjar-taken-first-022
+  title: 'Nightjar: The Man That Somebody Else Took First of All'
+  url: /2026/11/22/nightjar-taken-first-022/
+  category: leisure
+  image: /assets/images/blog/blog-76.webp
+  lang: en
+- slug: nightjar-requisition-chain-026
+  title: 'Nightjar: The Requisition Chain and the Warm Chair'
+  url: /2026/11/26/nightjar-requisition-chain-026/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: nightjar-nine-movements-028
+  title: 'Nightjar: Nine Movements and One Unaccounted Night'
+  url: /2026/11/28/nightjar-nine-movements-028/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: nightjar-innocent-account-029
+  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
+  url: /2026/11/29/nightjar-innocent-account-029/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
 cost-of-arming-ukraine-from-poland:
 - slug: what-poland-learned-from-ukraine
   title: What Poland Learned From Ukraine's Fight
@@ -139290,6 +139402,31 @@ cost-of-arming-ukraine-from-poland:
   url: /2026/03/21/can-poland-afford-defense-spending/
   category: industry
   image: /assets/images/blog/blog-74.webp
+  lang: en
+how-implied-causes-of-action-work:
+- slug: how-presidential-removal-power-works
+  title: How Presidential Removal Power Works in American Law
+  url: /2026/11/13/how-presidential-removal-power-works/
+  category: industry
+  image: /assets/images/blog/blog-02.webp
+  lang: en
+- slug: how-purcell-principle-works
+  title: 'Purcell Principle Explained: Courts and Election Timing'
+  url: /2026/10/26/how-purcell-principle-works/
+  category: industry
+  image: /assets/images/blog/blog-81.webp
+  lang: en
+- slug: how-federal-grant-conditions-work
+  title: 'How Federal Grant Conditions Work: The Law of Strings'
+  url: /2026/11/05/how-federal-grant-conditions-work/
+  category: industry
+  image: /assets/images/blog/blog-63.webp
+  lang: en
+- slug: how-government-speech-doctrine-works
+  title: How the Government Speech Doctrine Works in US Law
+  url: /2026/11/18/how-government-speech-doctrine-works/
+  category: industry
+  image: /assets/images/blog/blog-108.webp
   lang: en
 harry-levin-form-and-formality:
 - slug: goldberg-open-rs-queer-theory

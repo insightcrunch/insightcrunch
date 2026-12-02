@@ -9,7 +9,7 @@ excerpt: "Leyden asks for the first time instead of ordering, and the person he 
 image: "/assets/images/blog/blog-56.webp"
 reading_time: 92
 author: "chloe-martin"
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 lang: en
 ---
 ## Cold Open

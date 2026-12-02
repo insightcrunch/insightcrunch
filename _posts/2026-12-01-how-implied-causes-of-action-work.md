@@ -9,7 +9,7 @@ excerpt: "An implied cause of action lets a private plaintiff sue under a statut
 image: "/assets/images/blog/blog-30.webp"
 reading_time: 87
 author: "abigail-cooper"
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 lang: en
 ---
 ## The Lawsuit the Statute Never Mentioned

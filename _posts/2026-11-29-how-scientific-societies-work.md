@@ -9,7 +9,7 @@ excerpt: "How scientific societies work: witnessed experiments, a dated register
 image: "/assets/images/blog/blog-82.webp"
 reading_time: 87
 author: "david-thornton"
-last_updated: 2026-11-29
+last_updated: 2026-12-02
 lang: en
 ---
 ## A Claim Nobody Has to Take on Trust

@@ -9,7 +9,7 @@ excerpt: "Humor in Harry Potter analyzed as survival, weapon, deflection, and mo
 image: "/assets/images/blog/blog-29.webp"
 reading_time: 57
 author: "olivia-grant"
-last_updated: 2026-07-13
+last_updated: 2026-12-02
 lang: en
 ---
 ## Introduction: The Joke as a Moral Instrument

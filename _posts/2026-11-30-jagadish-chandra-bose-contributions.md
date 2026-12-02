@@ -9,7 +9,7 @@ excerpt: "Jagadish Chandra Bose contributions span two fields: the shortest radi
 image: "/assets/images/blog/blog-58.webp"
 reading_time: 86
 author: "thomas-reid"
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 lang: en
 ---
 ## The Instrument Maker Who Measured the Invisible

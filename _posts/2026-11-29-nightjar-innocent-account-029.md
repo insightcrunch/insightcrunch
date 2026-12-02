@@ -9,7 +9,7 @@ excerpt: "Leyden says his unaccounted night was innocent, and Mira must ask the 
 image: "/assets/images/blog/blog-03.webp"
 reading_time: 91
 author: "diana-patel"
-last_updated: 2026-11-29
+last_updated: 2026-12-02
 lang: en
 ---
 ## Cold Open
