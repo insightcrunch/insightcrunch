@@ -2136,3 +2136,28 @@ alien-alvarez-claim-limit-machain-sosa-statute-tort-v | how-implied-causes-of-ac
 history-imply-legislative-play-private-right-role | how-implied-causes-of-action-work | What role does legislative history play in implying a private right?
 against-argue-enforcement-expres-implication-schem-statute | how-implied-causes-of-action-work | Why do express enforcement schemes in a statute argue against implication?
 agency-court-enforce-giv-power-statute-that-treat | how-implied-causes-of-action-work | How do courts treat a statute that gives an agency power to enforce it?
+
+## persons-buffett
+
+### warren-buffett-investing-method
+
+best-buffett-history-invest-known-warren | warren-buffett-investing-method | What is Warren Buffett best known for in investing history?
+berkshir-buffett-decision-hathaway-investment-personally-responsibl-warren | warren-buffett-investing-method | Which investment decisions were Warren Buffett personally responsible for at Berkshire Hathaway?
+benjamin-buffett-graham-influenc-invest-method-warren | warren-buffett-investing-method | How did Benjamin Graham influence Warren Buffett's investing method?
+buffett-dur-investment-partnership-record-warren-year | warren-buffett-investing-method | What was Warren Buffett's investment record during the Buffett Partnership years?
+buffett-butt-career-cigar-early-invest-mean-warren | warren-buffett-investing-method | What does cigar-butt investing mean in Warren Buffett's early career?
+berkshir-cost-float-hathaway-insuranc-matter-more-size-than | warren-buffett-investing-method | Why does the cost of insurance float matter more than the size of the float at Berkshire Hathaway?
+buffett-candi-point-purchas-see-turn-warren | warren-buffett-investing-method | Why was the See's Candies purchase in 1972 a turning point for Warren Buffett?
+actually-berkshir-earning-famou-hathaway-holding-moat-protect-test-whether | warren-buffett-investing-method | Which famous Berkshire Hathaway holdings tested whether a moat actually protected earnings?
+berkshir-buffett-dividend-hathaway-never-pay-under-warren | warren-buffett-investing-method | Why did Berkshire Hathaway never pay a dividend under Warren Buffett?
+berkshir-buffett-clas-company-hathaway-led-never-shar-split-warren-whil | warren-buffett-investing-method | Why were Berkshire Hathaway Class A shares never split while Warren Buffett led the company?
+buffett-charli-invest-method-munger-play-role-warren | warren-buffett-investing-method | What role did Charlie Munger play in Warren Buffett's investing method?
+ajit-berkshir-build-hathaway-insuranc-jain-operation-role | warren-buffett-investing-method | What was Ajit Jain's role in building Berkshire Hathaway's insurance operations?
+buffett-dexter-investment-shoe-warren-went-wrong | warren-buffett-investing-method | What went wrong with Warren Buffett's Dexter Shoe investment?
+buffett-buy-coca-cola-larg-position-such-warren | warren-buffett-investing-method | Why did Warren Buffett buy such a large Coca-Cola position in 1988 and 1989?
+bet-bnsf-buffett-describ-economy-purchas-railway-stat-unit-warren | warren-buffett-investing-method | Why did Warren Buffett describe the BNSF Railway purchase as a bet on the United States economy?
+annual-buffett-historical-letter-reliabl-shareholder-sourc-warren | warren-buffett-investing-method | How reliable are Warren Buffett's annual shareholder letters as a historical source?
+alpha-buffett-critiqu-investment-record-warren | warren-buffett-investing-method | What is the Buffett Alpha critique of Warren Buffett's investment record?
+buffett-co-found-giv-pledg-that-warren | warren-buffett-investing-method | What was the Giving Pledge that Warren Buffett co-founded in 2010?
+abel-becam-berkshir-chief-executiv-greg-hathaway-structur-succession | warren-buffett-investing-method | How was Berkshire Hathaway's succession structured when Greg Abel became chief executive?
+berkshir-buffett-hathaway-personal-record-scholar-separat-structur-warren | warren-buffett-investing-method | How do scholars separate Warren Buffett's personal record from the structure of Berkshire Hathaway?

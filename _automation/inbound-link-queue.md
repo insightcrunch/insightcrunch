@@ -347,3 +347,7 @@
 ## nightjar-teshkar-opening-031
 - _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "The woman who confessed in the Barrow States house gave one name in return for her quiet, a schoolteacher in the Teshkar hills who was trying to get out; for the name, the map that would not burn, and the pass that closed behind him, see the Teshkar opening."
 - _posts/2026-11-27-nightjar-recovered-and-lost-027.md — could carry: "The hand that was burned in that week's work never relearned its grip on rope; for the pitch where the failure came due, nine hours into weather on a closing pass, see the Teshkar opening."
+
+## warren-buffett-investing-method
+- _posts/2026-11-12-how-business-development-companies-work.md — could carry: "Vehicles that hold private companies for public shareholders take more than one legal form; for the holding company that became the most famous of them, and the man who allocated its capital, see the Warren Buffett account."
+- _posts/2026-11-20-how-restaurant-franchising-works.md — could carry: "Franchise economics reward the owner of a trusted name who collects on every sale without funding every outlet; for how that arithmetic sat inside a larger buying method, see the Warren Buffett account."
