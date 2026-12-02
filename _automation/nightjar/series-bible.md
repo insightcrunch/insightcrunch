@@ -426,6 +426,12 @@ rewritten.
 
 030 Arvo Leyden's career has ended, quietly, by his own arrangement, in consequence of the covering of Ottilie Varn being spoken aloud; the ground of his going is true and incomplete, as his account was. Varn's single sentence about why she was hidden is recorded as spoken and unresolved: they were taking us one at a time.
 
+031 Dov Haran is a schoolteacher of Vessik in Teshkar who corresponded with Ottilie Varn twice a year for eleven years and was extracted over the high pass by Mira Kovac, who tasked herself with Commissioner Harrand's written note recording that no tasking issued. Haran is in the Office's keeping from this installment, his school covered by the fiction of a family illness in the low country, and he returns in installment 039.
+
+031 The map Dov Haran drew from school registers, burial lists and removals books is drawn on pass office issue stock, treated so it will not readily burn or spoil and watermarked with small linked rings, which pass clerks are trained to honour on sight. The map plots eleven absences in Teshkar alone, more than every other member of the Accord together on the density table of absences against population and practice licences.
+
+031 The high pass out of the upper Teshkar valley was closed by the faction holding the pass rights immediately behind Haran's extraction and is expected to remain closed for a month, stranding Accord inspectors Hale Brant and Sella Okonkwo on the far circuit for that period, their protections invoked by formal protest.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

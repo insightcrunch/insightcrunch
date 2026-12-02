@@ -343,3 +343,7 @@
 ## how-implied-causes-of-action-work
 - _posts/2026-10-11-how-alien-tort-statute-works.md — could carry: "The closing of that door is one instance of a general doctrine; for how federal courts decide whether any silent statute lets a private plaintiff sue at all, see the implied cause of action account."
 - _posts/2026-11-22-how-service-of-process-works.md — could carry: "Service begins a suit that must first exist; for the prior question of whether a statute gives a plaintiff a suit to begin, see the implied cause of action account."
+
+## nightjar-teshkar-opening-031
+- _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "The woman who confessed in the Barrow States house gave one name in return for her quiet, a schoolteacher in the Teshkar hills who was trying to get out; for the name, the map that would not burn, and the pass that closed behind him, see the Teshkar opening."
+- _posts/2026-11-27-nightjar-recovered-and-lost-027.md — could carry: "The hand that was burned in that week's work never relearned its grip on rope; for the pitch where the failure came due, nine hours into weather on a closing pass, see the Teshkar opening."

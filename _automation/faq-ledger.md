@@ -1221,6 +1221,28 @@ carry-entry-first-out-proportion-register-size-weight | nightjar-covering-fire-0
 end-lane-lawfully-local-service-wait-while | nightjar-covering-fire-030 | What may a local service lawfully do while it waits at the end of a lane?
 be-has-hidden-house-out-person-refuse-shelter-taken-that-them | nightjar-covering-fire-030 | Why might a hidden person refuse to be taken out of the house that has sheltered them?
 
+### nightjar-teshkar-opening-031
+close-pass-teshkar-them | nightjar-teshkar-opening-031 | What are the passes of Teshkar, and who may close them?
+faction-politic-teshkar | nightjar-teshkar-opening-031 | What is a faction in Teshkar politics?
+accord-carry-country-inspector-member-protection | nightjar-teshkar-opening-031 | What protections do Accord inspectors carry in a member country?
+alloy-offcut-trad | nightjar-teshkar-opening-031 | What is offcut alloy, and how is it traded?
+between-head-licenc-member-much-per-practice-so-vary | nightjar-teshkar-opening-031 | Why do practice licences per head vary so much between members?
+accord'-fire-office-paper-pass-resist-weather | nightjar-teshkar-opening-031 | How does the Accord's pass office paper resist fire and weather?
+day-notice-pass-road-rule-teshkar-two | nightjar-teshkar-opening-031 | What is the two day notice rule on the Teshkar road pass?
+cost-house-read-weigher | nightjar-teshkar-opening-031 | What does a Weigher read in a house, and what does it cost?
+passwarden-recognis-they | nightjar-teshkar-opening-031 | Who are the Passwardens, and how are they recognised?
+be-density-read-table | nightjar-teshkar-opening-031 | What is a density table, and how should it be read?
+accord-behind-clos-inspector-pass-suppli-them | nightjar-teshkar-opening-031 | How are Accord inspectors supplied when a pass closes behind them?
+happen-leav-only-school-suddenly-teacher | nightjar-teshkar-opening-031 | What happens to a school when its only teacher leaves suddenly?
+different-officer'-one-position-self-task | nightjar-teshkar-opening-031 | Why is a self tasked officer's position different from a tasked one?
+between-difference-insurance-keeper-maker-record | nightjar-teshkar-opening-031 | What is the difference between a maker, a record keeper, and an insurance?
+barrier-clerk-delay-long-office-paper-pass | nightjar-teshkar-opening-031 | How long may a barrier clerk delay office paper at a pass?
+cold-decay-mountain-read-taken | nightjar-teshkar-opening-031 | What does decay in cold do to a reading taken on a mountain?
+accept-mark-notic-official-tally-teshkar | nightjar-teshkar-opening-031 | What is a tally mark, and why do Teshkar officials accept it on notices?
+file-map-not-office-own | nightjar-teshkar-opening-031 | How does the Office file a map it does not own?
+barrier-disus-expect-hut-route-traveller | nightjar-teshkar-opening-031 | What should a traveller expect at a barrier hut on a disused route?
+cost-hand-incurr-office-officer-record-them | nightjar-teshkar-opening-031 | Why does the Office record costs in the hand of the officer who incurred them?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method
