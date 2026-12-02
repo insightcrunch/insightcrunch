@@ -6,15 +6,15 @@ date: 2026-12-01
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Varn will not leave her house, but she gives Mira one name in Teshkar, and bringing Haran out means taking a closing pass in weather at a price paid by others."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-99.webp"
 reading_time: 91
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-01
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Teshkar Opening and a Map of Nothing - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Teshkar Opening and a Map of Nothing - Insight Crunch](/assets/images/blog/blog-99.webp)
 
 Dov Haran feeds the map to his stove on a morning when the frost has come down off the high ground and sealed the water butt outside his kitchen door, and the map will not burn. He has folded it twice, which is how he folds everything, along the lines it already carries, so that it makes a packet the size of a school exercise book. He has opened the stove door with the iron hook he keeps for the purpose, because the latch burns fingers in winter and he learned that lesson in his first year in the house and has not needed it twice. He has put the packet in on top of a bed of ash and yesterday's cinders, with three sticks of kindling arranged over it in the careful pyramid his father taught him in another country of his life, and he has struck a match from the box on the mantel, and held the flame to the kindling until the sticks caught, and watched, with the particular attention of a man who has rehearsed a small act many times in his head before performing it once, while the fire did everything except the one thing he had asked of it.
 
