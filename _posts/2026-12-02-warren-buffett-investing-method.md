@@ -6,16 +6,17 @@ date: 2026-12-02
 categories: ["Industry"]
 tags: ["business", "warren-buffett", "berkshire-hathaway", "value-investing", "charlie-munger", "insurance"]
 excerpt: "Warren Buffett built Berkshire Hathaway by valuing whole businesses, waiting for a fair price and letting insurance float and retained earnings compound."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-62.webp"
 reading_time: 81
-author: "Insight Crunch Team"
+author: "gregory-marsh"
 last_updated: 2026-12-02
+lang: en
 ---
 ## The Buyer Who Treated Shares as Businesses
 
 Warren Buffett invested by valuing a share as a fractional claim on a whole business, estimating what that business could earn over many years, and buying only when the market price sat well below that estimate. Warren Edward Buffett was born on August 30, 1930, in Omaha, Nebraska, and died on December 1, 2026, aged 96, after six decades at the head of Berkshire Hathaway. The record was not a stock-picking gift but a structure: insurance float and retained earnings supplied permanent capital, Benjamin Graham supplied the discipline of price against value, Charlie Munger supplied the turn toward quality, and Buffett supplied the temperament and the capital allocation system that held all three together for six decades. Each part mattered, and each part had a different author, which is why separating the credit is the only honest way to explain the result.
 
-![Warren Buffett and the Berkshire Hathaway shareholder meeting in Omaha - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Warren Buffett and the Berkshire Hathaway shareholder meeting in Omaha - Insight Crunch](/assets/images/blog/blog-62.webp)
 
 The method began with a refusal. A share certificate, in the Graham tradition Buffett absorbed at Columbia University between 1950 and 1951, was not a ticker symbol to be traded on momentum but a deed to a portion of a factory, a railroad, a candy store or an insurance company. The owner of the deed therefore had to ask the questions an owner asks: what does the enterprise sell, who buys it, what does production cost, which competitors can copy the product, and how much cash remains after every bill is paid. Buffett asked those questions of balance sheets in a Moody's manual in the Omaha public library, and he asked them later of managers in person, but the questions never changed across the partnership years, the textile purchase of 1965 or the railroad purchase of 2009.
 
