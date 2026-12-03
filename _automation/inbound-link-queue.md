@@ -355,3 +355,7 @@
 ## nightjar-first-solo-032
 - _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "The teacher brought out over the pass left a sister in the school house at the top of the lane, who would not leave and would not be made to; for the girl sent alone to hold that house, and the drawer that explains the silence around it, see the first solo detail."
 - _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "The controller whose career ended in that house's confession left no one between the field and the desk; for the first detail tasked inside that absence, four hours from any help, see the first solo detail."
+
+## how-webhooks-work
+- _posts/2024-04-22-azure-event-driven-architecture.md — could carry: "An event-driven design still needs a way to cross the boundary between organisations, and the plain HTTP callback that performs that crossing has its own contract of signing, retries and deliberate limits."
+- _posts/2026-10-04-how-contactless-payments-work.md — could carry: "The tap settles the payment at the terminal, but the merchant system learns the final state through a signed notification whose delivery rules decide what happens when the message is late or duplicated."

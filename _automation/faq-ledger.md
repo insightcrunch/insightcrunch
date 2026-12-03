@@ -2183,3 +2183,27 @@ alpha-buffett-critiqu-investment-record-warren | warren-buffett-investing-method
 buffett-co-found-giv-pledg-that-warren | warren-buffett-investing-method | What was the Giving Pledge that Warren Buffett co-founded in 2010?
 abel-becam-berkshir-chief-executiv-greg-hathaway-structur-succession | warren-buffett-investing-method | How was Berkshire Hathaway's succession structured when Greg Abel became chief executive?
 berkshir-buffett-hathaway-personal-record-scholar-separat-structur-warren | warren-buffett-investing-method | How do scholars separate Warren Buffett's personal record from the structure of Berkshire Hathaway?
+
+## technology-webhooks
+
+### how-webhooks-work
+language-plain-webhook | how-webhooks-work | What is a webhook in plain language?
+api-different-from-webhook | how-webhooks-work | How is a webhook different from an API?
+coin-term-webhook | how-webhooks-work | Who coined the term webhook and when?
+event-kind-trigger-webhook | how-webhooks-work | What kinds of events can trigger a webhook?
+delivery-know-sender-succeed-webhook | how-webhooks-work | How does a sender know a webhook delivery succeeded?
+endpoint-webhook | how-webhooks-work | What is a webhook endpoint?
+fail-keep-long-retry-sender-webhook | how-webhooks-work | How long do senders keep retrying a failed webhook?
+dead-delivery-letter-queue-webhook | how-webhooks-work | What is a dead letter queue in webhook delivery?
+format-payload-use-webhook | how-webhooks-work | What format does a webhook payload use?
+cheaper-poll-run-webhook | how-webhooks-work | Is polling or webhooks cheaper to run?
+hmac-signature-verification-webhook | how-webhooks-work | What is HMAC signature verification for webhooks?
+happen-offline-receiver-webhook | how-webhooks-work | What happens to webhooks when the receiver is offline?
+be-endpoint-event-many-one-sent-webhook | how-webhooks-work | Can one event be sent to many webhook endpoints?
+debugg-help-inspection-tool-webhook | how-webhooks-work | How do webhook inspection tools help debugging?
+between-difference-webhook-websocket | how-webhooks-work | What is the difference between webhooks and WebSockets?
+online-order-stor-use-webhook | how-webhooks-work | How do online stores use webhooks for orders?
+idempotency-key | how-webhooks-work | What is an idempotency key?
+rotat-secret-sign-webhook | how-webhooks-work | How are webhook signing secrets rotated?
+cloudevent-exist | how-webhooks-work | What is CloudEvents and why does it exist?
+delivery-health-monitor-team-webhook | how-webhooks-work | How does a team monitor webhook delivery health?
