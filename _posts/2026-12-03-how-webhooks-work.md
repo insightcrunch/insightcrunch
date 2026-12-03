@@ -6,17 +6,17 @@ date: 2026-12-03
 categories: ["Technology"]
 tags: ["technology", "webhooks", "api-integration", "distributed-systems", "software-architecture", "event-notification"]
 excerpt: "Webhooks let one system tell another that something happened: how the callback is registered, signed, retried and verified, and what it never promises."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-83.webp"
 reading_time: 66
-author: "Insight Crunch Team"
+author: "alex-cunningham"
 last_updated: 2026-12-03
+lang: en
 ---
-
 ## The Callback That Replaced the Question
 
 A webhook is an HTTP POST that one system sends to a URL registered by another system when an event occurs, reversing the direction of an ordinary API call. The receiving system does not ask whether anything changed. The sending system announces the change, and the announcement itself carries the facts the receiver needs in order to act. A webhook endures because it converts a distributed systems problem into a contract problem: the sender promises a signed, retryable notification, and everything else (ordering, recovery, truth) is deliberately left to the receiver. That division of labor explains both the durability of the pattern and the discipline it demands from every team that operates an endpoint.
 
-![Two servers exchanging an event notification across a network - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Two servers exchanging an event notification across a network - Insight Crunch](/assets/images/blog/blog-83.webp)
 
 The ordinary API call moves in one direction and answers one question at one moment. A client requests a representation, the server returns a representation, and the connection closes with no memory of the exchange and no obligation beyond the response. Stripe documentation for payment APIs and GitHub documentation for repository APIs both describe that request and response shape, and both providers then add webhooks precisely because the shape leaves a gap. A payment settles after the checkout page closes. A repository receives a push while no dashboard stands open. The event belongs to the sender, the consequence belongs to the receiver, and neither side can schedule the moment in advance. The callback closes the gap by giving the sender a standing address and a standing permission to speak first.
 
