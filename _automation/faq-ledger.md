@@ -1243,6 +1243,28 @@ file-map-not-office-own | nightjar-teshkar-opening-031 | How does the Office fil
 barrier-disus-expect-hut-route-traveller | nightjar-teshkar-opening-031 | What should a traveller expect at a barrier hut on a disused route?
 cost-hand-incurr-office-officer-record-them | nightjar-teshkar-opening-031 | Why does the Office record costs in the hand of the officer who incurred them?
 
+### nightjar-first-solo-032
+district-organis-own-post-service-sit-teshkar'-within | nightjar-first-solo-032 | How is Teshkar's own service organised, and where does a district post sit within it?
+law-mean-report-unfil | nightjar-first-solo-032 | What does an unfiled report mean in law?
+accord-authority-far-member'-over-police-run | nightjar-first-solo-032 | How far does Accord authority run over a member's police?
+geography-house-mountain-one-protection-shape-town' | nightjar-first-solo-032 | How does a mountain town's geography shape the protection of one house?
+between-difference-hunt-person-them-watch | nightjar-first-solo-032 | What is the difference between watching a person and hunting them?
+enter-member-read-report-service'-system-them | nightjar-first-solo-032 | How are reports entered on a member service's system, and who reads them?
+detail-officer-owe-person-protect-protection | nightjar-first-solo-032 | What is a protection detail, and what does its officer owe the protected person?
+alone-detail-govern-officer-rul-special-work | nightjar-first-solo-032 | What special rules govern an officer working a detail alone?
+be-mean-off-record-statement | nightjar-first-solo-032 | What does it mean for a statement to be off the record?
+district-lin-mountain-telephone-town-work | nightjar-first-solo-032 | How do district telephone lines work in the mountain towns?
+hill-lane-matter-pump-town | nightjar-first-solo-032 | What is a lane pump, and why does it matter in a hill town?
+alive-detail-owed-person-protection-taken | nightjar-first-solo-032 | What is owed to a person taken alive on a protection detail?
+anka-haran-house-keep-school-she-vessik | nightjar-first-solo-032 | Who is Anka Haran, and what does she keep at the school house in Vessik?
+about-district-instruction-stand-teshkar-watcher | nightjar-first-solo-032 | What is the standing instruction about watchers in the Teshkar districts?
+alone-detail-held-office-record-that | nightjar-first-solo-032 | How does the Office record a detail that was held alone?
+cost-drawer-read-weigher | nightjar-first-solo-032 | What does a Weigher read in a drawer, and what does it cost?
+decline-district-member-own-person-proces-service-taken | nightjar-first-solo-032 | Why would a member service decline to process a person taken in its own district?
+even-hour-mountain-quarter-town' | nightjar-first-solo-032 | What is the quarter of an hour, in a mountain town's evening?
+kept-record-register-school-teshkar-they | nightjar-first-solo-032 | How are school registers kept in Teshkar, and what do they record?
+happen-no-person-proces-service-taken-will | nightjar-first-solo-032 | What happens to a taken person whom no service will process?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

@@ -351,3 +351,7 @@
 ## warren-buffett-investing-method
 - _posts/2026-11-12-how-business-development-companies-work.md — could carry: "Vehicles that hold private companies for public shareholders take more than one legal form; for the holding company that became the most famous of them, and the man who allocated its capital, see the Warren Buffett account."
 - _posts/2026-11-20-how-restaurant-franchising-works.md — could carry: "Franchise economics reward the owner of a trusted name who collects on every sale without funding every outlet; for how that arithmetic sat inside a larger buying method, see the Warren Buffett account."
+
+## nightjar-first-solo-032
+- _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "The teacher brought out over the pass left a sister in the school house at the top of the lane, who would not leave and would not be made to; for the girl sent alone to hold that house, and the drawer that explains the silence around it, see the first solo detail."
+- _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "The controller whose career ended in that house's confession left no one between the field and the desk; for the first detail tasked inside that absence, four hours from any help, see the first solo detail."

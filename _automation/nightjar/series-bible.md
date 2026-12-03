@@ -432,6 +432,12 @@ rewritten.
 
 031 The high pass out of the upper Teshkar valley was closed by the faction holding the pass rights immediately behind Haran's extraction and is expected to remain closed for a month, stranding Accord inspectors Hale Brant and Sella Okonkwo on the far circuit for that period, their protections invoked by formal protest.
 
+032 Sergeant Volus Kett holds the Teshkar district post at Vessik. For fourteen months he has written every report properly, read it back, signed it with his number and entered none of them on the district system, keeping seventy two unfiled reports in the left drawer of his desk under a sheet of blotting paper, because anything entered on the system is read by the people it names before any help can move. He will say why off the record and not on it, declined to process the man taken in the lane attempt at Vessik, and returns in installment 036.
+
+032 Anka Haran is the elder sister of Dov Haran and has kept the school house at the top of the lane in Vessik, and its registers in a press under a key she wears, for thirty years. She refused extraction, relocation and any change to her routine, kept the district telephone line open through the attempt on her house, and remains in the house after the attempt failed, her spare key still under the stone by her door.
+
+032 Reni Vosk held her first solo protection detail alone at Vessik, four hours from support, and when the attempt came at dusk she left the house to intercept in the lane rather than hold the door, taking the man alive at the narrow point by the pump. Mira Kovac read the lane afterwards and carries Reni's nineteen minutes of fear from that intercept as her own; the fear is recorded in no Office form and Reni has not been told of the carrying.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
