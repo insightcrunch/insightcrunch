@@ -6,15 +6,15 @@ date: 2026-12-02
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Reni Vosk holds a protection detail alone in a mountain town, four hours from Mira, where the local service writes its reports and files none of them at all."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-93.webp"
 reading_time: 91
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-12-02
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The First Solo Detail in a Mountain Town - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The First Solo Detail in a Mountain Town - Insight Crunch](/assets/images/blog/blog-93.webp)
 
 Sergeant Volus Kett writes the report the way he writes every report, which is to say properly, at the desk in the district post in Vessik, with the window shuttered against the evening and the lamp turned up and his pen moving in the small, level hand that the service taught him when he was nineteen and that forty years of forms have not spoiled. The post is one room and a cell and a yard with a pump, in a street that runs down from the school house to the market cross, and at this hour the room smells of lamp oil and damp wool and the iron of the stove that has been lit since October and will not go out until spring. Outside, the town is doing its evening things. Carts come down off the hill tracks with their brakes complaining. Somebody's goats are being argued home. The school bell, which Anka Haran rings herself on teaching days, has been silent an hour, and its silence is the sound the town makes when the day is accounted for.
 
