@@ -6,15 +6,15 @@ date: 2026-12-03
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Two years of inspections found the Teshkar network and left it running, and the bribes are too cheap to explain why, so Mira takes it on review day itself."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-108.webp"
 reading_time: 96
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-03
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Network That Somebody Is Letting Run - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Network That Somebody Is Letting Run - Insight Crunch](/assets/images/blog/blog-108.webp)
 
 The valley road smelled of wet stone and diesel before the light had settled on it, and Pell Anders drove with both hands where the wheel had worn smooth, his coat folded on the seat beside him and his boots still damp from the yard. The lorry complained on the climb in the way it always complained, a thinning note under load, then eased as the road levelled toward the first crossing, and Anders, without deciding to begin, began to count.
 
@@ -312,9 +312,6 @@ Reni swallowed. "The four officers," she said. "They are released for that day o
 "Yes," Mira said. "The release was granted for the review day because that was the day the local service could spare them, with every other officer in the review rooms. It is the only day we have them. It is the only day the network moves entire. Those two facts are the same fact, seen from opposite ends of the yard."
 
 She did not announce the decision. It was forming, as weather forms, over ground that has already been measured, but forming is not announced, and Mira let the last step wait for the room in which it had to be taken. The books lay in their order. The clean sheet lay beside them, with its two columns and its unclosed gap. The files lay with their numbers, the standing instruction present everywhere as a reference and nowhere as a paper. Outside, Anders was settling his team, counting under his breath, and the horses settled, one by one, as the count reached them.
-
-
-
 
 
 ## Pressure
