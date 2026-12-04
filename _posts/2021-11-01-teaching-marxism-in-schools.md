@@ -6,15 +6,15 @@ date: 2021-11-01
 categories: ["Leisure"]
 tags: ["Marxism", "Teaching", "Education", "Classroom", "Pedagogy"]
 excerpt: "Teaching Marxism impartially is a discipline, not a temperament: the sequencing table orders the concepts, and the symmetry protection keeps them fair."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-94.webp"
 reading_time: 194
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2021-11-01
+lang: en
 ---
-
 Teaching Marxism confronts a classroom teacher with three difficulties that arrive before any concept can be explained, and a preparation that ignores them will struggle however accurate its content happens to be. Impartiality comes first, because the material is a living political position and the person presenting it usually works under an obligation to handle contested matters even-handedly. Sequencing follows, since the framework contains ideas of very unequal accessibility and the order of introduction decides whether a class builds understanding or quietly disengages. Prior associations complete the trio, for learners rarely meet this subject empty-handed; they bring loyalties, warnings, half-remembered headlines, and family opinions that compete with whatever the lesson offers.
 
-![A classroom desk with index cards arranged in teaching order beside a well-used notebook, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A classroom desk with index cards arranged in teaching order beside a well-used notebook, Insight Crunch](/assets/images/blog/blog-94.webp)
 
 Each difficulty receives a full treatment in the pages ahead, and each treatment is practical rather than consoling. Impartiality is solved structurally, by a standard that can be stated aloud and defended afterward. Sequencing is solved by a rule about concreteness, worked into a complete order for the concepts a class will meet. Associations are solved by surfacing them deliberately at the start, acknowledging the questions folded inside them, and parking those questions with a promise that carries a date. A teacher who has absorbed all three solutions owns something more valuable than a set of notes on the doctrine itself: a defensible way of standing in front of the room.
 

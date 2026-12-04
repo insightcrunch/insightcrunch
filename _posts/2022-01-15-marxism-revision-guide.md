@@ -6,15 +6,15 @@ date: 2022-01-15
 categories: ["Leisure"]
 tags: ["Marxism", "Revision Guide", "Core Concepts", "Study Guide", "Exam Preparation"]
 excerpt: "This revision guide orders the core concepts as a derivation: the dependency chains give each concept in sequence, because the chain is the structure."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-09.webp"
 reading_time: 197
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2022-01-15
+lang: en
 ---
-
 This revision guide begins from a single observation about how the core concepts of Marxism are actually built. They do not stand side by side like entries in a glossary, waiting to be memorised one at a time. They stand behind one another, each resting on the one before it, so that surplus value cannot be grasped before value, value cannot be grasped before abstract labour, and abstract labour cannot be grasped before the commodity. A reader who learns the concepts in that order is not memorising a list at all. That reader is learning how to construct each term from material already held, which is a far cheaper thing to carry into an examination room.
 
-![A desk with handwritten concept cards linked by a drawn chain beside a fountain pen, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk with handwritten concept cards linked by a drawn chain beside a fountain pen, Insight Crunch](/assets/images/blog/blog-09.webp)
 
 Two chains do the organising work throughout the pages ahead. One chain is economic, running from the commodity through value and money toward capital, surplus value, accumulation, and crisis. The other chain is social, running from the forces and relations of production through the mode of production toward class, the state, and revolution. Between them they hold roughly twenty notions that cover most assessment demands, with a fuller working set of roughly forty held in reserve for readers whose questions range wider. Those counts are approximate working sets, offered as planning aids rather than as facts about any syllabus, and a later section explains how to choose between the smaller and larger sets under time pressure.
 
@@ -46,7 +46,6 @@ That clarification matters because readers sometimes mistake the chains for a st
 A useful test of dependency, which the self-test section later formalises, is substitution. Take any definition in this guide and try to paraphrase it while forbidding yourself the predecessor term. Where paraphrase collapses into circularity or hand-waving, dependency is genuine. Where paraphrase succeeds comfortably, the ordering at that point is a convenience rather than a necessity, and an honest guide should admit the difference. A few links in the social chain are of that looser kind, held in place by explanatory usefulness rather than strict definitional need. Marking them as looser, when they appear, protects the stronger claim made for the chain as a whole, because a structure that admits its few flexible joints is more trustworthy than one pretending every joint is welded.
 
 The verdict on dependency ordering, then, is favourable but conditional, and its defeater should be stated plainly at the outset. The claim that the chain is the structure would be defeated by a concept in either chain that cannot be defined using only its predecessors, and readers are invited to hunt for such a concept as they proceed. Finding one would not destroy the revision method. It would show the ordering wrong at that point, which is a repairable defect, whereas a method with no stated defeater could never be repaired at all, only believed or abandoned whole. Every major verdict in this guide carries a defeater of that kind, stated beside the verdict rather than buried, because a judgement that names what would reverse it is the only kind worth memorising.
-
 
 
 ---
@@ -908,7 +907,6 @@ The consciousness station named organisation as the instrument of that crossing 
 The distinctions matter for answers because they prevent two opposite flattenings. Against the flattening that treats all worker organisation as revolutionary by nature, the chain insists on the difference between defending a price and transforming a relation. Against the flattening that dismisses defensive organisation as irrelevant, the chain insists on the school: without the experience of combination, the passage to wider awareness has no mechanism, and consciousness does not descend on a class from pamphlets alone. Historical debates inside the tradition, about spontaneity and organisation, about whether awareness arises from struggle itself or must be brought to it by those who have studied, are the refinements of exactly this station, and the learner should know their shape: one pole trusting the school of experience, the other emphasising theory's carriers, most serious positions combining both in uneasy proportions. State the shape, locate the station, and the debates become usable material rather than a fog of names.
 
 Organisation also closes a loop with the ideology station that the lattice-minded learner should notice. Organisations are carriers of ideas as well as instruments of interests: they publish, educate, commemorate, and frame, supplying the counter-framing through which a shared condition stops appearing as private fate. That crossing, from a class merely existing to one aware of itself, can therefore be redescribed in the superstructure's vocabulary, as a contest over framing conducted by organised means, and the redescription is not a rival account but the same account viewed from the lattice's other side. Answers that perform that redescription, moving between the economic and ideological registers of one process, display the integrated command this guide has been building since its opening pages, and they tend to be the answers readers remember after the pile is finished.
-
 
 
 ---

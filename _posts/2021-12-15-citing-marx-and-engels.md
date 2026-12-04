@@ -6,17 +6,17 @@ date: 2021-12-15
 categories: ["Leisure"]
 tags: ["Marxism", "Citation", "Marx", "Engels", "Scholarship"]
 excerpt: "To cite Marx correctly is to cite an edition, not a name: the citation patterns table gives the forms, and the two eleventh theses show why they matter."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-103.webp"
 reading_time: 196
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2021-12-15
+lang: en
 ---
-
 To cite Marx usefully, a writer must give a reader more than a page number, because a page number in this corpus is a private coordinate. It describes where a passage sat in one physical book, printed by one publisher, set in one typeface, bound under one set of editorial decisions, and it describes nothing else at all. A reader holding a different printing of the same work, which is the normal situation rather than an unusual one, finds that the number points nowhere. The passage has moved. It may sit forty pages earlier in a compact edition, or ninety pages later in a large-print scholarly printing, or it may be divided across a page break that the writer's copy does not share. The citation has failed at its only job, which is to let another person find the words being discussed, check them in their setting, and judge whether the use made of them is fair.
 
 The alternative is simple to state and slower to learn. Give the structural location of the passage first: the work, and inside the work the volume, the part, the chapter, and the section, wherever the text itself supplies those divisions. A chapter keeps its number across printings. A part keeps its position whether the book is a single heavy volume or a set of paperbacks split for binding convenience. A reader in a library abroad, working from a translation the writer has never seen, can still walk straight to the tenth chapter of the first volume and find the discussion of the working day waiting there. Structural location travels. Pagination stays home. Everything in this guide elaborates that one contrast, because nearly every difficulty in citing Marx and Engels correctly turns out to be a version of it: some feature of the reference either survives the journey between editions or it does not, and a sound citation is built from the features that survive, with the fragile features added afterwards as a courtesy rather than carried as the load.
 
-![A desk with several editions of the same book open at different pages, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk with several editions of the same book open at different pages, Insight Crunch](/assets/images/blog/blog-103.webp)
 
 Three further habits complete the discipline. Name the edition and the translation actually used, so that the words quoted are credited to the person who chose those English words. Separate the date a text was composed from the date it reached print, because a striking share of this corpus was published long after it was written, sometimes by other hands entirely. Mark the editorial status of volumes assembled after Marx died, since their chapter divisions and connective passages were supplied by an editor and carry a different kind of authority from pages Marx prepared for the press himself. A citation honouring those habits can be checked by any reader anywhere. A citation ignoring them asks to be trusted, and trust is not a reference.
 

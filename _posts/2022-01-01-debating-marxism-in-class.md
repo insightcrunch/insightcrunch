@@ -6,15 +6,15 @@ date: 2022-01-01
 categories: ["Leisure"]
 tags: ["Marxism", "Teaching", "Debate", "Classroom", "Education"]
 excerpt: "A classroom debate teaches when each side must steelman the other: the propositions table supplies the motions, and the steelmanning requirement the rule."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-07.webp"
 reading_time: 196
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2022-01-01
+lang: en
 ---
-
 A classroom debate on Marxism fails in a way any experienced teacher can predict before the first speaker stands. Within minutes the room stops examining arguments and starts defending identities. Pupils who arrived curious leave confirmed in whatever they brought through the door, pupils who arrived hostile leave louder, and the subject itself, with its concepts, evidence, and internal disagreements, has barely been touched. Nothing about that outcome reflects the ability of the class. It reflects the absence of structure. A debate is a machine with very few moving parts, and when those parts are missing the machine does not idle politely. It converts intellectual disagreement into social allegiance, which is the one conversion a lesson exists to prevent.
 
-![Two rows of school desks facing each other across an open floor with a lectern between them, Insight Crunch](/assets/images/blog/blog-01.webp)
+![Two rows of school desks facing each other across an open floor with a lectern between them, Insight Crunch](/assets/images/blog/blog-07.webp)
 
 Four rules prevent the collapse, and this guide treats them as the whole foundation. Positions get assigned rather than picked, so nobody defends a personal allegiance. Each team must present the opposing case in its strongest form, accurately enough that the opponents accept the presentation as fair, before any criticism begins. Every factual assertion must carry the name of whoever made it, so claims arrive as evidence instead of atmosphere. Each side declares beforehand what finding or argument would persuade it to concede, so the exchange has somewhere honest to end. Around those four rules a teacher can build motions, materials, and responses to hard moments, and the pages ahead work through each element in turn: the rules themselves, the propositions worth debating, the tradition's own quarrels as the richest available material, the difficult interventions every teacher of this subject eventually faces, and the question of what the teacher's own stance should be.
 

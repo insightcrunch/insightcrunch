@@ -6,15 +6,15 @@ date: 2021-10-01
 categories: ["Leisure"]
 tags: ["Marxism", "Research", "Archives", "Editions", "Sources"]
 excerpt: "Researching Marxism begins with editions: the editions table shows what each form of the corpus is for, and the notebooks section explains its weight."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-87.webp"
 reading_time: 193
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2021-10-01
+lang: en
 ---
-
 Researching Marxism begins with a problem that most other fields never force upon a beginner, because the writings at the centre of the field do not survive in one settled form. A researcher who opens a volume by Karl Marx or Friedrich Engels is holding one version among several, produced by particular editors, working from particular manuscripts, under particular scholarly conventions, and the differences between versions are not decorative. Wording shifts between translations. Passages present in one edition vanish from another. Whole works exist only because an editor assembled them from notebooks their author never prepared for print. Anyone starting serious work therefore has to learn the landscape of editions before learning anything else, since every quotation, every argument about meaning, and every claim concerning intellectual development rests on a decision about which printed form of the corpus deserves trust for that purpose.
 
-![Researching Marxism sources and archives Insight Crunch](/assets/images/blog/blog-01.webp)
+![Researching Marxism sources and archives Insight Crunch](/assets/images/blog/blog-87.webp)
 
 Four kinds of material dominate that landscape, and confusing them is the commonest beginner error. A critical edition attempts to print everything its subjects wrote, with an apparatus recording variants, dating evidence, and editorial reasoning, so that a reader can reconstruct how each text reached its printed shape. A collected works gathers the writings into a large uniform set intended for sustained reading and reference across a whole career. An older standard edition, produced under different scholarly norms, preserves texts in forms that generations of readers cited, even where its editorial choices would no longer pass a stricter test. An archive holds the physical manuscripts themselves, the paper trail from which every edition ultimately derives. Each kind serves a distinct purpose, each fails at tasks the others perform well, and no honest guide can recommend one without naming the jobs it cannot do.
 

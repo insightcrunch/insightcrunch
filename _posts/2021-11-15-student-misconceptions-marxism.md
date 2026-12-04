@@ -6,15 +6,15 @@ date: 2021-11-15
 categories: ["Leisure"]
 tags: ["Marxism", "Teaching", "Misconceptions", "Classroom", "Education"]
 excerpt: "Student misconceptions about Marxism begin in ordinary language: the misconception table corrects each error and names interference as the primary source."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-84.webp"
 reading_time: 195
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2021-11-15
+lang: en
 ---
-
 Misconceptions about Marxism rarely arrive as random gaps in knowledge, and treating them as carelessness wastes the diagnostic value they carry. A learner who equates class with earnings, or who hears exploitation as a synonym for cruelty, has usually reasoned sensibly from the vocabulary available before instruction began. Each mistake points backward toward a source, and each source suggests a remedy that differs from simply repeating a definition louder. Teachers who catalogue these errors gain something more useful than a list of wrong answers. They gain a map showing where understanding broke down, which repairs belong early in a course, and which confusions will keep regenerating until their underlying cause gets addressed directly.
 
-![A classroom desk holding an annotated glossary, a marked essay, and a correction sheet arranged in columns, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A classroom desk holding an annotated glossary, a marked essay, and a correction sheet arranged in columns, Insight Crunch](/assets/images/blog/blog-84.webp)
 
 Three wells feed nearly every confusion examined in the pages ahead. Ordinary speech supplies the first, because words such as class, value, and ideology already possess settled meanings in daily conversation, and those meanings quietly displace technical senses during reading. Historical conflation supplies the second, since states and parties of a later century get read backward into writings produced under quite different conditions. Category confusion supplies the third, because an analytical framework built to explain a mode of production gets mistaken for a moral appeal, a policy platform, or a prediction machine. Naming the well matters. A correction aimed at the wrong source bounces off, leaving the original error intact beneath a memorised formula.
 

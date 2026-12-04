@@ -6,15 +6,15 @@ date: 2021-09-15
 categories: ["Leisure"]
 tags: ["Marxism", "Reading List", "Study Guide", "Marx", "Reading"]
 excerpt: "A Marxism reading list works only when the route fits the reader: the four routes table sequences the corpus and names the unrecommended entry point plainly."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-77.webp"
 reading_time: 193
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2021-09-15
+lang: en
 ---
-
 Every reading list for this subject begins with a quiet act of dishonesty, and the dishonesty is the ordering. A Marxism reading list arranged by fame places the most celebrated volume at the head of the queue, as though celebrity measured suitability, and the newcomer who trusts that arrangement walks directly into the most forbidding passage Karl Marx ever published, armed with nothing but enthusiasm. Enthusiasm rarely survives the encounter. Shelves across the world hold handsome copies of the principal work abandoned somewhere inside its opening chapter, their owners persuaded that the fault lay in themselves, when the fault lay in a sequence nobody had bothered to design. A sequence is a design. It has a user, a purpose, and a gradient of difficulty, and any list that lacks those three things is not guidance but inventory.
 
-![A reading desk with four diverging paths of books marked by coloured ribbons, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A reading desk with four diverging paths of books marked by coloured ribbons, Insight Crunch](/assets/images/blog/blog-77.webp)
 
 No single correct sequence exists, because readers arrive carrying unlike errands. One person wants to understand a political vocabulary overheard in argument. Another faces examinations and needs concepts in deployable form before nuance. A third arrives from economics, fluent in models, suspicious of any theory that cannot state its mechanism. A fourth comes from philosophy, at home among abstractions, hungry for the early manuscripts and the long argument about what human beings are. Hand all four the identical shelf order and at least three of them will be mis-served, not through malice but through the lazy assumption that a canon is a curriculum. Canons record what a tradition reveres. Curricula decide what a particular learner meets on a particular morning, and the two documents obey different logics entirely.
 

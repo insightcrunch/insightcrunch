@@ -6,14 +6,15 @@ date: 2021-09-01
 categories: ["Leisure"]
 tags: ["Marxism", "Study Guide", "Reading Method", "Marx", "Texts"]
 excerpt: "Readers who study Marxism stall by treating four different things as one: the four layers table separates the texts, the editions, the traditions, the critics."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-14.webp"
 reading_time: 192
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2021-09-01
+lang: en
 ---
 Anyone who sets out to study Marxism seriously discovers within a few weeks that the ordinary habits of reading, habits that served perfectly well for other subjects, begin to misfire in ways that feel personal but are structural. The difficulty is rarely intelligence and almost never laziness. A reader opens a celebrated text, follows the sentences, underlines dutifully, and still comes away unsure whether the argument just encountered was written by Marx at all, or assembled after his death by an editor arranging loose notebooks, or filtered through a school that later claimed his authority, or summarised by a hostile critic. Four different kinds of material present themselves wearing the same name, and no convention of ordinary reading warns the beginner that they must be separated before anything else can be judged.
 
-![A desk with notebooks, a German dictionary, and annotated pages arranged in four distinct piles, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk with notebooks, a German dictionary, and annotated pages arranged in four distinct piles, Insight Crunch](/assets/images/blog/blog-14.webp)
 
 That separation is the subject of everything that follows. Studying this corpus differs from studying a body of work whose author published finished books in an orderly sequence, supervised their appearance, corrected their proofs, and left a shelf that a reader can simply work along. Here the shelf itself is partly a posthumous construction. Manuscripts that their author set aside, abandoned, or never prepared for any printer reached publication decades after his death, edited by other hands, translated through choices that shift meaning, and absorbed into traditions that quarrel with one another about what the texts even say. A method suited to such material has to begin with the material itself, with how it survived and how it reached the page, before it can offer advice about highlighting, scheduling, or note taking. Advice that skips that groundwork produces confident readers of a corpus they have not actually met.
 

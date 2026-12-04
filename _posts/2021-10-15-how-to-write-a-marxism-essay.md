@@ -6,15 +6,15 @@ date: 2021-10-15
 categories: ["Leisure"]
 tags: ["Marxism", "Essay Writing", "Study Guide", "Exam Preparation", "Writing"]
 excerpt: "A Marxism essay is won or lost at its opening move: the failure modes table lists the common failings, and the definitional opening shows the correction."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-114.webp"
 reading_time: 193
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2021-10-15
+lang: en
 ---
-
 A Marxism essay is rarely lost in its middle. Scripts on this subject usually fail in their opening lines, long before the argument has a chance to begin, because the writer starts using the central terms in their everyday senses while citing arguments that depend on those same terms meaning something narrower, stranger, and more precise. Exploitation gets treated as a synonym for harsh treatment. Class gets treated as a band of income. Ideology gets treated as a deliberate lie told by people who know better. Each substitution looks harmless in isolation, and each one quietly dissolves the argument the writer believes they are presenting, since the tradition's claims were built on the technical senses and cannot survive translation into the ordinary ones.
 
-![A desk with an essay draft, a fountain pen, and a glossary open beside it, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk with an essay draft, a fountain pen, and a glossary open beside it, Insight Crunch](/assets/images/blog/blog-114.webp)
 
 What separates a strong piece of writing on this subject from a weak one is therefore visible very early. A strong essay advances a claim that could turn out to be false, defines its central term in the sense the tradition gives it, attributes every position to a named holder of that position, and finishes with a judgement accompanied by a statement of what would reverse that judgement. A weak essay summarises positions in the order they were taught, keeps its vocabulary at the level of the newspaper, and ends by reporting that reasonable people disagree. The distance between those two scripts is not a distance of knowledge. Writers who produce the second kind frequently know as much as writers who produce the first. The distance is one of craft, and craft can be described, practised, and corrected, which is what the pages that follow set out to do.
 
@@ -917,9 +917,6 @@ What the final hour should not contain is new material. The temptation to add on
 Read the opening and the conclusion side by side and ask whether they belong to the same essay: whether the claim announced at the start is the claim the ending delivers, in the terms the opening fixed. Divergence between the two is the commonest serious fault in finished drafts, and it is also the cheapest to repair, since one of the two passages can always be rewritten in minutes to match the other.
 
 Submission itself deserves a sentence, because writers treat it as a clerical act and it is actually the final exercise of judgement. The decision to stop is a decision that the essay's remaining faults cost less than the risks of further interference, and it should be made deliberately, at the protocol's end, rather than by exhaustion or by the clock's accident. Writers who make it deliberately learn something from each submission about where their personal triage ranking was wrong, and that learning, accumulated across a course of essays, is how the final hour gets shorter and calmer over a writer's career, until the last check is a formality performed on a draft that was built, from its first two sentences onward, to pass it.
-
-
-
 
 
 ---
