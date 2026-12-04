@@ -6,15 +6,15 @@ date: 2022-05-15
 categories: ["Leisure"]
 tags: ["Marxism", "Journalism", "Media", "Analysis", "Professional Practice"]
 excerpt: "Marxism gives journalists seven questions and one instruction: the seven questions table structures inquiry, and the rule is follow the surplus, not the money."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-35.webp"
 reading_time: 200
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2022-05-15
+lang: en
 ---
-
 Working journalists rarely lack opinions about the events crossing their desks, yet opinions seldom decide whether a finished piece holds together under hostile reading. What decides that outcome is the quality of inquiry pursued before drafting begins, the habits governing which sources get telephoned, which records get requested, which silences inside a briefing get noticed rather than politely skipped. A framework earns professional attention only insofar as it sharpens those habits. Anything else belongs to the opinion pages, where allegiance substitutes for evidence and readers sort themselves into camps before reaching the second paragraph.
 
-![A reporter's notebook open beside a stack of documents and a marked-up draft, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A reporter's notebook open beside a stack of documents and a marked-up draft, Insight Crunch](/assets/images/blog/blog-35.webp)
 
 Marxism for journalists, as presented across the pages ahead, names a disciplined set of inquiries rather than a creed demanding subscription. Nobody reading further will be asked to endorse a programme, join a tradition, or adopt a vocabulary freighted with loyalties accumulated across generations of argument. The offer is narrower and, for that reason, more useful. Certain questions, refined inside a long tradition of political economy, expose features of a story that routine reporting habits tend to leave in shadow. Borrowing those questions requires borrowing nothing else. A reporter may test every one of them against the evidence, discard whichever fail, and walk away owing the tradition precisely nothing beyond an honest acknowledgement of where a useful prompt originated.
 

@@ -6,14 +6,15 @@ date: 2022-03-15
 categories: ["Leisure"]
 tags: ["Marxism", "Academia", "Reception", "Scholarship", "Universities"]
 excerpt: "Whether a Marxist revival has occurred depends on the measure chosen: the indicators table sets out the measures, and the indicator dependence is the lesson."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-42.webp"
 reading_time: 199
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2022-03-15
+lang: en
 ---
 Claims about a Marxist revival circulate with remarkable confidence and remarkably little specification. One speaker announces that the tradition has returned to the universities, another replies that it never departed, and a third insists that whatever survived did so in disguise, stripped of its name and absorbed into vocabularies that owe it an unacknowledged debt. Each assertion sounds like a report about the world. Each is, on inspection, a report about a measuring instrument that the speaker has not bothered to name. Whether scholarly attention to Marxist analysis grew after a long decline depends on what attention means, where one looks for it, and which discipline supplies the evidence. Citation counts point one way. Book sales point somewhere else. Funded posts point in a direction that flatters nobody's rhetoric. Course provision tells a story about teaching rather than inquiry. Graduate enthusiasm tells a story about futures rather than establishments. Until a claimant says which of these yardsticks carries the argument, the argument cannot be assessed, and an unassessable claim conveys the claimant's allegiance rather than information about academic life.
 
-![A reading room table holding citation ledgers, course catalogues and appointment registers arranged side by side, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A reading room table holding citation ledgers, course catalogues and appointment registers arranged side by side, Insight Crunch](/assets/images/blog/blog-42.webp)
 
 Sharp disagreement about evidence sits underneath the familiar quarrel about conclusions. Supporters of the revival thesis tend to reach for visible signs: crowded lecture halls, reissued classics, busy specialist journals, conference panels that multiply. Sceptics reach for institutional signs instead: hiring lines that never materialised, programmes that contracted, curricula where the framework appears as a historical exhibit rather than a living method. Both camps can be describing genuine observations. Observations gathered through unlike instruments do not contradict one another merely because their summaries clash. A thermometer and a barometer placed in the same room will produce divergent readings without either malfunctioning, and nobody supposes that settling which instrument is broken resolves meteorology. Scholarship on scholarly attention deserves the same elementary care. The dispute examined in the pages ahead is therefore not, at root, a dispute about loyalty to a doctrine. It is a dispute about measurement, conducted by participants who rarely admit that measurement is the subject.
 

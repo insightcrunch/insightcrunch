@@ -6,15 +6,15 @@ date: 2022-02-15
 categories: ["Leisure"]
 tags: ["Marxism", "Relevance", "Critique", "Political Theory", "Assessment"]
 excerpt: "The relevance of the framework is three questions, not one: the component relevance table assesses each component, and the ordering states how each fared."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-04.webp"
 reading_time: 198
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2022-02-15
+lang: en
 ---
-
 Ask whether Marxism still deserves a place in serious thought and the word relevance does quiet damage before discussion even starts, because relevance can name three quite separate properties that share almost nothing except a label. A framework might furnish a method that sharpens inquiry into social arrangements. It might carry claims about how an economic order develops, claims that either matched what followed or missed badly. It might also propose a course of political action, complete with an agent, an organisation, and a destination. Bundling those properties into a single verdict produces heat, slogans, and very little understanding.
 
-![A reading desk holding an old volume beside scattered assessment notes and a brass lamp, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A reading desk holding an old volume beside scattered assessment notes and a brass lamp, Insight Crunch](/assets/images/blog/blog-04.webp)
 
 Separation changes everything about the answer. Judged as a method of inquiry, the framework has fared strikingly well: scholars who owe it no allegiance borrow its habits of attention every working day. Judged as a bundle of forecasts about where capitalism was heading, the record splits, with genuine confirmations standing beside unmistakable failures that no honest defender should soften. Judged as a programme for action, the assessment darkens further, since the organisational form at its centre lost credibility across a long and costly historical experience, and nothing comparably agreed has taken its place. That graduated pattern, method strongest, forecasts mixed, programme weakest, governs every page that follows.
 
@@ -84,7 +84,6 @@ A useful test separates the two outcomes. When a field abandons an older framewo
 Generational fashion compounds the confusion. Academic fields reward novelty of vocabulary, so each cohort renames inherited problems and announces a fresh start. Renaming can disguise continuity: studies of precarious employment, of platform labour, of global supply chains frequently pursue recognisably inherited questions under fresh banners, sometimes acknowledging the ancestry, sometimes not. Unlabelled absorption matters for assessment because it means the method's influence exceeds its citation count. A framework can lose every explicit allegiance contest while quietly supplying the working concepts of its supposed replacements, and the component grades below try to credit that quiet supply where evidence supports it.
 
 
-
 ---
 ## The component relevance table and how to read it
 
@@ -147,7 +146,6 @@ There are limits to this hospitality, and naming them protects the claim from in
 Practitioners outside the banner also modify what they borrow, sometimes beyond recognition, sometimes into sharper instruments than the tradition itself produced. Feminist scholars rebuilt the analysis of unpaid domestic labour by insisting that production includes reproduction of the workforce itself, an insistence the founder's texts gesture toward without developing. Scholars of race forced attention onto how labour markets segment along lines the classical class schema treated as secondary. Such rebuilding counts as use, arguably the most honourable kind, since it treats the method as a living instrument rather than a relic requiring curators.
 
 
-
 ---
 ## The analytical apparatus: a method that outlived its home
 
@@ -196,7 +194,6 @@ There is an irony here that the tradition's historians savour. The founder imagi
 For now, the provisional finding stands: as a way of interrogating social arrangements, the apparatus remains in working order, widely borrowed, repeatedly reground, and still capable of embarrassing surface description. That finding is the strongest card the framework holds. It is not the whole hand, and the next sections turn to cards of steadily weakening value: the concepts of exploitation and class in their modern afterlives, then the forecasts, then the programme, with the recovered ecological component offering an unexpected late rally.
 
 
-
 ---
 ## Exploitation and class: concepts that travel under escort
 
@@ -239,7 +236,6 @@ Intermediate positions, whose fate refutes a famous forecast examined later, als
 Gender and race intersect position in ways the classical schema acknowledged only in passing, and the corrections came largely from scholars the tradition initially marginalised. Domestic labour, overwhelmingly performed by women without wages, reproduces the workforce daily and generationally, a contribution invisible to accounts that begin at the factory gate. Labour markets segmented by race assign positions partly through ascription rather than through any market logic the classical texts described. Modern class analysis absorbs those corrections as extensions of the relational idea: positions are defined within production broadly understood, including the unpaid production of people themselves. Absorption on that scale testifies to the concept's elasticity, and elasticity, carefully watched, is a strength rather than a dodge, provided each extension pays for itself in findings.
 
 A closing observation on both concepts: their survival pattern refutes two lazy stories at once. Against the lazy story of total vindication, neither concept survives in its original argumentative harness; both were rebuilt by critics, several of them hostile. Against the opposite lazy tale, that everything stands refuted, rebuilt concepts generating findings across decades are not corpses but instruments. The truth is workshop-shaped: tools on a bench, some reground, some adapted to tasks their maker never imagined, all bearing marks of the hands that held them. Readers choosing tools should care less about pedigree than about edge, and on edge, exploitation and class still cut.
-
 
 
 ---
@@ -288,7 +284,6 @@ Institutional sociology deepens the fragmentation. A crisis theory is not merely
 For the working reader, the practical upshot matters more than the metaphysics. Use the crisis family as a checklist of vulnerabilities rather than as an oracle. Ask of any economic order where its profit squeeze might arise, where its demand might fail, where its sectors might fall out of proportion, where its finance might detach. Four questions, each sharpened by a lineage of research, will catch fragilities that single-mechanism thinking misses. Used that way, fragmentation becomes versatility. Used as prophecy, the same fragmentation becomes an embarrassment, since a family that predicts every route to collapse predicts none in particular.
 
 The predictive band, taken whole, therefore delivers the article's middle grade: substantially below the apparatus, substantially above the programme. Its best claims were genuinely farsighted, its worst were falsified in full view, and its central explanatory project remains unfinished after enormous effort. Readers deciding what to use should treat every forecast in the inheritance as a hypothesis with a track record to be checked individually, never as a deduction from the method's success. Method and forecast are different goods, sold in the same shop, at very different levels of quality.
-
 
 
 ---
@@ -352,7 +347,6 @@ Abandonment is not always announced, which makes it a skill worth practising. Do
 One caution completes the thought. Abandonment can overshoot, as intellectual fashions discard tools along with doctrines. The ecological component, examined next, was itself nearly abandoned for decades, not because it failed but because the tradition's custodians were not looking at the manuscripts where it lay. A reader should therefore treat abandonment as evidence, not as verdict: powerful evidence, requiring a defender to explain why the garrison left, yet leaving open the possibility that the garrison left something valuable behind. That possibility is exactly what the recovery story illustrates, and it is the happiest story this assessment gets to tell.
 
 
-
 ---
 ## Ecology: the component recovered from the manuscripts
 
@@ -389,7 +383,6 @@ The recovery also reframes the question of what the founder's century could and 
 Looking forward from the recovery, the ecological component faces the tests every productive component faces. Its concepts must survive formalisation, measurement, and hostile peer review outside the tradition's own journals. Its practitioners must resist the temptation to treat every environmental ill as confirmation and every improvement as co-optation. Its findings must accumulate in forms that policymakers and rival scholars can use without conversion. Early signs on each test are promising without being conclusive, which is exactly the grade the table records: expanding use, genuine fertility, judgement still provisional in the way all young components' judgements are.
 
 
-
 ---
 ## The state and political power: a component graded in two parts
 
@@ -412,7 +405,6 @@ Critics answer that tilt is not destiny, pointing to states that taxed, regulate
 Measuring tilt, rather than reciting it, has become a small industry with findings partisans on both sides must respect. Studies of policy responsiveness find governments in several democracies responding far more strongly to the preferences of the affluent than to those of median citizens, a finding produced by mainstream political science with mainstream instruments. Studies of welfare states find, conversely, that organised labour and left parties durably shifted distribution and decommodified essentials in ways the crude version of the tilt thesis would not predict. Both findings can be true together if tilt is a variable, stronger where money organises politics freely, weaker where countervailing organisation is dense and institutionalised. Variable tilt is less dramatic than the founder's formulations and more useful than them, which is the standard epitaph for the framework's analytical claims at their best.
 
 Democracy itself sits inside this component as the great unplanned experiment. The classical texts were ambivalent about universal suffrage, expecting it to educate the working class while doubting that a state built for property could be voted out of its foundations. The subsequent record, reform governments elected and constrained, socialist parties domesticated by office, occasional governments broken by capital flight and hostile apparatuses, gives material to both the expectation and the doubt. The India cluster's chapters add the federal variant, where the tradition's parties governed states, delivered land reform and literacy, and accepted dismissal by voters, all inside a constitution they did not write. A fair grade for the democracy question is therefore genuinely mixed, and the mixedness is informative: suffrage proved a real instrument of reform and an unreliable instrument of transformation, which is more than sceptics allowed and less than the movement hoped.
-
 
 
 ---
@@ -441,7 +433,6 @@ Sincerity, in fact, is the phenomenon the crude version could never explain and 
 One caution completes the component's grade. That suspicion, that common sense is manufactured somewhere, can itself harden into an obviousness, a reflex that spares its holder the labour of reading, listening, and counting. Audiences surprise researchers who actually study them; readers resist texts in ways armchair theory does not predict; common sense contains, alongside sedimented domination, the practical wisdom of people who have tested their beliefs against unforgiving circumstances. Gramsci, who knew this, insisted that common sense be engaged rather than sneered at, and the insistence separates the component's masters from its hacks. Use the suspicion as a question, never as a conclusion, and it remains among the sharpest instruments the inheritance contains.
 
 
-
 ---
 ## The global dimension: empire, uneven development, and the world market
 
@@ -462,7 +453,6 @@ It explains one stratum of it powerfully: how incorporation into a world market 
 It explains other strata weakly: why some incorporated societies industrialised and others did not, why institutions of similar form perform so differently, why cultural and demographic patterns diverge. A reader who asks the framework for the whole of global inequality will be disappointed; a reader who asks it for the incorporation stratum will find few rivals.
 
 The East Asian cases perform the same service for this component that the India cases perform for the programme: they isolate variables. Societies incorporated into the world market as exporters of manufactures, under states that disciplined capital toward industrial goals and invested heavily in education, escaped the dependency trap that stronger versions of the theory treated as structural fate. The escape does not refute the incorporation analysis; it refutes its deterministic form, showing that position in the world system constrains without scripting, and that state capacity and historical timing mediate the constraint. Constraint without script is, by now, a recognisable refrain. It is the sound of the apparatus surviving another encounter with evidence by becoming more precise, and of a forecast dying in the same encounter because precision was never its native form.
-
 
 
 ---
@@ -487,7 +477,6 @@ The subject matter is the relation between those who own productive assets and t
 Scepticism about that answer is healthy and has a nameable form: perhaps the relation persists only because the analyst keeps renaming arrangements until they fit. The safeguard against renaming is the operational test used throughout this article. Does the arrangement involve asset access deciding bargaining power? Does a surplus arise and flow toward the asset holders? Do the dependent experience the dependence as a constraint on their choices regardless of their beliefs about it? Platform work passes each test in documented detail, which is why the analysis grips there. Some celebrated new forms, certain creative and professional employments with genuine autonomy and equity, pass the tests only partially, and the honest analyst says so, grading the fit rather than forcing it. Fit graded case by case is the apparatus at work; fit asserted wholesale is the apparatus become catechism, and readers now have the distinction well in hand.
 
 
-
 ---
 ## Money, finance, and the appearance of self-expanding wealth
 
@@ -506,7 +495,6 @@ In the technical sense the tradition gives the word, fictitious capital is not f
 The analytical point is the gap: expectations can capitalise the same income many times over through chains of claims, and the chains hold only while confidence does. Calling the wealth fictitious names the gap, not a fraud, and the distinction matters for any reader trying to understand a crash without recourse to conspiracy.
 
 Crashes, on that understanding, are moments when the gap is audited by events, and the audit's costs are distributed by politics: which claims are honoured by public rescue, which are allowed to fail, whose savings, pensions, and employments absorb the difference. The framework's contribution to crash analysis is to insist on the distribution question as part of the event rather than as an epilogue, and to connect the pattern of rescue to the structure of ownership and influence that the apparatus exists to map. Rival accounts that treat crashes as pure psychology or pure policy error leave the distribution looking accidental. The record of rescues, across countries and centuries, shows a consistency that accident does not explain, and consistency of that kind is exactly what a structural method is for.
-
 
 
 ---
@@ -529,7 +517,6 @@ The addition was built by feminist scholars applying the method to the founder's
 The addition also disciplines the framework's remaining users in a way worth stating. Any analysis that begins at the factory gate, the office door, or the login screen, and treats the worker's arrival as a natural event, now stands convicted of incompleteness by the tradition's own best work. The questions must extend backward into the household, the school, the clinic, and the migration route, and forward into the pension and the sickbed. Extension of that kind makes research harder and slower, which is precisely why it is a sign of health: research programmes that are alive accept new burdens when the evidence demands them, while programmes in decline shed burdens by declaring the evidence out of scope.
 
 
-
 ---
 ## Education, merit, and the reproduction of advantage
 
@@ -550,7 +537,6 @@ The refined claim survives the mobility data: the odds of rising, the distance t
 Tilt measurement has produced findings that embarrass both camps in the public argument, which is the hallmark of a healthy programme. Against pure meritocrats, the data show parental resources predicting outcomes at every level of measured ability. Against pure reproductionists, the data show education genuinely weakening some of those predictions, particularly where early childhood provision and comprehensive schooling were funded as public goods. Policy follows the refined claim rather than either slogan: flatten the tilt early, fund the common school, distrust any single examination as a measure of a child. Those policies are argued in parliaments by people who would never cite the tradition, using a map of the problem the tradition drew. Unlabelled absorption, once again, is the deepest form of survival the assessment records.
 
 
-
 ---
 ## Law, rights, and the form of equality
 
@@ -569,7 +555,6 @@ The form analysis shows that modern rights share a shape with commodity exchange
 The defensible position keeps both truths in view: rights are a form with a genealogy and limits, and they are also shields whose abolition has reliably preceded the worst chapters in the programme's record.
 
 Genealogy, in fact, is a tool the framework taught the world and then suffered from itself, and the symmetry is worth a closing sentence for the component. To show where an idea came from is not to refute it, a rule the tradition's critics must observe when they trace rights to exchange, and the tradition's defenders must observe when their own doctrines are traced to the reading rooms and defeats that formed them. Origins explain shape; evidence decides merit. The whole assessment has run on that rule, and readers who carry it away have the article in miniature.
-
 
 
 ---
@@ -596,7 +581,6 @@ Essence questions, in general, are where discussions of this tradition go to die
 There is a final, quiet point about prophecy that fairness requires. The longing for a guaranteed destination did not arise from nowhere; it arose among people for whom history had been an unbroken experience of defeat, and the guarantee functioned as courage. Understanding that function does not rehabilitate the epistemology. It does counsel a certain gentleness in grading the believers, as distinct from grading the belief, and it warns modern readers that the longing is not extinct in themselves. Any framework that promises a reader certainty about the future is selling the same product in new packaging, and the reader who has learned to grade this one's forecasts has acquired the antibody for the general case.
 
 
-
 ---
 ## Reading the founder against the tradition
 
@@ -617,7 +601,6 @@ Both, in the order that respects what each can do. Summaries and guides first, t
 A reader who stops at summaries owns the tradition's opinions. A reader who proceeds to the texts owns the means of forming better ones, including opinions the tradition never reached.
 
 There is a discipline of quotation that belongs with that advice, since the public argument runs on decontextualised sentences. The founder's most famous lines exist in variant forms, were polished by editors, or were written for occasions their quoters never mention. A reader who checks a quotation's chapter, occasion, and textual status before deploying it will be right more often than the loudest voices in any debate on this subject, and will possess, in that small habit, the whole ethic of the archive: respect for the document, suspicion of the slogan, and patience with the difference between them.
-
 
 
 ---
@@ -658,7 +641,6 @@ Usage persists most where research questions are structural and historical, thin
 Academic use also follows the logic of training lineages. A doctoral student learns the instruments her supervisors command; if those instruments include class analysis or production-centred historiography, she carries them into her own work and teaches them onward. Lineages explain the geography of survival, why the framework thrives in certain departments and countries while absent from others with similar research questions. Lineage is not corruption; every method survives that way, including the most austere econometrics. But lineage does mean that usage statistics overstate pure performance, since some use is inherited habit rather than chosen superiority. The strongest proponents concede the point and rest their case on the subset of use that is chosen against alternatives, in open competition for explanations, where the framework's instruments keep winning specific contests.
 
 There is a further, quieter reason academics persist: the texts reward rereading at a rate few social theorists match. A scholar can return to the masterwork after a decade in archives and find passages that speak to questions the field has only just learned to ask, on technology, on ecology, on the fragmentation of labour. Texts with that property become infrastructure. They are assigned not because examiners revere them but because seminars built around them reliably generate argument, and argument is the raw material of academic life. Generations of teachers who agree about nothing else agree on which books make a room argue, and the founder's books sit permanently on that short list.
-
 
 
 ---
@@ -703,7 +685,6 @@ The collapse also performed an unintended service to scholarship, which assessor
 Public memory, admittedly, does not grade by rows. In the political imagination of many societies, the collapse fused with the framework's name so completely that the analytical components must now work under a reputational tax their performance did not earn. Taxes of that kind are facts of intellectual life, unfair and consequential at once. A young scholar deciding where to invest a career prices the tax in. A reader deciding what to read should price it too, neither pretending the tax is a refutation nor pretending it does not exist. The decision framework below includes reputation among its criteria, openly, because decisions are made in the world as it is, where names carry histories and histories carry costs.
 
 
-
 ---
 ## The vocabulary objection: method, or merely a way of talking?
 
@@ -732,7 +713,6 @@ Philosophers of science have a useful vocabulary for this condition. Lakatos des
 Identity over time raises the ship-of-Theseus puzzle that Kolakowski pressed. If every plank has been replaced, is it the same ship? Scholars answer differently depending on whether they prize continuity of name, of questions, of institutions, or of doctrine. The assessment here prizes continuity of questions and of the chain that connects them, and on that standard the retained method is the same research enterprise, thinned and chastened. Readers who prize doctrinal continuity will judge otherwise, and the article cannot refute a preference about identity criteria. It can only make the criteria explicit, so that disagreement about the verdict becomes disagreement about something stated, which is progress of a kind.
 
 
-
 ---
 ## Comparisons with alternatives, and which comparison is being made
 
@@ -757,7 +737,6 @@ It explains consumer culture, electoral volatility, identity formation, and tech
 Explanatory contests are rarely settled by single studies, because frameworks differ in what they count as an explanation at all. A choice-theoretic account explains an outcome by showing it as the aggregate of motivated decisions. A structural account explains the same outcome by showing the menu of decisions was itself produced by prior arrangements. Both can be true at their levels, and the mature practice in several fields is explicitly two-level: structures set menus, agents choose, choices aggregate into pressures that reshape structures. The founder's framework, purged of its determinism, fits that practice as the supplier of the structural level, which is a genuinely useful office and a far cry from the total explanation once promised. Readers should be suspicious of any party, friendly or hostile, that insists the office is either everything or nothing.
 
 A word about explanatory taste is in order, because taste masquerades as evidence in these contests. Some minds find structural explanation satisfying and choice explanation thin; others reverse the preference, experiencing structural accounts as evasions of responsibility. Taste predicts allegiance better than evidence does in survey after survey of intellectuals, and assessors who know their own taste can discount it. The framework attracts structural temperaments and repels moralising ones, quite apart from its record. Naming that fact does not relativise the record; the table stands on evidence. It merely warns readers that their felt sense of the verdict's obviousness, in either direction, is partly temperament talking, and temperament is not an instrument.
-
 
 
 ---
@@ -796,7 +775,6 @@ Still others remain open after a century of effort, which in science is itself a
 The phrase proven wrong also smuggles in an assumption about how frameworks die. They rarely die by refutation. They die by desertion, when a generation finds their questions uninteresting or their tools outperformed, and they revive when questions return. Phlogiston died by refutation because its claims were narrow and its rivals complete. Grand social frameworks, whose claims sprawl across every domain, die and revive by relevance, which is why the question in this article's title, for all its imprecision, is actually the right genre of question for its object. One does not ask whether a sprawling framework has been proven wrong. One asks, component by component, sense by sense, what still works, what failed, and what the difference teaches. That asking is the whole of the method on display here.
 
 
-
 ---
 ## Relevance and truth are different axes
 
@@ -821,7 +799,6 @@ The distinction also protects against a rhetorical trick common in obituaries of
 Purposes deserve one more moment of attention, because relevance is always relevance to a purpose, and purposes in this debate are often left tactfully unstated. A revolutionary's relevance, a scholar's relevance, a policymaker's relevance, and a novelist's relevance are four different properties sharing a word. The founder's framework scores differently against each: as a revolutionary manual, its classical form is spent; as a scholarly instrument, substantially alive; as a policymaker's guide, fragmentary, strong on diagnosis of market failure and weak on institutional design; as a novelist's or dramatist's resource, inexhaustible, since its account of how money and power deform intimate life has fed literature for generations. Unstated purposes let speakers trade on the strongest score while arguing about the weakest. Stating purposes, like stating comparison classes, costs a sentence and saves an argument.
 
 
-
 The two axes also generate a useful fourfold map for placing any inheritance a reader meets. High truth and high relevance marks the living core of a discipline, the material every practitioner must command. High truth and low relevance marks the archive of honourable retirement, results absorbed so completely that their origin is forgotten, which is, arguably, the fate of several of the framework's insights about ideology and material interest, now common property. Low truth paired with high relevance marks the dangerous quadrant, doctrines that move the world while misleading it, and the programme in its years of power sat squarely there. Low on both axes marks oblivion, the destination of the price theory's more baroque constructions and of a thousand forgotten systems beside them. Placing components on the map, rather than the framework as a whole, converts a shouting match into a sorting exercise, and sorting exercises can actually be finished.
 
 Sorting also reveals movement, and movement is the story of the last half century for this inheritance. Component after component has migrated across the map: exploitation from the living core toward contested territory and partly back again under analytical escort; the primacy thesis from core to archive; the ecological analysis from oblivion toward the core in a single scholarly generation; the programme from the dangerous quadrant toward the archive as its implementations ended. A static verdict, delivered at any point in that migration, would have been falsified by the next decade's movement. The wise assessor therefore dates every grade, specifies the evidence that would move it, and expects to revise. Expecting revision is not indecision. It is the recognition that frameworks, unlike theorems, live in time.
@@ -829,7 +806,6 @@ Sorting also reveals movement, and movement is the story of the last half centur
 One further channel of relevance deserves naming because it is easy to miss and hard to overstate: the framework as a training ground for critical thinking itself. Generations of students have learned to argue by arguing with these texts, because the texts combine systematic ambition with identifiable error in a way that makes them perfect sparring partners. A student who has learned to separate the apparatus from the forecasts in this case has learned a move applicable to Darwin, to Freud, to Keynes, to the reigning doctrines of the student's own field, whatever that field is. Educators who assign the framework for that training purpose are not expressing allegiance; they are using the best available gymnasium. Gymnasiums do not become obsolete when their most famous athlete retires.
 
 There is an ethical dimension to the two axes as well, and it cuts in a direction defenders rarely notice. To call a framework relevant is to recommend attention, and attention is a moral resource: hours spent here are hours not spent on the powerless, the unread, the traditions without famous names. Assessors who grade relevance generously should therefore ask whose work the generosity crowds out. The framework's canonical status has demonstrably crowded curricula, squeezing feminist, anti-colonial, and non-European thought to the margins of syllabi for decades, a crowding its own best modern practitioners have worked to correct by rebuilding syllabi around collisions rather than coronations. A relevance verdict that ignores opportunity cost is incomplete, and the decision framework below includes cost among its criteria for exactly that reason.
-
 
 
 ---
@@ -868,7 +844,6 @@ Calibration is the remedy, and calibration has concrete forms. State, before inv
 A final caution concerns scale of claim in public. Users who have found the apparatus powerful in their own domain are tempted to pronounce on domains where they have not done the work: to grade the whole tradition, to settle its history, to dismiss its critics wholesale. The assessment in this article has tried to model the opposite behaviour, grading only where the series' archive supplies evidence and pointing elsewhere to the studies that hold it. Borrowing that behaviour costs little and buys credibility, the one currency that lets a framework's users be heard by audiences who do not already agree with them.
 
 
-
 ---
 ## What the wider archive of this series contributes
 
@@ -891,7 +866,6 @@ That compressed answer, forty-five words carrying the whole architecture of this
 The archive's existence also answers a meta-question readers sometimes pose about this series itself: why devote hundreds of studies to a framework whose verdict could supposedly be delivered in a paragraph? Because the paragraph, as the unpacking shows, is a summary of findings that each required book-length work to establish responsibly. Brevity in assessment is earned by length in investigation or it is merely brevity. The series chose the earning route, and this article, arriving near the end of the sequence, spends the accumulated capital. Readers who distrust the spending can inspect the accounts, cluster by cluster, which is precisely the relationship between an archive and its readers that scholarship is supposed to maintain.
 
 There is one more contribution the archive makes that is easy to overlook: it preserves the tradition's internal disagreements in their full, unharmonised state. Official histories of doctrines tend to smooth disputes into a single line of development, with heresies marked and orthodoxy continuous. The archive instead records schools contradicting one another on value, on crisis, on the state, on strategy, across a century, often with better arguments on the losing sides. That preservation matters for relevance because a tradition whose disagreements remain legible remains usable: a new reader can enter through any live dispute and find interlocutors, whereas a tradition smoothed into catechism offers only recitation. Legible disagreement is a form of life. The catechism form, wherever it governed, was a form of death that the scholarship has slowly reversed.
-
 
 
 ---
@@ -918,7 +892,6 @@ Distinguishing revival of attention from revival of doctrine keeps the phenomeno
 Revivals also have a ratchet effect worth noting. Each wave of attention leaves behind deposits: new translations, new editions, new cohorts of teachers, new applications to phenomena the last wave never examined. The deposits accumulate even as attention ebbs, so the framework available to the next wave is richer than the one the previous wave used. Ratchets of that kind are how traditions grow through their own obituaries. The ecological recovery was a deposit of an earlier wave's archival scholarship, cashed by a later wave's concerns. No one can schedule the next deposit or predict which drawer of the archive it will come from, which is a final reason for keeping the archive in good order and the verdicts revisable.
 
 
-
 ---
 ## A fair hearing: what each side must concede
 
@@ -941,7 +914,6 @@ Both sides must name their comparison class and their defeaters. A hearing run o
 Relocation is not a small achievement. Most public quarrels about this tradition are stuck because the parties are arguing about different things while using the same words: one defending the method, one attacking the programme, both shouting relevance. A fair hearing's first act is translation, forcing each claim into its band, and translation alone dissolves a surprising fraction of the noise. What remains after translation is smaller, harder, and real: a dispute among philosophers about identity across time, and an empirical bet about a research programme's future yield. Those are arguments worth having, and they cannot be had until the noise is cleared. Clearing noise is unglamorous work. It is also, on the evidence of this article's length, most of the work there is.
 
 
-
 ---
 ## The three senses revisited: how the senses interact
 
@@ -962,7 +934,6 @@ Because language, politics, and psychology all reward collapse. Language supplie
 Psychology completes the circuit, because minds prefer single verdicts about charged objects and experience the preference as clarity. Against three such allies, separation survives only where a procedure enforces it, in an essay's architecture, a syllabus's design, or a reader's private discipline.
 
 Collapse also has a history that explains its tenacity. For the tradition's first century, the three senses were institutionally fused: the same parties carried the method, certified the forecasts, and embodied the programme, so that accepting one meant, organisationally, accepting all. The fusion was not a confusion; it was a structure, and it taught generations of friends and enemies alike to treat the package as the unit. The structure has dissolved, the parties that remain are fragments, the scholars are independent, the forecasts are graded in journals nobody's central committee controls, yet the habit of package thinking survives the structure that created it, as habits do. Much of this article's labour has been the labour of updating a habit to a world that no longer matches it, and the labour is worth doing precisely because habits, unlike structures, can be changed by nothing more expensive than attention.
-
 
 
 ---
@@ -991,7 +962,6 @@ If the answer offers only associations, histories, or vibes, the label is markin
 The same discipline applies in reverse to the framework's self-described champions in public life. A movement that claims the name should be asked the entrance questions this article has used throughout: which components do you carry, what is your account of the programme's record, what safeguards answer Luxemburg's warnings, which forecasts do you stake your credibility on and by when should they be graded. Movements that answer those questions specifically have earned a hearing whatever the listener's sympathies. Movements that answer with portraits and slogans have announced their genre, and the genre is not analysis. The name, in the end, confers nothing. The components, carried openly and graded honestly, confer whatever authority the tradition still possesses, and they confer it on anyone, of any label, willing to do the work.
 
 
-
 ---
 ## Hindsight's advantages and its unfairness
 
@@ -1012,7 +982,6 @@ It makes the assessment possible, since relevance can only be judged from later 
 An assessor who performs that separation can use hindsight without being used by it, which is the most that any later generation can honestly promise an earlier one.
 
 Discounting has a practical form worth teaching. For each failed claim, ask two questions. What would the claimant have needed to know, at the time of claiming, to avoid the error? And was that knowledge available, in principle, inside the claimant's own framework or its rivals' work? Where avoidance required only the claimant's own tools, the failure is internal and grades harshly. Where avoidance required a rival's tools or the future's inventions, the failure is external and grades as overconfidence rather than as blindness. Applied across the ledger, that two-question test reproduces most of this article's grades from a single principle, which suggests the grades are not an artefact of the assessor's sympathies but of a rule that any reader can reapply and check.
-
 
 
 ---
@@ -1037,7 +1006,6 @@ Each remains open because evidence and instruments are still arriving, not becau
 Openness, to be worth anything, must be distinguished from mere unresolved noise, and the distinction is testability in progress. A question is genuinely open when researchers can say what evidence would move it, are actively gathering that evidence, and have moved it measurably within living memory. By that standard the six files above qualify, and several famous questions do not: whether the founder's system was, in its totality, true, is not open but malformed, and whether history guarantees an egalitarian destination is not open but answered, in the negative, by the record this article has surveyed. Sorting questions into open, closed, and malformed is the reader's final exercise in the discipline the whole article has taught, and it can be practised on any doctrine the reader meets next.
 
 
-
 ---
 ## A note on tone: how to argue about an inheritance
 
@@ -1046,7 +1014,6 @@ The manner of arguing about a charged inheritance is not decoration on the argum
 Tone also governs the treatment of persons. The dead whose work is graded here cannot answer, which imposes a duty of accuracy about their positions that polemic routinely violates: state the position as its holder stated it, at the strength its holder gave it, before grading it. The living who hold positions in the debate deserve the same courtesy for a different reason, because they can answer, and an argument that survives their answer is worth more than one that required their absence. Luxemburg is quoted in this article as a critic of the movement she served; Popper is quoted as a critic who took the doctrine seriously enough to study its texts; Wright and Cohen appear as heirs whose criticisms cut deeper than any outsider's. Each was given the strongest version of a case before the case was weighed. Readers who adopt that habit will find their own arguments becoming harder to dismiss, since dismissal usually feeds on the suspicion that the other side was never really heard.
 
 A final tonal matter concerns certainty's display. Public argument rewards the performance of total confidence, and the reward structure selects for arguers who never grade, never concede, never attach a defeater to anything. The selection is visible in the debate's history: the loudest voices on both sides are, with honourable exceptions, the least informed about the archive, because the archive's first lesson is how much of the subject resists single sentences. A reader who wishes to be believed about this framework, in either direction, should therefore perform the opposite of confidence at the points where the evidence thins: name the gap, state the grade's basis, offer the condition that would change it. Paradoxically, and reliably, audiences extend more trust to the assessor who shows them the seams than to the one who insists the garment has none. The garment always has seams. Showing them is the whole of the craft this article has tried to practise, and the craft, like the method it was practised on, is available to any reader willing to do the slower work.
-
 
 
 There is also a question of proportion that tone alone cannot settle, and it deserves a paragraph before the decision framework takes over. How much of a reader's finite attention does any single inheritance deserve? The framework's partisans, by the logic of partisanship, answer: more than it gets. Its detractors answer with the mirror image. The assessor's answer must be comparative, because attention is allocated across a portfolio whether the allocator admits it or not. Against the other claimants on a serious reader's shelf, the systems, the histories, the sciences of society, this inheritance earns a substantial but bounded share: substantial because its questions organise so much of the terrain and its archive repays study at unusual depth, bounded because its closed files are genuinely closed and its open files must compete, year by year, with the open files of every rival. A reader who gives it a term of focused study, of the kind the persona sections sketch, will extract most of what it has to teach. A reader who gives it a lifetime should be able to say, at any point in that lifetime, which open file justifies the continuing investment, in findings rather than in belonging. The demand is not hostile. It is the same demand this article has made of every component, applied at last to the reader's own calendar, which is the one resource no framework, however relevant, has the right to spend unexamined.
@@ -1078,7 +1045,6 @@ Worked examples may help the procedure settle. A sociology undergraduate, needin
 The reader success test set by the brief can now be administered by readers to themselves. Name one component you would use, one you would treat with caution, and one you would not rely on, with a reason for each that cites evidence rather than allegiance. A reader who can do that has been served. A reader who leaves with only a warmer or colder feeling toward the whole has been entertained, perhaps, but not equipped, and should consider the time recoverable by rereading the table and the ordering with a pencil. The pencil is not a joke. Assessment is a manual skill, and it improves with annotation.
 
 No endorsement closes this article, and no dismissal either, because both would betray the procedure the article exists to teach. What closes it is an observation. A framework formulated in the reading rooms of a vanished century still supplies the questions with which serious people interrogate ownership, labour, crisis, and the material basis of social life, while its answers have been sorted by time into the durable, the damaged, and the dead. Learning to sort an inheritance that way, keeping the durable in service, the damaged under caution, and the dead in honourable archive, is a skill every reader will need again, for other inheritances are already accumulating around them, in their professions, their politics, and their feeds, each demanding the same unsentimental arithmetic. The arithmetic is the relevance that finally matters, and it belongs to whoever practises it.
-
 
 
 ---
@@ -1179,5 +1145,4 @@ The table arranges components by function, analytical instruments first, predict
 ### Q: What separates asking whether a framework is relevant from asking whether it is true?
 
 Truth belongs to individual claims, and evidence about the world decides them. Relevance belongs to the fit between a body of thought and a stated purpose, and gets judged by what happens in use: discoveries made, problems kept open, choices sharpened, students taught to argue. The separation matters because the two verdicts move independently. A component can be false and historically unavoidable, as the programme is; another can be true and absorbed so completely that its origin is forgotten, as several insights about material interest have been. Debates that fuse the questions produce heat about both and light about neither.
-
 

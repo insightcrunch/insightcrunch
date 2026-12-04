@@ -6,15 +6,15 @@ date: 2022-04-01
 categories: ["Leisure"]
 tags: ["Marxism", "Social Movements", "Analysis", "Political Theory", "Activism"]
 excerpt: "For social movements, neither conditions nor articulation explains alone: the five questions table and the condition and articulation pair structure analysis."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-95.webp"
 reading_time: 199
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2022-04-01
+lang: en
 ---
-
 Anyone asking why social movements succeed or fail usually begins with the visible surface of protest: crowds, slogans, leaders, confrontations, concessions won or refused. Marxist analysis begins somewhere less photogenic. It asks where the people involved stand inside an economy, what their days oblige them to do, what they can withhold, and who profits from the arrangement they are protesting against. That shift of starting point sounds modest. In practice it reorganises the entire inquiry, because a crowd described by its banners raises one set of questions, while the same crowd described by its relation to land, wages, rent, debt, and unpaid household labour raises another set entirely, and the second set is the one this framework insists on posing first.
 
-![Dockworkers pausing at a warehouse gate while a handbill is read aloud beside stacked crates, Insight Crunch](/assets/images/blog/blog-01.webp)
+![Dockworkers pausing at a warehouse gate while a handbill is read aloud beside stacked crates, Insight Crunch](/assets/images/blog/blog-95.webp)
 
 Five questions carry the distinctive weight of the approach, and each of them will receive extended treatment in the pages that follow. First, what structural positions do the participants occupy, and which material interests follow from standing there? Second, what produced the condition being protested, since a grievance with a history can be analysed while a grievance treated as weather cannot? Third, what leverage does the base possess, meaning what would stop, stall, or become expensive if those people stopped cooperating? Fourth, whose interests are represented inside the effort and whose are missing, because absence predicts limits as reliably as presence predicts energy. Fifth, by what mechanisms are demands absorbed, diluted, bought off in part, or quietly converted into administration? Movement scholarship of other schools poses some of these occasionally. Posing all five together, as a routine opening discipline, is the signature move.
 

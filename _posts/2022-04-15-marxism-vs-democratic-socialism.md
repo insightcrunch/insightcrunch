@@ -6,15 +6,15 @@ date: 2022-04-15
 categories: ["Leisure"]
 tags: ["Marxism", "Democratic Socialism", "Social Democracy", "Comparison", "Political Theory"]
 excerpt: "Democratic socialism and Marxism are not points on one scale: the three positions grid compares them properly, because the categories cut across each other."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-31.webp"
 reading_time: 199
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2022-04-15
+lang: en
 ---
-
 A reader who asks whether a thinker, a writer, or a neighbour counts as a Marxist or as an adherent of democratic socialism usually assumes the two labels compete for the same slot, as though a person had to be filed under one heading and could not honestly be filed under both. That assumption is the source of nearly all the confusion surrounding the comparison, and dissolving it is the first task of any serious treatment. Marxism names a body of analysis: an account of how a society organised around private ownership of productive assets generates classes, extracts surplus from those who labour, and changes through tensions internal to its own structure. Democratic socialism names something of an entirely different kind: a position about how a transformation of ownership ought to be pursued, namely through constitutional procedures, open contestation, and consent renewed at each stage rather than through seizure of power by an armed minority. An analysis and a strategy answer different questions, so the categories cut across one another instead of lining up as rivals, and a person may accept the analysis while endorsing the strategy, accept the analysis while rejecting the strategy, or hold the strategy on ethical grounds while doubting parts of the analysis.
 
-![A desk with three overlapping index cards arranged beside a fountain pen and a reading lamp, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk with three overlapping index cards arranged beside a fountain pen and a reading lamp, Insight Crunch](/assets/images/blog/blog-31.webp)
 
 Once that distinction is granted, a second distinction comes into focus, and it is the one most enquirers are genuinely pursuing even when their wording points elsewhere. Democratic socialism keeps hold of the goal of superseding private ownership of the principal productive assets and replacing it with forms of social ownership, while disputing only the route by which such a change could legitimately and durably be achieved. Social democracy, by contrast, travelled a long historical road at the end of which it accepted the underlying ownership structure and confined its ambitions to softening outcomes within that structure through redistribution, regulation, and universal provision. Two positions that share a vocabulary, a heritage, and often a membership can therefore differ on the most fundamental matter of all: whether the destination survives. Keeping the destination in view while arguing about the road is what separates one position from the other, and any comparison that misses that separation will mislead its reader no matter how carefully its remaining details are assembled.
 

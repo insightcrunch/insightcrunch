@@ -6,15 +6,15 @@ date: 2022-03-01
 categories: ["Leisure"]
 tags: ["Marxism", "Post-Marxism", "Laclau", "Mouffe", "Political Theory"]
 excerpt: "Post-Marxism keeps the tradition's questions while dropping its constraint: the critique and reply table maps the dispute, and the absent constraint names it."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-68.webp"
 reading_time: 198
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2022-03-01
+lang: en
 ---
-
 Post-Marxism names a specific school with a founding text, a definite claim, and a quarrel it picked deliberately with the tradition that raised its authors. Ernesto Laclau and Chantal Mouffe published Hegemony and Socialist Strategy in 1985, and the book argued something the Marxist inheritance had treated as unarguable: that a class does not carry its politics inside its economic position, waiting for history to deliver the correspondence. Political identities, on their account, are made. They are assembled through practices that link separate demands into a shared project, and the links hold or fail for reasons that no map of production can settle in advance. Everything the school later produced, from the theory of populism to the programme of radical democracy, unfolds from that single refusal to treat interests as read off from positions.
 
-![Two seminar chairs facing each other across a table stacked with annotated political theory volumes, Insight Crunch](/assets/images/blog/blog-01.webp)
+![Two seminar chairs facing each other across a table stacked with annotated political theory volumes, Insight Crunch](/assets/images/blog/blog-68.webp)
 
 Precision about the school's boundaries matters because the label attracts strays. Post-Marxism is not a mood, not a synonym for disappointment with actually existing socialism, and not a shelf on which every continental theorist writing after a certain decade can be stored. It is the position worked out by Laclau and Mouffe and developed, extended, and sometimes revised by Laclau across a long sequence of later books, together with the arguments of those who took the founding text as their point of departure. Its authors stated plainly that they had moved beyond the tradition whose categories they had inherited, and they chose the prefix to mark a distance rather than a loyalty. A reader who grasps that the school defines itself against an assumption, rather than against a party or a regime, holds the key to everything else in its vocabulary.
 

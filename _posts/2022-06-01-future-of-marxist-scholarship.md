@@ -6,15 +6,15 @@ date: 2022-06-01
 categories: ["Leisure"]
 tags: ["Marxism", "Scholarship", "Research", "Open Problems", "Academia"]
 excerpt: "Marxist scholarship advances by naming its open problems precisely: the open problems table states each one, and the measurement priority orders the agenda."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-30.webp"
 reading_time: 200
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2022-06-01
+lang: en
 ---
-
 Marxist scholarship advances, when it advances at all, by stating its difficulties exactly, and this article gathers the difficulties that remain open after the whole series has done its work. Nothing here predicts where the field will travel. An agenda of unresolved questions is a different instrument from a forecast, and confusing the two has damaged much writing about the future of Marxist scholarship, because a forecast flatters the writer while an agenda obliges the reader. The pages ahead therefore name problems rather than trends. Each problem is drawn from the tradition's own unresolved business, identified as unresolved inside the cluster of articles that treated it, and each is stated precisely enough that a researcher could begin work on it, recognise progress, and recognise failure. Where the resources for tackling a problem exist, those resources are described. Where a methodological conclusion emerges from the accumulated record, that conclusion is argued rather than announced. A postgraduate deciding what to work on, a researcher choosing between projects, or a teacher mapping a syllabus onto live questions should be able to finish this article holding one problem in mind and knowing what a solution to it would have to look like.
 
-![A desk covered with notebooks, index cards, and a hand drawn map of unanswered questions, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A desk covered with notebooks, index cards, and a hand drawn map of unanswered questions, Insight Crunch](/assets/images/blog/blog-30.webp)
 
 Precision about openness matters because the word open is often used as decoration. A topic is not a problem. Value theory is a topic; the demand that a reconstruction preserve two aggregate identities at once without smuggling in a valuation convention selected for producing the desired result is a problem. Historical change is a topic; the absence of any mechanism connecting the development of productive capacity to the transformation of social relations is a problem. Calling a topic open costs nothing and commits nobody. Stating a problem commits the person who states it, because a stated problem can be solved, can be shown insoluble in its given form, or can be dissolved by showing that its terms were confused. Each of those outcomes is informative. None of them is available for a topic. The discipline of this article is therefore grammatical before it is anything else: every item on the agenda is phrased so that its solution conditions can be described, and where solution conditions cannot be described, the item is phrased as a request for the missing piece, whether that piece is a mechanism, a distinction, a construction, or an argument.
 

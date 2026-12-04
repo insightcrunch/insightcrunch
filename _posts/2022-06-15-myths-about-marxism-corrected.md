@@ -6,15 +6,15 @@ date: 2022-06-15
 categories: ["Leisure"]
 tags: ["Marxism", "Myths", "Reception", "Misreadings", "Public Discourse"]
 excerpt: "The myths about Marxism survive because each has something true nearby: the myth, correction, kernel table corrects them and names the symmetrical evasions."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-79.webp"
 reading_time: 200
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2022-06-15
+lang: en
 ---
-
 Popular argument about this subject runs on slogans, and the myths about Marxism that fill public discussion survive because nearly every one of them shelters beside a fact. A claim wholly invented tends to die under casual inspection. A claim that exaggerates a genuine feature, misplaces a real episode, or fastens a later regime onto an earlier writer can circulate for generations, because anyone who repeats it can point toward the neighbouring truth whenever challenged. This article therefore refuses the simple debunking format. Each durable misreading receives two treatments side by side: a correction stating what the texts and the record actually support, and an honest account of whatever accurate material sits close enough to keep the error alive.
 
-![A library table holding well thumbed pamphlets, annotated margins, and a pair of reading glasses, Insight Crunch](/assets/images/blog/blog-01.webp)
+![A library table holding well thumbed pamphlets, annotated margins, and a pair of reading glasses, Insight Crunch](/assets/images/blog/blog-79.webp)
 
 Corrections here cut in both political directions. Some myths flatter the framework by crediting it with a coherence, a compassion, or a prophetic reach that its writings never possessed. Others damage it by attributing to a nineteenth century author the deeds of twentieth century governments, or by converting a disputed interpretation into a settled definition. A reader who supports the tradition and a reader who despises it should both find claims they repeat taken apart below, because accuracy that only wounds one side is advocacy wearing the costume of scholarship. Wherever a correction depends on evidence gathered elsewhere in this archive, the article names that location plainly, so any sceptical reader may follow the trail and test the reasoning rather than accept a verdict on trust.
 
