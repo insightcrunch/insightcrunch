@@ -363,3 +363,7 @@
 ## nightjar-allowed-to-run-033
 - _posts/2026-12-02-nightjar-first-solo-032.md — could carry: "The girl who held the lane alone was back at the long table within days, on the books of a network that inspections had watched for two years; for the day that network was finally taken, and the paper found in its paperwork, see the network somebody was letting run."
 - _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain that authorised by paper had its mirror in Teshkar, where paper forgave by paper for two years; for the instruction cited by number that nobody could produce, and the sting that produced it, see the network somebody was letting run."
+
+## how-frand-licensing-works
+- _posts/2019-08-15-patents-act-1970-explained.md — could carry: "A patent that a standard cannot avoid carries a second legal life beyond the statute that granted it, because the owner's promise to license on FRAND terms decides what the right can earn and when it can exclude."
+- _posts/2017-07-01-telecommunications-act-1996-guide.md — could carry: "The networks that communications law opened to competition run on technical standards, and the patents those standards make unavoidable are priced under FRAND undertakings rather than ordinary royalty bargaining."
