@@ -6,19 +6,19 @@ date: 2026-12-04
 categories: ["Industry"]
 tags: ["law", "frand-licensing", "standard-essential-patents", "patent-licensing", "intellectual-property", "telecommunications-standards"]
 excerpt: "FRAND licensing prices the patents a technical standard cannot avoid: how the promise binds its owner, how courts build a rate, and where the leverage sits."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-22.webp"
 reading_time: 73
-author: "Insight Crunch Team"
+author: "william-knight"
 last_updated: 2026-12-04
+lang: en
 ---
-
 ## The Promise That Prices a Standard
 
 FRAND licensing is how a patent essential to a standard gets priced under a binding promise. A company that helps write a technical standard, and that owns a patent covering part of the finished specification, undertakes to license that patent on fair, reasonable and non-discriminatory terms to anyone who builds to the standard. FRAND is not a price but a pricing procedure. The undertaking converts a property right into a regulated bargain, and every contested question in the field is a dispute about who runs that procedure and which evidence it may use. The route to the number matters first, because the route decides whose past deals count and which court holds the pen when negotiation fails.
 
 The need for such a procedure follows from the structure of standardization itself. A standard such as the fourth generation Long Term Evolution system, published through the Third Generation Partnership Project and adopted by the European Telecommunications Standards Institute, works only because thousands of firms agree to build interoperable equipment to one specification. Once the specification is fixed and factories are tooled, an implementer cannot design around a patent that the specification itself requires. The patent owner gains a power that has nothing to do with the merit of the invention alone. The power comes from the collective decision to standardize, layered on top of the private right. The FRAND promise is the price of admission to that collective decision, paid in advance, before anyone knows which patents will prove valuable.
 
-![A technical standard document beside a patent license agreement and a royalty calculation - Insight Crunch](/assets/images/blog/blog-01.webp)
+![A technical standard document beside a patent license agreement and a royalty calculation - Insight Crunch](/assets/images/blog/blog-22.webp)
 
 History gave that bargain a concrete judicial shape in the United Kingdom. The Supreme Court judgment in Optis v Apple, [2026] UKSC 40, handed down on December 2, 2026, turned on how a rate may lawfully be built, and the court treated the construction of a rate as a disciplined exercise in evidence rather than a contest of opening demands. That treatment captures the central habit of the field. Courts in London, Munich, and the Eastern District of Texas all ask a version of the same question, even when their answers diverge. The question is which materials a willing licensor and a willing licensee, bargaining before lock-in distorted their positions, would have placed on the table, and in what order those materials should be weighed.
 
