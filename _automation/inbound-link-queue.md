@@ -359,3 +359,7 @@
 ## how-webhooks-work
 - _posts/2024-04-22-azure-event-driven-architecture.md — could carry: "An event-driven design still needs a way to cross the boundary between organisations, and the plain HTTP callback that performs that crossing has its own contract of signing, retries and deliberate limits."
 - _posts/2026-10-04-how-contactless-payments-work.md — could carry: "The tap settles the payment at the terminal, but the merchant system learns the final state through a signed notification whose delivery rules decide what happens when the message is late or duplicated."
+
+## nightjar-allowed-to-run-033
+- _posts/2026-12-02-nightjar-first-solo-032.md — could carry: "The girl who held the lane alone was back at the long table within days, on the books of a network that inspections had watched for two years; for the day that network was finally taken, and the paper found in its paperwork, see the network somebody was letting run."
+- _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The chain that authorised by paper had its mirror in Teshkar, where paper forgave by paper for two years; for the instruction cited by number that nobody could produce, and the sting that produced it, see the network somebody was letting run."

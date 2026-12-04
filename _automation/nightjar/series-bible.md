@@ -438,6 +438,12 @@ rewritten.
 
 032 Reni Vosk held her first solo protection detail alone at Vessik, four hours from support, and when the attempt came at dusk she left the house to intercept in the lane rather than hold the door, taking the man alive at the narrow point by the pump. Mira Kovac read the lane afterwards and carries Reni's nineteen minutes of fear from that intercept as her own; the fear is recorded in no Office form and Reni has not been told of the carrying.
 
+033 The Teshkar distribution network that moved unlicensed practice material on the valley route was taken in a depot yard sting on the day of the terms review, with nineteen taken alive and the route closed. Two years of Accord and member inspections before the sting had recorded findings on that route and taken no action on any of them.
+
+033 A standing Accord instruction dated six years ago, cited by number in Teshkar inspection dockets and produced in full only from the paperwork taken in the depot yard sting, ordered the valley route observed and not interdicted. It carries a number, a date and a form, has never been cancelled, and no officer, office or member service has claimed authorship of it.
+
+033 Pell Anders, the valley route driver first taken in the bonded cargo case, drove the same route again for different people after his release, counting its seven bridges knowingly because the count was the network's timetable and signal. He was taken alive in the depot yard sting and goes to prison, the second time Mira Kovac's work has put him there; in the holding room he asked her whether she remembered him, and she said yes.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

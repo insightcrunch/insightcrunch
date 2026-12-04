@@ -1265,6 +1265,28 @@ even-hour-mountain-quarter-town' | nightjar-first-solo-032 | What is the quarter
 kept-record-register-school-teshkar-they | nightjar-first-solo-032 | How are school registers kept in Teshkar, and what do they record?
 happen-no-person-proces-service-taken-will | nightjar-first-solo-032 | What happens to a taken person whom no service will process?
 
+### nightjar-allowed-to-run-033
+acros-cancel-instruction-one-persist-posting-stand-year | nightjar-allowed-to-run-033 | What is a standing instruction, how does it persist across years and postings, and what cancels one?
+distribution-material-organis-practice-teshkar-unlicens | nightjar-allowed-to-run-033 | How is the distribution of unlicensed practice material organised in Teshkar?
+decide-review-sits-term | nightjar-allowed-to-run-033 | What is the terms review, who sits at it, and what does it decide?
+bought-bribe-document-have-immunity-judge-office-proportionate-said-whether | nightjar-allowed-to-run-033 | How does the Office judge whether a documented bribe is proportionate to the immunity it is said to have bought?
+actionable-find-inspection-not-noth-prove-that | nightjar-allowed-to-run-033 | What does an inspection that finds nothing actionable prove, and what can it not prove?
+authorise-day-emergency-review-stand | nightjar-allowed-to-run-033 | What is emergency standing on a review day, and what does it authorise?
+day-officer-releas-return-single-task-they | nightjar-allowed-to-run-033 | How are officers released for a single day tasked, and how are they returned?
+inventori-paperwork-seal-taken | nightjar-allowed-to-run-033 | How is taken paperwork inventoried and sealed?
+before-citation-document-establish-itself-not-number-paper-reader | nightjar-allowed-to-run-033 | What does citation of a document by number establish, when the paper itself is not before the reader?
+count-tak-witness-yard | nightjar-allowed-to-run-033 | How is a yard taking counted and witnessed?
+alive-custody-driver-owed-taken | nightjar-allowed-to-run-033 | What custody is owed to a driver taken alive?
+clos-fact-paper-rather-route-than | nightjar-allowed-to-run-033 | How is a route closed in fact, rather than on paper?
+after-depot-happen-tak | nightjar-allowed-to-run-033 | What happens to a depot after a taking?
+after-cost-operation-political-record | nightjar-allowed-to-run-033 | How is political cost recorded after an operation?
+copi-kept-registry-sent-that-unclaim-up | nightjar-allowed-to-run-033 | How are copies that are sent up unclaimed kept by the registry?
+driver'-habit-network-reconstruct-timetable | nightjar-allowed-to-run-033 | How is a network timetable reconstructed from a driver's habits?
+audit-book-bribe-rely | nightjar-allowed-to-run-033 | What is an audited bribe book, and who may rely on it?
+between-difference-interdict-observ-route | nightjar-allowed-to-run-033 | What is the difference between observing a route and interdicting it?
+officer'-person-record-same-second-tak | nightjar-allowed-to-run-033 | How is an officer's second taking of the same person recorded?
+author-be-cannot-handl-identifi-instruction | nightjar-allowed-to-run-033 | How is an instruction handled when its author cannot be identified?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method
