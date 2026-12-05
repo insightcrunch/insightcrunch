@@ -9,7 +9,7 @@ excerpt: "For social movements, neither conditions nor articulation explains alo
 image: "/assets/images/blog/blog-95.webp"
 reading_time: 199
 author: "rachel-foster"
-last_updated: 2022-04-01
+last_updated: 2026-12-05
 lang: en
 ---
 Anyone asking why social movements succeed or fail usually begins with the visible surface of protest: crowds, slogans, leaders, confrontations, concessions won or refused. Marxist analysis begins somewhere less photogenic. It asks where the people involved stand inside an economy, what their days oblige them to do, what they can withhold, and who profits from the arrangement they are protesting against. That shift of starting point sounds modest. In practice it reorganises the entire inquiry, because a crowd described by its banners raises one set of questions, while the same crowd described by its relation to land, wages, rent, debt, and unpaid household labour raises another set entirely, and the second set is the one this framework insists on posing first.

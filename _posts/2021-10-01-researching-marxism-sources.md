@@ -9,7 +9,7 @@ excerpt: "Researching Marxism begins with editions: the editions table shows wha
 image: "/assets/images/blog/blog-87.webp"
 reading_time: 193
 author: "diana-patel"
-last_updated: 2021-10-01
+last_updated: 2026-12-05
 lang: en
 ---
 Researching Marxism begins with a problem that most other fields never force upon a beginner, because the writings at the centre of the field do not survive in one settled form. A researcher who opens a volume by Karl Marx or Friedrich Engels is holding one version among several, produced by particular editors, working from particular manuscripts, under particular scholarly conventions, and the differences between versions are not decorative. Wording shifts between translations. Passages present in one edition vanish from another. Whole works exist only because an editor assembled them from notebooks their author never prepared for print. Anyone starting serious work therefore has to learn the landscape of editions before learning anything else, since every quotation, every argument about meaning, and every claim concerning intellectual development rests on a decision about which printed form of the corpus deserves trust for that purpose.

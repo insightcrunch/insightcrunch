@@ -9,7 +9,7 @@ excerpt: "Post-Marxism keeps the tradition's questions while dropping its constr
 image: "/assets/images/blog/blog-68.webp"
 reading_time: 198
 author: "rachel-foster"
-last_updated: 2022-03-01
+last_updated: 2026-12-05
 lang: en
 ---
 Post-Marxism names a specific school with a founding text, a definite claim, and a quarrel it picked deliberately with the tradition that raised its authors. Ernesto Laclau and Chantal Mouffe published Hegemony and Socialist Strategy in 1985, and the book argued something the Marxist inheritance had treated as unarguable: that a class does not carry its politics inside its economic position, waiting for history to deliver the correspondence. Political identities, on their account, are made. They are assembled through practices that link separate demands into a shared project, and the links hold or fail for reasons that no map of production can settle in advance. Everything the school later produced, from the theory of populism to the programme of radical democracy, unfolds from that single refusal to treat interests as read off from positions.

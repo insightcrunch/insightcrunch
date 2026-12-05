@@ -9,7 +9,7 @@ excerpt: "A Marxism reading list works only when the route fits the reader: the 
 image: "/assets/images/blog/blog-77.webp"
 reading_time: 193
 author: "chloe-martin"
-last_updated: 2021-09-15
+last_updated: 2026-12-05
 lang: en
 ---
 Every reading list for this subject begins with a quiet act of dishonesty, and the dishonesty is the ordering. A Marxism reading list arranged by fame places the most celebrated volume at the head of the queue, as though celebrity measured suitability, and the newcomer who trusts that arrangement walks directly into the most forbidding passage Karl Marx ever published, armed with nothing but enthusiasm. Enthusiasm rarely survives the encounter. Shelves across the world hold handsome copies of the principal work abandoned somewhere inside its opening chapter, their owners persuaded that the fault lay in themselves, when the fault lay in a sequence nobody had bothered to design. A sequence is a design. It has a user, a purpose, and a gradient of difficulty, and any list that lacks those three things is not guidance but inventory.

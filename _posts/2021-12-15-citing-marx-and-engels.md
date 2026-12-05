@@ -9,7 +9,7 @@ excerpt: "To cite Marx correctly is to cite an edition, not a name: the citation
 image: "/assets/images/blog/blog-103.webp"
 reading_time: 196
 author: "rachel-foster"
-last_updated: 2021-12-15
+last_updated: 2026-12-05
 lang: en
 ---
 To cite Marx usefully, a writer must give a reader more than a page number, because a page number in this corpus is a private coordinate. It describes where a passage sat in one physical book, printed by one publisher, set in one typeface, bound under one set of editorial decisions, and it describes nothing else at all. A reader holding a different printing of the same work, which is the normal situation rather than an unusual one, finds that the number points nowhere. The passage has moved. It may sit forty pages earlier in a compact edition, or ninety pages later in a large-print scholarly printing, or it may be divided across a page break that the writer's copy does not share. The citation has failed at its only job, which is to let another person find the words being discussed, check them in their setting, and judge whether the use made of them is fair.

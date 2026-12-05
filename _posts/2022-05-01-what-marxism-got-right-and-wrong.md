@@ -9,7 +9,7 @@ excerpt: "Asking what Marxism got right requires a verdict, not an impression: t
 image: "/assets/images/blog/blog-95.webp"
 reading_time: 199
 author: "chloe-martin"
-last_updated: 2022-05-01
+last_updated: 2026-12-05
 lang: en
 ---
 Asking what Marxism got right, and what it got wrong, is usually answered with a mood rather than a method. One reader arrives already convinced that a great diagnostician was betrayed by followers. Another arrives certain that a failed doctrine survives only through academic habit. Both leave with the impression they brought, because nothing in the exchange forced either of them to separate one claim from another, weigh each against its own evidence, and state what sort of finding could reverse the judgement reached. This article refuses that exchange. It offers an itemised assessment instead, built claim by claim, in which every entry is graded on its own record and carries the condition under which its grade would fall.

@@ -9,7 +9,7 @@ excerpt: "The relevance of the framework is three questions, not one: the compon
 image: "/assets/images/blog/blog-04.webp"
 reading_time: 198
 author: "rachel-foster"
-last_updated: 2022-02-15
+last_updated: 2026-12-05
 lang: en
 ---
 Ask whether Marxism still deserves a place in serious thought and the word relevance does quiet damage before discussion even starts, because relevance can name three quite separate properties that share almost nothing except a label. A framework might furnish a method that sharpens inquiry into social arrangements. It might carry claims about how an economic order develops, claims that either matched what followed or missed badly. It might also propose a course of political action, complete with an agent, an organisation, and a destination. Bundling those properties into a single verdict produces heat, slogans, and very little understanding.

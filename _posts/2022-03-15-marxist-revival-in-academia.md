@@ -9,7 +9,7 @@ excerpt: "Whether a Marxist revival has occurred depends on the measure chosen: 
 image: "/assets/images/blog/blog-42.webp"
 reading_time: 199
 author: "chloe-martin"
-last_updated: 2022-03-15
+last_updated: 2026-12-05
 lang: en
 ---
 Claims about a Marxist revival circulate with remarkable confidence and remarkably little specification. One speaker announces that the tradition has returned to the universities, another replies that it never departed, and a third insists that whatever survived did so in disguise, stripped of its name and absorbed into vocabularies that owe it an unacknowledged debt. Each assertion sounds like a report about the world. Each is, on inspection, a report about a measuring instrument that the speaker has not bothered to name. Whether scholarly attention to Marxist analysis grew after a long decline depends on what attention means, where one looks for it, and which discipline supplies the evidence. Citation counts point one way. Book sales point somewhere else. Funded posts point in a direction that flatters nobody's rhetoric. Course provision tells a story about teaching rather than inquiry. Graduate enthusiasm tells a story about futures rather than establishments. Until a claimant says which of these yardsticks carries the argument, the argument cannot be assessed, and an unassessable claim conveys the claimant's allegiance rather than information about academic life.

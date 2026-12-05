@@ -9,7 +9,7 @@ excerpt: "A Marxism essay is won or lost at its opening move: the failure modes 
 image: "/assets/images/blog/blog-114.webp"
 reading_time: 193
 author: "chloe-martin"
-last_updated: 2021-10-15
+last_updated: 2026-12-05
 lang: en
 ---
 A Marxism essay is rarely lost in its middle. Scripts on this subject usually fail in their opening lines, long before the argument has a chance to begin, because the writer starts using the central terms in their everyday senses while citing arguments that depend on those same terms meaning something narrower, stranger, and more precise. Exploitation gets treated as a synonym for harsh treatment. Class gets treated as a band of income. Ideology gets treated as a deliberate lie told by people who know better. Each substitution looks harmless in isolation, and each one quietly dissolves the argument the writer believes they are presenting, since the tradition's claims were built on the technical senses and cannot survive translation into the ordinary ones.

@@ -9,7 +9,7 @@ excerpt: "This revision guide orders the core concepts as a derivation: the depe
 image: "/assets/images/blog/blog-09.webp"
 reading_time: 197
 author: "amanda-ross"
-last_updated: 2022-01-15
+last_updated: 2026-12-05
 lang: en
 ---
 This revision guide begins from a single observation about how the core concepts of Marxism are actually built. They do not stand side by side like entries in a glossary, waiting to be memorised one at a time. They stand behind one another, each resting on the one before it, so that surplus value cannot be grasped before value, value cannot be grasped before abstract labour, and abstract labour cannot be grasped before the commodity. A reader who learns the concepts in that order is not memorising a list at all. That reader is learning how to construct each term from material already held, which is a far cheaper thing to carry into an examination room.

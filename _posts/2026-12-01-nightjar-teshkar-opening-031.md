@@ -9,7 +9,7 @@ excerpt: "Varn will not leave her house, but she gives Mira one name in Teshkar,
 image: "/assets/images/blog/blog-99.webp"
 reading_time: 91
 author: "rachel-foster"
-last_updated: 2026-12-01
+last_updated: 2026-12-05
 lang: en
 ---
 ## Cold Open

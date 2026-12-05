@@ -9,7 +9,7 @@ excerpt: "The myths about Marxism survive because each has something true nearby
 image: "/assets/images/blog/blog-79.webp"
 reading_time: 200
 author: "chloe-martin"
-last_updated: 2022-06-15
+last_updated: 2026-12-05
 lang: en
 ---
 Popular argument about this subject runs on slogans, and the myths about Marxism that fill public discussion survive because nearly every one of them shelters beside a fact. A claim wholly invented tends to die under casual inspection. A claim that exaggerates a genuine feature, misplaces a real episode, or fastens a later regime onto an earlier writer can circulate for generations, because anyone who repeats it can point toward the neighbouring truth whenever challenged. This article therefore refuses the simple debunking format. Each durable misreading receives two treatments side by side: a correction stating what the texts and the record actually support, and an honest account of whatever accurate material sits close enough to keep the error alive.

@@ -9,7 +9,7 @@ excerpt: "A classroom debate teaches when each side must steelman the other: the
 image: "/assets/images/blog/blog-07.webp"
 reading_time: 196
 author: "amanda-ross"
-last_updated: 2022-01-01
+last_updated: 2026-12-05
 lang: en
 ---
 A classroom debate on Marxism fails in a way any experienced teacher can predict before the first speaker stands. Within minutes the room stops examining arguments and starts defending identities. Pupils who arrived curious leave confirmed in whatever they brought through the door, pupils who arrived hostile leave louder, and the subject itself, with its concepts, evidence, and internal disagreements, has barely been touched. Nothing about that outcome reflects the ability of the class. It reflects the absence of structure. A debate is a machine with very few moving parts, and when those parts are missing the machine does not idle politely. It converts intellectual disagreement into social allegiance, which is the one conversion a lesson exists to prevent.

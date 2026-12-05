@@ -9,7 +9,7 @@ excerpt: "Warren Buffett built Berkshire Hathaway by valuing whole businesses, w
 image: "/assets/images/blog/blog-62.webp"
 reading_time: 81
 author: "gregory-marsh"
-last_updated: 2026-12-02
+last_updated: 2026-12-05
 lang: en
 ---
 ## The Buyer Who Treated Shares as Businesses

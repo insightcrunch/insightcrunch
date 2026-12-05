@@ -9,7 +9,7 @@ excerpt: "A Teshkar farmhouse holds no weight where a woman stood, and Mira must
 image: "/assets/images/blog/blog-55.webp"
 reading_time: 95
 author: "chloe-martin"
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 lang: en
 ---
 ## Cold Open

@@ -9,7 +9,7 @@ excerpt: "Webhooks let one system tell another that something happened: how the 
 image: "/assets/images/blog/blog-83.webp"
 reading_time: 66
 author: "alex-cunningham"
-last_updated: 2026-12-03
+last_updated: 2026-12-05
 lang: en
 ---
 ## The Callback That Replaced the Question

@@ -9,7 +9,7 @@ excerpt: "FRAND licensing prices the patents a technical standard cannot avoid: 
 image: "/assets/images/blog/blog-22.webp"
 reading_time: 73
 author: "william-knight"
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 lang: en
 ---
 ## The Promise That Prices a Standard

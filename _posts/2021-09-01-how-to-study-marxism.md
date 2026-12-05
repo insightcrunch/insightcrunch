@@ -9,7 +9,7 @@ excerpt: "Readers who study Marxism stall by treating four different things as o
 image: "/assets/images/blog/blog-14.webp"
 reading_time: 192
 author: "diana-patel"
-last_updated: 2021-09-01
+last_updated: 2026-12-05
 lang: en
 ---
 Anyone who sets out to study Marxism seriously discovers within a few weeks that the ordinary habits of reading, habits that served perfectly well for other subjects, begin to misfire in ways that feel personal but are structural. The difficulty is rarely intelligence and almost never laziness. A reader opens a celebrated text, follows the sentences, underlines dutifully, and still comes away unsure whether the argument just encountered was written by Marx at all, or assembled after his death by an editor arranging loose notebooks, or filtered through a school that later claimed his authority, or summarised by a hostile critic. Four different kinds of material present themselves wearing the same name, and no convention of ordinary reading warns the beginner that they must be separated before anything else can be judged.

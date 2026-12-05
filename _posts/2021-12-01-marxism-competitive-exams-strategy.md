@@ -9,7 +9,7 @@ excerpt: "In competitive exams, Marxism rewards concentrated preparation: the re
 image: "/assets/images/blog/blog-22.webp"
 reading_time: 195
 author: "amanda-ross"
-last_updated: 2021-12-01
+last_updated: 2026-12-05
 lang: en
 ---
 A candidate with limited weeks faces an allocation puzzle before facing any question, and competitive exams punish whoever solves that puzzle by glancing at one paper alone. Marxism occupies a modest corner inside political theory, a founding corner inside sociology, an interpretive corner inside history, and a theoretical corner inside international relations, so hours invested once keep reappearing as usable capital in room after room. Judging such a subject by its footprint within a single syllabus misprices it badly. Counting every doorway through which it enters gives a fairer price, and repricing it changes how a sensible person divides scarce evenings among competing demands.

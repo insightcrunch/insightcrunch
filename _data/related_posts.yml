@@ -26394,11 +26394,11 @@ racism-row-over-new-york-post:
   category: leisure
   image: /assets/images/blog/blog-92.webp
   lang: en
-- slug: culture-industry-explained
-  title: The Culture Industry Explained
-  url: /2015/07/15/culture-industry-explained/
+- slug: marxism-for-journalists
+  title: Marxism for Journalists and Analysts
+  url: /2022/05/15/marxism-for-journalists/
   category: leisure
-  image: /assets/images/blog/blog-85.webp
+  image: /assets/images/blog/blog-35.webp
   lang: en
 google-reader-bug-fixedhooray:
 - slug: google-shows-custom-birthday-logo-doodle-on-your-birthdays
@@ -41505,23 +41505,23 @@ teaching-ideology-in-the-classroom:
   category: leisure
   image: /assets/images/blog/blog-32.webp
   lang: en
+- slug: teaching-marxism-in-schools
+  title: Teaching Marxism in Schools
+  url: /2021/11/01/teaching-marxism-in-schools/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: how-to-write-a-marxism-essay
+  title: How to Write a Marxism Essay
+  url: /2021/10/15/how-to-write-a-marxism-essay/
+  category: leisure
+  image: /assets/images/blog/blog-114.webp
+  lang: en
 - slug: ecological-marxism-exam-answers
   title: 'Ecological Marxism: Exam Guide'
   url: /2017/11/15/ecological-marxism-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-100.webp
-  lang: en
-- slug: class-struggle-exam-answers
-  title: 'Class and Class Struggle: Exam Guide'
-  url: /2012/01/15/class-struggle-exam-answers/
-  category: leisure
-  image: /assets/images/blog/blog-116.webp
-  lang: en
-- slug: ideology-and-news-media
-  title: Ideology and the Modern News Media
-  url: /2012/04/15/ideology-and-news-media/
-  category: leisure
-  image: /assets/images/blog/blog-73.webp
   lang: en
 harry-potter-complete-character-analysis:
 - slug: harry-potter-vs-voldemort-character-comparison
@@ -41678,6 +41678,12 @@ dialectical-materialism-complete-guide:
   url: /2019/08/01/critiques-of-marxism-complete-guide/
   category: leisure
   image: /assets/images/blog/blog-58.webp
+  lang: en
+- slug: engels-dialectics-of-nature-guide
+  title: Engels and the Dialectics of Nature
+  url: /2012/09/01/engels-dialectics-of-nature-guide/
+  category: leisure
+  image: /assets/images/blog/blog-116.webp
   lang: en
 income-tax-act-1961-complete-guide:
 - slug: taxpayer-appeals-tribunals-india
@@ -46906,17 +46912,17 @@ marx-reading-order-guide:
   category: leisure
   image: /assets/images/blog/blog-104.webp
   lang: en
+- slug: marxism-reading-list
+  title: A Marxism Reading List, Beginner to Expert
+  url: /2021/09/15/marxism-reading-list/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 - slug: misattributed-marx-quotes
   title: The Quotes Marx Never Said
   url: /2013/08/15/misattributed-marx-quotes/
   category: leisure
   image: /assets/images/blog/blog-04.webp
-  lang: en
-- slug: marx-translations-which-edition
-  title: 'Marx in Translation: Which Edition to Use'
-  url: /2013/09/15/marx-translations-which-edition/
-  category: leisure
-  image: /assets/images/blog/blog-02.webp
   lang: en
 minimum-wages-act-1948-explained:
 - slug: code-on-wages-2019-explained
@@ -56647,6 +56653,12 @@ gramsci-and-modern-politics:
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
+- slug: organic-intellectuals-explained
+  title: Organic Intellectuals Explained
+  url: /2015/03/01/organic-intellectuals-explained/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
 iim-act-2017-autonomy-explained:
 - slug: ugc-act-1956-explained
   title: 'UGC Act 1956 Explained: Degrees, Powers and Reform Debate'
@@ -59957,12 +59969,6 @@ western-marxism-complete-guide:
   category: leisure
   image: /assets/images/blog/blog-106.webp
   lang: en
-- slug: western-marxism-reading-guide
-  title: 'Reading Western Marxism: A Source Guide'
-  url: /2016/03/15/western-marxism-reading-guide/
-  category: leisure
-  image: /assets/images/blog/blog-05.webp
-  lang: en
 womens-rights-laws-india-guide:
 - slug: welfare-laws-india-complete-guide
   title: 'Welfare Laws in India: The Complete Guide to Rights'
@@ -62025,17 +62031,17 @@ western-marxism-reading-guide:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: marxism-reading-list
+  title: A Marxism Reading List, Beginner to Expert
+  url: /2021/09/15/marxism-reading-list/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 - slug: sartre-and-marxism
   title: Sartre, Existentialism and Marxism
   url: /2016/01/15/sartre-and-marxism/
   category: leisure
   image: /assets/images/blog/blog-59.webp
-  lang: en
-- slug: cultural-marxism-term-history
-  title: 'Cultural Marxism: The History of a Term'
-  url: /2015/10/01/cultural-marxism-term-history/
-  category: leisure
-  image: /assets/images/blog/blog-76.webp
   lang: en
 ibm-panel-interview:
 - slug: ibm-interview-questions
@@ -65971,11 +65977,11 @@ engels-origin-of-the-family-guide:
   category: leisure
   image: /assets/images/blog/blog-77.webp
   lang: en
-- slug: engels-dialectics-of-nature-guide
-  title: Engels and the Dialectics of Nature
-  url: /2012/09/01/engels-dialectics-of-nature-guide/
+- slug: citing-marx-and-engels
+  title: How to Cite Marx and Engels Correctly
+  url: /2021/12/15/citing-marx-and-engels/
   category: leisure
-  image: /assets/images/blog/blog-116.webp
+  image: /assets/images/blog/blog-103.webp
   lang: en
 mary-poppins-vs-sound-of-music-roadshow:
 - slug: nanook-of-the-north-documentary-origins
@@ -67861,17 +67867,17 @@ bayh-dole-university-research-impact:
   category: industry
   image: /assets/images/blog/blog-11.webp
   lang: en
+- slug: how-frand-licensing-works
+  title: 'How FRAND Licensing Works: Pricing a Standard''s Patents'
+  url: /2026/12/04/how-frand-licensing-works/
+  category: industry
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 - slug: bipartisan-campaign-reform-act-2002
   title: 'McCain-Feingold Act of 2002: Provisions, Passage, and Courts'
   url: /2021/09/15/bipartisan-campaign-reform-act-2002/
   category: industry
   image: /assets/images/blog/blog-71.webp
-  lang: en
-- slug: us-science-policy-legislation
-  title: 'US Science Policy Legislation: The Authorization Gap'
-  url: /2017/06/01/us-science-policy-legislation/
-  category: industry
-  image: /assets/images/blog/blog-05.webp
   lang: en
 feluda-vs-byomkesh-bakshi-bn:
 - slug: feluda-vs-sherlock-holmes-bn
@@ -68186,17 +68192,17 @@ marxism-vs-postcolonial-theory:
   category: leisure
   image: /assets/images/blog/blog-50.webp
   lang: en
+- slug: marxism-vs-democratic-socialism
+  title: Marxism vs Democratic Socialism
+  url: /2022/04/15/marxism-vs-democratic-socialism/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
 - slug: marxism-vs-functionalism
   title: Marxism vs Functionalism in Sociology
   url: /2021/08/01/marxism-vs-functionalism/
   category: leisure
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: marxism-and-democracy-critique
-  title: Does Marxism Have a Theory of Democracy?
-  url: /2013/03/15/marxism-and-democracy-critique/
-  category: leisure
-  image: /assets/images/blog/blog-40.webp
   lang: en
 nyc-5-day-first-time-itinerary:
 - slug: nyc-family-activities
@@ -70403,11 +70409,11 @@ marxism-and-ecological-limits:
   category: leisure
   image: /assets/images/blog/blog-67.webp
   lang: en
-- slug: analytical-marxism-criticisms
-  title: What Analytical Marxism Got Wrong
-  url: /2020/05/01/analytical-marxism-criticisms/
+- slug: is-marxism-still-relevant
+  title: Is Marxism Still Relevant?
+  url: /2022/02/15/is-marxism-still-relevant/
   category: leisure
-  image: /assets/images/blog/blog-82.webp
+  image: /assets/images/blog/blog-04.webp
   lang: en
 mgnrega-2005-right-to-work:
 - slug: mgnrega-implementation-record
@@ -72765,17 +72771,17 @@ marxism-for-upsc-guide:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: marxism-competitive-exams-strategy
+  title: 'Marxism in Competitive Exams: A Strategy'
+  url: /2021/12/01/marxism-competitive-exams-strategy/
+  category: leisure
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 - slug: marxism-in-china-exam-answers
   title: 'Marxism in China: Exam Guide'
   url: /2018/09/15/marxism-in-china-exam-answers/
   category: leisure
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: marxist-sociology-exam-answers
-  title: 'Marxist Sociology: Exam Answer Guide'
-  url: /2021/08/15/marxist-sociology-exam-answers/
-  category: leisure
-  image: /assets/images/blog/blog-01.webp
   lang: en
 sophies-choice-meryl-streep-performance:
 - slug: whiplash-simmons-mentor-performance
@@ -73230,12 +73236,6 @@ marxism-in-china-complete-guide:
   url: /2019/03/01/soviet-marxism-complete-guide/
   category: leisure
   image: /assets/images/blog/blog-81.webp
-  lang: en
-- slug: marxism-in-japan-and-korea
-  title: Marxism in Japan and Korea
-  url: /2018/08/15/marxism-in-japan-and-korea/
-  category: leisure
-  image: /assets/images/blog/blog-26.webp
   lang: en
 state-reorganisation-india-guide:
 - slug: new-states-2000-reorganisation-acts
@@ -74554,6 +74554,12 @@ marxism-in-japan-and-korea:
   url: /2017/12/01/marxism-in-india-complete-guide/
   category: leisure
   image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: post-marxism-explained
+  title: 'Post-Marxism: Laclau, Mouffe and After'
+  url: /2022/03/01/post-marxism-explained/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
   lang: en
 water-dispute-tribunals-delay-india:
 - slug: inter-state-water-disputes-act-1956
@@ -79801,11 +79807,11 @@ marxism-and-authoritarianism:
   category: leisure
   image: /assets/images/blog/blog-106.webp
   lang: en
-- slug: marxism-and-ecological-limits
-  title: Can Marxism Handle Ecological Limits?
-  url: /2017/10/15/marxism-and-ecological-limits/
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
   category: leisure
-  image: /assets/images/blog/blog-39.webp
+  image: /assets/images/blog/blog-95.webp
   lang: en
 montgomery-vs-post-911-gi-bill:
 - slug: post-911-gi-bill-2008-guide
@@ -81574,11 +81580,11 @@ is-marxism-a-science:
   category: leisure
   image: /assets/images/blog/blog-39.webp
   lang: en
-- slug: analytical-marxism-criticisms
-  title: What Analytical Marxism Got Wrong
-  url: /2020/05/01/analytical-marxism-criticisms/
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
   category: leisure
-  image: /assets/images/blog/blog-82.webp
+  image: /assets/images/blog/blog-95.webp
   lang: en
 tanf-block-grant-structure:
 - slug: welfare-reform-act-1996-guide
@@ -82362,6 +82368,12 @@ geographical-indications-act-1999:
   image: /assets/images/blog/blog-117.webp
   lang: en
 marxism-vs-social-democracy:
+- slug: marxism-vs-democratic-socialism
+  title: Marxism vs Democratic Socialism
+  url: /2022/04/15/marxism-vs-democratic-socialism/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
 - slug: marxism-vs-postcolonial-theory
   title: Marxism vs Postcolonial Theory
   url: /2017/05/15/marxism-vs-postcolonial-theory/
@@ -82379,12 +82391,6 @@ marxism-vs-social-democracy:
   url: /2016/03/01/new-left-marxism-explained/
   category: leisure
   image: /assets/images/blog/blog-93.webp
-  lang: en
-- slug: marxism-and-democracy-critique
-  title: Does Marxism Have a Theory of Democracy?
-  url: /2013/03/15/marxism-and-democracy-critique/
-  category: leisure
-  image: /assets/images/blog/blog-40.webp
   lang: en
 tcs-accommodation-gandhinagar:
 - slug: tcs-accommodation-ahmedabad
@@ -82668,6 +82674,12 @@ marxist-replies-to-critiques:
   category: leisure
   image: /assets/images/blog/blog-43.webp
   lang: en
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
 - slug: marxist-humanism-explained
   title: Marxist Humanism and Its Critics
   url: /2011/07/15/marxist-humanism-explained/
@@ -82679,12 +82691,6 @@ marxist-replies-to-critiques:
   url: /2016/01/01/overdetermination-explained/
   category: leisure
   image: /assets/images/blog/blog-26.webp
-  lang: en
-- slug: mao-on-contradiction-and-practice
-  title: Mao on Contradiction and Practice
-  url: /2018/06/01/mao-on-contradiction-and-practice/
-  category: leisure
-  image: /assets/images/blog/blog-56.webp
   lang: en
 snap-administration-law:
 - slug: food-stamp-act-1964-snap-history
@@ -82886,6 +82892,12 @@ critiques-of-marxism-exam-answers:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: marxism-revision-guide
+  title: 'Marxism Revision Guide: Core Concepts'
+  url: /2022/01/15/marxism-revision-guide/
+  category: leisure
+  image: /assets/images/blog/blog-09.webp
+  lang: en
 memento-nolan-backward-structure:
 - slug: inception-nolan-auteur-analysis
   title: 'Inception: Nolan''s Auteur Vision Explained'
@@ -82935,12 +82947,6 @@ patent-copyright-trademark-comparison:
   url: /2019/12/01/designs-act-2000-india-explained/
   category: industry
   image: /assets/images/blog/blog-117.webp
-  lang: en
-- slug: how-copyright-termination-rights-work
-  title: 'How Copyright Termination Rights Work: Reclaiming a Work'
-  url: /2026/10/24/how-copyright-termination-rights-work/
-  category: industry
-  image: /assets/images/blog/blog-45.webp
   lang: en
 post-2014-congress-organisational-decline:
 - slug: congress-dynastic-organisational-tension
@@ -85297,6 +85303,12 @@ analytical-marxism-criticisms:
   category: leisure
   image: /assets/images/blog/blog-61.webp
   lang: en
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
 - slug: analytical-marxism-complete-guide
   title: 'Analytical Marxism: The Complete Guide'
   url: /2020/01/01/analytical-marxism-complete-guide/
@@ -85308,12 +85320,6 @@ analytical-marxism-criticisms:
   url: /2012/10/01/analytical-marxism-and-dialectics/
   category: leisure
   image: /assets/images/blog/blog-49.webp
-  lang: en
-- slug: marxism-and-authoritarianism
-  title: 'Marxism and Authoritarianism: The Charge'
-  url: /2019/07/01/marxism-and-authoritarianism/
-  category: leisure
-  image: /assets/images/blog/blog-67.webp
   lang: en
 cci-antitrust-enforcement-india:
 - slug: industrial-competition-law-india-guide
@@ -85616,6 +85622,18 @@ mrtp-vs-competition-act-comparison:
   image: /assets/images/blog/blog-113.webp
   lang: en
 rational-choice-marxism-sources:
+- slug: marxism-reading-list
+  title: A Marxism Reading List, Beginner to Expert
+  url: /2021/09/15/marxism-reading-list/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: how-to-study-marxism
+  title: 'How to Study Marxism: A Complete Method'
+  url: /2021/09/01/how-to-study-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
 - slug: analytical-marxism-and-dialectics
   title: Analytical Marxism and Anti-Dialectics
   url: /2012/10/01/analytical-marxism-and-dialectics/
@@ -85627,18 +85645,6 @@ rational-choice-marxism-sources:
   url: /2020/03/15/marxism-and-microfoundations/
   category: leisure
   image: /assets/images/blog/blog-16.webp
-  lang: en
-- slug: analytical-vs-classical-marxism
-  title: Analytical vs Classical Marxism
-  url: /2020/04/01/analytical-vs-classical-marxism/
-  category: leisure
-  image: /assets/images/blog/blog-61.webp
-  lang: en
-- slug: analytical-marxism-criticisms
-  title: What Analytical Marxism Got Wrong
-  url: /2020/05/01/analytical-marxism-criticisms/
-  category: leisure
-  image: /assets/images/blog/blog-82.webp
   lang: en
 citizenship-amendment-act-debate:
 - slug: citizenship-amendment-act-2019-debate
@@ -86413,12 +86419,6 @@ marxist-literary-criticism-explained:
   url: /2013/01/15/withering-away-of-the-state/
   category: leisure
   image: /assets/images/blog/blog-56.webp
-  lang: en
-- slug: marxist-reading-of-a-novel
-  title: How to Do a Marxist Reading of a Novel
-  url: /2020/08/01/marxist-reading-of-a-novel/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
   lang: en
 usmca-implementation-act-2020-guide:
 - slug: nafta-implementation-act-1993-guide
@@ -91298,11 +91298,11 @@ marxism-and-education-theory:
   category: leisure
   image: /assets/images/blog/blog-63.webp
   lang: en
-- slug: marxist-media-theory-explained
-  title: Marxist Media Theory and Its Rivals
-  url: /2012/05/15/marxist-media-theory-explained/
+- slug: student-misconceptions-marxism
+  title: Student Misconceptions About Marxism
+  url: /2021/11/15/student-misconceptions-marxism/
   category: leisure
-  image: /assets/images/blog/blog-20.webp
+  image: /assets/images/blog/blog-84.webp
   lang: en
 vinicius-junior-weaknesses-explained:
 - slug: erling-haaland-weaknesses-explained
@@ -91461,23 +91461,23 @@ bowles-gintis-schooling-in-capitalism:
   category: leisure
   image: /assets/images/blog/blog-52.webp
   lang: en
-- slug: organic-intellectuals-explained
-  title: Organic Intellectuals Explained
-  url: /2015/03/01/organic-intellectuals-explained/
+- slug: teaching-marxism-in-schools
+  title: Teaching Marxism in Schools
+  url: /2021/11/01/teaching-marxism-in-schools/
   category: leisure
-  image: /assets/images/blog/blog-90.webp
+  image: /assets/images/blog/blog-94.webp
   lang: en
-- slug: play-in-global-classrooms
-  title: 'The Play in Global Classrooms Today: The World Evidence'
-  url: /2030/06/28/play-in-global-classrooms/
+- slug: debating-marxism-in-class
+  title: Debating Marxism Fairly in the Classroom
+  url: /2022/01/01/debating-marxism-in-class/
   category: leisure
-  image: /assets/images/blog/blog-22.webp
+  image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: rent-versus-profit-debate
-  title: Is Rent the New Profit?
-  url: /2021/02/15/rent-versus-profit-debate/
+- slug: student-misconceptions-marxism
+  title: Student Misconceptions About Marxism
+  url: /2021/11/15/student-misconceptions-marxism/
   category: leisure
-  image: /assets/images/blog/blog-103.webp
+  image: /assets/images/blog/blog-84.webp
   lang: en
 how-to-stop-mohamed-salah:
 - slug: mohamed-salah-weaknesses-explained
@@ -92810,6 +92810,31 @@ greatest-dribblers-how-to-contain:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+how-to-study-marxism:
+- slug: marxism-reading-list
+  title: A Marxism Reading List, Beginner to Expert
+  url: /2021/09/15/marxism-reading-list/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: marx-reading-order-guide
+  title: 'Marx''s Works: What to Read in What Order'
+  url: /2013/06/15/marx-reading-order-guide/
+  category: leisure
+  image: /assets/images/blog/blog-35.webp
+  lang: en
+- slug: ecological-marxism-exam-answers
+  title: 'Ecological Marxism: Exam Guide'
+  url: /2017/11/15/ecological-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-100.webp
+  lang: en
+- slug: marxism-in-india-exam-answers
+  title: 'Marxism in India: Exam Answer Guide'
+  url: /2018/04/15/marxism-in-india-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
 toy-story-pixar-first-cgi-feature:
 - slug: fantasia-music-and-sound-innovation
   title: 'Fantasia (1940): How Disney Animated Music, an Analysis'
@@ -92940,6 +92965,31 @@ infosys-placement-papers:
   url: /2021/09/07/infosys-aptitude-questions-answers/
   category: industry
   image: /assets/images/blog/blog-53.webp
+  lang: en
+marxism-reading-list:
+- slug: how-to-study-marxism
+  title: 'How to Study Marxism: A Complete Method'
+  url: /2021/09/01/how-to-study-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: marx-reading-order-guide
+  title: 'Marx''s Works: What to Read in What Order'
+  url: /2013/06/15/marx-reading-order-guide/
+  category: leisure
+  image: /assets/images/blog/blog-35.webp
+  lang: en
+- slug: marxism-for-upsc-guide
+  title: 'Marxism for UPSC: PSIR and Sociology'
+  url: /2018/04/01/marxism-for-upsc-guide/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: ecological-marxism-exam-answers
+  title: 'Ecological Marxism: Exam Guide'
+  url: /2017/11/15/ecological-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-100.webp
   lang: en
 stopping-ronaldinho:
 - slug: stopping-neymar
@@ -93141,6 +93191,31 @@ hackwithinfy-preparation:
   category: industry
   image: /assets/images/blog/blog-55.webp
   lang: en
+researching-marxism-sources:
+- slug: marx-translations-which-edition
+  title: 'Marx in Translation: Which Edition to Use'
+  url: /2013/09/15/marx-translations-which-edition/
+  category: leisure
+  image: /assets/images/blog/blog-02.webp
+  lang: en
+- slug: western-marxism-reading-guide
+  title: 'Reading Western Marxism: A Source Guide'
+  url: /2016/03/15/western-marxism-reading-guide/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
+  lang: en
+- slug: future-of-marxist-scholarship
+  title: The Future of Marxist Scholarship
+  url: /2022/06/01/future-of-marxist-scholarship/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: mega2-marx-manuscripts-guide
+  title: MEGA2 and the Marx Manuscripts
+  url: /2013/07/01/mega2-marx-manuscripts-guide/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
 stopping-diego-maradona:
 - slug: stopping-neymar
   title: How Defenders Stopped Neymar
@@ -93271,6 +93346,31 @@ gone-with-the-wind-epic-controversy:
   url: /2020/11/01/the-social-network-digital-age-themes/
   category: leisure
   image: /assets/images/blog/blog-104.webp
+  lang: en
+how-to-write-a-marxism-essay:
+- slug: critiques-of-marxism-exam-answers
+  title: 'Critiques of Marxism: Exam Guide'
+  url: /2019/12/15/critiques-of-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-91.webp
+  lang: en
+- slug: marxism-for-upsc-guide
+  title: 'Marxism for UPSC: PSIR and Sociology'
+  url: /2018/04/01/marxism-for-upsc-guide/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: marxism-in-india-exam-answers
+  title: 'Marxism in India: Exam Answer Guide'
+  url: /2018/04/15/marxism-in-india-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
+- slug: marxism-in-china-exam-answers
+  title: 'Marxism in China: Exam Guide'
+  url: /2018/09/15/marxism-in-china-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-63.webp
   lang: en
 stopping-arjen-robben:
 - slug: stopping-neymar
@@ -93472,6 +93572,31 @@ stopping-franck-ribery:
   category: leisure
   image: /assets/images/blog/blog-84.webp
   lang: en
+teaching-marxism-in-schools:
+- slug: student-misconceptions-marxism
+  title: Student Misconceptions About Marxism
+  url: /2021/11/15/student-misconceptions-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
+- slug: debating-marxism-in-class
+  title: Debating Marxism Fairly in the Classroom
+  url: /2022/01/01/debating-marxism-in-class/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: teaching-ideology-in-the-classroom
+  title: Teaching Ideology Without Preaching
+  url: /2012/06/15/teaching-ideology-in-the-classroom/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: teaching-alienation-to-students
+  title: Teaching Alienation to Students
+  url: /2011/08/15/teaching-alienation-to-students/
+  category: leisure
+  image: /assets/images/blog/blog-32.webp
+  lang: en
 infosys-digital-careers-cloud-data-ai:
 - slug: infosys-salary-structure
   title: 'Infosys Salary Structure: CTC and In-Hand Breakdown'
@@ -93653,6 +93778,31 @@ stopping-neymar:
   category: leisure
   image: /assets/images/blog/blog-12.webp
   lang: en
+student-misconceptions-marxism:
+- slug: teaching-marxism-in-schools
+  title: Teaching Marxism in Schools
+  url: /2021/11/01/teaching-marxism-in-schools/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: debating-marxism-in-class
+  title: Debating Marxism Fairly in the Classroom
+  url: /2022/01/01/debating-marxism-in-class/
+  category: leisure
+  image: /assets/images/blog/blog-07.webp
+  lang: en
+- slug: common-student-misconceptions
+  title: Common Student Misconceptions About the Play, Corrected
+  url: /2030/02/01/common-student-misconceptions/
+  category: leisure
+  image: /assets/images/blog/blog-49.webp
+  lang: en
+- slug: marxism-and-education-theory
+  title: Marxism and Education Theory
+  url: /2021/05/01/marxism-and-education-theory/
+  category: leisure
+  image: /assets/images/blog/blog-52.webp
+  lang: en
 infosys-work-culture-onsite-exit:
 - slug: infosys-work-culture-onsite-bench-exit-guide
   title: Infosys Bench Survival, Onsite Selection, and Resignation
@@ -93752,6 +93902,31 @@ foia-amendments-history:
   url: /2020/12/15/freedom-to-farm-act-1996-guide/
   category: industry
   image: /assets/images/blog/blog-69.webp
+  lang: en
+marxism-competitive-exams-strategy:
+- slug: marxism-for-upsc-guide
+  title: 'Marxism for UPSC: PSIR and Sociology'
+  url: /2018/04/01/marxism-for-upsc-guide/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: marxism-imperialism-exam-answers
+  title: 'Marxism and Imperialism: Exam Guide'
+  url: /2017/06/15/marxism-imperialism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: marxism-in-india-exam-answers
+  title: 'Marxism in India: Exam Answer Guide'
+  url: /2018/04/15/marxism-in-india-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-59.webp
+  lang: en
+- slug: critiques-of-marxism-exam-answers
+  title: 'Critiques of Marxism: Exam Guide'
+  url: /2019/12/15/critiques-of-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-91.webp
   lang: en
 seven-samurai-kurosawa-influence:
 - slug: saving-private-ryan-combat-realism
@@ -93903,6 +94078,31 @@ campaign-finance-law-impact:
   category: industry
   image: /assets/images/blog/blog-75.webp
   lang: en
+citing-marx-and-engels:
+- slug: marx-engels-authorship-question
+  title: The Marx and Engels Authorship Question
+  url: /2013/06/01/marx-engels-authorship-question/
+  category: leisure
+  image: /assets/images/blog/blog-104.webp
+  lang: en
+- slug: mega2-marx-manuscripts-guide
+  title: MEGA2 and the Marx Manuscripts
+  url: /2013/07/01/mega2-marx-manuscripts-guide/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: friedrich-engels-intellectual-profile
+  title: 'Friedrich Engels: More Than a Co-Author'
+  url: /2013/05/15/friedrich-engels-intellectual-profile/
+  category: leisure
+  image: /assets/images/blog/blog-37.webp
+  lang: en
+- slug: engels-origin-of-the-family-guide
+  title: 'Engels on the Family: A Reader''s Guide'
+  url: /2016/11/01/engels-origin-of-the-family-guide/
+  category: leisure
+  image: /assets/images/blog/blog-18.webp
+  lang: en
 mulholland-drive-lynch-reappraisal:
 - slug: blue-velvet-lynch-suburban-darkness
   title: Blue Velvet and the Birth of the Lynchian Nightmare
@@ -94002,6 +94202,31 @@ infosys-salary-structure:
   url: /2021/07/05/infosys-lateral-hiring-guide/
   category: industry
   image: /assets/images/blog/blog-97.webp
+  lang: en
+debating-marxism-in-class:
+- slug: teaching-marxism-in-schools
+  title: Teaching Marxism in Schools
+  url: /2021/11/01/teaching-marxism-in-schools/
+  category: leisure
+  image: /assets/images/blog/blog-94.webp
+  lang: en
+- slug: student-misconceptions-marxism
+  title: Student Misconceptions About Marxism
+  url: /2021/11/15/student-misconceptions-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
+- slug: marxism-and-education-theory
+  title: Marxism and Education Theory
+  url: /2021/05/01/marxism-and-education-theory/
+  category: leisure
+  image: /assets/images/blog/blog-52.webp
+  lang: en
+- slug: marxism-and-microfoundations
+  title: Does Marxism Need Micro-Foundations?
+  url: /2020/03/15/marxism-and-microfoundations/
+  category: leisure
+  image: /assets/images/blog/blog-16.webp
   lang: en
 feca-vs-bcra-campaign-law:
 - slug: bipartisan-campaign-reform-act-2002
@@ -94327,6 +94552,31 @@ foia-agency-implementation:
   url: /2021/10/15/ethics-in-government-act-1978-guide/
   category: industry
   image: /assets/images/blog/blog-09.webp
+  lang: en
+marxism-revision-guide:
+- slug: critiques-of-marxism-exam-answers
+  title: 'Critiques of Marxism: Exam Guide'
+  url: /2019/12/15/critiques-of-marxism-exam-answers/
+  category: leisure
+  image: /assets/images/blog/blog-91.webp
+  lang: en
+- slug: marxism-for-upsc-guide
+  title: 'Marxism for UPSC: PSIR and Sociology'
+  url: /2018/04/01/marxism-for-upsc-guide/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: how-to-write-a-marxism-essay
+  title: How to Write a Marxism Essay
+  url: /2021/10/15/how-to-write-a-marxism-essay/
+  category: leisure
+  image: /assets/images/blog/blog-114.webp
+  lang: en
+- slug: marxism-competitive-exams-strategy
+  title: 'Marxism in Competitive Exams: A Strategy'
+  url: /2021/12/01/marxism-competitive-exams-strategy/
+  category: leisure
+  image: /assets/images/blog/blog-22.webp
   lang: en
 nashville-altman-ensemble-music:
 - slug: american-graffiti-film-school-generation
@@ -94665,6 +94915,31 @@ how-a-bill-becomes-law-india:
   category: industry
   image: /assets/images/blog/blog-15.webp
   lang: en
+marxism-in-political-discourse:
+- slug: myths-about-marxism-corrected
+  title: Myths About Marxism, Corrected
+  url: /2022/06/15/myths-about-marxism-corrected/
+  category: leisure
+  image: /assets/images/blog/blog-79.webp
+  lang: en
+- slug: marxism-and-social-movements
+  title: Marxism and Contemporary Social Movements
+  url: /2022/04/01/marxism-and-social-movements/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
+- slug: marxism-for-journalists
+  title: Marxism for Journalists and Analysts
+  url: /2022/05/15/marxism-for-journalists/
+  category: leisure
+  image: /assets/images/blog/blog-35.webp
+  lang: en
+- slug: gramsci-reception-and-misreadings
+  title: How Gramsci Was Read and Misread
+  url: /2015/05/01/gramsci-reception-and-misreadings/
+  category: leisure
+  image: /assets/images/blog/blog-28.webp
+  lang: en
 romeo-and-juliet-fate-or-character-tragedy:
 - slug: is-fate-real-or-just-rhetoric
   title: Is Fate Real in the Play or Just Rhetoric? The Evidence
@@ -94864,6 +95139,31 @@ fitzcarraldo-herzog-production-saga:
   url: /2018/02/15/raiders-lost-ark-adventure-blockbuster/
   category: leisure
   image: /assets/images/blog/blog-01.webp
+  lang: en
+is-marxism-still-relevant:
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
+- slug: marxism-and-ecological-limits
+  title: Can Marxism Handle Ecological Limits?
+  url: /2017/10/15/marxism-and-ecological-limits/
+  category: leisure
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+- slug: marxism-and-authoritarianism
+  title: 'Marxism and Authoritarianism: The Charge'
+  url: /2019/07/01/marxism-and-authoritarianism/
+  category: leisure
+  image: /assets/images/blog/blog-67.webp
+  lang: en
+- slug: is-marxism-a-science
+  title: Is Marxism a Science or a Faith?
+  url: /2019/10/01/is-marxism-a-science/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
   lang: en
 money-bill-vs-finance-bill-india:
 - slug: state-reorganisation-india-guide
@@ -95096,6 +95396,31 @@ ordinance-making-power-india:
   category: industry
   image: /assets/images/blog/blog-15.webp
   lang: en
+post-marxism-explained:
+- slug: marxism-in-japan-and-korea
+  title: Marxism in Japan and Korea
+  url: /2018/08/15/marxism-in-japan-and-korea/
+  category: leisure
+  image: /assets/images/blog/blog-26.webp
+  lang: en
+- slug: analytical-marxism-and-dialectics
+  title: Analytical Marxism and Anti-Dialectics
+  url: /2012/10/01/analytical-marxism-and-dialectics/
+  category: leisure
+  image: /assets/images/blog/blog-49.webp
+  lang: en
+- slug: marxism-in-india-complete-guide
+  title: 'Marxism in India: The Complete Guide'
+  url: /2017/12/01/marxism-in-india-complete-guide/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: analytical-marxism-complete-guide
+  title: 'Analytical Marxism: The Complete Guide'
+  url: /2020/01/01/analytical-marxism-complete-guide/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
 tree-of-life-malick-auteur-summit:
 - slug: seventh-seal-bergman-mortality
   title: 'The Seventh Seal: Death, Faith and the Silent God'
@@ -95320,6 +95645,31 @@ conference-committees-explained:
   url: /2022/02/15/filibuster-and-cloture-explained/
   category: industry
   image: /assets/images/blog/blog-15.webp
+  lang: en
+marxist-revival-in-academia:
+- slug: future-of-marxist-scholarship
+  title: The Future of Marxist Scholarship
+  url: /2022/06/01/future-of-marxist-scholarship/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: marxism-in-political-discourse
+  title: Marxism in Popular Political Discourse
+  url: /2022/02/01/marxism-in-political-discourse/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: gramsci-reception-and-misreadings
+  title: How Gramsci Was Read and Misread
+  url: /2015/05/01/gramsci-reception-and-misreadings/
+  category: leisure
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: myths-about-marxism-corrected
+  title: Myths About Marxism, Corrected
+  url: /2022/06/15/myths-about-marxism-corrected/
+  category: leisure
+  image: /assets/images/blog/blog-79.webp
   lang: en
 ordinance-repromulgation-judgment:
 - slug: electoral-bonds-supreme-court-judgment
@@ -95571,6 +95921,31 @@ capulet-montague-feud-explained:
   category: leisure
   image: /assets/images/blog/blog-13.webp
   lang: en
+marxism-and-social-movements:
+- slug: marxism-vs-social-democracy
+  title: Marxism vs Social Democracy
+  url: /2019/11/15/marxism-vs-social-democracy/
+  category: leisure
+  image: /assets/images/blog/blog-50.webp
+  lang: en
+- slug: marxism-vs-democratic-socialism
+  title: Marxism vs Democratic Socialism
+  url: /2022/04/15/marxism-vs-democratic-socialism/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: what-marxism-got-right-and-wrong
+  title: What Marxism Got Right and Wrong
+  url: /2022/05/01/what-marxism-got-right-and-wrong/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
+- slug: marxism-latin-america-guide
+  title: 'Marxism in Latin America: A Complete Guide'
+  url: /2018/10/01/marxism-latin-america-guide/
+  category: leisure
+  image: /assets/images/blog/blog-84.webp
+  lang: en
 parliamentary-committees-bill-scrutiny:
 - slug: how-a-bill-becomes-law-india
   title: 'How a Bill Becomes Law in India: Stages, Assent and Delay'
@@ -95751,6 +96126,31 @@ great-gatsby-epigraph-meaning:
   url: /2022/02/14/great-gatsby-symbols-complete-guide/
   category: leisure
   image: /assets/images/blog/blog-12.webp
+  lang: en
+marxism-vs-democratic-socialism:
+- slug: marxism-vs-social-democracy
+  title: Marxism vs Social Democracy
+  url: /2019/11/15/marxism-vs-social-democracy/
+  category: leisure
+  image: /assets/images/blog/blog-50.webp
+  lang: en
+- slug: marxism-vs-postcolonial-theory
+  title: Marxism vs Postcolonial Theory
+  url: /2017/05/15/marxism-vs-postcolonial-theory/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
+- slug: analytical-vs-classical-marxism
+  title: Analytical vs Classical Marxism
+  url: /2020/04/01/analytical-vs-classical-marxism/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: marxism-and-democracy-critique
+  title: Does Marxism Have a Theory of Democracy?
+  url: /2013/03/15/marxism-and-democracy-critique/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 nehru-era-legislation-india:
 - slug: states-reorganisation-act-1956-explained
@@ -96095,6 +96495,31 @@ how-to-read-a-federal-statute:
   category: industry
   image: /assets/images/blog/blog-60.webp
   lang: en
+what-marxism-got-right-and-wrong:
+- slug: is-marxism-still-relevant
+  title: Is Marxism Still Relevant?
+  url: /2022/02/15/is-marxism-still-relevant/
+  category: leisure
+  image: /assets/images/blog/blog-04.webp
+  lang: en
+- slug: analytical-marxism-criticisms
+  title: What Analytical Marxism Got Wrong
+  url: /2020/05/01/analytical-marxism-criticisms/
+  category: leisure
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+- slug: marxism-and-authoritarianism
+  title: 'Marxism and Authoritarianism: The Charge'
+  url: /2019/07/01/marxism-and-authoritarianism/
+  category: leisure
+  image: /assets/images/blog/blog-67.webp
+  lang: en
+- slug: is-marxism-a-science
+  title: Is Marxism a Science or a Faith?
+  url: /2019/10/01/is-marxism-a-science/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
+  lang: en
 azure-logic-apps-deep-dive:
 - slug: azure-serverless-architecture
   title: Serverless Architecture with Azure Functions
@@ -96300,6 +96725,31 @@ finding-legislative-history-sources:
   url: /2022/02/15/filibuster-and-cloture-explained/
   category: industry
   image: /assets/images/blog/blog-15.webp
+  lang: en
+marxism-for-journalists:
+- slug: marxism-and-social-movements
+  title: Marxism and Contemporary Social Movements
+  url: /2022/04/01/marxism-and-social-movements/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
+  lang: en
+- slug: marxism-in-political-discourse
+  title: Marxism in Popular Political Discourse
+  url: /2022/02/01/marxism-in-political-discourse/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: marxist-reading-of-a-novel
+  title: How to Do a Marxist Reading of a Novel
+  url: /2020/08/01/marxist-reading-of-a-novel/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: culture-industry-explained
+  title: The Culture Industry Explained
+  url: /2015/07/15/culture-industry-explained/
+  category: leisure
+  image: /assets/images/blog/blog-85.webp
   lang: en
 azure-resource-manager-arm-explained:
 - slug: fix-azure-deployment-conflict
@@ -96531,6 +96981,31 @@ great-gatsby-opening-explained:
   url: /2025/01/06/gatsby-alienation-city/
   category: leisure
   image: /assets/images/blog/blog-68.webp
+  lang: en
+future-of-marxist-scholarship:
+- slug: marxist-revival-in-academia
+  title: The Marxist Revival in Academia
+  url: /2022/03/15/marxist-revival-in-academia/
+  category: leisure
+  image: /assets/images/blog/blog-42.webp
+  lang: en
+- slug: citing-marx-and-engels
+  title: How to Cite Marx and Engels Correctly
+  url: /2021/12/15/citing-marx-and-engels/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+- slug: researching-marxism-sources
+  title: 'Researching Marxism: Sources and Archives'
+  url: /2021/10/01/researching-marxism-sources/
+  category: leisure
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: western-marxism-reading-guide
+  title: 'Reading Western Marxism: A Source Guide'
+  url: /2016/03/15/western-marxism-reading-guide/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
   lang: en
 private-member-bills-repeal-india:
 - slug: companies-act-1956-replacement
@@ -96787,6 +97262,31 @@ indian-legislation-master-revision-guide:
   url: /2017/12/15/representation-of-people-act-1951/
   category: industry
   image: /assets/images/blog/blog-50.webp
+  lang: en
+myths-about-marxism-corrected:
+- slug: marxism-in-political-discourse
+  title: Marxism in Popular Political Discourse
+  url: /2022/02/01/marxism-in-political-discourse/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
+- slug: marxist-revival-in-academia
+  title: The Marxist Revival in Academia
+  url: /2022/03/15/marxist-revival-in-academia/
+  category: leisure
+  image: /assets/images/blog/blog-42.webp
+  lang: en
+- slug: gramsci-reception-and-misreadings
+  title: How Gramsci Was Read and Misread
+  url: /2015/05/01/gramsci-reception-and-misreadings/
+  category: leisure
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: rational-choice-marxism-sources
+  title: 'Rational Choice Marxism: A Source Guide'
+  url: /2020/05/15/rational-choice-marxism-sources/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
   lang: en
 us-legislation-study-guide:
 - slug: us-infrastructure-legislation-history
@@ -136280,11 +136780,11 @@ how-contactless-payments-work:
   category: technology
   image: /assets/images/blog/blog-74.webp
   lang: en
-- slug: azure-zero-trust-architecture
-  title: Azure Zero Trust Architecture Explained
-  url: /2024/02/05/azure-zero-trust-architecture/
+- slug: how-webhooks-work
+  title: 'How Webhooks Work: The Signed Callback Between Systems'
+  url: /2026/12/03/how-webhooks-work/
   category: technology
-  image: /assets/images/blog/blog-57.webp
+  image: /assets/images/blog/blog-83.webp
   lang: en
 gatsby-vagueness-mystery:
 - slug: gatsby-modernist-technique
@@ -137055,6 +137555,12 @@ how-universal-service-fund-works:
   category: industry
   image: /assets/images/blog/blog-28.webp
   lang: en
+- slug: how-frand-licensing-works
+  title: 'How FRAND Licensing Works: Pricing a Standard''s Patents'
+  url: /2026/12/04/how-frand-licensing-works/
+  category: industry
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 - slug: trai-act-telecom-regulation-india
   title: 'TRAI Act 1997: The Regulator That Recommends and Binds'
   url: /2019/07/15/trai-act-telecom-regulation-india/
@@ -137067,18 +137573,18 @@ how-universal-service-fund-works:
   category: industry
   image: /assets/images/blog/blog-82.webp
   lang: en
-- slug: technology-law-india-complete-guide
-  title: 'Technology Law in India: The Complete Guide to the Acts'
-  url: /2019/03/01/technology-law-india-complete-guide/
-  category: industry
-  image: /assets/images/blog/blog-52.webp
-  lang: en
 how-sample-return-missions-work:
 - slug: how-orbital-data-centers-work
   title: 'How Orbital Data Centers Work: Power, Heat and Light'
   url: /2026/11/28/how-orbital-data-centers-work/
   category: technology
   image: /assets/images/blog/blog-101.webp
+  lang: en
+- slug: how-webhooks-work
+  title: 'How Webhooks Work: The Signed Callback Between Systems'
+  url: /2026/12/03/how-webhooks-work/
+  category: technology
+  image: /assets/images/blog/blog-83.webp
   lang: en
 - slug: jagadish-chandra-bose-contributions
   title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
@@ -137091,12 +137597,6 @@ how-sample-return-missions-work:
   url: /2026/10/21/how-digital-cinema-packages-work/
   category: technology
   image: /assets/images/blog/blog-113.webp
-  lang: en
-- slug: how-ancient-dna-works
-  title: 'How Ancient DNA Works: Reading Genomes From Old Bones'
-  url: /2026/10/23/how-ancient-dna-works/
-  category: technology
-  image: /assets/images/blog/blog-73.webp
   lang: en
 jazz-age-great-gatsby:
 - slug: 1920s-explain-gatsby
@@ -137274,6 +137774,12 @@ how-ancient-dna-works:
   image: /assets/images/blog/blog-107.webp
   lang: en
 how-copyright-termination-rights-work:
+- slug: how-frand-licensing-works
+  title: 'How FRAND Licensing Works: Pricing a Standard''s Patents'
+  url: /2026/12/04/how-frand-licensing-works/
+  category: industry
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 - slug: patent-copyright-trademark-comparison
   title: 'Patent, Copyright and Trade Mark Compared: A Decision Guide'
   url: /2019/12/15/patent-copyright-trademark-comparison/
@@ -137291,12 +137797,6 @@ how-copyright-termination-rights-work:
   url: /2019/12/01/designs-act-2000-india-explained/
   category: industry
   image: /assets/images/blog/blog-117.webp
-  lang: en
-- slug: copyright-amendment-act-2012-explained
-  title: 'Copyright (Amendment) Act 2012: Royalties and Streaming'
-  url: /2019/10/15/copyright-amendment-act-2012-explained/
-  category: industry
-  image: /assets/images/blog/blog-83.webp
   lang: en
 how-literary-retranslation-works:
 - slug: how-booker-prize-works
@@ -138298,19 +138798,25 @@ nightjar-inert-house-013:
   category: leisure
   image: /assets/images/blog/blog-90.webp
   lang: en
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
   url: /2026/11/20/nightjar-badge-and-burn-020/
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
-- slug: nightjar-courier-not-maker-021
-  title: 'Nightjar: The Courier Who Had Never Met Any Maker At All'
-  url: /2026/11/21/nightjar-courier-not-maker-021/
-  category: leisure
-  image: /assets/images/blog/blog-63.webp
-  lang: en
 how-cascading-failures-work-in-cloud-systems:
+- slug: how-webhooks-work
+  title: 'How Webhooks Work: The Signed Callback Between Systems'
+  url: /2026/12/03/how-webhooks-work/
+  category: technology
+  image: /assets/images/blog/blog-83.webp
+  lang: en
 - slug: how-neoclouds-work
   title: 'How Neoclouds Work: Renting GPU Capacity by the Cluster'
   url: /2026/11/07/how-neoclouds-work/
@@ -138329,36 +138835,30 @@ how-cascading-failures-work-in-cloud-systems:
   category: technology
   image: /assets/images/blog/blog-107.webp
   lang: en
-- slug: how-ransomware-recovery-works
-  title: 'How Ransomware Recovery Works: Backups That Survive Attack'
-  url: /2026/10/15/how-ransomware-recovery-works/
-  category: technology
-  image: /assets/images/blog/blog-79.webp
-  lang: en
 nightjar-carrowmere-run-014:
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
 - slug: nightjar-foundry-list-015
   title: 'Nightjar: Four Foundries and the One That Sells Quietly'
   url: /2026/11/15/nightjar-foundry-list-015/
   category: leisure
   image: /assets/images/blog/blog-90.webp
   lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
 - slug: nightjar-nine-movements-028
   title: 'Nightjar: Nine Movements and One Unaccounted Night'
   url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
   image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-badge-and-burn-020
-  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
-  url: /2026/11/20/nightjar-badge-and-burn-020/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: nightjar-living-example-019
-  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
-  url: /2026/11/19/nightjar-living-example-019/
-  category: leisure
-  image: /assets/images/blog/blog-47.webp
   lang: en
 how-cinematography-works:
 - slug: how-production-design-works
@@ -138448,17 +138948,17 @@ nightjar-scour-crossing-016:
   category: leisure
   image: /assets/images/blog/blog-44.webp
   lang: en
-- slug: nightjar-lawful-purchase-024
-  title: 'Nightjar: A Lawful Purchase With the Accord''s Own Paper'
-  url: /2026/11/24/nightjar-lawful-purchase-024/
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
   category: leisure
-  image: /assets/images/blog/blog-98.webp
+  image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
+  image: /assets/images/blog/blog-55.webp
   lang: en
 zelda-fitzgerald-gatsby:
 - slug: fitzgerald-life-shaped-gatsby
@@ -138517,29 +139017,29 @@ how-federal-reserve-master-accounts-work:
   image: /assets/images/blog/blog-63.webp
   lang: en
 nightjar-oversight-file-017:
-- slug: nightjar-taken-first-022
-  title: 'Nightjar: The Man That Somebody Else Took First of All'
-  url: /2026/11/22/nightjar-taken-first-022/
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
   category: leisure
-  image: /assets/images/blog/blog-76.webp
+  image: /assets/images/blog/blog-55.webp
   lang: en
-- slug: nightjar-carrowmere-run-014
-  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
-  url: /2026/11/14/nightjar-carrowmere-run-014/
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
   category: leisure
-  image: /assets/images/blog/blog-70.webp
+  image: /assets/images/blog/blog-99.webp
   lang: en
-- slug: nightjar-marked-hands-018
-  title: 'Nightjar: Marked Hands and the Men Who Keep Them Hidden'
-  url: /2026/11/18/nightjar-marked-hands-018/
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
   category: leisure
-  image: /assets/images/blog/blog-44.webp
+  image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-living-example-019
-  title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
-  url: /2026/11/19/nightjar-living-example-019/
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
   category: leisure
-  image: /assets/images/blog/blog-47.webp
+  image: /assets/images/blog/blog-108.webp
   lang: en
 how-government-speech-doctrine-works:
 - slug: how-presidential-removal-power-works
@@ -138565,6 +139065,12 @@ how-government-speech-doctrine-works:
   url: /2026/12/01/how-implied-causes-of-action-work/
   category: industry
   image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: how-service-of-process-works
+  title: 'How Service of Process Works: Notice Before Judgment'
+  url: /2026/11/22/how-service-of-process-works/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
   lang: en
 nightjar-marked-hands-018:
 - slug: nightjar-courier-not-maker-021
@@ -138635,11 +139141,11 @@ nightjar-living-example-019:
   category: leisure
   image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: nightjar-requisition-chain-026
-  title: 'Nightjar: The Requisition Chain and the Warm Chair'
-  url: /2026/11/26/nightjar-requisition-chain-026/
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
   category: leisure
-  image: /assets/images/blog/blog-17.webp
+  image: /assets/images/blog/blog-108.webp
   lang: en
 ac-bradley-excluded-romeo-and-juliet:
 - slug: romeo-and-juliet-shakespeare-first-tragedy
@@ -138698,23 +139204,23 @@ nightjar-badge-and-burn-020:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
 - slug: nightjar-unowned-signature-025
   title: 'Nightjar: The Signature That Nobody At All Will Own'
   url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
   image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-nine-movements-028
-  title: 'Nightjar: Nine Movements and One Unaccounted Night'
-  url: /2026/11/28/nightjar-nine-movements-028/
-  category: leisure
-  image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-requisition-chain-026
-  title: 'Nightjar: The Requisition Chain and the Warm Chair'
-  url: /2026/11/26/nightjar-requisition-chain-026/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
   lang: en
 boeing-layoffs:
 - slug: pepsico-layoffs
@@ -138873,23 +139379,23 @@ nightjar-taken-first-022:
   category: leisure
   image: /assets/images/blog/blog-56.webp
   lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
 - slug: nightjar-living-example-019
   title: 'Nightjar: A Living Example in the Wharf Night Infirmary'
   url: /2026/11/19/nightjar-living-example-019/
   category: leisure
   image: /assets/images/blog/blog-47.webp
-  lang: en
-- slug: nightjar-badge-and-burn-020
-  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
-  url: /2026/11/20/nightjar-badge-and-burn-020/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: nightjar-innocent-account-029
-  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
-  url: /2026/11/29/nightjar-innocent-account-029/
-  category: leisure
-  image: /assets/images/blog/blog-03.webp
   lang: en
 fitzgerald-life-shaped-gatsby:
 - slug: gatsby-vs-tender-is-the-night
@@ -138985,17 +139491,17 @@ how-app-store-commissions-work:
   category: industry
   image: /assets/images/blog/blog-20.webp
   lang: en
+- slug: warren-buffett-investing-method
+  title: How Warren Buffett Built Berkshire Hathaway by Buying Well
+  url: /2026/12/02/warren-buffett-investing-method/
+  category: industry
+  image: /assets/images/blog/blog-62.webp
+  lang: en
 - slug: digital-sat-bluebook-app-complete-guide
   title: 'Bluebook App: The Complete Guide'
   url: /1996/02/05/digital-sat-bluebook-app-complete-guide/
   category: industry
   image: /assets/images/blog/blog-109.webp
-  lang: en
-- slug: h1b-fee-ruling-economic-stakes
-  title: 'H-1B Fee Ruling: The Economic Stakes the Court Weighed'
-  url: /2026/07/11/h1b-fee-ruling-economic-stakes/
-  category: industry
-  image: /assets/images/blog/blog-103.webp
   lang: en
 nightjar-lawful-purchase-024:
 - slug: nightjar-courier-not-maker-021
@@ -139029,6 +139535,12 @@ how-public-trust-doctrine-works:
   category: industry
   image: /assets/images/blog/blog-108.webp
   lang: en
+- slug: how-frand-licensing-works
+  title: 'How FRAND Licensing Works: Pricing a Standard''s Patents'
+  url: /2026/12/04/how-frand-licensing-works/
+  category: industry
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 - slug: how-implied-causes-of-action-work
   title: How Implied Causes of Action Work in Federal Courts
   url: /2026/12/01/how-implied-causes-of-action-work/
@@ -139040,12 +139552,6 @@ how-public-trust-doctrine-works:
   url: /2026/11/13/how-presidential-removal-power-works/
   category: industry
   image: /assets/images/blog/blog-02.webp
-  lang: en
-- slug: how-service-of-process-works
-  title: 'How Service of Process Works: Notice Before Judgment'
-  url: /2026/11/22/how-service-of-process-works/
-  category: industry
-  image: /assets/images/blog/blog-23.webp
   lang: en
 nightjar-unowned-signature-025:
 - slug: nightjar-badge-and-burn-020
@@ -139060,17 +139566,17 @@ nightjar-unowned-signature-025:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
 - slug: nightjar-nine-movements-028
   title: 'Nightjar: Nine Movements and One Unaccounted Night'
   url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
   image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-requisition-chain-026
-  title: 'Nightjar: The Requisition Chain and the Warm Chair'
-  url: /2026/11/26/nightjar-requisition-chain-026/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
   lang: en
 how-production-design-works:
 - slug: how-cinematography-works
@@ -139360,6 +139866,12 @@ nightjar-covering-fire-030:
   category: leisure
   image: /assets/images/blog/blog-76.webp
   lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
 - slug: nightjar-requisition-chain-026
   title: 'Nightjar: The Requisition Chain and the Warm Chair'
   url: /2026/11/26/nightjar-requisition-chain-026/
@@ -139371,12 +139883,6 @@ nightjar-covering-fire-030:
   url: /2026/11/28/nightjar-nine-movements-028/
   category: leisure
   image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-innocent-account-029
-  title: 'Nightjar: The Innocent Account of an Unrecorded Night'
-  url: /2026/11/29/nightjar-innocent-account-029/
-  category: leisure
-  image: /assets/images/blog/blog-03.webp
   lang: en
 cost-of-arming-ukraine-from-poland:
 - slug: what-poland-learned-from-ukraine
@@ -139428,6 +139934,131 @@ how-implied-causes-of-action-work:
   category: industry
   image: /assets/images/blog/blog-108.webp
   lang: en
+nightjar-teshkar-opening-031:
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+- slug: nightjar-badge-and-burn-020
+  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
+  url: /2026/11/20/nightjar-badge-and-burn-020/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+nightjar-first-solo-032:
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+- slug: nightjar-carrowmere-run-014
+  title: 'Nightjar: The Carrowmere Run and the Stamped Alloy Crates'
+  url: /2026/11/14/nightjar-carrowmere-run-014/
+  category: leisure
+  image: /assets/images/blog/blog-70.webp
+  lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+warren-buffett-investing-method:
+- slug: insurance-act-1938-reform-india
+  title: The Insurance Act 1938 and a Century of Sector Reform
+  url: /2021/01/15/insurance-act-1938-reform-india/
+  category: industry
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+- slug: ap-classes-for-business-finance
+  title: AP Classes for Business and Finance Careers
+  url: /2006/04/12/ap-classes-for-business-finance/
+  category: industry
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+- slug: irdai-act-1999-explained
+  title: 'The IRDAI Act 1999: India''s Insurance Regulator Explained'
+  url: /2021/02/01/irdai-act-1999-explained/
+  category: industry
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: how-app-store-commissions-work
+  title: 'How App Store Commissions Work: The Thirty Percent Cut'
+  url: /2026/11/24/how-app-store-commissions-work/
+  category: industry
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+how-webhooks-work:
+- slug: how-cascading-failures-work-in-cloud-systems
+  title: How Cascading Failures Work Inside Large Cloud Systems
+  url: /2026/11/14/how-cascading-failures-work-in-cloud-systems/
+  category: technology
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: how-data-centers-work
+  title: 'How Data Centers Work: Power, Cooling, and the Internet'
+  url: /2026/10/07/how-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: azure-logic-apps-deep-dive
+  title: 'Azure Logic Apps: The Engineering Deep Dive'
+  url: /2022/05/02/azure-logic-apps-deep-dive/
+  category: technology
+  image: /assets/images/blog/blog-13.webp
+  lang: en
+- slug: azure-event-driven-architecture
+  title: 'Event-Driven Architecture on Azure: A Design Guide'
+  url: /2024/04/22/azure-event-driven-architecture/
+  category: technology
+  image: /assets/images/blog/blog-44.webp
+  lang: en
+nightjar-allowed-to-run-033:
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: nightjar-taken-first-022
+  title: 'Nightjar: The Man That Somebody Else Took First of All'
+  url: /2026/11/22/nightjar-taken-first-022/
+  category: leisure
+  image: /assets/images/blog/blog-76.webp
+  lang: en
+- slug: nightjar-badge-and-burn-020
+  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
+  url: /2026/11/20/nightjar-badge-and-burn-020/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
 harry-levin-form-and-formality:
 - slug: goldberg-open-rs-queer-theory
   title: 'Jonathan Goldberg''s ''Open Rs'': The Queer Theory Landmark'
@@ -139452,6 +140083,56 @@ harry-levin-form-and-formality:
   url: /2026/12/18/coppelia-kahn-coming-of-age-verona/
   category: leisure
   image: /assets/images/blog/blog-12.webp
+  lang: en
+how-frand-licensing-works:
+- slug: how-copyright-termination-rights-work
+  title: 'How Copyright Termination Rights Work: Reclaiming a Work'
+  url: /2026/10/24/how-copyright-termination-rights-work/
+  category: industry
+  image: /assets/images/blog/blog-45.webp
+  lang: en
+- slug: how-public-trust-doctrine-works
+  title: 'How the Public Trust Doctrine Works: Tidelands and Access'
+  url: /2026/11/25/how-public-trust-doctrine-works/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: telecommunications-act-1996-guide
+  title: How the Telecommunications Act of 1996 Remade American Media
+  url: /2017/07/01/telecommunications-act-1996-guide/
+  category: industry
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+- slug: bayh-dole-university-research-impact
+  title: What Bayh-Dole Did to University Research and Patents
+  url: /2017/04/15/bayh-dole-university-research-impact/
+  category: industry
+  image: /assets/images/blog/blog-97.webp
+  lang: en
+nightjar-house-of-quiet-034:
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: nightjar-oversight-file-017
+  title: 'Nightjar: The Oversight File With Her Own Name on It'
+  url: /2026/11/17/nightjar-oversight-file-017/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
   lang: en
 real-models-for-gatsby:
 - slug: james-gatz-before-gatsby

@@ -9,7 +9,7 @@ excerpt: "Reni Vosk holds a protection detail alone in a mountain town, four hou
 image: "/assets/images/blog/blog-93.webp"
 reading_time: 91
 author: "chloe-martin"
-last_updated: 2026-12-02
+last_updated: 2026-12-05
 lang: en
 ---
 ## Cold Open

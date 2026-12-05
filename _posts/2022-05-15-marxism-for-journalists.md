@@ -9,7 +9,7 @@ excerpt: "Marxism gives journalists seven questions and one instruction: the sev
 image: "/assets/images/blog/blog-35.webp"
 reading_time: 200
 author: "amanda-ross"
-last_updated: 2022-05-15
+last_updated: 2026-12-05
 lang: en
 ---
 Working journalists rarely lack opinions about the events crossing their desks, yet opinions seldom decide whether a finished piece holds together under hostile reading. What decides that outcome is the quality of inquiry pursued before drafting begins, the habits governing which sources get telephoned, which records get requested, which silences inside a briefing get noticed rather than politely skipped. A framework earns professional attention only insofar as it sharpens those habits. Anything else belongs to the opinion pages, where allegiance substitutes for evidence and readers sort themselves into camps before reaching the second paragraph.

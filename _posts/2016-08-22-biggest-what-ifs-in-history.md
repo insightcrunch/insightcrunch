@@ -8,7 +8,7 @@ excerpt: "Counterfactual history is not idle speculation. It reveals how histori
 tags: ["alternate-history", "what-if", "world-history", "counterfactual", "historical-analysis"]
 image: "/assets/images/blog/blog-83.webp"
 author: "insight-crunch-team"
-last_updated: 2026-07-21
+last_updated: 2026-12-05
 reading_time: 70
 lang: en
 ---

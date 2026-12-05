@@ -9,7 +9,7 @@ excerpt: "In political discourse the term often works as an epithet rather than 
 image: "/assets/images/blog/blog-72.webp"
 reading_time: 197
 author: "rachel-foster"
-last_updated: 2022-02-01
+last_updated: 2026-12-05
 lang: en
 ---
 Political discourse hands a single word two incompatible jobs, and most confusion surrounding the term Marxist grows from hearers and speakers alike failing to notice which job is being done at a given moment. One job is description. Used descriptively, the word picks out a family of claims concerning who holds productive assets, how the surplus generated in production gets divided, and how positions within that arrangement shape interests, outlooks, and conflict. The other job is alignment. Used as a badge of allegiance or a mark of exclusion, the word announces where the speaker stands and where the target supposedly belongs, while saying nothing whatsoever about any proposition the target has endorsed. A listener who cannot separate these jobs will misread nearly every exchange where the word appears, mistaking a loyalty signal for an argument and an argument for a loyalty signal, and will leave the exchange knowing less than the vocabulary seemed to promise.

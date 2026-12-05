@@ -9,7 +9,7 @@ excerpt: "Marxist scholarship advances by naming its open problems precisely: th
 image: "/assets/images/blog/blog-30.webp"
 reading_time: 200
 author: "chloe-martin"
-last_updated: 2022-06-01
+last_updated: 2026-12-05
 lang: en
 ---
 Marxist scholarship advances, when it advances at all, by stating its difficulties exactly, and this article gathers the difficulties that remain open after the whole series has done its work. Nothing here predicts where the field will travel. An agenda of unresolved questions is a different instrument from a forecast, and confusing the two has damaged much writing about the future of Marxist scholarship, because a forecast flatters the writer while an agenda obliges the reader. The pages ahead therefore name problems rather than trends. Each problem is drawn from the tradition's own unresolved business, identified as unresolved inside the cluster of articles that treated it, and each is stated precisely enough that a researcher could begin work on it, recognise progress, and recognise failure. Where the resources for tackling a problem exist, those resources are described. Where a methodological conclusion emerges from the accumulated record, that conclusion is argued rather than announced. A postgraduate deciding what to work on, a researcher choosing between projects, or a teacher mapping a syllabus onto live questions should be able to finish this article holding one problem in mind and knowing what a solution to it would have to look like.

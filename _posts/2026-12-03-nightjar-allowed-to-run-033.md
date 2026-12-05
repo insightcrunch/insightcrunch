@@ -9,7 +9,7 @@ excerpt: "Two years of inspections found the Teshkar network and left it running
 image: "/assets/images/blog/blog-108.webp"
 reading_time: 96
 author: "rachel-foster"
-last_updated: 2026-12-03
+last_updated: 2026-12-05
 lang: en
 ---
 ## Cold Open

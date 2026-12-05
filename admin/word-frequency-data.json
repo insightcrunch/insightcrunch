@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-02T01:44:24Z",
+  "generated": "2026-12-05T15:23:56Z",
   "threshold": 50,
-  "totalPosts": 5969,
-  "flaggedPosts": 3439,
+  "totalPosts": 5996,
+  "flaggedPosts": 3442,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
   "worstCount": 787,
   "worstPost": "What Analytical Marxism Got Wrong",
-  "avgTopCount": 174.3,
+  "avgTopCount": 174.7,
   "posts": [
     {
       "filename": "1995-10-24-sat-master-strategy-complete-plan.md",
@@ -233241,6 +233241,24 @@
       ]
     },
     {
+      "filename": "2021-09-01-how-to-study-marxism.md",
+      "slug": "how-to-study-marxism",
+      "title": "How to Study Marxism: A Complete Method",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21383,
+      "topWord": "reader",
+      "topCount": 378,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-09-01-how-to-study-marxism.md"
+    },
+    {
       "filename": "2021-09-01-toy-story-pixar-first-cgi-feature.md",
       "slug": "toy-story-pixar-first-cgi-feature",
       "title": "Toy Story: How the First CGI Feature Was Built",
@@ -233601,6 +233619,112 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-09-15-infosys-placement-papers.md"
+    },
+    {
+      "filename": "2021-09-15-marxism-reading-list.md",
+      "slug": "marxism-reading-list",
+      "title": "A Marxism Reading List, Beginner to Expert",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22124,
+      "topWord": "reader",
+      "topCount": 465,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-09-15-marxism-reading-list.md",
+      "flaggedWords": [
+        {
+          "word": "reader",
+          "count": 465
+        }
+      ],
+      "top20": [
+        {
+          "word": "reader",
+          "count": 465
+        },
+        {
+          "word": "route",
+          "count": 204
+        },
+        {
+          "word": "reading",
+          "count": 169
+        },
+        {
+          "word": "list",
+          "count": 169
+        },
+        {
+          "word": "corpus",
+          "count": 162
+        },
+        {
+          "word": "theory",
+          "count": 161
+        },
+        {
+          "word": "argument",
+          "count": 154
+        },
+        {
+          "word": "readers",
+          "count": 151
+        },
+        {
+          "word": "tradition",
+          "count": 137
+        },
+        {
+          "word": "article",
+          "count": 123
+        },
+        {
+          "word": "routes",
+          "count": 112
+        },
+        {
+          "word": "text",
+          "count": 104
+        },
+        {
+          "word": "whose",
+          "count": 101
+        },
+        {
+          "word": "beginner",
+          "count": 94
+        },
+        {
+          "word": "texts",
+          "count": 91
+        },
+        {
+          "word": "read",
+          "count": 84
+        },
+        {
+          "word": "author",
+          "count": 82
+        },
+        {
+          "word": "lists",
+          "count": 77
+        },
+        {
+          "word": "expositions",
+          "count": 73
+        },
+        {
+          "word": "shelf",
+          "count": 71
+        }
+      ]
     },
     {
       "filename": "2021-09-15-stopping-ronaldinho.md",
@@ -234371,6 +234495,24 @@
       ]
     },
     {
+      "filename": "2021-10-01-researching-marxism-sources.md",
+      "slug": "researching-marxism-sources",
+      "title": "Researching Marxism: Sources and Archives",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 24185,
+      "topWord": "edition",
+      "topCount": 226,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-10-01-researching-marxism-sources.md"
+    },
+    {
       "filename": "2021-10-01-stopping-diego-maradona.md",
       "slug": "stopping-diego-maradona",
       "title": "How Defenders Stopped Diego Maradona",
@@ -234635,6 +234777,24 @@
           "count": 23
         }
       ]
+    },
+    {
+      "filename": "2021-10-15-how-to-write-a-marxism-essay.md",
+      "slug": "how-to-write-a-marxism-essay",
+      "title": "How to Write a Marxism Essay",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 21150,
+      "topWord": "writer",
+      "topCount": 420,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-10-15-how-to-write-a-marxism-essay.md"
     },
     {
       "filename": "2021-10-15-stopping-arjen-robben.md",
@@ -235251,6 +235411,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-11-01-stopping-franck-ribery.md"
+    },
+    {
+      "filename": "2021-11-01-teaching-marxism-in-schools.md",
+      "slug": "teaching-marxism-in-schools",
+      "title": "Teaching Marxism in Schools",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23730,
+      "topWord": "learners",
+      "topCount": 429,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-11-01-teaching-marxism-in-schools.md"
     },
     {
       "filename": "2021-11-02-infosys-digital-careers-cloud-data-ai.md",
@@ -235923,6 +236101,24 @@
       ]
     },
     {
+      "filename": "2021-11-15-student-misconceptions-marxism.md",
+      "slug": "student-misconceptions-marxism",
+      "title": "Student Misconceptions About Marxism",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 24974,
+      "topWord": "students",
+      "topCount": 359,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-11-15-student-misconceptions-marxism.md"
+    },
+    {
       "filename": "2021-11-18-infosys-work-culture-onsite-exit.md",
       "slug": "infosys-work-culture-onsite-exit",
       "title": "Infosys Work Culture, Onsite, and Exit Guide",
@@ -236267,6 +236463,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-12-01-foia-amendments-history.md"
     },
     {
+      "filename": "2021-12-01-marxism-competitive-exams-strategy.md",
+      "slug": "marxism-competitive-exams-strategy",
+      "title": "Marxism in Competitive Exams: A Strategy",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 25097,
+      "topWord": "candidate",
+      "topCount": 262,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-12-01-marxism-competitive-exams-strategy.md"
+    },
+    {
       "filename": "2021-12-01-seven-samurai-kurosawa-influence.md",
       "slug": "seven-samurai-kurosawa-influence",
       "title": "Seven Samurai: The Template the World Borrowed",
@@ -236561,6 +236775,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-12-15-campaign-finance-law-impact.md"
+    },
+    {
+      "filename": "2021-12-15-citing-marx-and-engels.md",
+      "slug": "citing-marx-and-engels",
+      "title": "How to Cite Marx and Engels Correctly",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22470,
+      "topWord": "citation",
+      "topCount": 309,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-12-15-citing-marx-and-engels.md"
     },
     {
       "filename": "2021-12-15-mulholland-drive-lynch-reappraisal.md",
@@ -237099,6 +237331,24 @@
           "count": 28
         }
       ]
+    },
+    {
+      "filename": "2022-01-01-debating-marxism-in-class.md",
+      "slug": "debating-marxism-in-class",
+      "title": "Debating Marxism Fairly in the Classroom",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22040,
+      "topWord": "pupils",
+      "topCount": 234,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-01-01-debating-marxism-in-class.md"
     },
     {
       "filename": "2022-01-01-feca-vs-bcra-campaign-law.md",
@@ -238139,6 +238389,24 @@
       ]
     },
     {
+      "filename": "2022-01-15-marxism-revision-guide.md",
+      "slug": "marxism-revision-guide",
+      "title": "Marxism Revision Guide: Core Concepts",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23246,
+      "topWord": "chain",
+      "topCount": 365,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-01-15-marxism-revision-guide.md"
+    },
+    {
       "filename": "2022-01-15-nashville-altman-ensemble-music.md",
       "slug": "nashville-altman-ensemble-music",
       "title": "Nashville: Robert Altman's Music as the Nation Talking",
@@ -239005,6 +239273,24 @@
       ]
     },
     {
+      "filename": "2022-02-01-marxism-in-political-discourse.md",
+      "slug": "marxism-in-political-discourse",
+      "title": "Marxism in Popular Political Discourse",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23360,
+      "topWord": "speaker",
+      "topCount": 214,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-02-01-marxism-in-political-discourse.md"
+    },
+    {
       "filename": "2022-02-04-romeo-and-juliet-fate-or-character-tragedy.md",
       "slug": "romeo-and-juliet-fate-or-character-tragedy",
       "title": "Romeo and Juliet: Tragedy of Fate or of Character?",
@@ -239599,6 +239885,24 @@
           "count": 23
         }
       ]
+    },
+    {
+      "filename": "2022-02-15-is-marxism-still-relevant.md",
+      "slug": "is-marxism-still-relevant",
+      "title": "Is Marxism Still Relevant?",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23923,
+      "topWord": "framework",
+      "topCount": 231,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-02-15-is-marxism-still-relevant.md"
     },
     {
       "filename": "2022-02-15-money-bill-vs-finance-bill-india.md",
@@ -240487,6 +240791,112 @@
       ]
     },
     {
+      "filename": "2022-03-01-post-marxism-explained.md",
+      "slug": "post-marxism-explained",
+      "title": "Post-Marxism: Laclau, Mouffe and After",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22651,
+      "topWord": "school",
+      "topCount": 491,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-03-01-post-marxism-explained.md",
+      "flaggedWords": [
+        {
+          "word": "school",
+          "count": 491
+        }
+      ],
+      "top20": [
+        {
+          "word": "school",
+          "count": 491
+        },
+        {
+          "word": "theory",
+          "count": 271
+        },
+        {
+          "word": "political",
+          "count": 136
+        },
+        {
+          "word": "founding",
+          "count": 133
+        },
+        {
+          "word": "politics",
+          "count": 130
+        },
+        {
+          "word": "tradition",
+          "count": 119
+        },
+        {
+          "word": "class",
+          "count": 117
+        },
+        {
+          "word": "articulation",
+          "count": 110
+        },
+        {
+          "word": "construction",
+          "count": 109
+        },
+        {
+          "word": "whose",
+          "count": 102
+        },
+        {
+          "word": "founders",
+          "count": 101
+        },
+        {
+          "word": "itself",
+          "count": 100
+        },
+        {
+          "word": "text",
+          "count": 99
+        },
+        {
+          "word": "framework",
+          "count": 91
+        },
+        {
+          "word": "frontier",
+          "count": 89
+        },
+        {
+          "word": "demands",
+          "count": 85
+        },
+        {
+          "word": "discourse",
+          "count": 82
+        },
+        {
+          "word": "chain",
+          "count": 79
+        },
+        {
+          "word": "position",
+          "count": 77
+        },
+        {
+          "word": "critics",
+          "count": 73
+        }
+      ]
+    },
+    {
       "filename": "2022-03-01-tree-of-life-malick-auteur-summit.md",
       "slug": "tree-of-life-malick-auteur-summit",
       "title": "The Tree of Life: Malick's Auteur Vision",
@@ -241183,6 +241593,24 @@
           "count": 47
         }
       ]
+    },
+    {
+      "filename": "2022-03-15-marxist-revival-in-academia.md",
+      "slug": "marxist-revival-in-academia",
+      "title": "The Marxist Revival in Academia",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23773,
+      "topWord": "tradition",
+      "topCount": 318,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-03-15-marxist-revival-in-academia.md"
     },
     {
       "filename": "2022-03-15-ordinance-repromulgation-judgment.md",
@@ -242169,6 +242597,24 @@
       ]
     },
     {
+      "filename": "2022-04-01-marxism-and-social-movements.md",
+      "slug": "marxism-and-social-movements",
+      "title": "Marxism and Contemporary Social Movements",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23418,
+      "topWord": "effort",
+      "topCount": 194,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-04-01-marxism-and-social-movements.md"
+    },
+    {
       "filename": "2022-04-01-parliamentary-committees-bill-scrutiny.md",
       "slug": "parliamentary-committees-bill-scrutiny",
       "title": "Parliamentary Committees and Bill Scrutiny Explained",
@@ -242665,6 +243111,24 @@
           "count": 30
         }
       ]
+    },
+    {
+      "filename": "2022-04-15-marxism-vs-democratic-socialism.md",
+      "slug": "marxism-vs-democratic-socialism",
+      "title": "Marxism vs Democratic Socialism",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23332,
+      "topWord": "destination",
+      "topCount": 231,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-04-15-marxism-vs-democratic-socialism.md"
     },
     {
       "filename": "2022-04-15-nehru-era-legislation-india.md",
@@ -243969,6 +244433,24 @@
       ]
     },
     {
+      "filename": "2022-05-01-what-marxism-got-right-and-wrong.md",
+      "slug": "what-marxism-got-right-and-wrong",
+      "title": "What Marxism Got Right and Wrong",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22649,
+      "topWord": "claim",
+      "topCount": 300,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-05-01-what-marxism-got-right-and-wrong.md"
+    },
+    {
       "filename": "2022-05-02-azure-logic-apps-deep-dive.md",
       "slug": "azure-logic-apps-deep-dive",
       "title": "Azure Logic Apps: The Engineering Deep Dive",
@@ -244471,6 +244953,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-05-15-finding-legislative-history-sources.md"
+    },
+    {
+      "filename": "2022-05-15-marxism-for-journalists.md",
+      "slug": "marxism-for-journalists",
+      "title": "Marxism for Journalists and Analysts",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23902,
+      "topWord": "question",
+      "topCount": 228,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-05-15-marxism-for-journalists.md"
     },
     {
       "filename": "2022-05-16-azure-resource-manager-arm-explained.md",
@@ -245299,6 +245799,24 @@
       ]
     },
     {
+      "filename": "2022-06-01-future-of-marxist-scholarship.md",
+      "slug": "future-of-marxist-scholarship",
+      "title": "The Future of Marxist Scholarship",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 23591,
+      "topWord": "problem",
+      "topCount": 287,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-06-01-future-of-marxist-scholarship.md"
+    },
+    {
       "filename": "2022-06-01-private-member-bills-repeal-india.md",
       "slug": "private-member-bills-repeal-india",
       "title": "Private Member Bills and the Repeal of Obsolete Laws",
@@ -246109,6 +246627,24 @@
           "count": 38
         }
       ]
+    },
+    {
+      "filename": "2022-06-15-myths-about-marxism-corrected.md",
+      "slug": "myths-about-marxism-corrected",
+      "title": "Myths About Marxism, Corrected",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 22283,
+      "topWord": "article",
+      "topCount": 252,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2022-06-15-myths-about-marxism-corrected.md"
     },
     {
       "filename": "2022-06-15-us-legislation-study-guide.md",
@@ -383423,6 +383959,184 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-01-how-implied-causes-of-action-work.md"
     },
     {
+      "filename": "2026-12-01-nightjar-teshkar-opening-031.md",
+      "slug": "nightjar-teshkar-opening-031",
+      "title": "Nightjar: The Teshkar Opening and a Map of Nothing",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8329,
+      "topWord": "mira",
+      "topCount": 90,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-01-nightjar-teshkar-opening-031.md"
+    },
+    {
+      "filename": "2026-12-02-nightjar-first-solo-032.md",
+      "slug": "nightjar-first-solo-032",
+      "title": "Nightjar: The First Solo Detail in a Mountain Town",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7617,
+      "topWord": "lane",
+      "topCount": 119,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-02-nightjar-first-solo-032.md"
+    },
+    {
+      "filename": "2026-12-02-warren-buffett-investing-method.md",
+      "slug": "warren-buffett-investing-method",
+      "title": "How Warren Buffett Built Berkshire Hathaway by Buying Well",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9989,
+      "topWord": "buffett",
+      "topCount": 203,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-02-warren-buffett-investing-method.md",
+      "flaggedWords": [
+        {
+          "word": "buffett",
+          "count": 203
+        }
+      ],
+      "top20": [
+        {
+          "word": "buffett",
+          "count": 203
+        },
+        {
+          "word": "berkshire",
+          "count": 142
+        },
+        {
+          "word": "business",
+          "count": 90
+        },
+        {
+          "word": "price",
+          "count": 88
+        },
+        {
+          "word": "capital",
+          "count": 82
+        },
+        {
+          "word": "insurance",
+          "count": 64
+        },
+        {
+          "word": "graham",
+          "count": 64
+        },
+        {
+          "word": "company",
+          "count": 57
+        },
+        {
+          "word": "purchase",
+          "count": 57
+        },
+        {
+          "word": "value",
+          "count": 56
+        },
+        {
+          "word": "method",
+          "count": 52
+        },
+        {
+          "word": "dollars",
+          "count": 52
+        },
+        {
+          "word": "record",
+          "count": 51
+        },
+        {
+          "word": "partnership",
+          "count": 50
+        },
+        {
+          "word": "float",
+          "count": 46
+        },
+        {
+          "word": "omaha",
+          "count": 43
+        },
+        {
+          "word": "earnings",
+          "count": 43
+        },
+        {
+          "word": "share",
+          "count": 42
+        },
+        {
+          "word": "shares",
+          "count": 41
+        },
+        {
+          "word": "warren",
+          "count": 41
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-03-how-webhooks-work.md",
+      "slug": "how-webhooks-work",
+      "title": "How Webhooks Work: The Signed Callback Between Systems",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 8421,
+      "topWord": "receiver",
+      "topCount": 158,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-03-how-webhooks-work.md"
+    },
+    {
+      "filename": "2026-12-03-nightjar-allowed-to-run-033.md",
+      "slug": "nightjar-allowed-to-run-033",
+      "title": "Nightjar: The Network That Somebody Is Letting Run",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8507,
+      "topWord": "yard",
+      "topCount": 93,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-03-nightjar-allowed-to-run-033.md"
+    },
+    {
       "filename": "2026-12-04-harry-levin-form-and-formality.md",
       "slug": "harry-levin-form-and-formality",
       "title": "Harry Levin's 'Form and Formality': The Landmark Verdict",
@@ -383527,6 +384241,42 @@
           "count": 26
         }
       ]
+    },
+    {
+      "filename": "2026-12-04-how-frand-licensing-works.md",
+      "slug": "how-frand-licensing-works",
+      "title": "How FRAND Licensing Works: Pricing a Standard's Patents",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 8962,
+      "topWord": "patent",
+      "topCount": 145,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-04-how-frand-licensing-works.md"
+    },
+    {
+      "filename": "2026-12-04-nightjar-house-of-quiet-034.md",
+      "slug": "nightjar-house-of-quiet-034",
+      "title": "Nightjar: The House of Quiet and the Woman Inside It",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7937,
+      "topWord": "room",
+      "topCount": 104,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-04-nightjar-house-of-quiet-034.md"
     },
     {
       "filename": "2026-12-07-real-models-for-gatsby.md",
