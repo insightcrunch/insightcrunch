@@ -6,15 +6,15 @@ date: 2026-12-04
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A Teshkar farmhouse holds no weight where a woman stood, and Mira must stand inside that shaped absence herself to learn how Tilde Varre died in her kitchen."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-55.webp"
 reading_time: 95
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-12-04
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The House of Quiet and the Woman Inside It - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The House of Quiet and the Woman Inside It - Insight Crunch](/assets/images/blog/blog-55.webp)
 
 The bread was still warm when Mesa Oloun left her own kitchen, wrapped in a cloth that had been white once and was now the colour of good use. She carried it the way she had carried it for nine years, tucked against her side with one arm, the other hand free for the lane gate and for the low branch that leaned further into the path each spring. Tuesday had a shape in her week, and the shape was this walk, up from the village with the river sound thinning behind her, along the track where the grass kept the middle, to the farmhouse outside Ostrel where Tilde Varre would be waiting with the door unlatched and some small thing ready to send back in exchange.
 
