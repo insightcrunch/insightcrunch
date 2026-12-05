@@ -444,6 +444,12 @@ rewritten.
 
 033 Pell Anders, the valley route driver first taken in the bonded cargo case, drove the same route again for different people after his release, counting its seven bridges knowingly because the count was the network's timetable and signal. He was taken alive in the depot yard sting and goes to prison, the second time Mira Kovac's work has put him there; in the holding room he asked her whether she remembered him, and she said yes.
 
+034 Tilde Varre, fifty eight, widowed keeper of the winter store accounts for the village of Ostrel in the upper Teshkar valley, was found dead on her kitchen floor by her neighbour Mesa Oloun. Standing in the kitchen was an absence in the shape of a standing woman of her height and stance, its boundary layered rather than clean, and the rest of the room read as ordinary years of an ordinary life right up to a Tuesday.
+
+034 The absence at Ostrel was laid on Tilde Varre while she was alive, over hours and in sessions, so that nothing of her last days would leave weight in any room and nothing she was made to say or sign could ever be read back. Her heart, weak for years and recorded in the village surgery book, failed at the end of the last session. The death was the end of the silencing rather than the point of it. She was a witness: in the last month of the store account book, in her own hand, she had begun recording movements through the accounts that she had come to watch.
+
+034 A maker's bench was planted in Tilde Varre's barn, its tools unworn, its edges unmarked and its alloy still in its wrapping, assembled by a hand that does not use tools to frame a dead witness as a practitioner; the man who planted it returned for the kit while the farmhouse was held and was taken alive in the yard. Mira Kovac read the shaped absence from inside it, standing where Varre had stood, the first read of its kind on Office record, and it cost her nine hours in which she could feel nothing at all, not heat, not cold, not her own hands: the first time her sense has failed.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

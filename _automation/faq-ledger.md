@@ -1287,6 +1287,28 @@ between-difference-interdict-observ-route | nightjar-allowed-to-run-033 | What i
 officer'-person-record-same-second-tak | nightjar-allowed-to-run-033 | How is an officer's second taking of the same person recorded?
 author-be-cannot-handl-identifi-instruction | nightjar-allowed-to-run-033 | How is an instruction handled when its author cannot be identified?
 
+### nightjar-house-of-quiet-034
+built-farmhous-kept-teshkar-upper-valley | nightjar-house-of-quiet-034 | How are farmhouses in the upper valley of Teshkar built and kept?
+accord-death-investigate-member-state | nightjar-house-of-quiet-034 | How does the Accord investigate a death in a member state?
+investigation-prove-tool-unworn | nightjar-house-of-quiet-034 | What do unworn tools prove in an investigation?
+adult-measur-record-shape-stand-volume | nightjar-house-of-quiet-034 | How is the shape of a standing adult recorded as a measured volume?
+be-made-mean-read-that-unable-weigher | nightjar-house-of-quiet-034 | What does it mean that a Weigher can be made unable to read?
+account-kept-store-teshkar-villag-winter | nightjar-house-of-quiet-034 | How are winter store accounts kept in Teshkar villages?
+bees-kept-through-upper-valley-winter | nightjar-house-of-quiet-034 | How are bees kept through the winter in the upper valley?
+district-drawer-kept-post | nightjar-house-of-quiet-034 | What is a district post, and what is kept in its drawers?
+answer-objection-paper-task-written | nightjar-house-of-quiet-034 | What is a written objection, and how does tasking paper answer it?
+be-decide-mean-member-review-under | nightjar-house-of-quiet-034 | What does it mean for a member to be under review, and what does review decide?
+limit-radiu-suppression | nightjar-house-of-quiet-034 | What are the limits of a suppression radius?
+bind-differ-lay | nightjar-house-of-quiet-034 | How does a laying differ from a binding?
+absence-decay-differ-weight | nightjar-house-of-quiet-034 | How does the decay of an absence differ from the decay of weight?
+book-medical-part-play-practice-surgery-valley | nightjar-house-of-quiet-034 | What part do surgery books play in a valley medical practice?
+experiment-inside-read-record-taken-untest-volume | nightjar-house-of-quiet-034 | Why is a read taken from inside an untested volume recorded as an experiment?
+bread-informal-neighborly-round-serve-valley-welfare | nightjar-house-of-quiet-034 | How do neighborly bread rounds serve as informal welfare in the valley?
+farmhouse-happen-hold-key-seal | nightjar-house-of-quiet-034 | What happens to a farmhouse when it is sealed, and who holds its key?
+refram-witnes-work | nightjar-house-of-quiet-034 | What is a witness reframing, and why does it work?
+carri-cost-numbnes-office-record-report | nightjar-house-of-quiet-034 | How is numbness carried as a recorded cost in Office reports?
+again-be-cannot-enter-record-safely-shap-volume | nightjar-house-of-quiet-034 | How is a shaped volume recorded when it cannot safely be entered again?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

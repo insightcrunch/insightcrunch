@@ -367,3 +367,7 @@
 ## how-frand-licensing-works
 - _posts/2019-08-15-patents-act-1970-explained.md — could carry: "A patent that a standard cannot avoid carries a second legal life beyond the statute that granted it, because the owner's promise to license on FRAND terms decides what the right can earn and when it can exclude."
 - _posts/2017-07-01-telecommunications-act-1996-guide.md — could carry: "The networks that communications law opened to competition run on technical standards, and the patents those standards make unavoidable are priced under FRAND undertakings rather than ordinary royalty bargaining."
+
+## nightjar-house-of-quiet-034
+- _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "One of the eleven crosses on the map stood at a farmhouse outside Ostrel, where the empty place was not a room at all; for the woman found inside its edge, and the shape that was measured standing in her kitchen, see the house of quiet."
+- _posts/2026-12-03-nightjar-allowed-to-run-033.md — could carry: "The instruction that kept a route alive had a quieter cousin in the upper valley, where a witness was being emptied by hours so that nothing she knew would ever leave weight; for the farmhouse at Ostrel and the read taken from inside the shape, see the house of quiet."
