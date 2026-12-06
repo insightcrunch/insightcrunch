@@ -6,15 +6,15 @@ date: 2026-12-05
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A dead woman's papers give her a second life dated two weeks past her burial, and Mira must break their provenance before the schedule inside them is lost."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-08.webp"
 reading_time: 90
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-05
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: A Correct Decision and the Schedule It Bought - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: A Correct Decision and the Schedule It Bought - Insight Crunch](/assets/images/blog/blog-08.webp)
 
 Emrin Dask had been inventing the woman for three days, and by the third morning the work had settled into the part of his mind that did the copying, the ruling of lines and the fetching of ink, and left the rest of him free to be bored.
 
