@@ -6,15 +6,15 @@ date: 2026-12-06
 categories: ["Technology"]
 tags: ["cybersecurity", "post-quantum-cryptography", "cryptography", "public-key-cryptography", "lattice-cryptography", "digital-signatures"]
 excerpt: "Post-quantum cryptography replaces the factoring and discrete logarithm problems with lattice and hash problems that known quantum algorithms do not solve."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-30.webp"
 reading_time: 65
-author: "Insight Crunch Team"
+author: "james-carter"
 last_updated: 2026-12-06
+lang: en
 ---
-
 ## The Promise Inside Every Encrypted Connection Has an Expiry Condition
 
-![Post-quantum cryptography and the migration away from factoring based public keys - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Post-quantum cryptography and the migration away from factoring based public keys - Insight Crunch](/assets/images/blog/blog-30.webp)
 
 Post-quantum cryptography is the family of public-key algorithms built on mathematical problems that a large quantum computer is not expected to solve, designed to replace the factoring and discrete logarithm systems that secure key exchange and digital signatures. The replacement works by changing the hard problem underneath the key. Where a Rivest-Shamir-Adleman key rests on the difficulty of splitting a product of two large primes, and an elliptic curve key rests on the difficulty of reversing repeated point addition, a lattice key rests on the difficulty of finding short vectors in a high-dimensional grid perturbed by small errors, and a hash-based signature rests on nothing beyond the resistance of a hash function to inversion and collision. The thesis defended across the sections that follow is that the quantum threat to public-key cryptography is real but narrow, that it breaks two specific mathematical structures rather than encryption in general, and that the genuine difficulty of the post-quantum transition is not inventing resistant algorithms, which exist and are standardized, but finding, replacing and re-certifying the old algorithms inside systems that were built on the assumption that a key, once chosen, would never need to change. Every other question in the field, from key sizes to migration deadlines to the economics of recorded traffic, is a consequence of those three facts arranged in that order.
 
