@@ -450,6 +450,12 @@ rewritten.
 
 034 A maker's bench was planted in Tilde Varre's barn, its tools unworn, its edges unmarked and its alloy still in its wrapping, assembled by a hand that does not use tools to frame a dead witness as a practitioner; the man who planted it returned for the kit while the farmhouse was held and was taken alive in the yard. Mira Kovac read the shaped absence from inside it, standing where Varre had stood, the first read of its kind on Office record, and it cost her nine hours in which she could feel nothing at all, not heat, not cold, not her own hands: the first time her sense has failed.
 
+035 Emrin Dask, fifty one, senior clerk of the Vessik district registry in Teshkar, has sat at its first desk for eleven years and has spent those eleven years inventing paper people for an arrangement that reached him only as unmarked paper left by his gate. Taken on the Office's paper, he is held at the district post, his desk and his house sealed, his practice book of hands and his drafts recovered from the house on the lower road.
+
+035 The papers of Tilde Varre were forged backwards by Dask after her death: a second life laid over her real record, with an invented childhood at Calwick, a brother drowned in a river the district gazetteer shows Calwick does not have, and dates running two weeks past her burial, built to explain a body rather than to hide a person. The invented pages carry no verification stamp. The provenance is broken on the record, the real record restored to its press, and nothing taken from the registry can be used in a Teshkar proceeding. Folded into the forged file as its covering sheet was a travel schedule in Dask's fair hand, eleven stops with days, places and what sits at each one, now recovered whole by the Office and copied twice: the maker travels, and this is his road.
+
+035 Reni Vosk, holding the file room of the Vessik registry alone under Mira Kovac's allocation, was badly hurt when the district service cleared the building on a genuine order the forger had drafted: ribs and her left arm broken, four months of field work gone, evacuated by road to Carrowmere. Mira Kovac reached the second stair too late by the seconds her unlifted numbness took, her read of the stair under load giving her almost nothing, the first failure of her sense under load; the decision that placed Reni in the building is recorded in the Office report as correct, in the same paragraph as its cost.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

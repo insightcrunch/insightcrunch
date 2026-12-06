@@ -1309,6 +1309,28 @@ refram-witnes-work | nightjar-house-of-quiet-034 | What is a witness reframing, 
 carri-cost-numbnes-office-record-report | nightjar-house-of-quiet-034 | How is numbness carried as a recorded cost in Office reports?
 again-be-cannot-enter-record-safely-shap-volume | nightjar-house-of-quiet-034 | How is a shaped volume recorded when it cannot safely be entered again?
 
+### nightjar-correct-decision-035
+daily-district-organise-practice-registry-teshkar | nightjar-correct-decision-035 | How does a Teshkar district registry organise its daily practice?
+backward-forgery-work | nightjar-correct-decision-035 | How does a backwards forgery work?
+accord-evacuation-injur-medical-member-move-officer-out-state | nightjar-correct-decision-035 | How does Accord medical evacuation move an injured officer out of a member state?
+depletion-weigher | nightjar-correct-decision-035 | What does depletion do to a Weigher?
+exist-officer-rule-two | nightjar-correct-decision-035 | What is the two officer rule, and why does it exist?
+appoint-clerk-paid-registry-teshkar-train | nightjar-correct-decision-035 | How are registry clerks in Teshkar appointed, trained and paid?
+chain-paper-person'-provenance | nightjar-correct-decision-035 | What is a provenance chain for a person's papers?
+fil-record-registry-schedul-teshkar-travel | nightjar-correct-decision-035 | How are travel schedules recorded in Teshkar registry files?
+clos-file-formally-happen-registry | nightjar-correct-decision-035 | What happens when a registry file is formally closed?
+birth-district-record-teshkar-valley | nightjar-correct-decision-035 | How are births recorded in the valley districts of Teshkar?
+district-gazetteer-registri-use | nightjar-correct-decision-035 | What is a district gazetteer, and how do registries use it?
+correct-costly-decision-office-record-that | nightjar-correct-decision-035 | How does the Office record a decision that was correct and costly?
+dur-duti-happen-long-officer'-recovery | nightjar-correct-decision-035 | What happens to an officer's duties during a long recovery?
+building-laid-out-registry-teshkar-usually | nightjar-correct-decision-035 | How are registry buildings in Teshkar usually laid out?
+clearance-member-order-registry | nightjar-correct-decision-035 | What is a clearance order in a member registry?
+after-heavy-numbnes-read-resolve-usually | nightjar-correct-decision-035 | How does numbness after a heavy read usually resolve?
+account-life-part-person'-play-prov-store | nightjar-correct-decision-035 | What part do store accounts play in proving a person's life?
+detect-forg-paper-registry-stamp | nightjar-correct-decision-035 | How are forged registry papers detected by stamp and paper?
+cannot-court-intelligence-member-office-use | nightjar-correct-decision-035 | What does the Office do with intelligence it cannot use in a member court?
+accord-carri-injur-journey-long-officer-practice-road-under | nightjar-correct-decision-035 | How are injured officers carried on long road journeys under Accord practice?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

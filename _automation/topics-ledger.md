@@ -97,3 +97,4 @@
 2026-12-03 | nightjar-allowed-to-run-033 | nightjar | installment 033 | Teshkar | Network rollup | full success | Leisure | literature-nightjar
 2026-12-04 | how-frand-licensing-works | Law and courts | how does FRAND licensing work | When a patent is essential to a technical standard and its owner has promised to license it on fair, reasonable and non-discriminatory terms, how is that promise enforced and priced: what does each word of FRAND require, which methods do courts use to set the rate, and why does the system produce holdup claims from one side and holdout claims from the other? | Industry | law-frand-licensing
 2026-12-04 | nightjar-house-of-quiet-034 | nightjar | installment 034 | Teshkar | Death under impossible circumstances | full success | Leisure | literature-nightjar
+2026-12-05 | nightjar-correct-decision-035 | nightjar | installment 035 | Teshkar | Forgery or disinformation | partial | Leisure | literature-nightjar

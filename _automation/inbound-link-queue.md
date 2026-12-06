@@ -371,3 +371,7 @@
 ## nightjar-house-of-quiet-034
 - _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "One of the eleven crosses on the map stood at a farmhouse outside Ostrel, where the empty place was not a room at all; for the woman found inside its edge, and the shape that was measured standing in her kitchen, see the house of quiet."
 - _posts/2026-12-03-nightjar-allowed-to-run-033.md — could carry: "The instruction that kept a route alive had a quieter cousin in the upper valley, where a witness was being emptied by hours so that nothing she knew would ever leave weight; for the farmhouse at Ostrel and the read taken from inside the shape, see the house of quiet."
+
+## nightjar-correct-decision-035
+- _posts/2026-12-03-nightjar-allowed-to-run-033.md — could carry: "The paperwork taken in that yard had a quieter cousin in the registry at Vessik, where a dead woman's file was found carrying a second life and a travelling schedule that was not hers; for the provenance that broke on a fortnight, a stamp and a river that is not there, see the correct decision."
+- _posts/2026-12-04-nightjar-house-of-quiet-034.md — could carry: "The woman whose shape stood in that kitchen was not finished with the Office when her farmhouse was sealed; her papers had been rewritten after her death by the clerk who kept them, and folded into them was the road of the man who made such shapes; for the schedule recovered and the officer it cost, see the correct decision."
