@@ -375,3 +375,7 @@
 ## nightjar-correct-decision-035
 - _posts/2026-12-03-nightjar-allowed-to-run-033.md — could carry: "The paperwork taken in that yard had a quieter cousin in the registry at Vessik, where a dead woman's file was found carrying a second life and a travelling schedule that was not hers; for the provenance that broke on a fortnight, a stamp and a river that is not there, see the correct decision."
 - _posts/2026-12-04-nightjar-house-of-quiet-034.md — could carry: "The woman whose shape stood in that kitchen was not finished with the Office when her farmhouse was sealed; her papers had been rewritten after her death by the clerk who kept them, and folded into them was the road of the man who made such shapes; for the schedule recovered and the officer it cost, see the correct decision."
+
+## how-post-quantum-cryptography-works
+- _posts/2026-10-15-how-ransomware-recovery-works.md — could carry: "Recovery planning assumes the adversary is already inside the network; the same assumption, applied to recorded traffic, is why key exchange had to change before any quantum machine existed, as the account of post-quantum cryptography sets out."
+- _posts/2026-12-03-how-webhooks-work.md — could carry: "A signed callback is only as durable as the signature scheme beneath it, which is why the migration of signatures to post-quantum schemes matters to every integration that verifies one."
