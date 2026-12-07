@@ -99,3 +99,4 @@
 2026-12-04 | nightjar-house-of-quiet-034 | nightjar | installment 034 | Teshkar | Death under impossible circumstances | full success | Leisure | literature-nightjar
 2026-12-05 | nightjar-correct-decision-035 | nightjar | installment 035 | Teshkar | Forgery or disinformation | partial | Leisure | literature-nightjar
 2026-12-06 | how-post-quantum-cryptography-works | Cybersecurity and privacy | how does post-quantum cryptography work | When the public-key systems that agree session keys and sign software rest on factoring and discrete logarithms that a quantum computer can solve, what replaces them, how does the replacement work, and how is the change made inside systems built on the assumption that a key never had to change? | Technology | cybersecurity-post-quantum-cryptography
+2026-12-06 | nightjar-afraid-of-us-036 | nightjar | installment 036 | Teshkar | Sabotage prevention | full success | Leisure | literature-nightjar

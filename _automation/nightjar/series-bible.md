@@ -456,6 +456,12 @@ rewritten.
 
 035 Reni Vosk, holding the file room of the Vessik registry alone under Mira Kovac's allocation, was badly hurt when the district service cleared the building on a genuine order the forger had drafted: ribs and her left arm broken, four months of field work gone, evacuated by road to Carrowmere. Mira Kovac reached the second stair too late by the seconds her unlifted numbness took, her read of the stair under load giving her almost nothing, the first failure of her sense under load; the decision that placed Reni in the building is recorded in the Office report as correct, in the same paragraph as its cost.
 
+036 Corin Vahl is Teshkar's minister for internal coordination, the minister whose aide Sema Koll served in the oversight matter and whose ministry holds the terms review file. When Koll found a device in the ministry building he reported it to nobody, neither to his own service nor to the Accord, and he had by then been sleeping in his office chair for eight months, in the building, behind a door he leaves open so he can hear the corridor, because a man who has reported nothing cannot be killed for reporting.
+
+036 A device built on the improved pattern of the inert house case, four sequential improvements proving one maker learning, was found in the lower corridor service run of the Teshkar ministry, a pattern the Teshkar faction has never had. The corridor read gave the device placed twice, by two different patiences, a builder's visit and a finisher's visit recent and careful, and the device was made inert in place by Mira Kovac, with Tomas Rask holding the corridor's far end, while the ministry sat in ordinary session above and the minister stayed in the building, so the terms review was not interrupted and Teshkar's membership survived the review week.
+
+036 Five officials across the members have reported an absence to the Accord, and a reporting table on ministry paper records what happened to each: Alden Rook and Sella Marr dead inside a month of reporting, Joren Pask resigned and gone from the record, Tovin Hale transferred to a post that does not exist on the current establishment, and Mirel Oss still serving and silent. The table was copied twice, one copy on Commissioner Harrand's oversight paper and one in Mira Kovac's own hand, and the two dead officials' names and dates are now held where they can be asked after.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

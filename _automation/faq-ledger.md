@@ -1331,6 +1331,28 @@ detect-forg-paper-registry-stamp | nightjar-correct-decision-035 | How are forge
 cannot-court-intelligence-member-office-use | nightjar-correct-decision-035 | What does the Office do with intelligence it cannot use in a member court?
 accord-carri-injur-journey-long-officer-practice-road-under | nightjar-correct-decision-035 | How are injured officers carried on long road journeys under Accord practice?
 
+### nightjar-afraid-of-us-036
+aide-beside-carry-device-found-her-instead-lift-minister-telephone | nightjar-afraid-of-us-036 | Why would an aide carry a found device to her minister instead of lifting the telephone beside it?
+chair-cloth-eight-leave-month-one-sleep-that-wood | nightjar-afraid-of-us-036 | What can eight months of sleeping in one chair leave in the wood and cloth of that chair?
+four-improvement-learn-maker-one-pattern-prove-rather-sequential-than-two-work | nightjar-afraid-of-us-036 | How do four sequential improvements on a pattern prove one maker learning rather than two makers working?
+builder'-corridor-finisher'-patience-read-separat | nightjar-afraid-of-us-036 | What separates a builder's patience from a finisher's patience in a corridor read?
+dur-empty-end-exist-membership-ministry-own-review-term-test | nightjar-afraid-of-us-036 | Why does emptying a ministry during its own terms review end the membership the review exists to test?
+control-first-lift-numbnes-return-sensation-that | nightjar-afraid-of-us-036 | What returns first when numbness lifts, sensation or control of that sensation?
+built-corridor-cover-officer-position-team-that-three-two | nightjar-afraid-of-us-036 | How does a corridor team of two cover positions that were built for three officers?
+accord-fear-harder-minister'-seller-than-work | nightjar-afraid-of-us-036 | Why is a minister's fear of the Accord harder to work with than fear of the seller?
+ago-every-fil-fourteen-make-month-officer-report-service-stopp-that | nightjar-afraid-of-us-036 | What does a service that stopped filing fourteen months ago do to every report its officers might make?
+able-be-believe-he-man-says-single-test-weigher-without-word | nightjar-afraid-of-us-036 | How can a Weigher believe a man without being able to test a single word he says?
+builder'-dangerou-finisher'-mak-more-older-one-recent-than-visit | nightjar-afraid-of-us-036 | What makes a finisher's recent visit more dangerous than a builder's older one?
+beneath-build-clear-corridor-his-inside-keep-minister-session-while | nightjar-afraid-of-us-036 | Why keep a minister inside a building while the corridor beneath his session is cleared?
+belong-copi-dead-five-happen-men-nam-table-two | nightjar-afraid-of-us-036 | What should happen to a copied table of five names when two of the names belong to dead men?
+about-change-claim-door-his-man-night-open-own-sleep | nightjar-afraid-of-us-036 | How does an open door change what a sleeping man can claim about his own nights?
+actually-dravin-dur-observer-ordinary-review-sitt-term-watch | nightjar-afraid-of-us-036 | What does a Dravin observer at a terms review actually watch for during an ordinary sitting?
+acces-be-build-faction-has-held-motive-never-pattern-still-unable | nightjar-afraid-of-us-036 | Why would a faction with access and motive still be unable to build from a pattern it has never held?
+night-out-oversight-paper-record-remain-route-seal-taken | nightjar-afraid-of-us-036 | What is recorded when remains are sealed on oversight paper and taken out by a night route?
+arriv-days-delay-hour-inside-one-present-sensation-separate-six-work | nightjar-afraid-of-us-036 | How does delayed sensation from six separate days present when it arrives inside one working hour?
+evidence-fail-institution-man-offer-protection-reporter-says-that-two-whose | nightjar-afraid-of-us-036 | What protection can an institution offer a man whose evidence says that institution failed two reporters?
+badly-beneath-build-count-kept-lay-never-rather-secret-succes-than-that-told | nightjar-afraid-of-us-036 | Why does a building that was never told what lay beneath it count as a success rather than a secret kept badly?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

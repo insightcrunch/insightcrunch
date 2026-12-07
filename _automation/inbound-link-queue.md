@@ -379,3 +379,7 @@
 ## how-post-quantum-cryptography-works
 - _posts/2026-10-15-how-ransomware-recovery-works.md — could carry: "Recovery planning assumes the adversary is already inside the network; the same assumption, applied to recorded traffic, is why key exchange had to change before any quantum machine existed, as the account of post-quantum cryptography sets out."
 - _posts/2026-12-03-how-webhooks-work.md — could carry: "A signed callback is only as durable as the signature scheme beneath it, which is why the migration of signatures to post-quantum schemes matters to every integration that verifies one."
+
+## nightjar-afraid-of-us-036
+- _posts/2026-11-13-nightjar-inert-house-013.md — could carry: "The pattern that came out of that house did not stay in it; it surfaced again inside a member ministry, in a corridor under a sitting review, placed twice by two different patiences; for the minister who sat on it rather than report it, see the minister who is afraid of the wrong people."
+- _posts/2026-12-02-nightjar-first-solo-032.md — could carry: "The drawer that stopped filing in the mountain town had its echo in a capital ministry, where silence turned out to be a system and not one man's guilt, and where a table of five names waited for somebody willing to copy it twice; for the chair that testified and the corridor cleared under a sitting review, see the minister who is afraid of the wrong people."
