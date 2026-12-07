@@ -383,3 +383,7 @@
 ## nightjar-afraid-of-us-036
 - _posts/2026-11-13-nightjar-inert-house-013.md — could carry: "The pattern that came out of that house did not stay in it; it surfaced again inside a member ministry, in a corridor under a sitting review, placed twice by two different patiences; for the minister who sat on it rather than report it, see the minister who is afraid of the wrong people."
 - _posts/2026-12-02-nightjar-first-solo-032.md — could carry: "The drawer that stopped filing in the mountain town had its echo in a capital ministry, where silence turned out to be a system and not one man's guilt, and where a table of five names waited for somebody willing to copy it twice; for the chair that testified and the corridor cleared under a sitting review, see the minister who is afraid of the wrong people."
+
+## why-winecoff-hotel-fire-was-deadly (2026-12-07)
+- _posts/2014-10-01-bhopal-disaster-environmental-legislation.md - could carry: "The Winecoff Hotel fire in Atlanta in 1946 shows the same sequence in an American register, a disaster whose mechanism was identified in the investigation and then written into building codes state by state."
+- _posts/2015-01-01-occupational-safety-health-act-1970.md - could carry: "Hotel fire reform after the Winecoff fire of 1946 took the opposite institutional route, moving through state fire marshals and model codes for decades before any federal lever appeared."

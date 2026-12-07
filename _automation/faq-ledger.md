@@ -2343,3 +2343,27 @@ after-archives-be-encrypted-existing-fact-protected | how-post-quantum-cryptogra
 between-cryptography-difference-post-quantum-quantum | how-post-quantum-cryptography-works | What is the difference between quantum cryptography and post-quantum cryptography?
 long-migration-post-quantum-take-will | how-post-quantum-cryptography-works | How long will the post-quantum migration take?
 algorithms-be-first-migration-retired | how-post-quantum-cryptography-works | Which algorithms should be retired first in a migration?
+
+## events-winecoff-fire
+
+### why-winecoff-hotel-fire-was-deadly
+died-fire-hotel-many-people-winecoff | why-winecoff-hotel-fire-was-deadly | How many people died in the Winecoff Hotel fire?
+fire-happen-hotel-winecoff | why-winecoff-hotel-fire-was-deadly | When and where did the Winecoff Hotel fire happen?
+caused-fire-hotel-winecoff | why-winecoff-hotel-fire-was-deadly | What caused the Winecoff Hotel fire?
+have-hotel-one-only-staircase-winecoff | why-winecoff-hotel-fire-was-deadly | Why did the Winecoff Hotel have only one staircase?
+1946-hotels-required-sprinklers | why-winecoff-hotel-fire-was-deadly | Were sprinklers required in hotels in 1946?
+built-hotel-tall-winecoff | why-winecoff-hotel-fire-was-deadly | How tall was the Winecoff Hotel and when was it built?
+advertised-as-fireproof-hotel-mean-that-winecoff | why-winecoff-hotel-fire-was-deadly | What did it mean that the Winecoff Hotel was advertised as fireproof?
+during-fire-go-guests-some-windows-winecoff | why-winecoff-hotel-fire-was-deadly | Why did some guests go to the windows during the Winecoff fire?
+fire-guests-hotel-some-survive-winecoff | why-winecoff-hotel-fire-was-deadly | How did some guests survive the Winecoff Hotel fire?
+compare-fire-hotel-la-salle-winecoff-with | why-winecoff-hotel-fire-was-deadly | What was the La Salle Hotel fire and how did it compare with the Winecoff?
+change-codes-fire-states-united-winecoff | why-winecoff-hotel-fire-was-deadly | Did the Winecoff fire change fire codes in the United States?
+american-deadliest-fire-history-hotel | why-winecoff-hotel-fire-was-deadly | What is the deadliest hotel fire in American history?
+after-building-fire-happened-hotel-winecoff | why-winecoff-hotel-fire-was-deadly | What happened to the Winecoff Hotel building after the fire?
+happened-him-hotel-owned-winecoff | why-winecoff-hotel-fire-was-deadly | Who owned the Winecoff Hotel and what happened to him?
+firefighters-floors-not-reach-upper-winecoff | why-winecoff-hotel-fire-was-deadly | Why could firefighters not reach the upper floors of the Winecoff?
+escapes-exterior-fire-have-hotel-no-winecoff | why-winecoff-hotel-fire-was-deadly | Why did the Winecoff Hotel have no exterior fire escapes?
+building-fire-smoke-spread-stairwell-through | why-winecoff-hotel-fire-was-deadly | How does a stairwell spread fire and smoke through a building?
+compared-deaths-flame-play-role-smoke-winecoff-with | why-winecoff-hotel-fire-was-deadly | What role did smoke play in the Winecoff deaths compared with flame?
+compartmentation-design-fire-safety | why-winecoff-hotel-fire-was-deadly | What is compartmentation in fire safety design?
+counted-death-fire-hotel-toll-verified | why-winecoff-hotel-fire-was-deadly | How is the death toll of a hotel fire counted and verified?
