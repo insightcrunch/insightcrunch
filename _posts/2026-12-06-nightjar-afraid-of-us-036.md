@@ -6,15 +6,15 @@ date: 2026-12-06
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A device sits unreported in a member ministry, and Mira must clear its corridor while its minister sleeps in his chair rather than trust the Accord he serves."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-20.webp"
 reading_time: 94
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2026-12-06
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Minister Who Is Afraid of the Wrong People - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Minister Who Is Afraid of the Wrong People - Insight Crunch](/assets/images/blog/blog-20.webp)
 
 Sema Koll is looking for a catering chit, and she has been looking for it in the wrong drawer for long enough that the mistake has become a kind of company.
 
