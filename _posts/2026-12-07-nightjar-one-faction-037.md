@@ -6,15 +6,15 @@ date: 2026-12-07
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Four of five reports stopped at the same desk inside the Accord, and Mira must hunt a mole through oversight's own routing to learn who that desk answers to."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-90.webp"
 reading_time: 105
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2026-12-07
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: One Faction Inside Every Single Member State - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: One Faction Inside Every Single Member State - Insight Crunch](/assets/images/blog/blog-90.webp)
 
 Sela Brun sorts the morning post the way she sorts every morning post, standing, because sitting makes her slow and slow makes her think about the work instead of doing it.
 
