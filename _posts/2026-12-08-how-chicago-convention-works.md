@@ -6,17 +6,17 @@ date: 2026-12-08
 categories: ["Industry"]
 tags: ["chicago-convention", "civil-aviation", "icao", "aviation", "airspace-sovereignty", "international-treaties"]
 excerpt: "How does the Chicago Convention work? Sovereign airspace, one registration per aircraft and shared safety standards let flights cross borders by rule."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-23.webp"
 reading_time: 66
-author: "Insight Crunch Team"
+author: "jason-mckenzie"
 last_updated: 2026-12-08
+lang: en
 ---
-
 The Chicago Convention works by dividing international flight into three layers and binding each layer differently. The Convention on International Civil Aviation, signed at Chicago on December 7, 1944, binds hard on sovereignty, aircraft nationality and technical standards, and it binds almost nothing on the commercial right to carry passengers and cargo between two countries, which it leaves to bilateral bargains struck pair by pair. That split is the thesis defended throughout the sections that follow: the treaty lasted because it made binding only what states could genuinely share, and priced separately, route by route, the one thing they could not.
 
 An aircraft crossing a border needs three distinct permissions, and confusing them is the source of most misunderstanding about how international aviation is governed. The first permission is physical and legal: the airspace belongs to the state below it, so entry requires that state's consent under rules the Convention supplies. The second permission is commercial: the right to pick up traffic in one state and set it down in another for pay is granted, withheld or traded in bilateral air service agreements, not in the Convention itself. The third permission is technical: the aircraft, its crew licenses and its operator's safety oversight must be recognized by every state on the route, and recognition runs on standards adopted through the International Civil Aviation Organization, the body the Convention created. A flight from Chicago to Frankfurt operates under all three layers at once, and a dispute about any one of them is settled in a different forum from a dispute about the others.
 
-![The Stevens Hotel conference hall in Chicago where delegations drafted the rules of international civil aviation in 1944 - Insight Crunch](/assets/images/blog/blog-01.webp)
+![The Stevens Hotel conference hall in Chicago where delegations drafted the rules of international civil aviation in 1944 - Insight Crunch](/assets/images/blog/blog-23.webp)
 
 ---
 
