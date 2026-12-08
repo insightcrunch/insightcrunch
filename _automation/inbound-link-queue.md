@@ -387,3 +387,7 @@
 ## why-winecoff-hotel-fire-was-deadly (2026-12-07)
 - _posts/2014-10-01-bhopal-disaster-environmental-legislation.md - could carry: "The Winecoff Hotel fire in Atlanta in 1946 shows the same sequence in an American register, a disaster whose mechanism was identified in the investigation and then written into building codes state by state."
 - _posts/2015-01-01-occupational-safety-health-act-1970.md - could carry: "Hotel fire reform after the Winecoff fire of 1946 took the opposite institutional route, moving through state fire marshals and model codes for decades before any federal lever appeared."
+
+## nightjar-one-faction-037
+- _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The presence she felt early on that floor, patient and regular and never a face, was the first of four such presences the season would give her; the fourth waited on a sub floor below the routing rooms, beside a switch no hand had ever worn; for the trays, the desk and the name spoken aloud, see one faction inside every single member state."
+- _posts/2026-12-06-nightjar-afraid-of-us-036.md — could carry: "The five names on the minister's table went into the Accord and four of them stopped at the same desk; the hunt for who sat at it found no mole, only a rule six years old and a committee the Accord did not create; for the clerk who never chose a tray and the name that was not a person, see one faction inside every single member state."

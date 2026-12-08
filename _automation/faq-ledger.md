@@ -1353,6 +1353,28 @@ arriv-days-delay-hour-inside-one-present-sensation-separate-six-work | nightjar-
 evidence-fail-institution-man-offer-protection-reporter-says-that-two-whose | nightjar-afraid-of-us-036 | What protection can an institution offer a man whose evidence says that institution failed two reporters?
 badly-beneath-build-count-kept-lay-never-rather-secret-succes-than-that-told | nightjar-afraid-of-us-036 | Why does a building that was never told what lay beneath it count as a success rather than a secret kept badly?
 
+### nightjar-one-faction-037
+accord-carrowmere-enter-member-report | nightjar-one-faction-037 | How does a member report enter the Accord at Carrowmere?
+clerk-divide-four-if-never-paper-read-rout-them-tray | nightjar-one-faction-037 | What do the four routing trays divide, if the clerk never reads the paper in them?
+belong-decide-member-originat-report-rule-tray | nightjar-one-faction-037 | How does the originating member rule decide which tray a report belongs in?
+clerk-leave-must-read-rout-she-unread | nightjar-one-faction-037 | What may a routing clerk read, and what must she leave unread?
+accord-body-inside-mak-meet-merely-rather-room-than-that | nightjar-one-faction-037 | What makes a body an Accord body rather than a body that merely meets inside Accord rooms?
+accord-belong-committee-draw-each-eleven-member-not-one-stat-still | nightjar-one-faction-037 | How can a committee draw one member from each of the eleven states and still not belong to the Accord?
+accord-authority-central-eleven-has-mean-member-not-one-rout-stat-that | nightjar-one-faction-037 | What does it mean, for routing, that the Accord has eleven member states and not one central authority?
+archive-below-floor-kept-rout-sub | nightjar-one-faction-037 | What is kept on the archive sub floors below the routing floors?
+archive-down-errand-floor-goes-sub | nightjar-one-faction-037 | Who goes down to the archive sub floors, and on what errands?
+dark-floor-learn-light-matter-sub-switch-weigher | nightjar-one-faction-037 | Why does a light switch matter to what a Weigher can learn on a sub floor in the dark?
+manual-rout-rule-stand | nightjar-one-faction-037 | What is a standing rule in the routing manual?
+one-rule-stand-suspend-write | nightjar-one-faction-037 | Who may write a standing rule, and who may suspend one?
+everyone-first-outlive-rule-stand-under-work-writer | nightjar-one-faction-037 | How can a standing rule outlive its writer and everyone who first worked under it?
+absence-desk-reach-report-that | nightjar-one-faction-037 | What does the absence desk do with the reports that reach it?
+all-be-clean-giv-noth-tray-until-weigher-wip | nightjar-one-faction-037 | Why might a tray be wiped clean until it gives a Weigher nothing at all?
+investigat-oversight-own-record-rout | nightjar-one-faction-037 | What does oversight record when it investigates its own routing?
+be-burn-destroy-die-lost-report-without | nightjar-one-faction-037 | How can a report die without being destroyed, burned, or lost?
+against-faction-inside-itself-member-state | nightjar-one-faction-037 | What is a faction inside a member state, as against the state itself?
+cannot-paper-prove-report-rout-single-six-stopp-that-year | nightjar-one-faction-037 | What do six years of routing paper prove that a single stopped report cannot?
+best-cover-dullnes-have-rout-rule | nightjar-one-faction-037 | Why is dullness the best cover a routing rule can have?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

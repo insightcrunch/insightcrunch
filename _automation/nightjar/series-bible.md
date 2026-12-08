@@ -462,6 +462,12 @@ rewritten.
 
 036 Five officials across the members have reported an absence to the Accord, and a reporting table on ministry paper records what happened to each: Alden Rook and Sella Marr dead inside a month of reporting, Joren Pask resigned and gone from the record, Tovin Hale transferred to a post that does not exist on the current establishment, and Mirel Oss still serving and silent. The table was copied twice, one copy on Commissioner Harrand's oversight paper and one in Mira Kovac's own hand, and the two dead officials' names and dates are now held where they can be asked after.
 
+037 Sela Brun is the routing clerk at Carrowmere who works the four trays of the member routing desk under the originating member rule, by which the member a report comes from names its tray and the clerk does not read reports to route them. She was investigated as the mole of the routing case and cleared: she is evasive and in debt and was lying, but about a second job of evening copying work taken under another name, a dismissible offence against her routing contract, and not about the trays, which she never chose.
+
+037 Standing Routing Instruction Fourteen, entered under Section Nine of the Carrowmere routing manual six years ago under a routing authority that no longer exists under that name, sends any report naming an absence by the fourth tray to a single absence desk, which files nothing onward into the Accord's ordinary registry. Four of the five reports on the ministry table of the previous case stopped at that desk under it; the fifth, Mirel Oss's, was filed weeks before the instruction took effect and travelled the old route. Commissioner Harrand suspended the instruction by her own hand on the day of the finding, pending a routing review held in the open.
+
+037 The absence desk reports to a committee of eleven, one member from each of the eleven member states of the Accord, which the Accord did not create: it is not chartered by the Accord, not minuted in the Accord's records and not answerable to it through any channel the inquiry could find. The seller deals with one faction inside each state, never with the state, and the eleven of them sit on that committee. The fourth tray on the Carrowmere routing desk stands wiped clean and dustless, and read by weight it gives nothing at all.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
