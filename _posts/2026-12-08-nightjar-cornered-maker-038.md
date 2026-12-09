@@ -6,15 +6,15 @@ date: 2026-12-08
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A maker cornered above a tannery would rather die than be taken, and Mira goes in first to learn why he calls himself a component, not a prisoner at all."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-17.webp"
 reading_time: 108
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-12-08
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Cornered Maker and What He Says First - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Cornered Maker and What He Says First - Insight Crunch](/assets/images/blog/blog-17.webp)
 
 The water had been clean for some time.
 
