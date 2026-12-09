@@ -468,6 +468,12 @@ rewritten.
 
 037 The absence desk reports to a committee of eleven, one member from each of the eleven member states of the Accord, which the Accord did not create: it is not chartered by the Accord, not minuted in the Accord's records and not answerable to it through any channel the inquiry could find. The seller deals with one faction inside each state, never with the state, and the eleven of them sit on that committee. The fourth tray on the Carrowmere routing desk stands wiped clean and dustless, and read by weight it gives nothing at all.
 
+038 Anders Pell Toller is the maker at the eighth stop of the schedule recovered in the Varre papers. He worked for eleven months in a workshop above a tannery in Teshkar, his palms scarred across both hands by his trade, in chronic agony he worked through anyway, and in his last month he cleared the workshop by four of its six exits, sending loads out and never himself, a man finishing a site rather than a man planning to leave it. Idris Kolm watched the workshop door for nine days before the taking.
+
+038 Taken alive and intact on the tannery stair by Mira Kovac, who went in first because the seconded Teshkar officers would have shot a running armed man under their rules of engagement, Toller spoke freely, no compulsion being possible or needed. His statement, recorded in his own words, was that he was not afraid of prison and was afraid of being used, and that a man who can do this is worth more as a component than as a prisoner; he used the word component about himself. He died by a single quiet act of his own after speaking, and what he said, corroborated by Kolm's nine day watch log and the tannery load book, is all there will ever be from him, because the dead cannot be read.
+
+038 The tannery workshop in Teshkar has six ways out: the workshop door to the stair, the tannery floor door, the hoist shaft, the roof hatch, the drain channel and the yard gate passage, and its workings were recorded in a load book of loads, weights and dates kept at the yard. Eleven months of Toller's chronic agony, taken by Mira Kovac in one read at the workshop door, are carried by her from this installment, and she woke after it in a Carrowmere bed in the same ward as Reni Vosk.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

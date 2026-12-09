@@ -1375,6 +1375,28 @@ against-faction-inside-itself-member-state | nightjar-one-faction-037 | What is 
 cannot-paper-prove-report-rout-single-six-stopp-that-year | nightjar-one-faction-037 | What do six years of routing paper prove that a single stopped report cannot?
 best-cover-dullnes-have-rout-rule | nightjar-one-faction-037 | Why is dullness the best cover a routing rule can have?
 
+### nightjar-cornered-maker-038
+cover-hide-mak-maker-practice-tanneri-tannery-useful-work | nightjar-cornered-maker-038 | Why does practice work hide in tanneries, and what makes a tannery useful cover for a maker?
+act-engagement-joint-local-office-officer-operation-personnel-rul-teshkar-together | nightjar-cornered-maker-038 | What are the rules of engagement for joint operations in Teshkar when Office personnel and local officers act together?
+about-component-himself-maker-mean-uses-word | nightjar-cornered-maker-038 | What does the word component mean when a maker uses it about himself?
+about-eighth-matter-position-record-schedule-stop | nightjar-cornered-maker-038 | What is recorded about the eighth stop on the schedule, and why does its position matter?
+eleven-maker'-month-pain-quality-untreat-work | nightjar-cornered-maker-038 | What does eleven months of untreated pain do to the quality of a maker's work?
+bond-inspect-keeper-require-workshop | nightjar-cornered-maker-038 | How are bonded workshops inspected, and what does bonding require of the keeper?
+activity-cover-cur-hide-noise-other-serve-vat-work | nightjar-cornered-maker-038 | How do hide curing and vat work serve as cover noise for other activity?
+alloy-assess-caus-handle-palm-practice-scarr-worker | nightjar-cornered-maker-038 | What causes palm scarring in workers who handle practice alloys, and how is it assessed?
+day-logg-nine-office-rotat-staff-watch | nightjar-cornered-maker-038 | How is a nine day watch rotated, staffed, and logged by the Office?
+build-exit-industrial-record-sign-survey | nightjar-cornered-maker-038 | What does an exit survey of an industrial building record, and who signs it?
+apply-approve-hold-intact-limit-office-person-restraint-tak | nightjar-cornered-maker-038 | Which restraint holds does the Office approve for taking a person intact, and what limits apply?
+not-read-show-such-weigher-weight-workshop | nightjar-cornered-maker-038 | How does a Weigher read a workshop by weight, and what can such a reading not show?
+afterward-be-cannot-dy-office-read-record-speaker-statement | nightjar-cornered-maker-038 | How is a dying statement recorded by the Office when the speaker cannot be read afterwards?
+dur-member-office-officer-operation-second-state-statu | nightjar-cornered-maker-038 | What is the status of officers seconded from a member state during an Office operation?
+about-already-clean-hand-maker-record-that-wash-watcher | nightjar-cornered-maker-038 | Why do makers wash hands that are already clean, and what should a watcher record about it?
+be-evidence-limit-office-proceed-schedule-used | nightjar-cornered-maker-038 | How may a schedule be used as evidence, and what are its limits in an Office proceeding?
+act-custody-dies-his-law-own-prisoner-provide-restrain-while | nightjar-cornered-maker-038 | What does custody law provide when a prisoner dies by his own act while restrained?
+courier-distinction-distinguish-govern-handl-maker-office | nightjar-cornered-maker-038 | How does the Office distinguish a maker from a courier, and why does the distinction govern handling?
+about-endurance-known-long-pain-place-read-reserve-suffer-weigher | nightjar-cornered-maker-038 | What is known about pain and the endurance reserve of a Weigher who reads a place of long suffering?
+compensate-conceal-layout-movement-smell-tannery-watcher-yard | nightjar-cornered-maker-038 | How does the layout and smell of a tannery yard conceal movement, and how do watchers compensate?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

@@ -395,3 +395,7 @@
 ## how-chicago-convention-works
 - _posts/2016-05-01-airline-deregulation-act-1978-guide.md — could carry: "Domestic deregulation in 1978 freed fares and routes inside one country, while international services remained governed by the permission system built at Chicago in 1944, where sovereignty over airspace and bilateral grants decide who may fly."
 - _posts/2026-11-27-how-low-cost-long-haul-airlines-work.md — could carry: "The route map a low cost long haul carrier can fly is not drawn by its cost base; it is drawn by the bilateral agreements and overflight permissions that descend from the Chicago Convention of 1944."
+
+## nightjar-cornered-maker-038
+- _posts/2026-11-04-nightjar-standing-detail-005.md — could carry: "The watcher on the hill above the painted fence came back to Teshkar and sat nine days outside a workshop door, and his log, matched against a load book, proved a maker was clearing his site rather than fleeing it; for the cornered maker and the word he used for himself, see the cornered maker and what he says first."
+- _posts/2026-12-05-nightjar-correct-decision-035.md — could carry: "The schedule folded into the forged papers named eleven stops, and the eighth of them was a workshop above a tannery where a maker had been clearing his affairs for a month; for the taking on the stair and the statement he gave freely, see the cornered maker and what he says first."
