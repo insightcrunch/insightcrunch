@@ -6,19 +6,19 @@ date: 2026-12-09
 categories: ["Leisure"]
 tags: ["literature", "nobel-prize", "literary-prizes", "swedish-academy", "publishing-history", "world-literature"]
 excerpt: "How the Nobel Prize in Literature is chosen: a sealed nomination, a summer of reading five complete oeuvres, and a majority vote inside the Swedish Academy."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-86.webp"
 reading_time: 83
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2026-12-09
+lang: en
 ---
-
 The prize is chosen by the Swedish Academy through sealed nominations, a committee shortlist and a majority vote. The Nobel Prize in Literature endures because its closed design trades public accountability for independence from lobbying, fashion and the market. No public shortlist and no sales figure enters the room where the decision is made.
 
 Alfred Nobel signed his will on November 27, 1895, and the will named the Swedish Academy as the body that would award the literature prize. From that instruction came a yearly cycle of invitation, reduction, reading and voting that has produced 119 awards to 123 laureates between 1901 and 2026, according to the Nobel Foundation.
 
 Secrecy is not decoration. The Nobel Foundation records that nominations are never announced and that names in contention remain sealed, so the only public moment is the announcement itself. The 2026 prize, announced on October 8, 2026 by Permanent Secretary Ingrid Carlberg and awarded to Canadian writer Anne Carson, showed the pattern: months of private work, then one name spoken aloud.
 
-![The Nobel Prize in Literature selection records and laureates - Insight Crunch](/assets/images/blog/blog-01.webp)
+![The Nobel Prize in Literature selection records and laureates - Insight Crunch](/assets/images/blog/blog-86.webp)
 
 ## A Prize Decided by Eighteen Readers in One Room
 
