@@ -9,7 +9,7 @@ excerpt: "Why was the Winecoff Hotel fire so deadly? A fireproof frame, one open
 image: "/assets/images/blog/blog-94.webp"
 reading_time: 79
 author: "gregory-marsh"
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 lang: en
 ---
 The Winecoff Hotel fire was deadly because the building offered its guests exactly one way down, and the fire reached that way first. The hotel at 176 Peachtree Street in Atlanta, Georgia was a building of fifteen stories in steel and brick, advertised as fireproof, and the frame kept the promise the word made: the structure stood through the fire that began on its third floor in the early hours of December 7, 1946. What failed was everything the word fireproof never covered. The fire entered the single open staircase, and the staircase, rising through the middle of the building with a door opening onto it from every floor, carried heat and smoke upward faster than sleeping guests could descend. No automatic alarm woke the hotel. No sprinkler held the fire at its seat. No second staircase, no enclosed shaft and no exterior fire escape offered another route, and the ladders of the Atlanta Fire Department reached only the eighth floor. Of about 280 guests in the hotel that night, 119 died, among them the owner, William Fleming Winecoff, and his wife Grace.

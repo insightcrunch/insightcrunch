@@ -9,7 +9,7 @@ excerpt: "A device sits unreported in a member ministry, and Mira must clear its
 image: "/assets/images/blog/blog-20.webp"
 reading_time: 94
 author: "diana-patel"
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 lang: en
 ---
 ## Cold Open

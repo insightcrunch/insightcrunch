@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T15:23:56Z",
+  "generated": "2026-12-09T20:18:04Z",
   "threshold": 50,
-  "totalPosts": 5996,
+  "totalPosts": 6003,
   "flaggedPosts": 3442,
   "suppressedPosts": 13,
   "stalePosts": 0,
@@ -378046,9 +378046,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8524,
+      "wordCount": 8782,
       "topWord": "december",
-      "topCount": 166,
+      "topCount": 174,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378064,9 +378064,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9449,
+      "wordCount": 9393,
       "topWord": "dating",
-      "topCount": 137,
+      "topCount": 147,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378082,9 +378082,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8955,
-      "topWord": "dallas",
-      "topCount": 163,
+      "wordCount": 9095,
+      "topWord": "dating",
+      "topCount": 176,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378100,9 +378100,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8700,
-      "topWord": "singles",
-      "topCount": 128,
+      "wordCount": 8734,
+      "topWord": "room",
+      "topCount": 129,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378118,9 +378118,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8374,
-      "topWord": "houston",
-      "topCount": 139,
+      "wordCount": 8804,
+      "topWord": "night",
+      "topCount": 147,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378136,9 +378136,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8329,
-      "topWord": "dating",
-      "topCount": 179,
+      "wordCount": 8140,
+      "topWord": "december",
+      "topCount": 196,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -378147,94 +378147,94 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-in-america.md",
       "flaggedWords": [
         {
-          "word": "dating",
-          "count": 179
+          "word": "december",
+          "count": 196
         },
         {
-          "word": "december",
-          "count": 173
+          "word": "dating",
+          "count": 168
         }
       ],
       "top20": [
         {
-          "word": "dating",
-          "count": 179
-        },
-        {
           "word": "december",
-          "count": 173
+          "count": 196
         },
         {
-          "word": "singles",
-          "count": 149
+          "word": "dating",
+          "count": 168
         },
         {
           "word": "room",
-          "count": 129
+          "count": 137
         },
         {
-          "word": "speed",
-          "count": 107
+          "word": "singles",
+          "count": 117
         },
         {
           "word": "city",
-          "count": 101
+          "count": 102
+        },
+        {
+          "word": "speed",
+          "count": 102
         },
         {
           "word": "rooms",
-          "count": 100
-        },
-        {
-          "word": "events",
-          "count": 89
+          "count": 98
         },
         {
           "word": "night",
-          "count": 85
-        },
-        {
-          "word": "ages",
-          "count": 78
+          "count": 84
         },
         {
           "word": "fortnight",
+          "count": 70
+        },
+        {
+          "word": "events",
           "count": 68
         },
         {
+          "word": "ages",
+          "count": 65
+        },
+        {
           "word": "guide",
-          "count": 63
+          "count": 62
         },
         {
-          "word": "miami",
-          "count": 57
-        },
-        {
-          "word": "dedicated",
-          "count": 56
+          "word": "lights",
+          "count": 60
         },
         {
           "word": "chicago",
-          "count": 55
-        },
-        {
-          "word": "austin",
-          "count": 47
-        },
-        {
-          "word": "denver",
-          "count": 47
-        },
-        {
-          "word": "nights",
-          "count": 47
+          "count": 56
         },
         {
           "word": "houston",
+          "count": 51
+        },
+        {
+          "word": "denver",
+          "count": 50
+        },
+        {
+          "word": "miami",
+          "count": 49
+        },
+        {
+          "word": "tier",
+          "count": 47
+        },
+        {
+          "word": "pm",
           "count": 45
         },
         {
-          "word": "las",
-          "count": 45
+          "word": "mixer",
+          "count": 44
         }
       ]
     },
@@ -378246,9 +378246,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9264,
+      "wordCount": 9588,
       "topWord": "singles",
-      "topCount": 141,
+      "topCount": 166,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378264,7 +378264,7 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8303,
+      "wordCount": 8423,
       "topWord": "event",
       "topCount": 163,
       "flagged": false,
@@ -378282,103 +378282,15 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9800,
+      "wordCount": 9807,
       "topWord": "miami",
-      "topCount": 199,
-      "flagged": true,
+      "topCount": 190,
+      "flagged": false,
       "suppressed": false,
       "suppressReason": "",
       "suppressSnapshot": null,
       "suppressStale": false,
-      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md",
-      "flaggedWords": [
-        {
-          "word": "miami",
-          "count": 199
-        }
-      ],
-      "top20": [
-        {
-          "word": "miami",
-          "count": 199
-        },
-        {
-          "word": "december",
-          "count": 137
-        },
-        {
-          "word": "dating",
-          "count": 129
-        },
-        {
-          "word": "singles",
-          "count": 118
-        },
-        {
-          "word": "pm",
-          "count": 93
-        },
-        {
-          "word": "art",
-          "count": 91
-        },
-        {
-          "word": "week",
-          "count": 90
-        },
-        {
-          "word": "fortnight",
-          "count": 89
-        },
-        {
-          "word": "night",
-          "count": 84
-        },
-        {
-          "word": "room",
-          "count": 78
-        },
-        {
-          "word": "event",
-          "count": 68
-        },
-        {
-          "word": "festival",
-          "count": 65
-        },
-        {
-          "word": "sunday",
-          "count": 64
-        },
-        {
-          "word": "second",
-          "count": 63
-        },
-        {
-          "word": "speed",
-          "count": 59
-        },
-        {
-          "word": "beach",
-          "count": 59
-        },
-        {
-          "word": "social",
-          "count": 59
-        },
-        {
-          "word": "person",
-          "count": 55
-        },
-        {
-          "word": "free",
-          "count": 54
-        },
-        {
-          "word": "events",
-          "count": 52
-        }
-      ]
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md"
     },
     {
       "filename": "2026-10-14-best-singles-events-new-york-city.md",
@@ -378388,9 +378300,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 7888,
-      "topWord": "dating",
-      "topCount": 137,
+      "wordCount": 7990,
+      "topWord": "room",
+      "topCount": 156,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378406,9 +378318,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8076,
-      "topWord": "singles",
-      "topCount": 115,
+      "wordCount": 8187,
+      "topWord": "dating",
+      "topCount": 127,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -384279,6 +384191,78 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-04-nightjar-house-of-quiet-034.md"
     },
     {
+      "filename": "2026-12-05-nightjar-correct-decision-035.md",
+      "slug": "nightjar-correct-decision-035",
+      "title": "Nightjar: A Correct Decision and the Schedule It Bought",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7663,
+      "topWord": "file",
+      "topCount": 121,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-05-nightjar-correct-decision-035.md"
+    },
+    {
+      "filename": "2026-12-06-how-post-quantum-cryptography-works.md",
+      "slug": "how-post-quantum-cryptography-works",
+      "title": "How Post-Quantum Cryptography Works: Keys After Factoring",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 7965,
+      "topWord": "key",
+      "topCount": 148,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-06-how-post-quantum-cryptography-works.md"
+    },
+    {
+      "filename": "2026-12-06-nightjar-afraid-of-us-036.md",
+      "slug": "nightjar-afraid-of-us-036",
+      "title": "Nightjar: The Minister Who Is Afraid of the Wrong People",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8505,
+      "topWord": "mira",
+      "topCount": 102,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-06-nightjar-afraid-of-us-036.md"
+    },
+    {
+      "filename": "2026-12-07-nightjar-one-faction-037.md",
+      "slug": "nightjar-one-faction-037",
+      "title": "Nightjar: One Faction Inside Every Single Member State",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9566,
+      "topWord": "desk",
+      "topCount": 156,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-07-nightjar-one-faction-037.md"
+    },
+    {
       "filename": "2026-12-07-real-models-for-gatsby.md",
       "slug": "real-models-for-gatsby",
       "title": "The Real-Life Models for Jay Gatsby",
@@ -384391,6 +384375,148 @@
           "count": 28
         }
       ]
+    },
+    {
+      "filename": "2026-12-07-why-winecoff-hotel-fire-was-deadly.md",
+      "slug": "why-winecoff-hotel-fire-was-deadly",
+      "title": "Why the Winecoff Hotel Fire Killed 119 People in Atlanta",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 8981,
+      "topWord": "fire",
+      "topCount": 297,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-07-why-winecoff-hotel-fire-was-deadly.md",
+      "flaggedWords": [
+        {
+          "word": "fire",
+          "count": 297
+        }
+      ],
+      "top20": [
+        {
+          "word": "fire",
+          "count": 297
+        },
+        {
+          "word": "building",
+          "count": 172
+        },
+        {
+          "word": "winecoff",
+          "count": 134
+        },
+        {
+          "word": "floor",
+          "count": 120
+        },
+        {
+          "word": "hotel",
+          "count": 111
+        },
+        {
+          "word": "smoke",
+          "count": 108
+        },
+        {
+          "word": "guests",
+          "count": 91
+        },
+        {
+          "word": "stair",
+          "count": 75
+        },
+        {
+          "word": "corridor",
+          "count": 60
+        },
+        {
+          "word": "single",
+          "count": 56
+        },
+        {
+          "word": "floors",
+          "count": 52
+        },
+        {
+          "word": "doors",
+          "count": 50
+        },
+        {
+          "word": "alarm",
+          "count": 44
+        },
+        {
+          "word": "night",
+          "count": 41
+        },
+        {
+          "word": "frame",
+          "count": 40
+        },
+        {
+          "word": "rooms",
+          "count": 39
+        },
+        {
+          "word": "atlanta",
+          "count": 38
+        },
+        {
+          "word": "heat",
+          "count": 37
+        },
+        {
+          "word": "street",
+          "count": 36
+        },
+        {
+          "word": "shaft",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-08-how-chicago-convention-works.md",
+      "slug": "how-chicago-convention-works",
+      "title": "How the Chicago Convention Governs International Flight",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 7629,
+      "topWord": "states",
+      "topCount": 110,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-08-how-chicago-convention-works.md"
+    },
+    {
+      "filename": "2026-12-08-nightjar-cornered-maker-038.md",
+      "slug": "nightjar-cornered-maker-038",
+      "title": "Nightjar: The Cornered Maker and What He Says First",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9342,
+      "topWord": "yard",
+      "topCount": 125,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-08-nightjar-cornered-maker-038.md"
     },
     {
       "filename": "2026-12-11-russias-gray-zone-war-on-poland.md",

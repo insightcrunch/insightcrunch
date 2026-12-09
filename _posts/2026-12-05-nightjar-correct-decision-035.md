@@ -9,7 +9,7 @@ excerpt: "A dead woman's papers give her a second life dated two weeks past her 
 image: "/assets/images/blog/blog-08.webp"
 reading_time: 90
 author: "rachel-foster"
-last_updated: 2026-12-05
+last_updated: 2026-12-09
 lang: en
 ---
 ## Cold Open

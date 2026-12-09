@@ -9,7 +9,7 @@ excerpt: "A maker cornered above a tannery would rather die than be taken, and M
 image: "/assets/images/blog/blog-17.webp"
 reading_time: 108
 author: "amanda-ross"
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 lang: en
 ---
 ## Cold Open

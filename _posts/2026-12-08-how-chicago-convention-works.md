@@ -9,7 +9,7 @@ excerpt: "How does the Chicago Convention work? Sovereign airspace, one registra
 image: "/assets/images/blog/blog-23.webp"
 reading_time: 66
 author: "jason-mckenzie"
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 lang: en
 ---
 The Chicago Convention works by dividing international flight into three layers and binding each layer differently. The Convention on International Civil Aviation, signed at Chicago on December 7, 1944, binds hard on sovereignty, aircraft nationality and technical standards, and it binds almost nothing on the commercial right to carry passengers and cargo between two countries, which it leaves to bilateral bargains struck pair by pair. That split is the thesis defended throughout the sections that follow: the treaty lasted because it made binding only what states could genuinely share, and priced separately, route by route, the one thing they could not.

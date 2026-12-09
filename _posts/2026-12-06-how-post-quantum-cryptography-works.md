@@ -9,7 +9,7 @@ excerpt: "Post-quantum cryptography replaces the factoring and discrete logarith
 image: "/assets/images/blog/blog-30.webp"
 reading_time: 65
 author: "james-carter"
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 lang: en
 ---
 ## The Promise Inside Every Encrypted Connection Has an Expiry Condition
