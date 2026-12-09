@@ -2435,3 +2435,27 @@ aircraft-chicago-convention-handle-military | how-chicago-convention-works | How
 1919-convention-fail-last-pari | how-chicago-convention-works | What was the Paris Convention of 1919 and why did it fail to last?
 airport-aviation-charg-convention-fuel-treated-under | how-chicago-convention-works | How are airport charges and aviation fuel treated under the Convention?
 amended-changed-chicago-convention-often | how-chicago-convention-works | Can the Chicago Convention be amended and how often has it changed?
+
+## literature-nobel-prize
+
+### how-nobel-prize-literature-chosen
+actually-alfr-literature-nobel-prize-say | how-nobel-prize-literature-chosen | What did Alfred Nobel will actually say about the literature prize?
+amount-literature-much-nobel-prize-set-worth | how-nobel-prize-literature-chosen | How much is the Nobel Prize in Literature worth and who sets the amount?
+ceremony-literature-nobel-place-prize-take | how-nobel-prize-literature-chosen | When and where does the Nobel Prize in Literature ceremony take place?
+every-give-laureate-lecture-literature-nobel | how-nobel-prize-literature-chosen | What is the Nobel lecture and does every literature laureate have to give one?
+between-literature-nobel-often-prize-shar-writer | how-nobel-prize-literature-chosen | How often has the Nobel Prize in Literature been shared between two writers?
+laureat-list-literature-miss-year | how-nobel-prize-literature-chosen | Why are some years missing from the list of literature laureates?
+literature-nobel-prize-refus-writer | how-nobel-prize-literature-chosen | Have any writers refused the Nobel Prize in Literature?
+award-died-literature-nobel-prize-writer | how-nobel-prize-literature-chosen | Can the Nobel Prize in Literature be awarded to a writer who has died?
+actually-committee-literature-nobel-sit | how-nobel-prize-literature-chosen | Who sits on the Nobel Committee for Literature and what does it actually do?
+like-literature-nobel-other-priz-prize-public-shortlist | how-nobel-prize-literature-chosen | Does the Nobel Prize in Literature have a public shortlist like other prizes?
+need-read-swedish-translation-win-writer | how-nobel-prize-literature-chosen | Does a writer need to be read in Swedish or in translation to win?
+archiv-nobel-open-prize-read-them-year | how-nobel-prize-literature-chosen | When do the Nobel archives for a prize year open and what can be read in them?
+bett-market-odd-predict-prize-winn-writer | how-nobel-prize-literature-chosen | What are the odds of a writer winning and can betting markets predict the prize?
+consider-eligibility-limit-liv-writer | how-nobel-prize-literature-chosen | Can any living writer be considered or are there eligibility limits?
+acros-balance-drama-fiction-history-nonfiction-poetry-prize | how-nobel-prize-literature-chosen | How does the prize balance poetry, fiction, drama and nonfiction across its history?
+design-diploma-like-literature-look-medal-nobel-them | how-nobel-prize-literature-chosen | What do the Nobel medal and diploma for literature look like and who designs them?
+find-literature-nobel-out-prize-won-writer | how-nobel-prize-literature-chosen | How does a writer find out that they have won the Nobel Prize in Literature?
+literature-nobel-prize-twice-won-writer | how-nobel-prize-literature-chosen | Has any writer won the Nobel Prize in Literature twice?
+award-declin-happen-laureate-money-prize | how-nobel-prize-literature-chosen | What happens to the prize money when a laureate declines the award?
+close-cycle-each-long-nomination-take-whole-year | how-nobel-prize-literature-chosen | When do nominations close each year and how long does the whole cycle take?

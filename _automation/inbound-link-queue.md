@@ -399,3 +399,7 @@
 ## nightjar-cornered-maker-038
 - _posts/2026-11-04-nightjar-standing-detail-005.md — could carry: "The watcher on the hill above the painted fence came back to Teshkar and sat nine days outside a workshop door, and his log, matched against a load book, proved a maker was clearing his site rather than fleeing it; for the cornered maker and the word he used for himself, see the cornered maker and what he says first."
 - _posts/2026-12-05-nightjar-correct-decision-035.md — could carry: "The schedule folded into the forged papers named eleven stops, and the eighth of them was a workshop above a tannery where a maker had been clearing his affairs for a month; for the taking on the stair and the statement he gave freely, see the cornered maker and what he says first."
+
+## how-nobel-prize-literature-chosen
+- _posts/2026-11-10-how-booker-prize-works.md — could carry: "A judged prize built on submissions and a single season stands at one pole of literary honour; at the other sits the Nobel Prize in Literature, chosen in secret from sealed nominations on the evidence of a whole body of work."
+- _posts/2026-10-25-how-literary-retranslation-works.md — could carry: "A laureate chosen on a whole oeuvre sends publishers back to the backlist, and the classics inside it return to readers through the same machinery of new versions that governs how literary retranslation works."
