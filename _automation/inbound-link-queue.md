@@ -391,3 +391,7 @@
 ## nightjar-one-faction-037
 - _posts/2026-11-26-nightjar-requisition-chain-026.md — could carry: "The presence she felt early on that floor, patient and regular and never a face, was the first of four such presences the season would give her; the fourth waited on a sub floor below the routing rooms, beside a switch no hand had ever worn; for the trays, the desk and the name spoken aloud, see one faction inside every single member state."
 - _posts/2026-12-06-nightjar-afraid-of-us-036.md — could carry: "The five names on the minister's table went into the Accord and four of them stopped at the same desk; the hunt for who sat at it found no mole, only a rule six years old and a committee the Accord did not create; for the clerk who never chose a tray and the name that was not a person, see one faction inside every single member state."
+
+## how-chicago-convention-works
+- _posts/2016-05-01-airline-deregulation-act-1978-guide.md — could carry: "Domestic deregulation in 1978 freed fares and routes inside one country, while international services remained governed by the permission system built at Chicago in 1944, where sovereignty over airspace and bilateral grants decide who may fly."
+- _posts/2026-11-27-how-low-cost-long-haul-airlines-work.md — could carry: "The route map a low cost long haul carrier can fly is not drawn by its cost base; it is drawn by the bilateral agreements and overflight permissions that descend from the Chicago Convention of 1944."
