@@ -6,15 +6,15 @@ date: 2026-12-10
 categories: ["Leisure"]
 tags: ["film-history", "ray-harryhausen", "dynamation", "stop-motion", "visual-effects", "fantasy-film"]
 excerpt: "Ray Harryhausen Dynamation put stop-motion creatures and live actors in one frame through rear projection, split mattes, armatures and frame by frame timing."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-100.webp"
 reading_time: 78
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-12-10
+lang: en
 ---
-
 Ray Harryhausen Dynamation worked by photographing people first and creatures afterward, then hiding the order of work inside a single frame. A plate, meaning the live-action background film, was rear-projected frame by frame behind a miniature stage, so a projected actor appeared behind a solid puppet. The puppet, built around a jointed metal armature, was moved by hand between exposures at 24 frames per second. A matte, an opaque mask that protected part of the film from exposure, could then restore foreground rocks, architecture or performers in front of the figure. The method mattered less because puppets moved than because Harryhausen planned the join between puppet, actor, light and matte before either element was photographed.
 
-![Ray Harryhausen Dynamation armature rear projection and split screen matte method - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Ray Harryhausen Dynamation armature rear projection and split screen matte method - Insight Crunch](/assets/images/blog/blog-100.webp)
 
 That planning explains both the conviction of the seven skeletons in Jason and the Argonauts (1963) and the visible seams elsewhere. Dynamation was a promotional name for a changing composite practice, not one patented machine. Its price was time: registered cameras, controlled light, rehearsed eyelines and months spent making a few inches of latex share space with full-sized people.
 
