@@ -6,15 +6,15 @@ date: 2026-12-09
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Toller's workshop survived him intact, three parties want what is inside it, and Mira must read eleven stations in one pass and carry them out in memory alone."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-68.webp"
 reading_time: 110
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-09
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Workshop That Outlived the Man Himself - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Workshop That Outlived the Man Himself - Insight Crunch](/assets/images/blog/blog-68.webp)
 Tolo Ness stood at the bottom of the stair with his hand on the rail and did not go up.
 
 The rail was iron and cold through his glove, and the stair rose along the outside wall to a door that had been shut since the officers came and had stayed shut through the night that followed. He counted the steps again now because counting was a way of not deciding, and not deciding had carried him from his bed to the yard and to the foot of this stair and no farther. Above the door there was a window with a blind drawn. Below it there was his yard. A working yard does not produce nothing on its stairs in the morning. It produces boys with buckets and men with hides over their shoulders and clerks with paper they are trying to keep dry. This morning it produced Tolo Ness, standing still, which was not work and which every man in the yard could see was not work.
