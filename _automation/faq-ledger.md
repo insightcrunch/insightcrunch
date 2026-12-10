@@ -1397,6 +1397,28 @@ courier-distinction-distinguish-govern-handl-maker-office | nightjar-cornered-ma
 about-endurance-known-long-pain-place-read-reserve-suffer-weigher | nightjar-cornered-maker-038 | What is known about pain and the endurance reserve of a Weigher who reads a place of long suffering?
 compensate-conceal-layout-movement-smell-tannery-watcher-yard | nightjar-cornered-maker-038 | How does the layout and smell of a tannery yard conceal movement, and how do watchers compensate?
 
+### nightjar-workshop-intact-039
+distinction-innate-mak-office-physical-practice-rather-test-than | nightjar-workshop-intact-039 | What makes a practice physical rather than innate, and how does the Office test the distinction?
+bond-distinguish-recognis-room-store-teach-workshop | nightjar-workshop-intact-039 | How is a teaching room recognised in a bonded workshop, and what distinguishes it from a store?
+appli-object-purpose-record-removal-stat-term-teshkar-their | nightjar-workshop-intact-039 | What are the removal terms applied in Teshkar to objects and records, and what is their stated purpose?
+after-even-made-record-remain-requir-seal-they-workplace-workshop | nightjar-workshop-intact-039 | Why are workshop records required to remain where they were made, even after a workplace is sealed?
+affect-assignment-classifi-cold-purpos-read-room | nightjar-workshop-intact-039 | How does cold affect a reading, and how are cold rooms classified for assignment purposes?
+absenc-accompany-each-entry-information-logg-measur-must | nightjar-workshop-intact-039 | How are absences measured and logged, and what information must accompany each entry?
+authority-bond-dur-foreman-hold-seal-tannery-yard | nightjar-workshop-intact-039 | What authority does a foreman hold in a bonded tannery yard during a sealing?
+bench-descend-interpret-matter-order-size-station-work | nightjar-workshop-intact-039 | How is station order on a work bench interpreted, and why does descending size matter?
+bench-establish-not-second-stool-work | nightjar-workshop-intact-039 | What does a second stool at a work bench establish, and what does it not establish?
+assessment-keep-offcut-sort-they-valu-workshop | nightjar-workshop-intact-039 | Why does a workshop keep offcuts, and how are they sorted and valued in an assessment?
+advance-arrival-committee-party-record-role-tim | nightjar-workshop-intact-039 | What is the role of a committee advance party, and how is its arrival timed and recorded?
+district-member-must-obtain-permit-removal-state | nightjar-workshop-intact-039 | How are permits for removal from a member district obtained, and what must a permit state?
+apply-dictation-memory-office-record-safeguard-used | nightjar-workshop-intact-039 | How is dictation from memory used as an Office record, and what safeguards apply to it?
+read-record-stiller-that-weigher-while-work | nightjar-workshop-intact-039 | What does a Stiller do while a Weigher reads, and how is that work recorded?
+aris-case-change-log-office-officer-permanent | nightjar-workshop-intact-039 | How does the Office log a permanent change in an officer arising from a case?
+approach-clock-four-govern-hour-recovery-rule-seal-work | nightjar-workshop-intact-039 | What is the four hour rule in recovery work, and how does an approach clock govern a sealing?
+cloth-finish-handl-permit-piec-removal-they-under-wrapp | nightjar-workshop-intact-039 | Why are finished pieces wrapped in cloth, and how are they handled under a removal permit?
+above-be-must-register-room-seal-work-yard | nightjar-workshop-intact-039 | How is a room above a working yard sealed, and what must be registered at the sealing?
+apprenticeship-long-physical-practice-progres-shown-take | nightjar-workshop-intact-039 | How long does apprenticeship in a physical practice take, and how is progress shown?
+history-new-officer-record-rule-stay-taught-teshkar-that | nightjar-workshop-intact-039 | What is the history of the Teshkar rule that records stay, and how is it taught to new officers?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

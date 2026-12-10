@@ -474,6 +474,12 @@ rewritten.
 
 038 The tannery workshop in Teshkar has six ways out: the workshop door to the stair, the tannery floor door, the hoist shaft, the roof hatch, the drain channel and the yard gate passage, and its workings were recorded in a load book of loads, weights and dates kept at the yard. Eleven months of Toller's chronic agony, taken by Mira Kovac in one read at the workshop door, are carried by her from this installment, and she woke after it in a Carrowmere bed in the same ward as Reni Vosk.
 
+039 The tannery workshop in Teshkar was taken intact after Toller's death. On one bench its work stood in eleven stations in sequence, in sizes from large to small: a hinged frame and the largest blanks, cutting tools, a vice and files, a cold heating dish, wire in descending gauges, small binding frames, hand tools worn smooth, finished pieces wrapped in cloth, a second stool and a second lamp, drawers of offcuts sorted by size, and at the bench end a cleared space that held nothing. It was a method worked through in order, not stock held for sale.
+
+039 The method is physical, repeatable and teachable, proved from the bench itself by Mira Kovac's one continuous pass along it, so Anders Pell Toller was not the only maker and never was. Teshkar's removal terms for the workshop were that objects might be removed and records might not, so she read the room in one pass and carried the sequence out in memory alone, dictating it afterwards in Carrowmere station for station. The committee's advance man, who came through the roof hatch during the pass, was taken alive and intact and handed to the Teshkar wardens.
+
+039 The far corner of the tannery workshop holds an absence the size of a hand, the fifth absence of the season and the smallest yet found, unconnected in this installment to any person or purpose. The continuous pass, taken on top of the eleven months she carries from 038, cost Mira Kovac four days and a permanent change: from this installment she reads cold rooms with difficulty, a permanent reduction in cold weather reading, logged and in force for the rest of the series.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

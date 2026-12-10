@@ -403,3 +403,7 @@
 ## how-nobel-prize-literature-chosen
 - _posts/2026-11-10-how-booker-prize-works.md — could carry: "A judged prize built on submissions and a single season stands at one pole of literary honour; at the other sits the Nobel Prize in Literature, chosen in secret from sealed nominations on the evidence of a whole body of work."
 - _posts/2026-10-25-how-literary-retranslation-works.md — could carry: "A laureate chosen on a whole oeuvre sends publishers back to the backlist, and the classics inside it return to readers through the same machinery of new versions that governs how literary retranslation works."
+
+## nightjar-workshop-intact-039
+- _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "The map the teacher drew from the street named eleven places, and the room above the tannery was a twelfth his map had either predicted or failed to, and its corner held a nothing the size of a hand; for the workshop taken intact and the bench that taught what the maker never said, see the workshop that outlived the man himself."
+- _posts/2026-12-08-nightjar-cornered-maker-038.md — could carry: "He cleared four of his six ways out in his last month and never cleared the workshop, and what he left in sequence on the bench proved the method was a thing that could be taught; for the taking of the room itself, see the workshop that outlived the man himself."
