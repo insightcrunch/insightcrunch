@@ -2481,3 +2481,27 @@ find-literature-nobel-out-prize-won-writer | how-nobel-prize-literature-chosen |
 literature-nobel-prize-twice-won-writer | how-nobel-prize-literature-chosen | Has any writer won the Nobel Prize in Literature twice?
 award-declin-happen-laureate-money-prize | how-nobel-prize-literature-chosen | What happens to the prize money when a laureate declines the award?
 close-cycle-each-long-nomination-take-whole-year | how-nobel-prize-literature-chosen | When do nominations close each year and how long does the whole cycle take?
+
+## film-harryhausen-dynamation
+
+### how-ray-harryhausen-dynamation-worked
+coin-dynamation-word | how-ray-harryhausen-dynamation-worked | Who coined the word Dynamation?
+back-blue-harryhausen-matt-travel-use-well | how-ray-harryhausen-dynamation-worked | Did Harryhausen use blue backing and traveling mattes as well?
+direct-feature-film-harryhausen-his-ray | how-ray-harryhausen-dynamation-worked | Did Ray Harryhausen direct his feature films?
+armatur-built-creatur-harryhausen-inside | how-ray-harryhausen-dynamation-worked | Who built the armatures inside Harryhausen creatures?
+actor-creatur-dur-film-see | how-ray-harryhausen-dynamation-worked | Could the actors see the creatures during filming?
+camera-dur-dynamation-happen-mov-shot | how-ray-harryhausen-dynamation-worked | What happened if the camera moved during a Dynamation shot?
+giant-octopu-only-six-tentacl | how-ray-harryhausen-dynamation-worked | Why did the giant octopus have only six tentacles?
+argonaut-cost-jason-make | how-ray-harryhausen-dynamation-worked | What did Jason and the Argonauts cost to make?
+charl-responsible-schneer | how-ray-harryhausen-dynamation-worked | What was Charles Schneer responsible for?
+england-harryhausen-his-move-work | how-ray-harryhausen-dynamation-worked | Why did Harryhausen move his work to England?
+add-bernard-effect-herrmann-sequenc | how-ray-harryhausen-dynamation-worked | What did Bernard Herrmann add to the effects sequences?
+cowboy-gwangi-model-near-never-rop | how-ray-harryhausen-dynamation-worked | How was Gwangi roped by cowboys who were never near the model?
+actor-arm-fight-kali-rehearse-six | how-ray-harryhausen-dynamation-worked | How did actors rehearse the fight with six-armed Kali?
+american-b-c-million-shorter-version-year | how-ray-harryhausen-dynamation-worked | Why is the American version of One Million Years B.C. shorter?
+best-film-harryhausen-his-regard-work | how-ray-harryhausen-dynamation-worked | Which film did Harryhausen regard as his best work?
+academy-award-harryhausen-win | how-ray-harryhausen-dynamation-worked | Did Harryhausen win an Academy Award?
+clash-feature-final-his-titan | how-ray-harryhausen-dynamation-worked | Why was Clash of the Titans his final feature?
+animation-change-computer-his-method-value | how-ray-harryhausen-dynamation-worked | How did computer animation change the value of his method?
+filmmaker-harryhausen-influence-later-nam | how-ray-harryhausen-dynamation-worked | Which later filmmakers named Harryhausen as an influence?
+composite-fail-harryhausen-mak-screen | how-ray-harryhausen-dynamation-worked | What makes a Harryhausen composite fail on screen?

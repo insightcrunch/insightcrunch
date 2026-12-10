@@ -407,3 +407,7 @@
 ## nightjar-workshop-intact-039
 - _posts/2026-12-01-nightjar-teshkar-opening-031.md — could carry: "The map the teacher drew from the street named eleven places, and the room above the tannery was a twelfth his map had either predicted or failed to, and its corner held a nothing the size of a hand; for the workshop taken intact and the bench that taught what the maker never said, see the workshop that outlived the man himself."
 - _posts/2026-12-08-nightjar-cornered-maker-038.md — could carry: "He cleared four of his six ways out in his last month and never cleared the workshop, and what he left in sequence on the bench proved the method was a thing that could be taught; for the taking of the room itself, see the workshop that outlived the man himself."
+
+## how-ray-harryhausen-dynamation-worked
+- _posts/2014-09-01-king-kong-stop-motion-effects.md — could carry: "The apprentice who studied Willis H. O'Brien turned the inherited problem of scale and labor into Dynamation, a composite system of plates, split mattes and frame by frame timing that let creatures share light and ground with actors."
+- _posts/2026-10-14-how-film-restoration-works.md — could carry: "Cleaning a Harryhausen composite tests every restoration choice at once, because grain, color and matte lines are evidence of how Dynamation joined puppet, actor and plate."
