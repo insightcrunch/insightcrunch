@@ -6,9 +6,9 @@ date: 2015-08-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "designer-reputation", "paul-poiret", "licensing", "fashion-canon", "museum-collections"]
 excerpt: "Talent alone rarely decides whose name survives in fashion. Rule sets, interested institutions and surviving evidence decide far more, and the record proves it."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-95.webp"
 reading_time: 88
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2015-08-09
 lang: en
 ---
@@ -18,6 +18,8 @@ Nothing in the garments, examined side by side, explains how completely the posi
 
 <!--more-->
 
+
+![Why Some Fashion Designers Last And Others Disappear - Insight Crunch](/assets/images/blog/blog-95.webp)
 ---
 ## Two names on one press list
 

@@ -6,9 +6,9 @@ date: 2015-06-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "couture-embroidery", "handloom-weaving", "workshop-history", "textile-crafts", "luxury-supply"]
 excerpt: "A button, a pleat and a stitched motif reveal how specialist workshops kept luxury clothing dependent on skilled hands and guaranteed orders in every season."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-21.webp"
 reading_time: 85
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2015-06-23
 lang: en
 ---
@@ -22,6 +22,8 @@ Ownership also changed what the button meant. Before 1985, Desrues sold skill to
 
 <!--more-->
 
+
+![The Hand Crafts Hidden Inside Luxury Fashion Clothes - Insight Crunch](/assets/images/blog/blog-21.webp)
 Consider also what the cuff button replaced in an earlier wardrobe. Horn, bone, covered cloth and plain metal served for centuries, and each material carried its own makers and merchants. Enamelled and jewelled buttons belonged to celebration dress, court dress and the wardrobes of clients who expected every visible detail to declare expense. Makers who could supply that declaration reliably earned a place in the supply network of great houses, and a place in that network, renewed order by order across decades, amounted to a livelihood for a firm and for every bench inside its walls.
 
 ---
