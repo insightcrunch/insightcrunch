@@ -6,9 +6,9 @@ date: 2015-07-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "haute-couture", "ready-to-wear", "french-fashion-law", "pret-a-porter", "garment-production"]
 excerpt: "Haute couture and ready to wear differ in law, labour and who pays for fit, not in a simple ladder of quality, and the distinction repays close reading."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-12.webp"
 reading_time: 93
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2015-07-09
 lang: en
 ---
@@ -22,6 +22,8 @@ Turn each jacket inside out and the family resemblance starts to thin. Seams sit
 
 <!--more-->
 
+
+![Haute Couture Versus Ready To Wear Explained Properly - Insight Crunch](/assets/images/blog/blog-12.webp)
 Closer inspection rewards patience rather than speed. Padding behaves differently under the thumb. Canvas layers shift against one another in one jacket and move as a single bonded sheet in the other. Buttonholes tell a story too: one set carries the slight irregularity of hand working, each hole marginally unlike its neighbour, while the other set matches hole for hole with mechanical exactness. A trained eye reads those details the way a carpenter reads joints inside a drawer, looking past the polished face to the hidden construction.
 
 Yet even the trained eye reaches a limit at that table, because the decisive difference between the two jackets sits nowhere in the cloth at all. One garment belongs to a category guarded by French law, granted year by year, policed by a commission and lost if conditions lapse. The other belongs to a category defined by factories, wholesale orders and shop rails. A microscope cannot find that difference. A balance sheet and a legal register can, and both records say more about the garments than any stitch.
