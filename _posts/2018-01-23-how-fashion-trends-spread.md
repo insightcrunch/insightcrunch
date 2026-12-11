@@ -6,9 +6,9 @@ date: 2018-01-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "fashion-trends", "trickle-down-theory", "trend-forecasting", "fashion-diffusion", "street-style"]
 excerpt: "Four rival accounts explain how a look moves through varied markets, yet legitimation decides which styles gain breadth, capital and lasting public reach."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-83.webp"
 reading_time: 96
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2018-01-23
 lang: en
 ---
@@ -24,6 +24,8 @@ What the second photograph does show, plainly, is commitment. Somebody ordered c
 
 <!--more-->
 
+
+![How Fashion Trends Spread, And Who Really Starts Them - Insight Crunch](/assets/images/blog/blog-83.webp)
 Notice also what the pair of images withholds. No theory is named on either frame, and none will be named in this opening section, because naming a theory too early flatters the reader into sorting evidence into boxes before the evidence has been weighed. The sections that follow will introduce four accounts of how looks move, test each one against the conditions it needs in order to work, and score each one against cases it handles well and cases it cannot handle at all. A reader who finishes the article should be able to take any new look, ask who wore it, who backed it, who profited from backing it, and which account fits the market in front of them, and reach a judgement that evidence can support.
 
 ---
