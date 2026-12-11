@@ -6,9 +6,9 @@ date: 2015-08-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "garment-production", "tech-pack", "sample-stages", "pattern-grading", "fashion-calendar"]
 excerpt: "From first sketch to retail rail, a collection moves through patterns, samples, costing and bulk production, with each stage governed by lead times and orders."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-74.webp"
 reading_time: 93
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2015-08-23
 lang: en
 ---
@@ -19,6 +19,8 @@ Beneath the pinning sat a stranger fact. The sketch behind the garment on the ta
 
 <!--more-->
 
+
+![How A Fashion Collection Is Made From Sketch To Store - Insight Crunch](/assets/images/blog/blog-74.webp)
 What the eleven months explain is why the garment looks the way it does. A sleeve head sits where it sits partly because a designer drew it there, and partly because the fabric chosen for the style behaved in a particular way under a needle, because the factory booked for the order sewed that seam in a particular sequence, and because the delivery window left no room for a fourth sample. Remove any one of those pressures and a different garment arrives in the shop.
 
 Which decision inside a season of clothes belongs wholly to the person whose name appears on the label is a harder question than the fit session suggests, and the pages that follow keep returning to it. Regina Lee Blaszczyk, writing on the history of consumer goods, argued that merchandisers, buyers and other intermediaries shaped what reached a shop rail at least as powerfully as the people who drew the clothes. The fit table offers a small, daily proof. The drawing started the garment. The calendar, the cloth and the order book finished it.
