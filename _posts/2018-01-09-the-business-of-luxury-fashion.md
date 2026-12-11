@@ -6,9 +6,9 @@ date: 2018-01-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "luxury-business", "lvmh", "kering", "fashion-licensing", "handbags", "luxury-pricing"]
 excerpt: "One handbag, one fragrance licence and one set of published group accounts explain where a luxury house earns its margin, spends it and puts its name at risk."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-95.webp"
 reading_time: 99
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2018-01-09
 lang: en
 ---
@@ -20,6 +20,8 @@ Upstairs from the counter, in the same store, hang the clothes that made the nam
 
 <!--more-->
 
+
+![How The Luxury Fashion Business Actually Makes Money - Insight Crunch](/assets/images/blog/blog-95.webp)
 ---
 ## The arithmetic beside the handbag
 
