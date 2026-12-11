@@ -415,3 +415,7 @@
 ## nightjar-what-it-takes-040
 - _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "She had made the front room of that house empty herself and kept it empty for eighteen years, and when she at last let it be read the emptiness explained itself; for what the method takes and who it takes it from, see the eleventh station answered in the Barrow States kitchen."
 - _posts/2026-12-09-nightjar-workshop-intact-039.md — could carry: "The eleventh station stood empty in the photographs as it had stood on the bench, and the corner held its nothing the size of a hand, and both waited for the one woman alive who could say what the station held; for that answer and its price, see what the method takes."
+
+## how-video-privacy-protection-act-works
+- _posts/2019-02-15-us-consumer-protection-law-history.md — could carry: "The sectoral pattern is sharpest in the video record statute, where a single defined record carries its own consent rule, damages clause and private action, as the account of how the Video Privacy Protection Act works sets out."
+- _posts/2026-12-01-how-implied-causes-of-action-work.md — could carry: "The contrast case is a statute that grants the action in words, as the Video Privacy Protection Act does, leaving courts nothing to imply and moving the litigation directly to the elements."

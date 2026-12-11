@@ -2527,3 +2527,27 @@ clash-feature-final-his-titan | how-ray-harryhausen-dynamation-worked | Why was 
 animation-change-computer-his-method-value | how-ray-harryhausen-dynamation-worked | How did computer animation change the value of his method?
 filmmaker-harryhausen-influence-later-nam | how-ray-harryhausen-dynamation-worked | Which later filmmakers named Harryhausen as an influence?
 composite-fail-harryhausen-mak-screen | how-ray-harryhausen-dynamation-worked | What makes a Harryhausen composite fail on screen?
+
+## law-video-privacy-protection-act
+
+### how-video-privacy-protection-act-works
+act-privacy-protection-simple-term-video | how-video-privacy-protection-act-works | What is the Video Privacy Protection Act in simple terms?
+1988-act-congres-pass-privacy-protection-video | how-video-privacy-protection-act-works | Why did Congress pass the Video Privacy Protection Act in 1988?
+act-as-provider-qualifi-service-tape-video | how-video-privacy-protection-act-works | Who qualifies as a video tape service provider under the Act?
+act-apply-privacy-protection-servic-stream-video-websit | how-video-privacy-protection-act-works | Does the Video Privacy Protection Act apply to streaming services and websites?
+act-information-privacy-protect-protection-video-view | how-video-privacy-protection-act-works | What viewing information does the Video Privacy Protection Act protect?
+consent-disclose-history-may-provider-view-without | how-video-privacy-protection-act-works | When may a provider disclose viewing history without consent?
+2012-act-amendment-consent-privacy-protection-video-work | how-video-privacy-protection-act-works | How does consent work under the Video Privacy Protection Act after the 2012 amendment?
+act-enforcement-exception-law-privacy-protection-video | how-video-privacy-protection-act-works | What is the law enforcement exception to the Video Privacy Protection Act?
+act-financial-loss-person-privacy-protection-prov-sue-video-without | how-video-privacy-protection-act-works | Can a person sue under the Video Privacy Protection Act without proving financial loss?
+act-available-damag-privacy-protection-video | how-video-privacy-protection-act-works | What damages are available under the Video Privacy Protection Act?
+act-old-privacy-protection-provider-record-require-video-view-with | how-video-privacy-protection-act-works | What does the Video Privacy Protection Act require providers to do with old viewing records?
+act-apply-free-newsletter-privacy-protection-salazar-servic-video | how-video-privacy-protection-act-works | Does the Video Privacy Protection Act apply to free services and newsletters after Salazar?
+act-different-from-laws-privacy-protection-state-video | how-video-privacy-protection-act-works | How is the Video Privacy Protection Act different from state privacy laws?
+act-as-count-court-data-decide-identifiable-information-personally-whether | how-video-privacy-protection-act-works | How do courts decide whether data counts as personally identifiable information under the Act?
+act-lawsuit-meta-pixel-play-privacy-protection-role-video | how-video-privacy-protection-act-works | What role does the Meta Pixel play in Video Privacy Protection Act lawsuits?
+act-action-be-brought-clas-privacy-protection-video | how-video-privacy-protection-act-works | Can class actions be brought under the Video Privacy Protection Act?
+act-cable-cover-privacy-protection-record-television-video-view | how-video-privacy-protection-act-works | Does the Video Privacy Protection Act cover cable television viewing records?
+court-decide-global-paramount-salazar-supreme-v | how-video-privacy-protection-act-works | What did the Supreme Court decide in Salazar v. Paramount Global?
+global-leave-paramount-question-salazar-unanswered-v | how-video-privacy-protection-act-works | What questions did Salazar v. Paramount Global leave unanswered?
+act-approach-differ-from-general-law-privacy-protection-stat-united-video | how-video-privacy-protection-act-works | How does the Video Privacy Protection Act differ from the general approach to privacy law in the United States?
