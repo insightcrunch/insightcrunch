@@ -6,9 +6,9 @@ date: 2014-06-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "history-of-fashion-design", "haute-couture", "ready-to-wear", "paris-couture", "fashion-authorship"]
 excerpt: "A stitched label in a Paris dress marks the point where making clothes became deciding clothes, and where a maker name began to carry a price of its own."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-82.webp"
 reading_time: 90
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2014-06-23
 lang: en
 ---
@@ -22,6 +22,8 @@ That trust was a commercial instrument before it was a compliment. A name fixed 
 
 <!--more-->
 
+
+![How Fashion Design Became A Global Industry From Paris - Insight Crunch](/assets/images/blog/blog-82.webp)
 Consider what problem such a device solved. A Paris dress in the middle of the nineteenth century could be copied within weeks of its first appearance. Drawings circulated, buyers sketched, rival workshops bought a model and unpicked it seam by seam. In that market a maker faced a bleak choice: hide each new style and lose the publicity that sold it, or show the style and lose control of it. The woven label offered a third route. Even when a copy reproduced a silhouette stitch for stitch, the copy lacked the band, and the band taught customers to treat the named original as the genuine article and every imitation as a lesser thing.
 
 So the historical event in that museum store is not the dress. Silhouettes changed every season before labels appeared and kept changing after labels became routine. The event is the arrival of authorship as something that could be stitched, priced, defended and stolen. A question opens here and runs through the opening third of this article: who gave the earliest named designer the right to place a name inside a dress and make that placement stick against rivals, copyists and sceptical clients? The answer involves a trade body, a calendar, a set of rules about copying and a Paris address. Those elements arrive in section eight. Before them, the article has to separate two occupations that ordinary speech merges into one: making clothes well, and deciding what clothes other people will make.
