@@ -411,3 +411,7 @@
 ## how-ray-harryhausen-dynamation-worked
 - _posts/2014-09-01-king-kong-stop-motion-effects.md — could carry: "The apprentice who studied Willis H. O'Brien turned the inherited problem of scale and labor into Dynamation, a composite system of plates, split mattes and frame by frame timing that let creatures share light and ground with actors."
 - _posts/2026-10-14-how-film-restoration-works.md — could carry: "Cleaning a Harryhausen composite tests every restoration choice at once, because grain, color and matte lines are evidence of how Dynamation joined puppet, actor and plate."
+
+## nightjar-what-it-takes-040
+- _posts/2026-11-30-nightjar-covering-fire-030.md — could carry: "She had made the front room of that house empty herself and kept it empty for eighteen years, and when she at last let it be read the emptiness explained itself; for what the method takes and who it takes it from, see the eleventh station answered in the Barrow States kitchen."
+- _posts/2026-12-09-nightjar-workshop-intact-039.md — could carry: "The eleventh station stood empty in the photographs as it had stood on the bench, and the corner held its nothing the size of a hand, and both waited for the one woman alive who could say what the station held; for that answer and its price, see what the method takes."

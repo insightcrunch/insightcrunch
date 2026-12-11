@@ -1419,6 +1419,28 @@ above-be-must-register-room-seal-work-yard | nightjar-workshop-intact-039 | How 
 apprenticeship-long-physical-practice-progres-shown-take | nightjar-workshop-intact-039 | How long does apprenticeship in a physical practice take, and how is progress shown?
 history-new-officer-record-rule-stay-taught-teshkar-that | nightjar-workshop-intact-039 | What is the history of the Teshkar rule that records stay, and how is it taught to new officers?
 
+### nightjar-what-it-takes-040
+accord-many-record-weigher | nightjar-what-it-takes-040 | How many Weighers does the Accord record?
+consum-mean-practice | nightjar-what-it-takes-040 | What does a consumed practice mean?
+come-happen-member-review-state'-term-up | nightjar-what-it-takes-040 | What happens when a member state's terms come up for review?
+accord-inside-member-require-state-stay | nightjar-what-it-takes-040 | What does staying inside the Accord require of a member state?
+barrow-house-protect-stat | nightjar-what-it-takes-040 | How was the house in the Barrow States protected?
+accord-all-count-practitioner | nightjar-what-it-takes-040 | Why does the Accord count practitioners at all?
+addres-circulate-list-matter-protect-that | nightjar-what-it-takes-040 | How do protected address lists circulate, and why does that matter?
+about-practice-prove-sequence-station | nightjar-what-it-takes-040 | What does a station sequence prove about a practice?
+absence-measur-shape-volume | nightjar-what-it-takes-040 | How is an absence measured by volume and shape?
+cold-reader-weight | nightjar-what-it-takes-040 | What does cold do to a reader of weight?
+carrowmere-system-ward-work | nightjar-what-it-takes-040 | How does the ward system work in Carrowmere?
+lane-watch-watcher | nightjar-what-it-takes-040 | What is a watcher, and how is a lane watched?
+about-committee-eleven-file-office-record | nightjar-what-it-takes-040 | What does the Office file record about the committee of eleven?
+apprentice-maker-take | nightjar-what-it-takes-040 | How does a maker take an apprentice?
+evidence-offcut-sort-treat | nightjar-what-it-takes-040 | Why is offcut sorting treated as evidence?
+cost-move-protection | nightjar-what-it-takes-040 | What does a protection move cost?
+accord-lever-negotiation | nightjar-what-it-takes-040 | What is a lever in an Accord negotiation?
+leave-read-record-weigher' | nightjar-what-it-takes-040 | What record does a Weigher's read leave?
+hold-photograph-poorly-weight | nightjar-what-it-takes-040 | Why do photographs hold weight poorly?
+find-nam-source-tabl-without | nightjar-what-it-takes-040 | How is a finding tabled without naming its source?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

@@ -480,6 +480,12 @@ rewritten.
 
 039 The far corner of the tannery workshop holds an absence the size of a hand, the fifth absence of the season and the smallest yet found, unconnected in this installment to any person or purpose. The continuous pass, taken on top of the eleven months she carries from 038, cost Mira Kovac four days and a permanent change: from this installment she reads cold rooms with difficulty, a permanent reduction in cold weather reading, logged and in force for the rest of the series.
 
+040 Station eleven of the bench in Toller's workshop held no material and no tool. The absence in the workshop's far corner is the size and shape of a hand, and nothing in the workshop is hand shaped, and every material and tool in the room is accounted for at stations one to ten. The final station of the method is a person.
+
+040 The method consumes a Weigher. That is its final ingredient, and it is why Weighers are few and why nobody can say how few. Ottilie Varn survived being used as that ingredient; her hands carry old, faded scarring across both palms from the far side of it, and what those hands can no longer do is part of the record. The absence in the front room of her Barrow States house is one she made herself, and in this installment she let Mira Kovac read that room for the first time.
+
+040 Mira Kovac handed the fact to Commissioner Ilse Harrand in the form the terms review could use, and it was tabled at Teshkar's terms review, and Teshkar stayed inside the Meridian Accord. The price was Ottilie Varn's eighteen years of safety, spent in one conversation by Mira's choice, and Varn was moved under protection. From this installment Mira also carries the knowledge of what she herself, as a Weigher, is worth to the people she is hunting.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
