@@ -6,9 +6,9 @@ date: 2015-09-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "fashion-week", "runway-shows", "fashion-calendar", "fashion-buyers", "fashion-press"]
 excerpt: "A fashion week is a press and wholesale calendar run by gatekeepers, and the slot a label holds decides who sees the clothes, who orders them, and who pays."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-57.webp"
 reading_time: 90
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2015-09-09
 lang: en
 ---
@@ -24,6 +24,8 @@ A fashion week, examined at that hour, stops looking like a festival of clothes.
 
 <!--more-->
 
+
+![How Fashion Weeks Work And Who Actually Controls Them - Insight Crunch](/assets/images/blog/blog-57.webp)
 So the question this article pursues is a plain one with an uncomfortable answer: who holds power inside a fashion week, and what is that power actually made of? The argument developed across the sections that follow is that a fashion week is a press and wholesale scheduling institution, built to solve a commercial problem, and that authority inside it rests with whoever controls the calendar. A memorable show can fill a newspaper. A calendar slot decides whether the show happens in front of the people who matter, at the hour they are in the city, on the day their budgets and deadlines are open.
 
 Hold that seating chart in mind, because every later section returns to it in another form. The calendar is a seating chart written across a month and four cities. Admission to the calendar, the order of the days, the clash between two labels at the same hour, the deadline a review must meet: each is a name moved one seat at a time, and each move rewards one participant and costs another. Understanding the week means understanding who is allowed to make those moves, and on what grounds, and who pays for the paper the chart is printed on.
