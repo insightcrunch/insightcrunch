@@ -6,9 +6,9 @@ date: 2026-07-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "ralph-lauren", "polo", "purple-label", "double-rl", "american-fashion"]
 excerpt: "A catalogue guide to the famous collections, film wardrobes, sub-labels and landmark shows that built the Polo range, read label by label in viewing order."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-117.webp"
 reading_time: 94
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2026-07-23
 lang: en
 ---
@@ -20,6 +20,8 @@ The garments on that 1973 rack were ordinary in isolation and exacting in combin
 
 <!--more-->
 
+
+![Ralph Lauren Collections: The Works That Built Polo - Insight Crunch](/assets/images/blog/blog-117.webp)
 Two lines in the credits did the writing. Aldredge received the costume design credit. A separate clothing credit named Ralph Lauren. Neither line cancels the other, and neither line absorbs the other. Costume design on a period film covers research, character decisions, fittings across a cast and the visual logic of hundreds of appearances. Clothing supply covers garments furnished for use on screen, whether made for the production, adapted from a maker’s range or prepared for a named performer. Conflating the two lines produces the familiar shorthand that one famous name dressed a whole picture. Reading the two lines separately produces a catalogue entry, which is the form this article prefers, because a catalogue entry can hold supply, credit and honour in three distinct places without forcing them into one claim.
 
 Honours followed the same separation. The Academy Award for Best Costume Design for the film went to Aldredge. That fact belongs in any honest account of the wardrobe, placed beside the supply record rather than underneath it. A supplier can take legitimate pride in garments that photographed well and entered public memory. An award, however, attaches to the credit it names, and the published award record names the costume designer. Section 15 returns to the rack with a fuller inventory, the credits stated exactly, and the award record set out without argument. Until that section, the rack serves a simpler purpose. The rack shows why this catalogue reads labels, credits and briefs before it reads reputations, and why a garment gains meaning from the job it was made to perform.

@@ -6,9 +6,9 @@ date: 2026-08-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "ralph-lauren", "american-fashion", "design-authorship", "great-gatsby", "fashion-criticism"]
 excerpt: "Two film credits, four criteria and three comparisons test whether a borrowed vocabulary can count as design, and why a final verdict must wait on evidence."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-80.webp"
 reading_time: 97
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2026-08-23
 lang: en
 ---
@@ -23,6 +23,8 @@ Hold that gap in mind, because this article returns to it at length. The space b
 
 <!--more-->
 
+
+![Ralph Lauren: Designer Or Merchant? The Case Both Ways - Insight Crunch](/assets/images/blog/blog-80.webp)
 There is also a discipline to observe about the thank-you list itself. An acceptance speech is a short, pressured performance, shaped by time limits, emotion and the order in which names come to mind under lights. Treating an omission from such a list as proof of anything would repeat the very error this article exists to correct, which is the habit of reading large conclusions off small ceremonial traces. The speech detail, in the form in which it circulates, requires confirmation from a contemporaneous account before it can carry weight, and later sections say so plainly. What can be stated without strain is narrower: the award went to Aldredge, the separate clothing credit existed, and accounts published afterwards described a working relationship that had soured over how the contribution was described in interviews. Those three elements, held apart, form the first open loop of the argument. What two contested film credits establish about who made what is a question this article pursues through twelve sections before it permits itself an answer, and the answer, when it comes, concerns the recording of credit rather than the character of any person involved.
 
 ---
