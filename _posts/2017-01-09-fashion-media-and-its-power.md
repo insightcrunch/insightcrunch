@@ -6,9 +6,9 @@ date: 2017-01-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "fashion-media", "vogue-history", "fashion-magazines", "editorial-authority", "fashion-bloggers"]
 excerpt: "Fashion media power came from controlling access to readers, as editors, advertisers, photographers and platforms each held a different kind of authority."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-39.webp"
 reading_time: 105
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2017-01-09
 lang: en
 ---
@@ -20,6 +20,8 @@ That chain is the subject here. A garment on a page had passed through a showroo
 
 <!--more-->
 
+
+![How Fashion Magazines Decided What Counted As Good - Insight Crunch](/assets/images/blog/blog-39.webp)
 ---
 ## A page with no price on it
 
