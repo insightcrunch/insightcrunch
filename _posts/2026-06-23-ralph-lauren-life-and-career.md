@@ -6,9 +6,9 @@ date: 2026-06-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "ralph-lauren", "american-fashion", "polo-ralph-lauren", "fashion-biography", "menswear-history"]
 excerpt: "A salesman with no design training priced a necktie at double the going rate, met refusal after refusal, and built a public company around that first decision."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-79.webp"
 reading_time: 98
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2026-06-23
 lang: en
 ---
@@ -24,6 +24,8 @@ Why would a salesman with no design training refuse to lower the price of a prod
 
 <!--more-->
 
+
+![Ralph Lauren Biography: The Making Of An American Empire - Insight Crunch](/assets/images/blog/blog-79.webp)
 Biographers who covered the founding years returned repeatedly to that price gap, seven dollars fifty against three or four, because the gap compressed a whole commercial philosophy into two figures a reader could hold in mind. A cheaper tie would have competed with every other tie on the counter. A dearer tie competed instead on the ground of occasion, gift giving and self presentation, ground where a buyer compares an object with a watch or a pair of shoes rather than with the tie hanging beside it. Whether the young salesman reasoned in those terms in 1967 is not documented in any contemporaneous record, and this account does not pretend otherwise. What the record does show is behaviour consistent across decades: at each later expansion, into womenswear, fragrance, furnishings and public ownership, the same pattern recurred, in which control over presentation and price was defended even when surrendering either would have produced faster growth.
 
 Readers who want the founding episode placed inside the longer arc of American menswear retail can follow the sequence forward through this article, which proceeds chronologically from a Bronx childhood to a stock market listing and then to a governance dispute that tested who held final authority inside a public corporation. Each stage rests on dated evidence, and where the sources disagree, as they do on three separate retail dates, the disagreement is reported rather than smoothed away. The founding tie therefore functions as evidence, not decoration. It was the first recorded instance of a decision rule that the following sixty years either confirmed or contradicted, and the sections ahead test that rule against the documented record, decision by decision, including the occasions when holding a position cost money, shelf space and, eventually, a chief executive.
