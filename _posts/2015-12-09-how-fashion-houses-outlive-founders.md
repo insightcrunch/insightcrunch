@@ -6,9 +6,9 @@ date: 2015-12-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "fashion-house-succession", "house-codes", "creative-director", "fashion-business", "luxury-brands"]
 excerpt: "How a fashion house keeps trading after its founder dies, through codes, archives and careful succession that preserve a name without freezing its work."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-114.webp"
 reading_time: 86
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2015-12-09
 lang: en
 ---
@@ -23,6 +23,8 @@ The record also warns against tidy storytelling. A firm's own published history,
 
 <!--more-->
 
+
+![How Fashion Houses Survive The Death Of Their Founder - Insight Crunch](/assets/images/blog/blog-114.webp)
 ---
 ## What a fashion house is apart from its founder
 
