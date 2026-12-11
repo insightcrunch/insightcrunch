@@ -6,19 +6,19 @@ date: 2026-12-11
 categories: ["Industry"]
 tags: ["law", "video-privacy-protection-act", "privacy-law", "supreme-court", "statutory-interpretation", "consumer-protection"]
 excerpt: "The Video Privacy Protection Act guards viewing records by defining who counts as a consumer, what identifies a person, and when disclosure is allowed."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-111.webp"
 reading_time: 80
-author: "Insight Crunch Team"
+author: "michael-brooks"
 last_updated: 2026-12-11
+lang: en
 ---
-
 ## A Rental Record Statute That Outlived the Rental Store
 
 The Video Privacy Protection Act works by forbidding a video tape service provider from knowingly disclosing information that identifies a consumer as having requested or obtained specific video materials, except within narrow statutory exceptions or with informed written consent. The Act endures because Congress wrote its protections around a transaction and a record rather than a technology, so each new viewing medium reopens the same three questions: who is a consumer, what identifies a person, and what counts as a disclosure.
 
 That design explains the reach of a short statute codified at 18 U.S.C. section 2710. Congress did not attempt to regulate viewing in general, to license providers, or to define privacy for every medium. The Act instead attaches a duty to a defined actor, protects a defined category of information, and gives the person named in the record a private right to enforce the duty in federal court. The settlement reached by the text is therefore functional rather than technological. A provider holds records because a transaction created them. A record becomes sensitive because it links a named person to a particular title. A disclosure becomes wrongful because the provider reveals that link outside the permitted channels.
 
-![Video Privacy Protection Act viewing record and statutory elements - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Video Privacy Protection Act viewing record and statutory elements - Insight Crunch](/assets/images/blog/blog-111.webp)
 
 The consequence is a statute that reads narrowly on its face and broadly in application. Its operative terms were drafted for prerecorded cassette tapes rented over a counter, yet the same terms govern mailed discs, streamed films, and viewing through applications because the underlying transaction retains the same shape. A person seeks specific material. A business supplies the material and records the choice. The record, once shared, exposes taste, belief, curiosity, and habit in a form that the person did not publish. The Act treats that exposure as the harm to be prevented, regardless of the physical or digital form the material takes.
 
