@@ -6,15 +6,15 @@ date: 2026-12-11
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A retired practitioner lies dead in Highstile in a room that reads as nothing, and the constable filing it has filed eleven such deaths in nine years."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-115.webp"
 reading_time: 108
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-11
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Recorded as Resigned and Never Seen Again - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Recorded as Resigned and Never Seen Again - Insight Crunch](/assets/images/blog/blog-115.webp)
 
 The station at Highstile smelled of wet wool and lamp oil and the iron tang that came off the stove when the door was opened too fast. Rain had worked at the shutters all morning and left a dark line under the sill, and the floorboards by the outer door held the print of boots that had come in from the lane and gone out again without drying. Hale Brannt kept a cloth by the inkstand for that. He kept a second cloth for the pens. He kept the evidence room swept and the log book ruled in a hand that had not changed in twenty years, and when the boy from the lodging house on Millers Row came in with his cap in his hands and said there was a man dead in the back room who had not come down for his tea, Brannt took his coat from its peg and his notebook from its drawer and went out into a street that smelled of coal smoke and cut hay from the yard behind the feed store, where the carts stood with their shafts down and the horses breathed in the wet air.
 
