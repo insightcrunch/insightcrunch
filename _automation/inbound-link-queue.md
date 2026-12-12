@@ -423,3 +423,7 @@
 ## nightjar-recorded-resigned-041
 - _posts/2026-11-10-nightjar-private-register-010.md - could carry: "The constable who boxed the house by the book kept a second book of his own, a drawer of death reports written on a form of his own ruling, and nine years of them were waiting when the Office next stood in his station; for the eleven names and what they were filed as, see the Highstile deaths recorded as resignations."
 - _posts/2026-12-10-nightjar-what-it-takes-040.md - could carry: "What the method takes, it takes from a list nobody would show her, and the counting of the taken turned out to have been done for nineteen years by the Accord's own paper, one resignation at a time; for the filing that hid the disappearances, see the constable's drawer in Highstile."
+
+## how-temporary-protected-status-works
+- _posts/2013-03-01-immigration-act-1990-guide.md — could carry: "The 1990 Act created temporary protected status as a statutory framework, and the full mechanism of designation, review and termination is set out in the account of how temporary protected status works."
+- _posts/2013-03-15-immigration-law-supreme-court-cases.md — could carry: "The plenary power line of cases frames the background, while the Sanchez v. Mayorkas holding shows the doctrine at work inside a modern benefits statute, as the account of how temporary protected status works explains."
