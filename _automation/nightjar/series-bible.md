@@ -486,6 +486,12 @@ rewritten.
 
 040 Mira Kovac handed the fact to Commissioner Ilse Harrand in the form the terms review could use, and it was tabled at Teshkar's terms review, and Teshkar stayed inside the Meridian Accord. The price was Ottilie Varn's eighteen years of safety, spent in one conversation by Mira's choice, and Varn was moved under protection. From this installment Mira also carries the knowledge of what she herself, as a Weigher, is worth to the people she is hunting.
 
+041 Hale Brannt of the Highstile constabulary has filed eleven practitioner deaths in nine years on a death report template he wrote himself because the standard form did not fit, asking how long the dead had been in the town and whether the room felt used for the time claimed for it. He kept his handwritten template in his own drawer rather than in the system, and in this installment he handed it over to Mira Kovac without being asked.
+
+041 Nine of Brannt's eleven were not resident in Highstile and had arrived within a fortnight of dying. Four of the eleven rooms still stood when Mira Kovac read them in one day against the endurance rule, before Brannt's transfer on the Friday of that week; the fourth room, Elke Marran's, gave her nothing and left her spent and flat for three days, and from this installment she carries a tremor in her right hand under load.
+
+041 Every one of the eleven was recorded in the Accord registry as resigned within a month of the death, on a resignation form raised somewhere else, never in the district of the death. The same raised elsewhere form appears across member states, and the dates run back nineteen years in total: Weighers have been disappearing for nineteen years and the Accord has been filing them as resignations.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

@@ -1441,6 +1441,28 @@ leave-read-record-weigher' | nightjar-what-it-takes-040 | What record does a Wei
 hold-photograph-poorly-weight | nightjar-what-it-takes-040 | Why do photographs hold weight poorly?
 find-nam-source-tabl-without | nightjar-what-it-takes-040 | How is a finding tabled without naming its source?
 
+### nightjar-recorded-resigned-041
+accord-afterward-file-happen-practitioner-resign-under | nightjar-recorded-resigned-041 | How does a practitioner resign under the Accord, and what happens to the file afterwards?
+constable-death-member-report-town | nightjar-recorded-resigned-041 | How does a constable in a member town report a death?
+describ-highstile-people-place-sent | nightjar-recorded-resigned-041 | Why is Highstile described as a place people are sent to?
+hidden-last-nineteen-order-pattern-require-stay-year | nightjar-recorded-resigned-041 | What would a pattern lasting nineteen years require in order to stay hidden?
+accord-become-person-practitioner-register | nightjar-recorded-resigned-041 | How does a person become a registered practitioner of the Accord?
+accord-belong-meridian-stat | nightjar-recorded-resigned-041 | What is the Meridian Accord, and which states belong to it?
+accord-ninth-not-office-rest-that | nightjar-recorded-resigned-041 | What does the Ninth Office do that the rest of the Accord may not?
+mean-office-usage-weigher-weight | nightjar-recorded-resigned-041 | What is a Weigher, and what does weight mean in Office usage?
+stiller-weigher-work | nightjar-recorded-resigned-041 | What does a Stiller do, and how does a Stiller work with a Weigher?
+keep-office-room-them-transit | nightjar-recorded-resigned-041 | What is a transit room, and why does the Office keep them?
+accord-carrowmere-keep-seat-there | nightjar-recorded-resigned-041 | What is Carrowmere, and why does the Accord keep its seat there?
+commissioner-direction-harrand-her-oversight-under | nightjar-recorded-resigned-041 | Who is Commissioner Harrand, and what is oversight under her direction?
+constabulari-member-organiz-town | nightjar-recorded-resigned-041 | How are constabularies in member towns organized?
+dies-guest-happen-house-lodg-room | nightjar-recorded-resigned-041 | What happens in a lodging house when a guest dies in a room?
+consult-maintain-practitioner-registry | nightjar-recorded-resigned-041 | How is the registry of practitioners maintained, and who may consult it?
+differ-practitioner-resignation-retirement | nightjar-recorded-resigned-041 | How does retirement differ from resignation for a practitioner?
+be-district-form-mean-outside-rais | nightjar-recorded-resigned-041 | What does it mean for a form to be raised outside a district?
+between-constabl-local-officer-posting-such-transferr | nightjar-recorded-resigned-041 | How are local officers such as constables transferred between postings?
+after-death-involv-read-room | nightjar-recorded-resigned-041 | What is involved in reading a room after a death?
+not-read-weigher | nightjar-recorded-resigned-041 | What may a Weigher not read?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

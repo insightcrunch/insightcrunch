@@ -419,3 +419,7 @@
 ## how-video-privacy-protection-act-works
 - _posts/2019-02-15-us-consumer-protection-law-history.md — could carry: "The sectoral pattern is sharpest in the video record statute, where a single defined record carries its own consent rule, damages clause and private action, as the account of how the Video Privacy Protection Act works sets out."
 - _posts/2026-12-01-how-implied-causes-of-action-work.md — could carry: "The contrast case is a statute that grants the action in words, as the Video Privacy Protection Act does, leaving courts nothing to imply and moving the litigation directly to the elements."
+
+## nightjar-recorded-resigned-041
+- _posts/2026-11-10-nightjar-private-register-010.md - could carry: "The constable who boxed the house by the book kept a second book of his own, a drawer of death reports written on a form of his own ruling, and nine years of them were waiting when the Office next stood in his station; for the eleven names and what they were filed as, see the Highstile deaths recorded as resignations."
+- _posts/2026-12-10-nightjar-what-it-takes-040.md - could carry: "What the method takes, it takes from a list nobody would show her, and the counting of the taken turned out to have been done for nineteen years by the Accord's own paper, one resignation at a time; for the filing that hid the disappearances, see the constable's drawer in Highstile."
