@@ -6,15 +6,15 @@ date: 2026-12-12
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Ilva Marrow dates three registry volumes in ninety seconds with a glass, and finds each one far younger than the Weighers it claims to record inside them."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-103.webp"
 reading_time: 102
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-12-12
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Registry That Was Forged Across Decades - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Registry That Was Forged Across Decades - Insight Crunch](/assets/images/blog/blog-103.webp)
 The volume came to Ilva Marrow on a morning when the light in her workroom had the thin quality she trusted least and used most, a pale light that fell across the bench without warmth and showed dust in the air above the paper. It had been sent up from the registry in Carrowmere in a canvas wrapper tied twice, with a note in a clerkly hand asking for a dating and nothing more, no reason given and no urgency marked, which in her experience meant that someone wanted an answer they could file and someone else wanted an answer they could use. She set the wrapper on the bench and did not open it at once. A bound volume that has travelled, even only from one floor of a building to another, needs a moment to be still.
 
 She untied the wrapper and lifted the volume out with both hands, palms under the boards, and set it down square on the bench cloth. It was heavier than its size promised, which told her something about the board before she opened it, and the cloth on the spine had the tight, slightly glazed look of work that had been done to last and done by someone who had not been hurried. She noted the weight in the book she kept for arrivals. She noted the wrapper, the note, the hour. Then she opened the volume at the front, as a reader opens it, because the first dishonesty in a bound book is almost always at the front, where the claims are made.
