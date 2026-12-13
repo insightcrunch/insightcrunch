@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T20:17:34Z",
-  "total_posts": 6004,
-  "flagged_posts": 163,
-  "clean_posts": 5841,
+  "generated": "2026-12-13T21:07:37Z",
+  "total_posts": 6027,
+  "flagged_posts": 164,
+  "clean_posts": 5863,
   "posts": [
     {
       "filename": "2013-08-27-harry-potter-snape-vs-sirius-comparison.md",
@@ -329,6 +329,30 @@
           "in_title": true,
           "in_page_title": false,
           "body_mentions": 1
+        }
+      ],
+      "critical_count": 1,
+      "warning_count": 0
+    },
+    {
+      "filename": "2014-06-23-history-of-fashion-design-explained.md",
+      "slug": "history-of-fashion-design-explained",
+      "url": "/2014/06/23/history-of-fashion-design-explained/",
+      "title": "How Fashion Design Became A Global Industry From Paris",
+      "page_title": "What is the history of fashion design, who invented fashion design, how did fashion design start, who was the first fashion designer, and how did couture give way to ready to wear?",
+      "has_page_title": true,
+      "date": "2014-06-23",
+      "word_count": 21344,
+      "issues": [
+        {
+          "keyword": "paris",
+          "type": "MISSING_FROM_PAGE_TITLE",
+          "severity": "critical",
+          "detail": "\"paris\" is in the title but absent from page_title",
+          "in_slug": false,
+          "in_title": true,
+          "in_page_title": false,
+          "body_mentions": 138
         }
       ],
       "critical_count": 1,

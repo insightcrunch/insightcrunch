@@ -9,7 +9,7 @@ excerpt: "Talent alone rarely decides whose name survives in fashion. Rule sets,
 image: "/assets/images/blog/blog-95.webp"
 reading_time: 88
 author: "rachel-foster"
-last_updated: 2015-08-09
+last_updated: 2026-12-13
 lang: en
 ---
 A Paris press list from 1925 names the couturiers whose new collections the newspapers planned to cover that season, and two entries on it frame the puzzle this article sets out to solve. One entry belongs to Coco Chanel, a name that schoolchildren in many countries could pick out of a line-up without any help. The other entry belongs to Paul Poiret, a name that most readers of a fashion page would struggle to place at all. Judged by the coverage of the period itself, the order of fame ran the other way. Poiret drew the longer reports, the fuller illustrations and the more excited prose, while Chanel occupied a respectable but smaller share of the page. Editors of the mid nineteen twenties treated Poiret as the senior figure of Paris dressmaking and Chanel as a gifted operator in a narrower field.

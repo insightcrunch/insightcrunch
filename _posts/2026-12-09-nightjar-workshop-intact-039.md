@@ -9,7 +9,7 @@ excerpt: "Toller's workshop survived him intact, three parties want what is insi
 image: "/assets/images/blog/blog-68.webp"
 reading_time: 110
 author: "rachel-foster"
-last_updated: 2026-12-09
+last_updated: 2026-12-13
 lang: en
 ---
 ## Cold Open

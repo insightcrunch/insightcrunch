@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-09T20:18:04Z",
+  "generated": "2026-12-13T21:07:58Z",
   "threshold": 50,
-  "totalPosts": 6003,
-  "flaggedPosts": 3442,
+  "totalPosts": 6026,
+  "flaggedPosts": 3446,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
   "worstCount": 787,
   "worstPost": "What Analytical Marxism Got Wrong",
-  "avgTopCount": 174.7,
+  "avgTopCount": 174.6,
   "posts": [
     {
       "filename": "1995-10-24-sat-master-strategy-complete-plan.md",
@@ -125945,6 +125945,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2014-06-19-animal-farm-political-allegory-guide.md"
     },
     {
+      "filename": "2014-06-23-history-of-fashion-design-explained.md",
+      "slug": "history-of-fashion-design-explained",
+      "title": "How Fashion Design Became A Global Industry From Paris",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10788,
+      "topWord": "paris",
+      "topCount": 137,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2014-06-23-history-of-fashion-design-explained.md"
+    },
+    {
       "filename": "2014-06-24-complete-analysis-brave-new-world.md",
       "slug": "complete-analysis-brave-new-world",
       "title": "Complete Analysis of Brave New World",
@@ -142309,6 +142327,24 @@
       ]
     },
     {
+      "filename": "2015-06-23-craft-traditions-behind-fashion.md",
+      "slug": "craft-traditions-behind-fashion",
+      "title": "The Hand Crafts Hidden Inside Luxury Fashion Clothes",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10801,
+      "topWord": "embroidery",
+      "topCount": 75,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-06-23-craft-traditions-behind-fashion.md"
+    },
+    {
       "filename": "2015-06-24-maurya-empire-ancient-india.md",
       "slug": "maurya-empire-ancient-india",
       "title": "Maurya Empire: Ancient India's First Superpower",
@@ -142917,6 +142953,24 @@
           "count": 32
         }
       ]
+    },
+    {
+      "filename": "2015-07-09-haute-couture-vs-ready-to-wear.md",
+      "slug": "haute-couture-vs-ready-to-wear",
+      "title": "Haute Couture Versus Ready To Wear Explained Properly",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11943,
+      "topWord": "garment",
+      "topCount": 147,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-07-09-haute-couture-vs-ready-to-wear.md"
     },
     {
       "filename": "2015-07-09-the-crusades-explained-complete-guide.md",
@@ -144149,6 +144203,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-08-08-the-renaissance-explained-complete.md"
     },
     {
+      "filename": "2015-08-09-what-makes-a-fashion-designer-last.md",
+      "slug": "what-makes-a-fashion-designer-last",
+      "title": "Why Some Fashion Designers Last And Others Disappear",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10239,
+      "topWord": "designer",
+      "topCount": 101,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-08-09-what-makes-a-fashion-designer-last.md"
+    },
+    {
       "filename": "2015-08-13-protestant-reformation-explained.md",
       "slug": "protestant-reformation-explained",
       "title": "The Protestant Reformation Explained",
@@ -144475,6 +144547,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-08-20-is-meta-going-to-have-layoffs.md"
+    },
+    {
+      "filename": "2015-08-23-how-a-fashion-collection-is-made.md",
+      "slug": "how-a-fashion-collection-is-made",
+      "title": "How A Fashion Collection Is Made From Sketch To Store",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12159,
+      "topWord": "label",
+      "topCount": 135,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-08-23-how-a-fashion-collection-is-made.md"
     },
     {
       "filename": "2015-08-23-spanish-armada-1588-explained.md",
@@ -144917,6 +145007,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-09-07-french-revolution-explained-complete.md"
+    },
+    {
+      "filename": "2015-09-09-how-fashion-weeks-work.md",
+      "slug": "how-fashion-weeks-work",
+      "title": "How Fashion Weeks Work And Who Actually Controls Them",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10108,
+      "topWord": "week",
+      "topCount": 162,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-09-09-how-fashion-weeks-work.md"
     },
     {
       "filename": "2015-09-12-american-revolution-explained-complete.md",
@@ -148419,6 +148527,112 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-12-06-russian-revolution-1917-explained.md"
+    },
+    {
+      "filename": "2015-12-09-how-fashion-houses-outlive-founders.md",
+      "slug": "how-fashion-houses-outlive-founders",
+      "title": "How Fashion Houses Survive The Death Of Their Founder",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9729,
+      "topWord": "firm",
+      "topCount": 222,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2015-12-09-how-fashion-houses-outlive-founders.md",
+      "flaggedWords": [
+        {
+          "word": "firm",
+          "count": 222
+        }
+      ],
+      "top20": [
+        {
+          "word": "firm",
+          "count": 222
+        },
+        {
+          "word": "founder",
+          "count": 158
+        },
+        {
+          "word": "garments",
+          "count": 87
+        },
+        {
+          "word": "designer",
+          "count": 77
+        },
+        {
+          "word": "codes",
+          "count": 69
+        },
+        {
+          "word": "archive",
+          "count": 65
+        },
+        {
+          "word": "succession",
+          "count": 58
+        },
+        {
+          "word": "business",
+          "count": 47
+        },
+        {
+          "word": "design",
+          "count": 47
+        },
+        {
+          "word": "staff",
+          "count": 45
+        },
+        {
+          "word": "workroom",
+          "count": 45
+        },
+        {
+          "word": "clients",
+          "count": 44
+        },
+        {
+          "word": "successor",
+          "count": 44
+        },
+        {
+          "word": "couture",
+          "count": 43
+        },
+        {
+          "word": "director",
+          "count": 38
+        },
+        {
+          "word": "firms",
+          "count": 37
+        },
+        {
+          "word": "family",
+          "count": 37
+        },
+        {
+          "word": "client",
+          "count": 36
+        },
+        {
+          "word": "buyers",
+          "count": 36
+        },
+        {
+          "word": "continuity",
+          "count": 35
+        }
+      ]
     },
     {
       "filename": "2015-12-11-armenian-genocide-history-explained.md",
@@ -163153,6 +163367,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2017-01-09-drm-data-loading-automation-using-odi.md"
     },
     {
+      "filename": "2017-01-09-fashion-media-and-its-power.md",
+      "slug": "fashion-media-and-its-power",
+      "title": "How Fashion Magazines Decided What Counted As Good",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 13023,
+      "topWord": "fashion",
+      "topCount": 163,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2017-01-09-fashion-media-and-its-power.md"
+    },
+    {
       "filename": "2017-01-15-chinatown-towne-screenplay-neo-noir.md",
       "slug": "chinatown-towne-screenplay-neo-noir",
       "title": "Chinatown: The Detective Who Never Understands",
@@ -175175,6 +175407,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-01-08-pahalgam-attack-minute-by-minute.md"
     },
     {
+      "filename": "2018-01-09-the-business-of-luxury-fashion.md",
+      "slug": "the-business-of-luxury-fashion",
+      "title": "How The Luxury Fashion Business Actually Makes Money",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12235,
+      "topWord": "price",
+      "topCount": 122,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-01-09-the-business-of-luxury-fashion.md"
+    },
+    {
       "filename": "2018-01-15-anti-defection-law-india-explained.md",
       "slug": "anti-defection-law-india-explained",
       "title": "The Anti-Defection Law in India: Grounds and Critique",
@@ -175659,6 +175909,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-01-22-operation-sindoor-23-minutes.md"
+    },
+    {
+      "filename": "2018-01-23-how-fashion-trends-spread.md",
+      "slug": "how-fashion-trends-spread",
+      "title": "How Fashion Trends Spread, And Who Really Starts Them",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11975,
+      "topWord": "descent",
+      "topCount": 93,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-01-23-how-fashion-trends-spread.md"
     },
     {
       "filename": "2018-01-23-sandip-ray-feluda-film-cycle-bn.md",
@@ -357861,6 +358129,24 @@
       ]
     },
     {
+      "filename": "2026-06-23-ralph-lauren-life-and-career.md",
+      "slug": "ralph-lauren-life-and-career",
+      "title": "Ralph Lauren Biography: The Making Of An American Empire",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11451,
+      "topWord": "company",
+      "topCount": 184,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-06-23-ralph-lauren-life-and-career.md"
+    },
+    {
       "filename": "2026-06-23-solo-traveler-lollapalooza.md",
       "slug": "solo-traveler-lollapalooza",
       "title": "Solo Traveler's Guide to Lollapalooza",
@@ -372181,6 +372467,24 @@
       ]
     },
     {
+      "filename": "2026-07-09-ralph-lauren-design-style-explained.md",
+      "slug": "ralph-lauren-design-style-explained",
+      "title": "Ralph Lauren Design Style: The Method Behind The Look",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12206,
+      "topWord": "garment",
+      "topCount": 221,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-07-09-ralph-lauren-design-style-explained.md"
+    },
+    {
       "filename": "2026-07-10-france-vs-morocco-analysis.md",
       "slug": "france-vs-morocco-analysis",
       "title": "France vs Morocco: World Cup 2026 Result and Analysis",
@@ -374843,6 +375147,24 @@
       ]
     },
     {
+      "filename": "2026-07-23-ralph-lauren-signature-collections.md",
+      "slug": "ralph-lauren-signature-collections",
+      "title": "Ralph Lauren Collections: The Works That Built Polo",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12026,
+      "topWord": "catalogue",
+      "topCount": 162,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-07-23-ralph-lauren-signature-collections.md"
+    },
+    {
       "filename": "2026-07-24-compositor-analysis-printing-house.md",
       "slug": "compositor-analysis-printing-house",
       "title": "Compositor Analysis and the Printing House Behind the Play",
@@ -375329,6 +375651,24 @@
       ]
     },
     {
+      "filename": "2026-08-09-ralph-lauren-influence-on-fashion.md",
+      "slug": "ralph-lauren-influence-on-fashion",
+      "title": "Ralph Lauren Influence On Fashion, Traced And Tested",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11005,
+      "topWord": "designer",
+      "topCount": 150,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-08-09-ralph-lauren-influence-on-fashion.md"
+    },
+    {
       "filename": "2026-08-10-gatsby-reader-sympathy.md",
       "slug": "gatsby-reader-sympathy",
       "title": "How Fitzgerald Controls Reader Sympathy",
@@ -375711,6 +376051,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-08-21-russian-military-recovery-in-history.md"
+    },
+    {
+      "filename": "2026-08-23-ralph-lauren-legacy-debate.md",
+      "slug": "ralph-lauren-legacy-debate",
+      "title": "Ralph Lauren: Designer Or Merchant? The Case Both Ways",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11237,
+      "topWord": "evidence",
+      "topCount": 117,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-08-23-ralph-lauren-legacy-debate.md"
     },
     {
       "filename": "2026-08-24-gatsby-suspense-technique.md",
@@ -384519,6 +384877,386 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-08-nightjar-cornered-maker-038.md"
     },
     {
+      "filename": "2026-12-09-how-nobel-prize-literature-chosen.md",
+      "slug": "how-nobel-prize-literature-chosen",
+      "title": "How the Nobel Prize in Literature Is Chosen in Secret",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9505,
+      "topWord": "academy",
+      "topCount": 266,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-09-how-nobel-prize-literature-chosen.md",
+      "flaggedWords": [
+        {
+          "word": "academy",
+          "count": 266
+        },
+        {
+          "word": "nobel",
+          "count": 248
+        },
+        {
+          "word": "prize",
+          "count": 197
+        }
+      ],
+      "top20": [
+        {
+          "word": "academy",
+          "count": 266
+        },
+        {
+          "word": "nobel",
+          "count": 248
+        },
+        {
+          "word": "prize",
+          "count": 197
+        },
+        {
+          "word": "foundation",
+          "count": 170
+        },
+        {
+          "word": "swedish",
+          "count": 136
+        },
+        {
+          "word": "literature",
+          "count": 102
+        },
+        {
+          "word": "laureate",
+          "count": 74
+        },
+        {
+          "word": "committee",
+          "count": 64
+        },
+        {
+          "word": "writer",
+          "count": 60
+        },
+        {
+          "word": "members",
+          "count": 56
+        },
+        {
+          "word": "body",
+          "count": 53
+        },
+        {
+          "word": "record",
+          "count": 52
+        },
+        {
+          "word": "public",
+          "count": 46
+        },
+        {
+          "word": "reading",
+          "count": 44
+        },
+        {
+          "word": "award",
+          "count": 43
+        },
+        {
+          "word": "writers",
+          "count": 42
+        },
+        {
+          "word": "statutes",
+          "count": 41
+        },
+        {
+          "word": "october",
+          "count": 39
+        },
+        {
+          "word": "vote",
+          "count": 38
+        },
+        {
+          "word": "announcement",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-09-nightjar-workshop-intact-039.md",
+      "slug": "nightjar-workshop-intact-039",
+      "title": "Nightjar: The Workshop That Outlived the Man Himself",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9158,
+      "topWord": "room",
+      "topCount": 240,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-09-nightjar-workshop-intact-039.md",
+      "flaggedWords": [
+        {
+          "word": "room",
+          "count": 240
+        }
+      ],
+      "top20": [
+        {
+          "word": "room",
+          "count": 240
+        },
+        {
+          "word": "bench",
+          "count": 144
+        },
+        {
+          "word": "station",
+          "count": 119
+        },
+        {
+          "word": "yard",
+          "count": 81
+        },
+        {
+          "word": "second",
+          "count": 74
+        },
+        {
+          "word": "held",
+          "count": 72
+        },
+        {
+          "word": "read",
+          "count": 71
+        },
+        {
+          "word": "door",
+          "count": 68
+        },
+        {
+          "word": "nothing",
+          "count": 68
+        },
+        {
+          "word": "stair",
+          "count": 63
+        },
+        {
+          "word": "hands",
+          "count": 63
+        },
+        {
+          "word": "sequence",
+          "count": 61
+        },
+        {
+          "word": "rask",
+          "count": 57
+        },
+        {
+          "word": "cold",
+          "count": 52
+        },
+        {
+          "word": "office",
+          "count": 52
+        },
+        {
+          "word": "eleven",
+          "count": 48
+        },
+        {
+          "word": "size",
+          "count": 47
+        },
+        {
+          "word": "mira",
+          "count": 46
+        },
+        {
+          "word": "store",
+          "count": 46
+        },
+        {
+          "word": "working",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-10-how-ray-harryhausen-dynamation-worked.md",
+      "slug": "how-ray-harryhausen-dynamation-worked",
+      "title": "How Ray Harryhausen Dynamation Worked in Fantasy Film",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9711,
+      "topWord": "harryhausen",
+      "topCount": 121,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-10-how-ray-harryhausen-dynamation-worked.md"
+    },
+    {
+      "filename": "2026-12-10-nightjar-what-it-takes-040.md",
+      "slug": "nightjar-what-it-takes-040",
+      "title": "Nightjar: What the Method Takes and Who It Takes It From",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9421,
+      "topWord": "room",
+      "topCount": 130,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-10-nightjar-what-it-takes-040.md"
+    },
+    {
+      "filename": "2026-12-11-how-video-privacy-protection-act-works.md",
+      "slug": "how-video-privacy-protection-act-works",
+      "title": "How the Video Privacy Protection Act Works in Practice",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10071,
+      "topWord": "video",
+      "topCount": 187,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-11-how-video-privacy-protection-act-works.md"
+    },
+    {
+      "filename": "2026-12-11-nightjar-recorded-resigned-041.md",
+      "slug": "nightjar-recorded-resigned-041",
+      "title": "Nightjar: Recorded as Resigned and Never Seen Again",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9223,
+      "topWord": "room",
+      "topCount": 247,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-11-nightjar-recorded-resigned-041.md",
+      "flaggedWords": [
+        {
+          "word": "room",
+          "count": 247
+        }
+      ],
+      "top20": [
+        {
+          "word": "room",
+          "count": 247
+        },
+        {
+          "word": "brannt",
+          "count": 119
+        },
+        {
+          "word": "read",
+          "count": 78
+        },
+        {
+          "word": "rooms",
+          "count": 75
+        },
+        {
+          "word": "eleven",
+          "count": 73
+        },
+        {
+          "word": "registry",
+          "count": 70
+        },
+        {
+          "word": "district",
+          "count": 69
+        },
+        {
+          "word": "highstile",
+          "count": 67
+        },
+        {
+          "word": "asked",
+          "count": 65
+        },
+        {
+          "word": "office",
+          "count": 62
+        },
+        {
+          "word": "nothing",
+          "count": 59
+        },
+        {
+          "word": "held",
+          "count": 56
+        },
+        {
+          "word": "station",
+          "count": 51
+        },
+        {
+          "word": "stood",
+          "count": 51
+        },
+        {
+          "word": "constable",
+          "count": 51
+        },
+        {
+          "word": "practitioner",
+          "count": 51
+        },
+        {
+          "word": "paper",
+          "count": 49
+        },
+        {
+          "word": "death",
+          "count": 49
+        },
+        {
+          "word": "mira",
+          "count": 46
+        },
+        {
+          "word": "rask",
+          "count": 46
+        }
+      ]
+    },
+    {
       "filename": "2026-12-11-russias-gray-zone-war-on-poland.md",
       "slug": "russias-gray-zone-war-on-poland",
       "title": "Russia's Gray-Zone War on Poland",
@@ -384641,6 +385379,42 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-11-susan-snyder-comedy-to-tragedy.md"
+    },
+    {
+      "filename": "2026-12-12-how-temporary-protected-status-works.md",
+      "slug": "how-temporary-protected-status-works",
+      "title": "How Temporary Protected Status Works in American Law",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 11111,
+      "topWord": "designation",
+      "topCount": 215,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-12-how-temporary-protected-status-works.md"
+    },
+    {
+      "filename": "2026-12-12-nightjar-forged-registry-042.md",
+      "slug": "nightjar-forged-registry-042",
+      "title": "Nightjar: The Registry That Was Forged Across Decades",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8615,
+      "topWord": "volume",
+      "topCount": 123,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-12-nightjar-forged-registry-042.md"
     },
     {
       "filename": "2026-12-14-wwi-shadow-great-gatsby.md",

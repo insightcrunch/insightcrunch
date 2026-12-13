@@ -9,10 +9,9 @@ excerpt: "How a fashion house keeps trading after its founder dies, through code
 image: "/assets/images/blog/blog-114.webp"
 reading_time: 86
 author: "diana-patel"
-last_updated: 2015-12-09
+last_updated: 2026-12-13
 lang: en
 ---
-
 The doors opened on the Monday morning after the funeral, and the name above them had not changed. Clients arrived for fittings that had been booked weeks earlier. Cloth sat on cutting tables in the state the previous week had left it, half pinned, half chalked, waiting for decisions that one person had always made. In the workrooms the question was practical rather than grand. A sleeve had been approved in one form and questioned in another. A client wanted a change that only the founder would have judged. A supplier needed an answer about an order placed on a promise. Whose decisions do we follow now was the sentence nobody needed to say aloud, because every task in the building asked a version of it.
 
 What the staff discovered, in house after house across the twentieth century, was that the answer was never a person waiting in the corridor. No deputy carried the founder's eye in full. No relative, however devoted, could reproduce a judgement formed over thirty years of fittings. The answer, where an answer existed at all, was a set of rules the founder had left inside the clothes themselves: a way of placing a seam, a proportion repeated until it became a habit, a finish the workroom applied without being told, a colour relationship that turned up season after season because the founder had settled it long before. A new hand could follow those rules, test them, bend them and in time extend them. A new hand could not follow a memory, and firms that asked a successor to work from memory alone tended to drift within two or three collections.

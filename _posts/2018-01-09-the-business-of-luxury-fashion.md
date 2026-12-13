@@ -9,7 +9,7 @@ excerpt: "One handbag, one fragrance licence and one set of published group acco
 image: "/assets/images/blog/blog-95.webp"
 reading_time: 99
 author: "diana-patel"
-last_updated: 2018-01-09
+last_updated: 2026-12-13
 lang: en
 ---
 A single leather handbag sits on a glass counter, priced at a sum that would buy a small car in many markets, and nobody in the store treats that figure as strange. Beside the price tag, invisible to the buyer, sits a second set of numbers. One column records the hide, bought from a tannery that grades each skin and rejects a large share of what it receives. Another column records hours of skilled handwork: cutting panels so the grain runs one way, skiving edges thin enough to fold, stitching, edging, polishing, inspecting, rejecting, remaking. Hardware adds a third column, because clasps and rings are cast, plated and finished rather than stamped out cheaply. Rent, staff, packaging, transport and tax fill the rest of the sheet, and after every honest cost is entered, a wide gap separates the total from the price on the tag.

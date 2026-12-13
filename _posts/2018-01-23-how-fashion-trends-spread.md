@@ -9,10 +9,9 @@ excerpt: "Four rival accounts explain how a look moves through varied markets, y
 image: "/assets/images/blog/blog-83.webp"
 reading_time: 96
 author: "amanda-ross"
-last_updated: 2018-01-23
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## Two photographs, eighteen months apart
 

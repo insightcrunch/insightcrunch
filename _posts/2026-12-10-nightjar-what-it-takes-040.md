@@ -9,7 +9,7 @@ excerpt: "Mira has the workshop's eleven stations in memory and Teshkar's review
 image: "/assets/images/blog/blog-29.webp"
 reading_time: 109
 author: "diana-patel"
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 lang: en
 ---
 ## Cold Open

@@ -9,7 +9,7 @@ excerpt: "Ray Harryhausen Dynamation put stop-motion creatures and live actors i
 image: "/assets/images/blog/blog-100.webp"
 reading_time: 78
 author: "amanda-ross"
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 lang: en
 ---
 Ray Harryhausen Dynamation worked by photographing people first and creatures afterward, then hiding the order of work inside a single frame. A plate, meaning the live-action background film, was rear-projected frame by frame behind a miniature stage, so a projected actor appeared behind a solid puppet. The puppet, built around a jointed metal armature, was moved by hand between exposures at 24 frames per second. A matte, an opaque mask that protected part of the film from exposure, could then restore foreground rocks, architecture or performers in front of the figure. The method mattered less because puppets moved than because Harryhausen planned the join between puppet, actor, light and matte before either element was photographed.

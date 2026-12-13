@@ -9,7 +9,7 @@ excerpt: "How the Nobel Prize in Literature is chosen: a sealed nomination, a su
 image: "/assets/images/blog/blog-86.webp"
 reading_time: 83
 author: "diana-patel"
-last_updated: 2026-12-09
+last_updated: 2026-12-13
 lang: en
 ---
 The prize is chosen by the Swedish Academy through sealed nominations, a committee shortlist and a majority vote. The Nobel Prize in Literature endures because its closed design trades public accountability for independence from lobbying, fashion and the market. No public shortlist and no sales figure enters the room where the decision is made.

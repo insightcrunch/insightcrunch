@@ -9,10 +9,9 @@ excerpt: "Haute couture and ready to wear differ in law, labour and who pays for
 image: "/assets/images/blog/blog-12.webp"
 reading_time: 93
 author: "rachel-foster"
-last_updated: 2015-07-09
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## Two jackets on a table
 

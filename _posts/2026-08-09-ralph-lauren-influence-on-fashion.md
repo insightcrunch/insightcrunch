@@ -9,10 +9,9 @@ excerpt: "Two film credits point in opposite directions. This article tests what
 image: "/assets/images/blog/blog-24.webp"
 reading_time: 104
 author: "chloe-martin"
-last_updated: 2026-08-09
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## Two credits, pointing opposite ways
 

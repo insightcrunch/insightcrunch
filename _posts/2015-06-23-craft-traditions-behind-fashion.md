@@ -9,7 +9,7 @@ excerpt: "A button, a pleat and a stitched motif reveal how specialist workshops
 image: "/assets/images/blog/blog-21.webp"
 reading_time: 85
 author: "rachel-foster"
-last_updated: 2015-06-23
+last_updated: 2026-12-13
 lang: en
 ---
 Turn a jacket cuff toward the light and the smallest object on the garment comes into view. One button sits there, sewn through cloth that cost more per metre than the jacket a passer-by wore on the street outside. No photograph of the collection lingered on that button. Campaign pictures favoured faces, hems in motion and rooms arranged to suggest wealth. Yet the button had a maker, a workshop address and a trading history longer than the history of the house whose name appeared inside the collar.

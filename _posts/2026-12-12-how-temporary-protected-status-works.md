@@ -9,7 +9,7 @@ excerpt: "Temporary Protected Status shields nationals of a designated country f
 image: "/assets/images/blog/blog-45.webp"
 reading_time: 91
 author: "david-thornton"
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 lang: en
 ---
 ## A Clock Rather Than a Door

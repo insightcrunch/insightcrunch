@@ -9,7 +9,7 @@ excerpt: "Ralph Lauren design style explained through cut, cloth and proportion:
 image: "/assets/images/blog/blog-64.webp"
 reading_time: 105
 author: "rachel-foster"
-last_updated: 2026-07-09
+last_updated: 2026-12-13
 lang: en
 ---
 A single shirt lies flat on a table, and the first task is to read it as a pattern rather than as a product. Across the front runs a short placket with two buttons. Above the placket sits a ribbed collar that folds down and holds a soft roll instead of a stiff point. Below it, the body is cut from cotton mesh, a pique knit with a visible grid of small holes that lets air pass and gives the surface a slight texture under the hand. Short sleeves end in ribbed bands. The hem runs longer at the back than at the front in many versions, a detail borrowed from tennis dress, where a longer tail stayed tucked during play. None of these parts was new when the house adopted the garment. Tennis players had worn a version of the shirt for decades, polo players had worn another, and several makers in France, Britain and the United States were producing knit shirts with collars and plackets through the middle of the twentieth century.

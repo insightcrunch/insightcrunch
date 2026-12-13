@@ -9,7 +9,7 @@ excerpt: "The Video Privacy Protection Act guards viewing records by defining wh
 image: "/assets/images/blog/blog-111.webp"
 reading_time: 80
 author: "michael-brooks"
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 lang: en
 ---
 ## A Rental Record Statute That Outlived the Rental Store

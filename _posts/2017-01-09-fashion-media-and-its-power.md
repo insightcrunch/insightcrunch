@@ -9,7 +9,7 @@ excerpt: "Fashion media power came from controlling access to readers, as editor
 image: "/assets/images/blog/blog-39.webp"
 reading_time: 105
 author: "rachel-foster"
-last_updated: 2017-01-09
+last_updated: 2026-12-13
 lang: en
 ---
 A page lay open on a table in a workroom, and on it a single dress filled almost the whole sheet. No price stood beside the dress. No shop address appeared under it, no note explained where a reader might buy one, and no label told a reader what the garment cost or even, in plain terms, what it was for. A caption gave a designer name and little else. Everything a commercial page normally supplies had been left out, and the omission was the point. The page was not selling the dress. The page was judging it.

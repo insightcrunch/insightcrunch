@@ -9,10 +9,9 @@ excerpt: "From first sketch to retail rail, a collection moves through patterns,
 image: "/assets/images/blog/blog-74.webp"
 reading_time: 93
 author: "diana-patel"
-last_updated: 2015-08-23
+last_updated: 2026-12-13
 lang: en
 ---
-
 The sleeve came out twice before lunch. A fitter unpicked the seam, lifted the sleeve head clear of the armhole, pinned the cloth back a fraction higher, stood back, shook her head, and began again. Nobody in the room treated the repetition as failure. A fit session runs on unpicking. Pins, chalk marks and handwritten notes covered the garment, and a second person recorded every change in careful block letters, because a verbal instruction given beside a table has a habit of vanishing before it reaches the pattern room.
 
 Beneath the pinning sat a stranger fact. The sketch behind the garment on the table had been approved eleven months earlier, in a different season, by people who had never touched the cloth now under the pins. Between approval and table lay a range plan, a fabric order, three rounds of sampling, a costing exercise and a wholesale selling period, each with a deadline that could not move without moving every deadline after it. The sleeve was being adjusted inside a schedule, and the schedule had opinions of its own.

@@ -9,7 +9,7 @@ excerpt: "Two film credits, four criteria and three comparisons test whether a b
 image: "/assets/images/blog/blog-80.webp"
 reading_time: 97
 author: "rachel-foster"
-last_updated: 2026-08-23
+last_updated: 2026-12-13
 lang: en
 ---
 ---

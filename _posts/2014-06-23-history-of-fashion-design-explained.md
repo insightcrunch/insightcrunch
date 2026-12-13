@@ -9,10 +9,9 @@ excerpt: "A stitched label in a Paris dress marks the point where making clothes
 image: "/assets/images/blog/blog-82.webp"
 reading_time: 90
 author: "chloe-martin"
-last_updated: 2014-06-23
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## The label in the waistband
 

@@ -9,10 +9,9 @@ excerpt: "A fashion week is a press and wholesale calendar run by gatekeepers, a
 image: "/assets/images/blog/blog-57.webp"
 reading_time: 90
 author: "diana-patel"
-last_updated: 2015-09-09
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## The seating chart redrawn at midnight
 

@@ -9,7 +9,7 @@ excerpt: "A catalogue guide to the famous collections, film wardrobes, sub-label
 image: "/assets/images/blog/blog-117.webp"
 reading_time: 94
 author: "chloe-martin"
-last_updated: 2026-07-23
+last_updated: 2026-12-13
 lang: en
 ---
 A single rack of film clothes opens this catalogue, because one rack can teach a reader how to handle every garment that follows. Shirts, ties and two suits were prepared in 1973 for an actor playing Jay Gatsby, and the finished film carried two separate credits for the clothes on screen. One credit named a costume designer. A separate credit named Ralph Lauren. The award for those costumes went to the designer whose name was not the menswear name. What was supplied, what the credits said, and why the difference matters runs through the whole catalogue below, label by label.

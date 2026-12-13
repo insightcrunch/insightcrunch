@@ -9,10 +9,9 @@ excerpt: "A salesman with no design training priced a necktie at double the goin
 image: "/assets/images/blog/blog-79.webp"
 reading_time: 98
 author: "rachel-foster"
-last_updated: 2026-06-23
+last_updated: 2026-12-13
 lang: en
 ---
-
 ---
 ## A necktie nobody had asked for
 

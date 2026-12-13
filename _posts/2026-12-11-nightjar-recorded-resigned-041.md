@@ -9,7 +9,7 @@ excerpt: "A retired practitioner lies dead in Highstile in a room that reads as 
 image: "/assets/images/blog/blog-115.webp"
 reading_time: 108
 author: "rachel-foster"
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 lang: en
 ---
 ## Cold Open
