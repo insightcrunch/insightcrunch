@@ -1463,6 +1463,28 @@ between-constabl-local-officer-posting-such-transferr | nightjar-recorded-resign
 after-death-involv-read-room | nightjar-recorded-resigned-041 | What is involved in reading a room after a death?
 not-read-weigher | nightjar-recorded-resigned-041 | What may a Weigher not read?
 
+### nightjar-forged-registry-042
+accord-bound-carrowmere-kept-practitioner-record-registry-set-single-volum | nightjar-forged-registry-042 | What does the Accord practitioner registry record, and why is it kept as a single set of bound volumes in Carrowmere?
+archivist-board-bound-date-mark-mill-paper-stock-thread-volume | nightjar-forged-registry-042 | How does an archivist date a bound volume from its paper stock, board, thread and mill marks?
+accord-arbitration-court-fil-find-internal-not-publication-that | nightjar-forged-registry-042 | What does publication of a finding to the arbitration courts do that an internal Accord filing does not?
+bound-evidentiary-rebind-record-value | nightjar-forged-registry-042 | What does rebinding do to the evidentiary value of a bound record?
+amend-amendment-authority-entry-made-practitioner-registry-under | nightjar-forged-registry-042 | Who may amend an entry in the practitioner registry, and under what authority is an amendment made?
+among-build-carrowmere-divid-make-registry-room-them-up-work | nightjar-forged-registry-042 | Which rooms make up the registry building in Carrowmere, and how is work divided among them?
+attest-certifi-certification-copy-prepar-registry-volume | nightjar-forged-registry-042 | How is a certified copy of a registry volume prepared, and what does the certification attest?
+bound-leaf-match-paper-registry-title-volume | nightjar-forged-registry-042 | What is a title leaf in a bound registry volume, and what should its paper match?
+appear-entry-normally-number-registry-removal-runn-work | nightjar-forged-registry-042 | How do running entry numbers work in the registry, and where would a removal normally appear?
+body-clerk-not-permitt-registrar'-they | nightjar-forged-registry-042 | What do the registrar's clerks do as a body, and what are they not permitted to do?
+allow-court-held-place-prevent-seal-still-volume | nightjar-forged-registry-042 | What does a court seal on a volume held in place prevent, and what does it still allow?
+cover-long-mean-ordinary-registry-session-span-term-that-volume | nightjar-forged-registry-042 | What does it mean for a registry volume to cover a span of Sessions, and how long is that span in ordinary terms?
+appear-arbitration-civilian-court-fil-file-find-name-whose | nightjar-forged-registry-042 | How does a civilian file a finding with the arbitration courts, and whose name appears on the filing?
+certifi-copi-differ-material-oversight-registry-they | nightjar-forged-registry-042 | What are oversight copies of registry material, and how do they differ from certified copies?
+age-board-not-paper-sense-testify-they-volume-witness | nightjar-forged-registry-042 | In what sense are paper and board witnesses to the age of a volume, and what can they not testify to?
+accord-count-keep-ninth-no-office-own-registry-separate-weigher | nightjar-forged-registry-042 | Why does the Ninth Office keep no count of Weighers of its own, separate from the Accord registry?
+archivist-bound-civilian-dat-learn-that-trade-volum | nightjar-forged-registry-042 | What is the trade of a civilian archivist who dates bound volumes, and how is that trade learned?
+assign-duti-junior-light-mean-office-officer-them | nightjar-forged-registry-042 | What do light duties mean for a junior officer of the Office, and who assigns them?
+against-ends-practitioner'-record-registry-resignation-service | nightjar-forged-registry-042 | How is a resignation recorded against the registry when a practitioner's service ends?
+be-count-happen-shown-source-taken-unreliable | nightjar-forged-registry-042 | What happens to a count when the source from which it is taken is shown to be unreliable?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

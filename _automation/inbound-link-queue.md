@@ -427,3 +427,7 @@
 ## how-temporary-protected-status-works
 - _posts/2013-03-01-immigration-act-1990-guide.md — could carry: "The 1990 Act created temporary protected status as a statutory framework, and the full mechanism of designation, review and termination is set out in the account of how temporary protected status works."
 - _posts/2013-03-15-immigration-law-supreme-court-cases.md — could carry: "The plenary power line of cases frames the background, while the Sanchez v. Mayorkas holding shows the doctrine at work inside a modern benefits statute, as the account of how temporary protected status works explains."
+
+## nightjar-forged-registry-042
+- _posts/2026-11-07-nightjar-false-provenance-007.md - could carry: "The archivist who found the flaw in a two century provenance and wrote her report around it was asked, years later, to date a book the Accord itself relied on, and she found the answer in ninety seconds and spent six hours hoping she was wrong; for the registry volumes and what their paper said, see the forged registry."
+- _posts/2026-12-11-nightjar-recorded-resigned-041.md - could carry: "The eleven names in the constable's drawer were recorded as resigned in a registry in Carrowmere, and when the Office finally asked how old that registry was, the paper answered before the entries could; for the count that turned out to have been written, see the registry dated by an archivist's glass."

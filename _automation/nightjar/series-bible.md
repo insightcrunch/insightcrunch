@@ -492,6 +492,12 @@ rewritten.
 
 041 Every one of the eleven was recorded in the Accord registry as resigned within a month of the death, on a resignation form raised somewhere else, never in the district of the death. The same raised elsewhere form appears across member states, and the dates run back nineteen years in total: Weighers have been disappearing for nineteen years and the Accord has been filing them as resignations.
 
+042 Ilva Marrow, the archivist who authenticated the provenance in the Melora court sale case, dated a bound volume of the Accord practitioner registry in ninety seconds with a glass, on its paper, board and thread, and then spent six hours looking for a reason she might be wrong before she would let the finding stand.
+
+042 Three volumes of the practitioner registry are younger than the contents they claim to hold: the volume covering the Nineteenth to Twenty Second Sessions, claimed bound in the Twenty Third, dates to the Twenty Seventh; the volume covering the Twenty Third to Twenty Sixth, claimed bound in the Twenty Seventh, dates to the Twenty Ninth; the volume covering the Twenty Seventh to Twenty Ninth, claimed bound in the Twenty Ninth, dates to the present Thirtieth Session. Their entry numbering gaps sit mid page with the writing flowing around them in the same hand and ink, so the count those volumes hold was written knowing where its gaps would be.
+
+042 The registry has been rewritten at least twice, in two campaigns of rebinding and recopying about twenty years apart, carrying the same unhurried patience in both, and the second campaign falls within living memory. Marrow's dating finding was published to the arbitration courts under her own name and method, the courts hold the certified copies, and the original volumes stand sealed in place in the registry under court seal. Nobody knows how many Weighers there were or are.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
