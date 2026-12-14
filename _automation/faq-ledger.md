@@ -1485,6 +1485,28 @@ assign-duti-junior-light-mean-office-officer-them | nightjar-forged-registry-042
 against-ends-practitioner'-record-registry-resignation-service | nightjar-forged-registry-042 | How is a resignation recorded against the registry when a practitioner's service ends?
 be-count-happen-shown-source-taken-unreliable | nightjar-forged-registry-042 | What happens to a count when the source from which it is taken is shown to be unreliable?
 
+### nightjar-last-outside-043
+best-hold-material-plac-weight-worst | nightjar-last-outside-043 | Which materials and places hold weight best, and which hold it worst?
+organis-school-staff-valtessa | nightjar-last-outside-043 | How are schools organised and staffed in Valtessa?
+be-decad-found-hide-practice-practitioner-without | nightjar-last-outside-043 | How does a practitioner hide a practice for decades without the practice being found?
+arrang-between-end-member-secondment-servic | nightjar-last-outside-043 | How is a secondment between member services arranged, and who may end it?
+clos-cost-los-school-that-town | nightjar-last-outside-043 | What does the closing of a school cost the town that loses it?
+belong-juno-sarte-service-she | nightjar-last-outside-043 | Who is Juno Sarte, and what service does she belong to?
+inspect-inspector-record-school-valtessa | nightjar-last-outside-043 | How are schools inspected in Valtessa, and what does an inspector record?
+hold-small-stand-teacher-town-valtessa | nightjar-last-outside-043 | What standing does a teacher hold in a small town in Valtessa?
+built-concealment-life-office-one-practice-table | nightjar-last-outside-043 | What is a concealment table in Office practice, and how is one built from a life?
+calm-deliberate-leave-long-read-reader-room | nightjar-last-outside-043 | What does long and deliberate calm leave in a room, and how does a reader read it?
+absence-keep-metal-out-practitioner-read-room-she-work | nightjar-last-outside-043 | Why would a practitioner keep metal out of a room she works in, and what does its absence do to a read?
+build-cover-crowd-midday-movement-public-through-used | nightjar-last-outside-043 | How is a midday crowd used as cover for a movement through a public building?
+action-after-before-ground-member-office-rather-state-than-told | nightjar-last-outside-043 | When is a member state told of an Office action on its ground after the action rather than before it?
+alive-custody-gate-pass-person-record-taken | nightjar-last-outside-043 | How is a person taken alive at a gate recorded, and to whom is custody passed?
+before-brief-case-endurance-enter-officer'-state-task | nightjar-last-outside-043 | How is an officer's endurance state entered on a case brief before tasking?
+action-build-children-clear-kept-office-school | nightjar-last-outside-043 | How are children kept clear of an Office action in a school building?
+day-interval-midday-open-order-school-valtessa | nightjar-last-outside-043 | How is a school day ordered in Valtessa, from opening to the midday interval?
+accord-deliver-given-hand-into-person-protect-receipt | nightjar-last-outside-043 | What receipt is given when a protected person is delivered into Accord hands?
+complete-declin-office-person-protect-record-statement-that | nightjar-last-outside-043 | How does the Office record a statement that a protected person declines to complete?
+attendance-book-kept-register-school-valtessa | nightjar-last-outside-043 | How are attendance books and school registers kept in Valtessa?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

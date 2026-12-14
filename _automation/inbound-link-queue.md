@@ -431,3 +431,7 @@
 ## nightjar-forged-registry-042
 - _posts/2026-11-07-nightjar-false-provenance-007.md - could carry: "The archivist who found the flaw in a two century provenance and wrote her report around it was asked, years later, to date a book the Accord itself relied on, and she found the answer in ninety seconds and spent six hours hoping she was wrong; for the registry volumes and what their paper said, see the forged registry."
 - _posts/2026-12-11-nightjar-recorded-resigned-041.md - could carry: "The eleven names in the constable's drawer were recorded as resigned in a registry in Carrowmere, and when the Office finally asked how old that registry was, the paper answered before the entries could; for the count that turned out to have been written, see the registry dated by an archivist's glass."
+
+## nightjar-last-outside-043
+- _posts/2026-12-10-nightjar-what-it-takes-040.md - could carry: "The woman who survived being the method's final ingredient named one more survivor when she was safe, a teacher who had hidden for twenty two years in a classroom with no metal in it; for the midday walk out of that school, see the last Weigher outside the walls."
+- _posts/2026-12-12-nightjar-forged-registry-042.md - could carry: "The count in the registry had been written rather than kept, and within days of the dating being published a name the registry never held was being passed between parties who had no business holding it; for the woman three parties went looking for, see the school with no metal in its classroom."

@@ -112,3 +112,4 @@
 2026-12-11 | nightjar-recorded-resigned-041 | nightjar | installment 041 | The Charter | Death under impossible circumstances | full success | Leisure | literature-nightjar
 2026-12-12 | how-temporary-protected-status-works | Law and courts | how does temporary protected status work | How does Temporary Protected Status work: who designates a country and on what grounds, who qualifies, what the status gives and withholds, how extension and termination proceed, and why Congress barred judicial review of designation decisions while leaving other questions to the courts? | Industry | law-temporary-protected-status
 2026-12-12 | nightjar-forged-registry-042 | nightjar | installment 042 | The Charter | Forgery or disinformation | full success | Leisure | literature-nightjar
+2026-12-13 | nightjar-last-outside-043 | nightjar | installment 043 | The Charter | Exfiltration or rescue | full success | Leisure | literature-nightjar

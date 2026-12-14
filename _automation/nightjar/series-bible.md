@@ -498,6 +498,12 @@ rewritten.
 
 042 The registry has been rewritten at least twice, in two campaigns of rebinding and recopying about twenty years apart, carrying the same unhurried patience in both, and the second campaign falls within living memory. Marrow's dating finding was published to the arbitration courts under her own name and method, the courts hold the certified copies, and the original volumes stand sealed in place in the registry under court seal. Nobody knows how many Weighers there were or are.
 
+043 Edda Sorne is a Weigher who was never of the Office. She hid for twenty two years as a singing teacher in a school in Valtessa, in plain sight, and knew exactly what she was hiding from for the whole of that time.
+
+043 Sorne's classroom was kept free of metal across all twenty two years: wooden hinges and latches, a shell bell, a boxwood rule, a stove of brick and clay tile kept when every other room in the school replaced its iron one. The concealment table built from her life names six things she changed and what each one defeated, and the classroom read gave Mira Kovac twenty two years of one woman being calm on purpose, which she carried out of the room and was slow to put down.
+
+043 Sorne was extracted at midday, walked out through her own school in the press of two hundred children, one of three people who had come in that morning and not left being taken alive and intact at the gate, and she was delivered into Accord hands under receipt. Her school will close within a term because of how she was taken out of it. When she was already safe she said there were four of them, and declined to say where the other three are.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.
