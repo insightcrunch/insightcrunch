@@ -6,15 +6,15 @@ date: 2026-12-14
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "The second of Sorne's four is found sewing coat linings in Dravin, and she refuses to come in, because moving her would tell the committee the other two exist."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-17.webp"
 reading_time: 103
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2026-12-14
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Woman Who Would Not Ever Come In At All - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Woman Who Would Not Ever Come In At All - Insight Crunch](/assets/images/blog/blog-17.webp)
 
 
 Halle Brun sews the lining into the coat the way she has sewn every lining for fourteen years, with the work held close and the needle moving in short, even strokes that never hurry and never wander. The coat is a porter's coat, heavy wool, dark at the cuffs where hands have carried loads against it, and the new lining is a smooth grey cloth that Master Olen sends up to her room in cut pieces each morning, folded inside brown paper and tied with a single length of string. She keeps the string. She keeps every length of string the workshop sends, wound onto a card that lives in the second drawer of her table, because string is useful and because a woman who throws nothing away is a woman nobody looks at twice. The needle goes in at the seam allowance, comes up through wool and lining together, and settles the two layers against each other so that no fold will catch when the porter shrugs the coat on in the cold before dawn. Her stitches sit in a line as regular as print. Left handed, the other seamstresses at the workshop say, and then they say nothing more about it, because left handedness is a fact and facts about Halle have a way of staying small.
