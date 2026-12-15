@@ -1507,6 +1507,28 @@ accord-deliver-given-hand-into-person-protect-receipt | nightjar-last-outside-04
 complete-declin-office-person-protect-record-statement-that | nightjar-last-outside-043 | How does the Office record a statement that a protected person declines to complete?
 attendance-book-kept-register-school-valtessa | nightjar-last-outside-043 | How are attendance books and school registers kept in Valtessa?
 
+### nightjar-she-will-not-come-044
+administer-any-before-district-dravin-layout-learn-office-officer-tenement-their-visit | nightjar-she-will-not-come-044 | How are the tenement districts of Dravin administered, and why do Office officers learn their layout before any visit?
+event-not-registry-trigger-update | nightjar-she-will-not-come-044 | What events trigger an update in the registry, and what events do not?
+accord-fresh-member-month-requir-sanction-single-state-twice-within | nightjar-she-will-not-come-044 | What may the Accord do in a member state twice within a single month, and what requires fresh sanction?
+bring-limit-method-person-persuasion-plac-protect-sanction | nightjar-she-will-not-come-044 | Why is persuasion a sanctioned method for bringing a protected person in, and what limits are placed on it?
+cost-officer-record-refusal-report | nightjar-she-will-not-come-044 | What does a recorded refusal cost the officer who reports it?
+involve-keeper-light-post-stair-vett | nightjar-she-will-not-come-044 | How is a stair light keeper vetted, and what does the post involve?
+about-assess-list-made-officer-person-request-tell | nightjar-she-will-not-come-044 | What does a list of requests tell an assessing officer about the person who made it?
+cover-hid-life-liv-serve-sew-work | nightjar-she-will-not-come-044 | How does sewing work serve as a cover for a life lived in hiding?
+actually-committee-hostile-learn-registry-single-update | nightjar-she-will-not-come-044 | What can a hostile committee actually learn from a single registry update?
+contact-distance-kept-person-protective-watch-without | nightjar-she-will-not-come-044 | How is a protective watch kept at a distance, without contact with the person watched?
+declin-happen-person-procedurally-protect-protection-she-stay | nightjar-she-will-not-come-044 | What happens, procedurally, to a protected person who declines protection and stays where she is?
+contain-lost-must-objective-officer-report | nightjar-she-will-not-come-044 | How does an officer report an objective lost, and what must the report contain?
+evidence-office-restatement-telephone-within-worth | nightjar-she-will-not-come-044 | What is a telephone restatement worth as evidence within the Office?
+have-landing-mapp-officer-tenement-them-work | nightjar-she-will-not-come-044 | How are tenement landings mapped for an officer who may have to work on them?
+carry-coat-lin-note-office-trade-work | nightjar-she-will-not-come-044 | What can a coat lining carry, and why does the Office note the trade of lining work?
+approv-bulletin-clos-district-public-school-word | nightjar-she-will-not-come-044 | How is a public bulletin worded when a district school closes, and who approves the wording?
+agre-decid-has-leave-office-owe-person-place | nightjar-she-will-not-come-044 | What does the Office owe a person it has decided, or agreed, to leave in place?
+has-nine-reader-second-spent-stair-taken-them | nightjar-she-will-not-come-044 | How are nine seconds spent by a reader who has taken them from a stair?
+officer-perform-require-restraint-stair | nightjar-she-will-not-come-044 | What does restraint on a stair require of the officer performing it?
+conversation-held-office-private-procedure-refusal-require-witnes-witness | nightjar-she-will-not-come-044 | How is a refusal witnessed, and why does the Office require a witness procedure for a conversation held in private?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

@@ -504,6 +504,12 @@ rewritten.
 
 043 Sorne was extracted at midday, walked out through her own school in the press of two hundred children, one of three people who had come in that morning and not left being taken alive and intact at the gate, and she was delivered into Accord hands under receipt. Her school will close within a term because of how she was taken out of it. When she was already safe she said there were four of them, and declined to say where the other three are.
 
+044 Halle Brun is the second of Sorne's four, a Weigher who was never of the Office. She was found in Dravin, where she had lived fourteen years in a tenement sewing coat linings, in a state of unrelieved vigilance across the whole of that time, never once relaxing. Offered extraction, she refused it, and her refusal was correct on the facts.
+
+044 The registry updates when a Weigher moves. A move is written into the registry by the act itself, so moving a hidden Weigher tells the committee that holds the registry that others like her exist. Every rescue of a Weigher is therefore also a disclosure, and protection that requires movement and protection that requires stillness cannot both be given.
+
+044 An attempt was made on Halle Brun on the stair of her own tenement and failed because Mira Kovac was there; the man who made it was taken alive and intact. Halle Brun still refused extraction afterwards, and Mira Kovac left her in place, under a watch kept at a distance, because moving her would have disclosed the two of Sorne's four who remain unlocated. The objective was lost.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

@@ -435,3 +435,7 @@
 ## nightjar-last-outside-043
 - _posts/2026-12-10-nightjar-what-it-takes-040.md - could carry: "The woman who survived being the method's final ingredient named one more survivor when she was safe, a teacher who had hidden for twenty two years in a classroom with no metal in it; for the midday walk out of that school, see the last Weigher outside the walls."
 - _posts/2026-12-12-nightjar-forged-registry-042.md - could carry: "The count in the registry had been written rather than kept, and within days of the dating being published a name the registry never held was being passed between parties who had no business holding it; for the woman three parties went looking for, see the school with no metal in its classroom."
+
+## nightjar-she-will-not-come-044
+- _posts/2026-12-12-nightjar-forged-registry-042.md - could carry: "The registry whose count had been written rather than kept is updated by movement itself, and the first officer sent to move one of the hidden learned what an update writes; for the woman in Dravin who would not come in, see the rescue that would have been a disclosure."
+- _posts/2026-12-13-nightjar-last-outside-043.md - could carry: "Sorne named four when she was safe, and the second of them was found sewing coat linings in Dravin, where she had kept herself still for fourteen years; for the refusal that was correct, see the woman who would not ever come in at all."
