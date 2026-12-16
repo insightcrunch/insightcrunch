@@ -6,15 +6,15 @@ date: 2026-12-15
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Anse Vetter has timed a lock cycle that matches no shipping for nine weeks, and beneath the water line a floor runs on a schedule nobody will admit to."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-99.webp"
 reading_time: 94
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-12-15
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Processing Floor Beneath the Water Line - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Processing Floor Beneath the Water Line - Insight Crunch](/assets/images/blog/blog-99.webp)
 
 The lock house stands where the canal narrows before the lower basin, a low stone building with a slate roof gone pale at the edges, a stove that ticks as it cools, and a window that looks straight down the chamber. At four in the morning the window shows nothing except black water and the iron railings beaded with mist. The chamber walls sweat even in dry weather. Moss darkens the coping stones. A heron sometimes waits on the far gate before light, still as a post, and leaves without sound when the first barge horn sounds from the upper reach. Anse Vetter knows the heron, the mist, the ticking stove, and every ordinary sound his lock makes, because he has kept this lock through nine full turns of the working calendar and through the thin seasons when traffic slows to a handful of hulls a week.
 
