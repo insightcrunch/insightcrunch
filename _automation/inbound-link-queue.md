@@ -439,3 +439,7 @@
 ## nightjar-she-will-not-come-044
 - _posts/2026-12-12-nightjar-forged-registry-042.md - could carry: "The registry whose count had been written rather than kept is updated by movement itself, and the first officer sent to move one of the hidden learned what an update writes; for the woman in Dravin who would not come in, see the rescue that would have been a disclosure."
 - _posts/2026-12-13-nightjar-last-outside-043.md - could carry: "Sorne named four when she was safe, and the second of them was found sewing coat linings in Dravin, where she had kept herself still for fourteen years; for the refusal that was correct, see the woman who would not ever come in at all."
+
+## nightjar-processing-floor-045
+- _posts/2026-11-06-nightjar-charge-that-failed-006.md - could carry: "The lock keeper who waited eleven minutes before reporting a charge that never fired kept timing his lock for nine weeks more, until the cycle that matched no shipping led beneath the water line; for the floor that was found there, see the processing floor beneath the water line."
+- _posts/2026-12-05-nightjar-correct-decision-035.md - could carry: "The schedule of eleven stops recovered from a forger's fair hand was a maker's travel on paper, until a floor beneath a lock was found running to the same eleven stops; for the facility the schedule belonged to, see the processing floor beneath the water line."

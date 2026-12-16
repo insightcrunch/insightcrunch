@@ -510,6 +510,12 @@ rewritten.
 
 044 An attempt was made on Halle Brun on the stair of her own tenement and failed because Mira Kovac was there; the man who made it was taken alive and intact. Halle Brun still refused extraction afterwards, and Mira Kovac left her in place, under a watch kept at a distance, because moving her would have disclosed the two of Sorne's four who remain unlocated. The objective was lost.
 
+045 Beneath the water line of the Carrowmere lock system there is a processing floor, plumbed throughout, with no bench anywhere in it. Read by weight it gives nothing, and it is the largest absence in the series by volume; one edge and its ceiling can be mapped from a single anchor position and the rest inferred. The floor itself was the device, and it was made inert by breaking its cycle sequence on the cycle.
+
+045 The floor ran on a schedule, recovered whole when the floor was made inert. The schedule matches the eleven stops of the maker's travel, station for station and interval for interval. Somebody filled those stops.
+
+045 Anse Vetter, lock keeper, timed a lock cycle that matched no shipping movement for nine weeks and kept the notebook that proved it. He was taken into protection when the floor was found and will not keep his lock, a cost he understood before he started timing anything.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

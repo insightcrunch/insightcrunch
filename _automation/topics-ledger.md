@@ -114,3 +114,4 @@
 2026-12-12 | nightjar-forged-registry-042 | nightjar | installment 042 | The Charter | Forgery or disinformation | full success | Leisure | literature-nightjar
 2026-12-13 | nightjar-last-outside-043 | nightjar | installment 043 | The Charter | Exfiltration or rescue | full success | Leisure | literature-nightjar
 2026-12-14 | nightjar-she-will-not-come-044 | nightjar | installment 044 | The Charter | Protection detail | objective lost | Leisure | literature-nightjar
+2026-12-15 | nightjar-processing-floor-045 | nightjar | installment 045 | The Charter | Sabotage prevention | full | Leisure | literature-nightjar
