@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13T21:07:58Z",
+  "generated": "2026-12-17T12:40:54Z",
   "threshold": 50,
-  "totalPosts": 6026,
-  "flaggedPosts": 3446,
+  "totalPosts": 6029,
+  "flaggedPosts": 3447,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
@@ -378658,15 +378658,103 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 7990,
+      "wordCount": 8283,
       "topWord": "room",
-      "topCount": 156,
-      "flagged": false,
+      "topCount": 188,
+      "flagged": true,
       "suppressed": false,
       "suppressReason": "",
       "suppressSnapshot": null,
       "suppressStale": false,
-      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-new-york-city.md"
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-new-york-city.md",
+      "flaggedWords": [
+        {
+          "word": "room",
+          "count": 188
+        }
+      ],
+      "top20": [
+        {
+          "word": "room",
+          "count": 188
+        },
+        {
+          "word": "dating",
+          "count": 124
+        },
+        {
+          "word": "december",
+          "count": 113
+        },
+        {
+          "word": "night",
+          "count": 108
+        },
+        {
+          "word": "rooms",
+          "count": 104
+        },
+        {
+          "word": "singles",
+          "count": 91
+        },
+        {
+          "word": "event",
+          "count": 75
+        },
+        {
+          "word": "city",
+          "count": 69
+        },
+        {
+          "word": "museum",
+          "count": 68
+        },
+        {
+          "word": "free",
+          "count": 63
+        },
+        {
+          "word": "speed",
+          "count": 59
+        },
+        {
+          "word": "pm",
+          "count": 57
+        },
+        {
+          "word": "evening",
+          "count": 56
+        },
+        {
+          "word": "conversation",
+          "count": 55
+        },
+        {
+          "word": "date",
+          "count": 55
+        },
+        {
+          "word": "street",
+          "count": 51
+        },
+        {
+          "word": "edition",
+          "count": 50
+        },
+        {
+          "word": "tickets",
+          "count": 50
+        },
+        {
+          "word": "york",
+          "count": 49
+        },
+        {
+          "word": "events",
+          "count": 45
+        }
+      ]
     },
     {
       "filename": "2026-10-14-best-singles-events-san-francisco.md",
@@ -385417,6 +385505,42 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-12-nightjar-forged-registry-042.md"
     },
     {
+      "filename": "2026-12-13-nightjar-last-outside-043.md",
+      "slug": "nightjar-last-outside-043",
+      "title": "Nightjar: The Last Weigher Outside the Accord's Walls",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8313,
+      "topWord": "room",
+      "topCount": 132,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-13-nightjar-last-outside-043.md"
+    },
+    {
+      "filename": "2026-12-14-nightjar-she-will-not-come-044.md",
+      "slug": "nightjar-she-will-not-come-044",
+      "title": "Nightjar: The Woman Who Would Not Ever Come In At All",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8373,
+      "topWord": "halle",
+      "topCount": 147,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-14-nightjar-she-will-not-come-044.md"
+    },
+    {
       "filename": "2026-12-14-wwi-shadow-great-gatsby.md",
       "slug": "wwi-shadow-great-gatsby",
       "title": "World War One's Shadow Over The Great Gatsby",
@@ -385525,6 +385649,24 @@
           "count": 19
         }
       ]
+    },
+    {
+      "filename": "2026-12-15-nightjar-processing-floor-045.md",
+      "slug": "nightjar-processing-floor-045",
+      "title": "Nightjar: The Processing Floor Beneath the Water Line",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8835,
+      "topWord": "lock",
+      "topCount": 95,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-15-nightjar-processing-floor-045.md"
     },
     {
       "filename": "2026-12-18-coppelia-kahn-coming-of-age-verona.md",

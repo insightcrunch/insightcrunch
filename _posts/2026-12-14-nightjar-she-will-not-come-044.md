@@ -9,7 +9,7 @@ excerpt: "The second of Sorne's four is found sewing coat linings in Dravin, and
 image: "/assets/images/blog/blog-17.webp"
 reading_time: 103
 author: "diana-patel"
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 lang: en
 ---
 ## Cold Open

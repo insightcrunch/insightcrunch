@@ -9,7 +9,7 @@ excerpt: "Anse Vetter has timed a lock cycle that matches no shipping for nine w
 image: "/assets/images/blog/blog-99.webp"
 reading_time: 94
 author: "amanda-ross"
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 lang: en
 ---
 ## Cold Open

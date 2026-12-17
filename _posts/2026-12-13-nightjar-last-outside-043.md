@@ -9,7 +9,7 @@ excerpt: "Edda Sorne has hidden in a Valtessa school for twenty two years, in a 
 image: "/assets/images/blog/blog-109.webp"
 reading_time: 101
 author: "chloe-martin"
-last_updated: 2026-12-13
+last_updated: 2026-12-17
 lang: en
 ---
 ## Cold Open

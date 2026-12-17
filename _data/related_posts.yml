@@ -137605,6 +137605,12 @@ best-singles-events-denver:
   category: leisure
   image: /assets/images/blog/blog-77.webp
   lang: en
+- slug: best-singles-events-new-york-city
+  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-new-york-city/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
+  lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-austin/
@@ -137616,12 +137622,6 @@ best-singles-events-denver:
   url: /2026/10/14/best-singles-events-miami/
   category: leisure
   image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
   lang: en
 best-singles-events-houston:
 - slug: best-singles-events-las-vegas
@@ -137647,12 +137647,6 @@ best-singles-events-houston:
   url: /2026/10/14/best-singles-events-dallas/
   category: leisure
   image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-new-york-city
-  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-new-york-city/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
   lang: en
 - slug: best-singles-events-san-francisco
   title: 'Best Singles Events in San Francisco: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -137767,17 +137761,11 @@ best-singles-events-miami:
   image: /assets/images/blog/blog-117.webp
   lang: en
 best-singles-events-new-york-city:
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -137785,11 +137773,17 @@ best-singles-events-new-york-city:
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
-- slug: best-singles-events-denver
-  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-denver/
+- slug: best-singles-events-dallas
+  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-dallas/
   category: leisure
-  image: /assets/images/blog/blog-30.webp
+  image: /assets/images/blog/blog-77.webp
+  lang: en
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 best-singles-events-san-francisco:
 - slug: best-singles-events-houston
@@ -139116,17 +139110,17 @@ nightjar-slow-fade-012:
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
   category: leisure
-  image: /assets/images/blog/blog-115.webp
+  image: /assets/images/blog/blog-109.webp
   lang: en
-- slug: nightjar-oversight-file-017
-  title: 'Nightjar: The Oversight File With Her Own Name on It'
-  url: /2026/11/17/nightjar-oversight-file-017/
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
-  image: /assets/images/blog/blog-03.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 how-presidential-removal-power-works:
 - slug: how-government-speech-doctrine-works
@@ -139235,6 +139229,12 @@ nightjar-carrowmere-run-014:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
@@ -139246,12 +139246,6 @@ nightjar-carrowmere-run-014:
   url: /2026/12/11/nightjar-recorded-resigned-041/
   category: leisure
   image: /assets/images/blog/blog-115.webp
-  lang: en
-- slug: nightjar-foundry-list-015
-  title: 'Nightjar: Four Foundries and the One That Sells Quietly'
-  url: /2026/11/15/nightjar-foundry-list-015/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
   lang: en
 how-cinematography-works:
 - slug: how-production-design-works
@@ -139422,17 +139416,17 @@ nightjar-oversight-file-017:
   category: leisure
   image: /assets/images/blog/blog-08.webp
   lang: en
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: nightjar-house-of-quiet-034
   title: 'Nightjar: The House of Quiet and the Woman Inside It'
   url: /2026/12/04/nightjar-house-of-quiet-034/
   category: leisure
   image: /assets/images/blog/blog-55.webp
-  lang: en
-- slug: nightjar-teshkar-opening-031
-  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
-  url: /2026/12/01/nightjar-teshkar-opening-031/
-  category: leisure
-  image: /assets/images/blog/blog-99.webp
   lang: en
 how-government-speech-doctrine-works:
 - slug: how-presidential-removal-power-works
@@ -139534,11 +139528,11 @@ nightjar-living-example-019:
   category: leisure
   image: /assets/images/blog/blog-07.webp
   lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
-  image: /assets/images/blog/blog-115.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 ac-bradley-excluded-romeo-and-juliet:
 - slug: romeo-and-juliet-shakespeare-first-tragedy
@@ -139609,11 +139603,11 @@ nightjar-badge-and-burn-020:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
-- slug: nightjar-allowed-to-run-033
-  title: 'Nightjar: The Network That Somebody Is Letting Run'
-  url: /2026/12/03/nightjar-allowed-to-run-033/
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
-  image: /assets/images/blog/blog-108.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 boeing-layoffs:
 - slug: pepsico-layoffs
@@ -139965,11 +139959,11 @@ nightjar-unowned-signature-025:
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
-- slug: nightjar-nine-movements-028
-  title: 'Nightjar: Nine Movements and One Unaccounted Night'
-  url: /2026/11/28/nightjar-nine-movements-028/
+- slug: nightjar-processing-floor-045
+  title: 'Nightjar: The Processing Floor Beneath the Water Line'
+  url: /2026/12/15/nightjar-processing-floor-045/
   category: leisure
-  image: /assets/images/blog/blog-07.webp
+  image: /assets/images/blog/blog-99.webp
   lang: en
 how-production-design-works:
 - slug: how-cinematography-works
@@ -140346,11 +140340,11 @@ nightjar-teshkar-opening-031:
   category: leisure
   image: /assets/images/blog/blog-08.webp
   lang: en
-- slug: nightjar-what-it-takes-040
-  title: 'Nightjar: What the Method Takes and Who It Takes It From'
-  url: /2026/12/10/nightjar-what-it-takes-040/
+- slug: nightjar-processing-floor-045
+  title: 'Nightjar: The Processing Floor Beneath the Water Line'
+  url: /2026/12/15/nightjar-processing-floor-045/
   category: leisure
-  image: /assets/images/blog/blog-29.webp
+  image: /assets/images/blog/blog-99.webp
   lang: en
 nightjar-first-solo-032:
 - slug: nightjar-cornered-maker-038
@@ -140428,6 +140422,12 @@ how-webhooks-work:
   image: /assets/images/blog/blog-44.webp
   lang: en
 nightjar-allowed-to-run-033:
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: nightjar-cornered-maker-038
   title: 'Nightjar: The Cornered Maker and What He Says First'
   url: /2026/12/08/nightjar-cornered-maker-038/
@@ -140445,12 +140445,6 @@ nightjar-allowed-to-run-033:
   url: /2026/12/09/nightjar-workshop-intact-039/
   category: leisure
   image: /assets/images/blog/blog-68.webp
-  lang: en
-- slug: nightjar-first-solo-032
-  title: 'Nightjar: The First Solo Detail in a Mountain Town'
-  url: /2026/12/02/nightjar-first-solo-032/
-  category: leisure
-  image: /assets/images/blog/blog-93.webp
   lang: en
 harry-levin-form-and-formality:
 - slug: goldberg-open-rs-queer-theory
@@ -140503,6 +140497,12 @@ how-frand-licensing-works:
   image: /assets/images/blog/blog-97.webp
   lang: en
 nightjar-house-of-quiet-034:
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
@@ -140520,12 +140520,6 @@ nightjar-house-of-quiet-034:
   url: /2026/12/09/nightjar-workshop-intact-039/
   category: leisure
   image: /assets/images/blog/blog-68.webp
-  lang: en
-- slug: nightjar-allowed-to-run-033
-  title: 'Nightjar: The Network That Somebody Is Letting Run'
-  url: /2026/12/03/nightjar-allowed-to-run-033/
-  category: leisure
-  image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-correct-decision-035:
 - slug: nightjar-one-faction-037
@@ -140546,11 +140540,11 @@ nightjar-correct-decision-035:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-what-it-takes-040
-  title: 'Nightjar: What the Method Takes and Who It Takes It From'
-  url: /2026/12/10/nightjar-what-it-takes-040/
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
   category: leisure
-  image: /assets/images/blog/blog-29.webp
+  image: /assets/images/blog/blog-109.webp
   lang: en
 how-post-quantum-cryptography-works:
 - slug: how-ransomware-recovery-works
@@ -140603,11 +140597,23 @@ nightjar-afraid-of-us-036:
   image: /assets/images/blog/blog-90.webp
   lang: en
 nightjar-one-faction-037:
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
 - slug: nightjar-correct-decision-035
   title: 'Nightjar: A Correct Decision and the Schedule It Bought'
   url: /2026/12/05/nightjar-correct-decision-035/
   category: leisure
   image: /assets/images/blog/blog-08.webp
+  lang: en
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
   lang: en
 - slug: nightjar-house-of-quiet-034
   title: 'Nightjar: The House of Quiet and the Woman Inside It'
@@ -140615,23 +140621,11 @@ nightjar-one-faction-037:
   category: leisure
   image: /assets/images/blog/blog-55.webp
   lang: en
-- slug: nightjar-what-it-takes-040
-  title: 'Nightjar: What the Method Takes and Who It Takes It From'
-  url: /2026/12/10/nightjar-what-it-takes-040/
+- slug: nightjar-oversight-file-017
+  title: 'Nightjar: The Oversight File With Her Own Name on It'
+  url: /2026/11/17/nightjar-oversight-file-017/
   category: leisure
-  image: /assets/images/blog/blog-29.webp
-  lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
-  category: leisure
-  image: /assets/images/blog/blog-115.webp
-  lang: en
-- slug: nightjar-forged-registry-042
-  title: 'Nightjar: The Registry That Was Forged Across Decades'
-  url: /2026/12/12/nightjar-forged-registry-042/
-  category: leisure
-  image: /assets/images/blog/blog-103.webp
+  image: /assets/images/blog/blog-03.webp
   lang: en
 real-models-for-gatsby:
 - slug: james-gatz-before-gatsby
@@ -140821,17 +140815,17 @@ nightjar-what-it-takes-040:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: nightjar-processing-floor-045
+  title: 'Nightjar: The Processing Floor Beneath the Water Line'
+  url: /2026/12/15/nightjar-processing-floor-045/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
 - slug: nightjar-correct-decision-035
   title: 'Nightjar: A Correct Decision and the Schedule It Bought'
   url: /2026/12/05/nightjar-correct-decision-035/
   category: leisure
   image: /assets/images/blog/blog-08.webp
-  lang: en
-- slug: nightjar-one-faction-037
-  title: 'Nightjar: One Faction Inside Every Single Member State'
-  url: /2026/12/07/nightjar-one-faction-037/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
   lang: en
 - slug: nightjar-afraid-of-us-036
   title: 'Nightjar: The Minister Who Is Afraid of the Wrong People'
@@ -140871,6 +140865,12 @@ nightjar-recorded-resigned-041:
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
   url: /2026/11/20/nightjar-badge-and-burn-020/
@@ -140882,12 +140882,6 @@ nightjar-recorded-resigned-041:
   url: /2026/12/07/nightjar-one-faction-037/
   category: leisure
   image: /assets/images/blog/blog-90.webp
-  lang: en
-- slug: nightjar-nine-movements-028
-  title: 'Nightjar: Nine Movements and One Unaccounted Night'
-  url: /2026/11/28/nightjar-nine-movements-028/
-  category: leisure
-  image: /assets/images/blog/blog-07.webp
   lang: en
 russias-gray-zone-war-on-poland:
 - slug: russian-disinformation-aimed-at-poland
@@ -140965,11 +140959,42 @@ how-temporary-protected-status-works:
   image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-forged-registry-042:
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: nightjar-processing-floor-045
+  title: 'Nightjar: The Processing Floor Beneath the Water Line'
+  url: /2026/12/15/nightjar-processing-floor-045/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
 - slug: nightjar-one-faction-037
   title: 'Nightjar: One Faction Inside Every Single Member State'
   url: /2026/12/07/nightjar-one-faction-037/
   category: leisure
   image: /assets/images/blog/blog-90.webp
+  lang: en
+nightjar-last-outside-043:
+- slug: nightjar-one-faction-037
+  title: 'Nightjar: One Faction Inside Every Single Member State'
+  url: /2026/12/07/nightjar-one-faction-037/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: nightjar-correct-decision-035
+  title: 'Nightjar: A Correct Decision and the Schedule It Bought'
+  url: /2026/12/05/nightjar-correct-decision-035/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
   lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
@@ -140977,17 +141002,36 @@ nightjar-forged-registry-042:
   category: leisure
   image: /assets/images/blog/blog-29.webp
   lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
+- slug: nightjar-forged-registry-042
+  title: 'Nightjar: The Registry That Was Forged Across Decades'
+  url: /2026/12/12/nightjar-forged-registry-042/
   category: leisure
-  image: /assets/images/blog/blog-115.webp
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+nightjar-she-will-not-come-044:
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
   lang: en
 - slug: nightjar-allowed-to-run-033
   title: 'Nightjar: The Network That Somebody Is Letting Run'
   url: /2026/12/03/nightjar-allowed-to-run-033/
   category: leisure
   image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-one-faction-037
+  title: 'Nightjar: One Faction Inside Every Single Member State'
+  url: /2026/12/07/nightjar-one-faction-037/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: nightjar-recorded-resigned-041
+  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
+  url: /2026/12/11/nightjar-recorded-resigned-041/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
   lang: en
 wwi-shadow-great-gatsby:
 - slug: real-models-for-gatsby
@@ -141013,6 +141057,31 @@ wwi-shadow-great-gatsby:
   url: /2027/03/22/gatsby-revival-after-wwii/
   category: leisure
   image: /assets/images/blog/blog-73.webp
+  lang: en
+nightjar-processing-floor-045:
+- slug: nightjar-what-it-takes-040
+  title: 'Nightjar: What the Method Takes and Who It Takes It From'
+  url: /2026/12/10/nightjar-what-it-takes-040/
+  category: leisure
+  image: /assets/images/blog/blog-29.webp
+  lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
   lang: en
 coppelia-kahn-coming-of-age-verona:
 - slug: harry-levin-form-and-formality
