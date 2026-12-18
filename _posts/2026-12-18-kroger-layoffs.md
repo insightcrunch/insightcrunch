@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["kroger", "kroger layoffs", "layoffs", "severance", "warn-act", "kroger restructuring"]
 excerpt: "This tracker records every Kroger layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-39.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "david-thornton"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at The Kroger Co. from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Kroger separations work: how a grocery workforce of more than four hundred thousand people, most of them working in stores under collective bargaining agreements, is reduced at the margins rather than at the centre, what the WARN Act notices filed banner by banner and state by state reveal about store and fulfilment closures, how severance has been documented in the one round where the company's own filing prices it, and how a failed merger, a chief executive's abrupt resignation and an abandoned automation network each produced their own distinct species of job cut. Event coverage ages quickly and scatters across state notice lists, trade publications and earnings filings; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Kroger Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-39.webp)
 
 The cumulative picture is six tracked rounds across two years, totalling about 7,290 roles on the announced and filed figures this tracker counts. The largest single action is the newest corporate programme: in October 2026 the company announced the elimination of about 3,000 corporate roles over three years, roughly thirty-seven percent of a corporate workforce of about 8,200 people, with the work itself partly redesigned around technology and partly moved to a new corporate centre in Bengaluru, India. Around that programme sits a year, 2025, in which Kroger cut in four different ways at once: about 200 headquarters roles in February, nearly 1,000 corporate administrative roles in August, 1,231 store roles covered by closure notices at six Fred Meyer stores in the Pacific Northwest in the autumn, and 1,746 fulfilment roles covered by notices at the automated delivery sites the company decided in November to close. A single store closure notice in Tacoma, filed in November 2026, is the ledger's smallest and most recent row. No qualifying round was found for 2022, 2023 or 2024, and that absence is part of the record rather than a gap in it: the ledger's Kroger story begins only after the Albertsons merger collapsed and the company started paying, in jobs, for the strategy it had pursued while the merger was pending.
 
