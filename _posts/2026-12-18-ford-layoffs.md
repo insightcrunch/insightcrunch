@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["ford", "ford layoffs", "layoffs", "severance", "warn-act", "ford restructuring"]
 excerpt: "This tracker records every Ford layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-42.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "william-knight"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Ford Motor Company from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Ford separations work: how a workforce divided between unionised American plants, salaried engineering ranks and German works-council factories is reduced through three entirely different legal and contractual systems, what notice each system forces into the open, how severance has been documented where it has been documented at all, and how the largest American carmaker by revenue spent five years first building an electric-vehicle workforce and then methodically unbuilding parts of it. Event coverage ages quickly and scatters across securities filings, works-council consultations and plant-gate reporting; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Ford Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-42.webp)
 
 The cumulative picture is six tracked rounds across five years, totalling at least 14,450 roles. The shape of the ledger is unlike any other in this programme. Three of the six rounds are European, and they are the three largest: 3,800 engineering and administrative roles announced for Europe in February 2023, 4,000 European roles announced in November 2024, and about 2,300 assembly and administrative positions at the Cologne Niehl plant whose elimination Ford announced in December 2026 alongside the end of vehicle production there in June 2028. The three American rounds are all salaried: 3,000 white-collar and agency roles in August 2022, at least 1,000 salaried and contract roles in June 2023, and about 350 connected-vehicle software roles in May 2025. Not one round in the ledger is an American plant round, and that absence is the single most informative fact on this page. Ford's United States hourly workforce, represented by the United Auto Workers under an agreement that bars plant closures during its term, was reduced in this period by transfers, shift eliminations and redeployments that moved people between plants rather than out of the company, while its salaried ranks and its European operations absorbed the separations. A tracker that counted only pink slips would miss the transfers; a tracker that counted transfers as layoffs would invent them. This page counts separations, names the transfers beside them, and keeps the two apart everywhere.
 
