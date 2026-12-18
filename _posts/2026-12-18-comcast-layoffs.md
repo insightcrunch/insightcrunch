@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["comcast", "comcast layoffs", "layoffs", "severance", "warn-act", "comcast restructuring"]
 excerpt: "This tracker records every Comcast layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-75.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "william-knight"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Comcast from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Comcast separations work: how a workforce spread across American cable systems, a Philadelphia headquarters, British and European operations and a Hollywood studio announces reductions, what notice the WARN Act and its state counterparts force into the open, how severance has been documented where it has been documented at all, and how a company can separate itself into pieces, as Comcast did with its cable networks in 2026, in ways that redraw the boundary of what a Comcast layoff even is. Event coverage ages quickly and scatters across state notice lists, British consultation announcements and entertainment trade reporting; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Comcast Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-75.webp)
 
 The cumulative picture is seven tracked rounds across three years, totalling at least 5,416 roles. The ledger is unusual in this programme for where its weight sits. The largest single round is at Sky, the British and European business Comcast bought in 2018, where about 2,000 customer service roles were put at risk in March 2025 when three of ten contact centres were marked for closure. The newest round is at the American core: a restructuring documented in WARN notices filed in October 2026 covering 994 roles in four states, a figure the company itself indicated was a floor rather than a total. Between those poles sit two further Sky rounds, a pair of October 2025 actions on opposite sides of the Atlantic in the same month, and the closure of a regional sports network in Chicago. Comcast almost never announces a company-wide layoff total. Its rounds surface where the law or a consultation duty forces a number into the open, and this tracker is built accordingly, out of filings and formal announcements rather than out of a press-release series that does not exist.
 
