@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["disney", "disney layoffs", "layoffs", "severance", "warn-act", "disney restructuring"]
 excerpt: "This tracker records every Disney layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-48.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "david-thornton"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at The Walt Disney Company from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Disney separations work: a severance plan the company files with its securities regulators and pays by rank and years of service, a workforce in which more than half of all employees are covered by collective bargaining agreements, a guild system that runs its own dismissal-pay schedules alongside the company plan, and a state notice record that captures only fragments of rounds the company announces in a single sentence. Event coverage ages quickly and scatters across earnings calls, trade publications and state registers; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Disney Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-48.webp)
 
 The cumulative picture is eight tracked rounds across four years, totalling at least 9,274 roles. The ledger is dominated by a single event: the programme announced in February 2023, weeks after Bob Iger returned as chief executive, which eliminated 7,000 roles in three waves and dissolved the centralised distribution structure through which the company had run its streaming business. Around that anchor sits a long tail of smaller, surgical actions that never stopped: the largest restructuring in Pixar's history in May 2024, a television division reduction that fell hardest on National Geographic that July, a corporate-functions round that September, a news division round in March 2025, and then, under Iger's successor Josh D'Amaro in 2026, a marketing-led round of about 1,000 roles in April, a human resources and technology round of about 300 in September, and a state filing in October that put 159 permanent layoffs at the Glendale campus that designs the company's theme parks into the public record with a December effective date. Two further rounds in that period, June 2025 and July 2026, were confirmed by the company or its units with no figure the evidence standard can carry, and they are named in the snapshot rather than counted, which is why the cumulative total is a floor.
 
