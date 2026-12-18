@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["pg&e", "pg&e layoffs", "layoffs", "severance", "warn-act", "pg&e restructuring"]
 excerpt: "This tracker records every PG&E layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-54.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "david-thornton"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at PG&E from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how PG&E separations work: how a union contract negotiated inside a bankruptcy case barred involuntary layoffs of represented employees for half a decade and channelled every reduction the company made in those years into voluntary, contractual and unrepresented routes, what the severance formula in the physical bargaining agreement actually pays, how the California WARN record captures a statewide reduction as sixty-five one-site notices filed a day after their own effective date, and how a workforce can grow by three thousand people across a period in which the company also ran the only two reduction programmes in its modern record that meet this tracker's evidence standard. Event coverage ages quickly and scatters across state notice lists, earnings footnotes and union contract summaries; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![PG&E Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-54.webp)
 
 The cumulative picture is two tracked rounds across five years, totalling 678 roles. The larger is the older: a voluntary separation programme enacted in the second quarter of 2022, under which about 470 eligible employees agreed to leave, a figure the company recorded in its annual report to the Securities and Exchange Commission alongside the $80 million it spent on the programme's one-time cash payments. The newer is an involuntary round documented the other way, from the outside in: sixty-five California WARN notices filed on 3 November 2026, covering 208 permanent layoffs across sixty-five locations in twenty-five counties, the largest group of them at the Oakland headquarters the company had occupied for four years. Between those two rounds the ledger is empty, and the emptiness is a finding rather than a gap in the research. No PG&E WARN notice exists in the state record for 2023, 2024 or 2025, and no company announcement or filing in those years discloses an employee reduction that meets the standard this tracker applies. PG&E spent those years hiring, principally for wildfire mitigation work, and its headcount rose in each of them.
 
