@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["cisco", "cisco layoffs", "layoffs", "severance", "warn-act", "cisco restructuring"]
 excerpt: "This tracker records every Cisco layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-01.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "ryan-walsh"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Cisco Systems from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Cisco separations work: how a restructuring plan moves from a securities filing to a percentage, from a percentage to a charge, from a charge to a notification date and finally to a state WARN letter with an address and a number on it. Cisco is the most practised layoff organisation in this programme. It has run restructuring plans in most years since 2011, it announces them in a fixed liturgy of percentage and charge, and it almost never publishes the number of people a plan will remove. A tracker of Cisco therefore has to be built differently from a tracker of a company that announces headcounts: the figures below are assembled from the company's percentages applied to its own published workforce counts, from the reporting that watched each plan execute, and from the state filings that record, site by site, the part of each global round that landed in California.
+
+![Cisco Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-01.webp)
 
 The cumulative picture is six tracked rounds across four years, totalling about 18,353 roles. Four of the six are formal restructuring plans announced with earnings and documented in securities filings: about 4,100 roles in November 2022, about 4,250 in February 2024, about 5,600 in August 2024 and about 4,000 in May 2026. The other two are rounds the company never announced as programmes at all: 221 Bay Area roles documented only in California WARN letters in August 2025, and 182 California roles in the WARN notices of November 2026, attached to a global round the company confirmed but declined to count, describing it only as less than 1 percent of its workforce. The word "about" in the total is load-bearing. Cisco stated percentages and ceilings rather than counts for its four plans, so four of the six figures in this ledger are derivations or reported approximations of company figures, and the two exact figures are state filings that capture only the Californian slice of the rounds they belong to. This page keeps those two kinds of number visibly different from each other wherever they appear, because a reader who cannot tell a filed figure from a derived one cannot judge what the total is worth.
 
