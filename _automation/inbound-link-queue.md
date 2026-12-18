@@ -443,3 +443,7 @@
 ## nightjar-processing-floor-045
 - _posts/2026-11-06-nightjar-charge-that-failed-006.md - could carry: "The lock keeper who waited eleven minutes before reporting a charge that never fired kept timing his lock for nine weeks more, until the cycle that matched no shipping led beneath the water line; for the floor that was found there, see the processing floor beneath the water line."
 - _posts/2026-12-05-nightjar-correct-decision-035.md - could carry: "The schedule of eleven stops recovered from a forger's fair hand was a maker's travel on paper, until a floor beneath a lock was found running to the same eleven stops; for the facility the schedule belonged to, see the processing floor beneath the water line."
+
+## how-first-transatlantic-wireless-signal-worked
+- _posts/2026-11-30-jagadish-chandra-bose-contributions.md - could carry: "The detector lineage that Bose helped build, from filings tubes to his galena crystal contact, was the receiving art on which the first transatlantic wireless crossing depended; for the paths that carried that signal around the curved earth, see how the first transatlantic wireless signal worked."
+- _posts/2026-12-03-how-webhooks-work.md - could carry: "The pattern of one system announcing an event to another, briefly and on an agreed schedule, is older than software; it is the shape of the first transatlantic wireless signal, three dots sent from Cornwall to be recognised in Newfoundland."
