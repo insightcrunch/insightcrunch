@@ -6,17 +6,17 @@ date: 2026-12-18
 categories: ["Technology"]
 tags: ["technology", "wireless-telegraphy", "radio-propagation", "marconi", "ionosphere", "morse-code"]
 excerpt: "The first transatlantic wireless signal crossed an ocean as three Morse dots, carried along the surface of the sea and bent home by a charged layer of sky."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-39.webp"
 reading_time: 64
-author: "Insight Crunch Team"
+author: "marcus-hall"
 last_updated: 2026-12-18
+lang: en
 ---
-
 ## Three Dots on a Winter Hill
 
 A transatlantic wireless signal crossed the Atlantic Ocean on December 12, 1901, when a receiving station on Signal Hill at St. John's, Newfoundland, picked up the Morse letter S, three short dots, transmitted from Poldhu in Cornwall, a distance of about 2,100 miles or roughly 3,400 kilometres. The crossing worked because the signal did not travel in a straight line at all. Part of its energy followed the curved surface of the sea as a ground wave, and part of it reached a charged layer of the upper atmosphere and was bent back toward the earth far beyond the horizon. Neither path had been measured, neither path was understood in 1901, and the men who arranged the experiment believed in the result before the physics existed to explain it. The durable claim of the Signal Hill experiment is therefore double. A wireless signal could cross an ocean, and the route it took ran through a part of the sky that science had not yet mapped.
 
-![A wireless receiving station on a coastal hill with a kite aerial above the Atlantic - Insight Crunch](/assets/images/blog/blog-01.webp)
+![A wireless receiving station on a coastal hill with a kite aerial above the Atlantic - Insight Crunch](/assets/images/blog/blog-39.webp)
 
 The letter that crossed was the smallest message that could still count as a message. Three dots carry no information beyond their own pattern, and that was the point of the design. Guglielmo Marconi, who directed the experiment, needed a signal that a listener could recognise through noise, at an agreed hour, with equipment that could not record what it heard. George Kemp, his assistant, stood as the second pair of ears. The arrangement traded proof for possibility, and the argument over what the two men heard has lasted as long as the fame of the hearing itself. A complete account of the experiment has to hold both halves together: the engineering that made the attempt rational, and the evidence problem that made its first success contestable.
 
