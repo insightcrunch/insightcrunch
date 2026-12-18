@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["p&g", "p&g layoffs", "layoffs", "severance", "warn-act", "procter & gamble restructuring"]
 excerpt: "This tracker records every Procter & Gamble layoff round in one place: the roles cut, the severance machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-17.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "william-knight"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Procter & Gamble from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how P&G separations work: a separation programme documented in the company's own securities filings, severance packages that its annual report describes as primarily voluntary and calculated from salary and years of service, a notice record so thin that neither of the company's two current programmes has produced a site-level filing at the standard this tracker requires, and a corporate habit, decades old, of expressing workforce reductions as multi-year productivity programmes rather than as events. Event coverage ages quickly and scatters across investor conferences, annual reports and distributor announcements in markets most readers never see; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![P&G Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-17.webp)
 
 The cumulative picture is two tracked rounds, and the two could hardly be documented more differently. The first, announced on June 5, 2025, is a conventional announced programme with a number attached: up to 7,000 non-manufacturing roles, about 15 percent of the company's non-manufacturing workforce, to be eliminated over two fiscal years, with restructuring charges the company has since recorded in its filings at a scale that lets the execution be followed quarter by quarter. The second, announced on November 19, 2026, is a target with no number attached at all: a reduction of 20 to 30 percent of the product-supply workforce, contractors included, by 2030, stated by the executive who runs that organisation at the company's investor day and never converted by the company into a headcount. The cumulative table therefore totals only what can be totalled. It records up to 7,000 roles from the one quantified round, carries the second round as a row with its figure expressly not stated, and declines to print the arithmetic that newspapers performed on the percentage, because a percentage of an unpublished base, where part of the base is contractors the company has never counted in public, is not a figure — it is an estimate, and this tracker labels estimates as estimates wherever they appear, in the snapshot below, rather than adopting them into its table.
 
