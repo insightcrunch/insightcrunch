@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["mosaic", "mosaic layoffs", "layoffs", "severance", "warn-act", "mosaic restructuring"]
 excerpt: "This tracker records every Mosaic layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-23.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "nathan-cole"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at The Mosaic Company from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Mosaic separations work: how a fertiliser producer whose workforce is spread across Florida phosphate mines, Louisiana chemical plants, Saskatchewan potash mines and Brazilian mining complexes announces reductions, what the WARN Act notices filed in Florida and Louisiana force into the open, how severance has been documented in the one round where a package was negotiated into print, and how a single raw material — sulfur, without which phosphate rock cannot be turned into fertiliser — came to drive almost every separation in the ledger. Event coverage ages quickly and scatters across state notice lists, securities filings and Brazilian union statements; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Mosaic Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-23.webp)
 
 The cumulative picture is five tracked rounds, all of them in a single year, 2026. Two of the five carry filed figures: 206 roles at the Uncle Sam and Faustina plants in Louisiana, noticed in August 2026, and 199 roles at the South Fort Meade phosphate operation in Florida, noticed in October 2026 — 405 roles in quantified rounds. The other three rounds were announced by the company itself without a headcount: the idling of the Araxá and Patrocínio complexes in Brazil in April 2026, a support-function workforce reduction initiated the same month, and a reduction across North and South America confirmed in December 2026. For those three, this tracker records the announcement, the stated reasoning and the documented cost evidence, and carries the roles figure as not stated rather than borrowing a number the company never gave. No qualifying round was found for 2022, 2023, 2024 or 2025, and that absence is part of the record: Mosaic passed through a revenue collapse and two cost programmes in those years without announcing a mass layoff that meets this tracker's evidence standard, and then ran five rounds in eight months when a supply shock, not a demand shock, hit its phosphate business.
 
