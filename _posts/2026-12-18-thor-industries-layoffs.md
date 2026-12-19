@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["thor industries", "thor industries layoffs", "layoffs", "severance", "warn-act", "thor industries restructuring"]
 excerpt: "This tracker records every Thor Industries layoff round in one place: the roles cut, the severance machinery, the WARN filings, and what changed in each."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-78.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "benjamin-scott"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Thor Industries from 2022 onward in one place, and it is updated each time another round qualifies for the record. Thor is the world's largest manufacturer of recreational vehicles and one of the most decentralised large employers in American manufacturing: a holding company in Elkhart, Indiana, whose operating businesses — Airstream, Jayco, Keystone RV, Heartland, Tiffin Motorhomes and a dozen more — run their own plants, their own brands and, in large part, their own employment decisions. That structure decides how its layoffs become visible. No round in this record was announced by Thor Industries under its own name. Every one surfaced under a subsidiary's name, in a state notice list, a British consultation letter, a company statement given to a local newspaper, or a restructuring note in a securities filing that counts dollars instead of people. Event coverage of such rounds scatters across four state registers, two countries' employment law and the trade press of a single industry; the record below is built to hold the pieces together, with every figure tied to the strongest source available for it.
+
+![Thor Industries Layoffs: Rounds, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-78.webp)
 
 The cumulative picture is six tracked rounds totalling 1,737 roles. The largest is the April 2025 realignment of the Heartland brands, documented in Indiana and Michigan WARN notices covering 570 roles across four nameplates. The newest is the December 2026 closure of Keystone RV's three Pendleton, Oregon plants, filed at 353 roles. Between those poles sit two further plant closures, at Goshen, Indiana in 2022 and at Winfield, Alabama in 2026, a reduction of about 191 roles at the group's British caravan operation in 2024, and a layoff of 150 at Airstream in Ohio the same year. Set against the company's scale, the ledger is honestly thin, and this page says so rather than dressing the thinness up. Thor reported about 32,000 full-time employees at the end of its fiscal 2022 and about 19,500 at the end of fiscal 2026, a decline of roughly 12,500 people in four years. The tracked rounds account for fewer than one in seven of those departures. The rest left through attrition, reduced hiring, production scheduling and reductions too small, too dispersed or too temporary to generate a document this programme can count. A reader who understands that gap understands Thor's layoff record better than a reader who memorises the total.
 
