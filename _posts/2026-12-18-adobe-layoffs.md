@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["adobe", "adobe layoffs", "layoffs", "severance", "warn-act", "adobe restructuring"]
 excerpt: "This tracker records every Adobe layoff round in one place: the roles cut, the severance and notice machinery, the SEC filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-112.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "gregory-marsh"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Adobe from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Adobe separations work: how a software company whose reductions are small, distributed and rarely announced can shrink parts of itself almost invisibly, what its securities filings disclose and what they withhold, how severance cost surfaces in an earnings release without a single job attached to it, and why the paper trail for this company's workforce changes runs through the Securities and Exchange Commission rather than through the state notice registers that anchor most trackers in this programme. Event coverage ages quickly and scatters across filings, data sheets and earnings calls; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Adobe Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-112.webp)
 
 The cumulative picture is the thinnest in this programme, and the thinness is itself the finding. Across five years, exactly one Adobe action meets this tracker's evidence standard at the level of a company filing: the restructuring initiated in the final quarter of fiscal 2026, disclosed in the company's Form 8-K of December 9, 2026, which realigned the sales organisation and carried $44 million of severance and benefits charges in a single quarter — with no headcount stated anywhere in the filing. Around that single ledger entry sits a long negative space. Adobe's reported headcount rose in every completed fiscal year of the period, from 29,239 at the end of fiscal 2022 to 30,709 at the end of fiscal 2024. No restructuring plan was announced in 2023, 2024 or 2025. No WARN notice anchors any round. A reported reduction of about 100 roles in December 2022 exists in the record but rests on a single originating report, and it is therefore named in the snapshot as reported-but-unverified rather than carried in the table. A reader who came to this page expecting a list of mass layoffs will find instead a study in how little of a modern software company's workforce change ever becomes a documented event at all.
 
