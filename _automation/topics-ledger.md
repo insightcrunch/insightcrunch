@@ -116,3 +116,4 @@
 2026-12-14 | nightjar-she-will-not-come-044 | nightjar | installment 044 | The Charter | Protection detail | objective lost | Leisure | literature-nightjar
 2026-12-15 | nightjar-processing-floor-045 | nightjar | installment 045 | The Charter | Sabotage prevention | full | Leisure | literature-nightjar
 2026-12-18 | how-first-transatlantic-wireless-signal-worked | Technology and computing | how did the first transatlantic wireless signal work | How did the first transatlantic wireless signal cross the Atlantic: which paths carried it around the curved earth and through the upper atmosphere, what apparatus launched and detected it, and why does its first reported reception remain contested while the capability it announced is certain? | Technology | technology-transatlantic-wireless
+2026-12-18 | nightjar-buyers-break-046 | nightjar | installment 046 | The Charter | Network rollup | full | Leisure | literature-nightjar

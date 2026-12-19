@@ -516,6 +516,12 @@ rewritten.
 
 045 Anse Vetter, lock keeper, timed a lock cycle that matched no shipping movement for nine weeks and kept the notebook that proved it. He was taken into protection when the floor was found and will not keep his lock, a cost he understood before he started timing anything.
 
+046 Eleven buyers in eight member states were taken on one morning, on the schedule recovered from the processing floor. It was the largest Accord operation in nineteen years, and it cost the Accord three memberships, accepted in the room before the morning. The buyers broke completely. The Accord is smaller from this installment onward.
+
+046 Above the eleven buyers there is no person. What stands there is a standing rule: a standing instruction in the Accord's own arrangements under which capability moves to one faction inside each member state, without any person directing it case by case. Weight cannot read a rule, and Mira Kovac has said so into the record.
+
+046 Reni Vosk did her first field reading work on the morning of the eleven arrests, reading the eleven collection points in sequence under Mira Kovac's direction, anchored, affect only, under stated stop rules.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

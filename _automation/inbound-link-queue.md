@@ -447,3 +447,7 @@
 ## how-first-transatlantic-wireless-signal-worked
 - _posts/2026-11-30-jagadish-chandra-bose-contributions.md - could carry: "The detector lineage that Bose helped build, from filings tubes to his galena crystal contact, was the receiving art on which the first transatlantic wireless crossing depended; for the paths that carried that signal around the curved earth, see how the first transatlantic wireless signal worked."
 - _posts/2026-12-03-how-webhooks-work.md - could carry: "The pattern of one system announcing an event to another, briefly and on an agreed schedule, is older than software; it is the shape of the first transatlantic wireless signal, three dots sent from Cornwall to be recognised in Newfoundland."
+
+## nightjar-buyers-break-046
+- _posts/2026-11-26-nightjar-requisition-chain-026.md - could carry: "The requisition chain ended in a signature nobody would own, and the chain of paper it belonged to ended in eleven buyers taken on one morning; for the morning the chain was rolled up, see the buyers break and the chain does not break."
+- _posts/2026-12-07-nightjar-one-faction-037.md - could carry: "The committee of eleven established that the seller sold to one faction inside each state and never to the state itself; the buyers who bought for those factions were taken together on one morning, and what stood above them was not a person. For that morning, see the buyers break and the chain does not break."
