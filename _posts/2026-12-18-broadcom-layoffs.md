@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["broadcom", "broadcom layoffs", "layoffs", "severance", "warn-act", "vmware"]
 excerpt: "This tracker records every Broadcom layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-55.webp"
 reading_time: 85
-author: "marcus-hall"
+author: "david-thornton"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Broadcom from 2022 onward in one place, and it is updated each time the company runs another one. Broadcom is the programme's clearest case of a company whose layoff history cannot be read from its own announcements, because the company almost never announces one. It publishes no layoff totals, confirms headcount reductions only in the aggregate language of securities filings, and lets the legal machinery of notice do the disclosing instead. What exists on the public record is therefore a documentary trail of a particular kind: state WARN notices filed site by site, a restructuring charge in the accounts that grew quarter by quarter until the company declared the work substantially complete, and a merger agreement that fixed the severance floor for the acquired workforce for exactly twelve months and then let it lapse. This tracker is built from those documents. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Broadcom separations work.
+
+![Broadcom Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-55.webp)
 
 The cumulative picture is three tracked rounds totalling at least 2,990 roles, and the distribution of those rounds is the story. One round, in November 2023, accounts for nearly nine-tenths of the total: 2,621 roles documented in WARN notices across seven states, filed five days after Broadcom completed its acquisition of VMware, the largest transaction in the company's history. The other two rounds are both at a single address, the former VMware campus on Hillview Avenue in Palo Alto, which Broadcom absorbed as its own headquarters: 247 roles notified in October 2025 and 122 roles notified in December 2026. Between and around those filed rounds sits a much larger reduction that the filings only partially capture. Broadcom spent 1,938 million dollars on employee termination costs across its 2024 and 2025 fiscal years, a sum that implies a global programme far beyond the American sites where notice law forced a number into the open, and its reported headcount fell from about 37,000 in November 2024 to about 33,000 a year later. The ledger below counts what can be recounted from the filings. The snapshot and the machinery sections account for the rest, in the company's own filed figures, without converting dollars into people.
 
