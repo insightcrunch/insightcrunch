@@ -6,15 +6,15 @@ date: 2026-12-18
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Eleven buyers in eight member states are taken on one morning, and the chain above them turns out to be a rule that nobody wrote and nobody can arrest."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-113.webp"
 reading_time: 101
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-18
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Buyers Break and the Chain Does Not Break - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Buyers Break and the Chain Does Not Break - Insight Crunch](/assets/images/blog/blog-113.webp)
 
 The mirror in the bathroom on the upper floor holds the morning before the rest of the house does. Light comes through the frosted pane in a flat, grey wash and settles on the basin, on the folded towel, on the glass that Cassen Vorrel has cleaned twice already since waking. He stands in front of it in a shirt that is not yet buttoned at the cuff and he looks at the man who looks back, and he begins, as he has begun on so many mornings that the beginning has its own worn place in the day, with his name.
 
