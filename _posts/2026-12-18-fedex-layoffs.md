@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["fedex", "fedex layoffs", "layoffs", "severance", "warn-act", "fedex restructuring"]
 excerpt: "This tracker records every FedEx layoff round in one place: the roles cut, the WARN filings behind them, the severance pattern, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-21.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "nathan-cole"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at FedEx from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how FedEx separations work: how a company of more than half a million full- and part-time workers announces reductions, what the WARN Act and its state counterparts force into the open, how severance has been documented where it has been documented at all, and how a delivery network built twice, once for air express and once for ground, is being rebuilt once, with the surplus stations of the doubled network closing in a long sequence of state filings. Event coverage ages quickly and scatters across fifty state notice registers, two securities filings and the trade press of the freight industry; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![FedEx Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-21.webp)
 
 The cumulative picture is sixteen tracked rounds, totalling at least 7,706 roles. The ledger has two centres of gravity. The first is Network 2.0, the multi-year integration of the company's separate express and ground networks in the United States and Canada, which generates rounds the way a tide generates waves: clusters of station closures and reductions documented in WARN notices from Colorado to California, individually modest, collectively the largest single thread in the table. The second is FedEx Supply Chain, the contract logistics business, whose rounds follow a different logic entirely: a warehouse workforce is hired against one customer's contract, and when that customer moves its business to a rival provider, the workforce is separated in a single filing that can run to several hundred people at one address. The largest round in the ledger, 856 roles at Coppell, Texas, is of the second kind, and the company was at pains to say so. Between those poles sit the two rounds FedEx announced at company level in the period: a reduction of its officer and director ranks in February 2023, for which it published no number at all, and two European plans disclosed in securities filings, 1,700 to 2,000 roles across the continent in 2024 and up to 500 in France in 2026.
 
