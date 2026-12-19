@@ -6,14 +6,16 @@ date: 2026-12-18
 categories: ["Industry"]
 tags: ["microsoft", "microsoft layoffs", "layoffs", "severance", "warn-act", "microsoft restructuring"]
 excerpt: "This tracker records every Microsoft layoff round in one place: the roles cut, the severance and notice machinery, WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-113.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "kevin-reeves"
 lang: en
 last_updated: 2026-12-18
 ---
 
 This page tracks every layoff round at Microsoft from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Microsoft separations work: how notice is given in the company's home state of Washington and beyond, what severance has been documented round by round, how equity and health coverage have been treated, what the WARN Act filings show site by site, and how the company's subsidiaries — LinkedIn above all, and the gaming business assembled around Xbox, ZeniMax and Activision Blizzard — run reductions of their own inside the parent company's record. Event coverage ages quickly and scatters across chief-executive memos, subsidiary letters, earnings calls and state notice registers; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![Microsoft Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-113.webp)
 
 The cumulative picture is nine tracked rounds across four and a half years, totalling about 35,534 roles. The largest single action is the programme announced in January 2023, which eliminated 10,000 jobs, just under 5 percent of the company, in the first mass reduction of the post-pandemic correction. The second and third largest came in a single eight-week span of 2025: about 6,000 roles in May of that year and about 9,000 in July, both announced while the company was reporting record revenue and committing capital to artificial intelligence infrastructure at a scale no employer in this programme has matched. Around those poles sit a fiscal-year realignment in July 2022, two rounds announced by LinkedIn in its own name during 2023, two gaming rounds in 2024 that worked through the consequences of the Activision Blizzard acquisition, and a further company-wide round in July 2026. Microsoft is the most practised layoff administrator in this tracker programme: it announces in percentages more often than in headcounts, executes through state filings that decompose each announcement into site-level legal events, and in 2026 added voluntary exit programmes of a breadth no earlier round had attempted. This page records all of it in the form the evidence supports, and says plainly where the evidence runs out.
 
