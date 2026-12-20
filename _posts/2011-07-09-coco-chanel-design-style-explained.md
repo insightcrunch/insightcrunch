@@ -6,9 +6,9 @@ date: 2011-07-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "coco-chanel", "garment-construction", "cardigan-jacket", "jersey", "couture-method"]
 excerpt: "A construction account of removal in tailored dress: absent canvas, restricted colour, knitted cloth and weighted hems examined garment by garment closely."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-103.webp"
 reading_time: 95
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2011-07-09
 lang: en
 
@@ -23,6 +23,8 @@ Look second at the labour that absence conceals. Rows of small quilting stitches
 
 <!--more-->
 
+
+![Coco Chanel Design Style: A Method Built On Removal - Insight Crunch](/assets/images/blog/blog-103.webp)
 A question opens in this first section and closes in the fourteenth. If nothing stiff is holding the shape, what is doing the work, and what does that work cost to make? The question matters because most accounts of the Coco Chanel design style answer it with adjectives, and adjectives cannot be checked against an object on a rail. The rail offers better material. A catalogue entry for a named garment records fibre, weave, lining, fastening and date. A conservation report records stitch type, seam allowance and signs of alteration. Between those two kinds of record, a claim about construction can be tested, confirmed or withdrawn.
 
 Gabrielle Bonheur Chanel, born on 19 August 1883, built a Paris house whose garments are recognised, on the argument of this article, by absence rather than by addition. The identifying features are removals: internal structure taken out, ornament taken off, colour range taken down, a waist seam taken away. Each removal can be pointed to in a surviving piece, or at least inferred from a comparison between a surviving piece and the structured garment it replaced. That comparative method runs through every section that follows, because an absence is visible only beside the presence it displaced.
