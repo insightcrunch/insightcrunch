@@ -6,9 +6,9 @@ date: 2011-06-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "coco-chanel", "gabrielle-chanel", "french-couture", "perfume-history", "paris-fashion"]
 excerpt: "A biography built from civil records and named accounts, separating the documented life of Gabrielle Chanel from the version she persuaded the world to repeat."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-11.webp"
 reading_time: 95
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2011-06-23
 lang: en
 ---
@@ -22,6 +22,8 @@ The second document won. Magazine profiles, newspaper obituaries prepared in adv
 
 <!--more-->
 
+
+![Coco Chanel Biography: The Life She Edited Herself - Insight Crunch](/assets/images/blog/blog-11.webp)
 That pattern raises the question this biography follows from its first section to its ninth. Why would a woman at the top of her profession keep changing the year she was born? A single altered year might be vanity, and vanity is the explanation the interview version invites. A set of altered details, each one removing the same part of the story, points in a different direction, and section nine tests that reading against the tabulated claims. For the opening sections the task is narrower. The register says what it says. The interview says something else. A biography that prints the interview version without naming its source has not made an error of fact so much as an error of custody, because it has handed the record to the one person with a reason to change it.
 
 Nothing in the opening pages that follow depends on guessing at motive. The Saumur register, the records of a convent orphanage in Correze, school and employment traces at Moulins, Paris trade directories, and the period press each establish a limited set of facts, and each set has edges where the paper runs out. Beyond those edges, the surviving account is often the subject speaking about herself, sometimes to a friend who wrote the conversation down, sometimes to a journalist working to a deadline. This article names that custody every time it matters. Where a claim rests on the subject alone, the sentence says so. Where a claim rests on the firm she founded, the sentence says that too, because a house chronology is also an interested document, written by an institution with a name to protect.
