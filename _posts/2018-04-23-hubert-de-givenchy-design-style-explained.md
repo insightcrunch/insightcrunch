@@ -6,9 +6,9 @@ date: 2018-04-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "givenchy", "separates", "couture-construction", "bettina-blouse", "french-couture"]
 excerpt: "A white cotton blouse, four skirts and no single silhouette: how Givenchy built collections from separates, and what the pattern and cloth show in detail."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-14.webp"
 reading_time: 96
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2018-04-23
 lang: en
 ---
@@ -19,6 +19,8 @@ A white blouse in cotton shirting sits flat in a catalogue record before it sits
 That blouse was made in 1952 for a first collection, and it was made to be worn with four different skirts. Each skirt altered what the blouse appeared to be. With a full skirt the gathered sleeve read as part of a generous outline. With a narrow skirt the same sleeve read as the single area of volume in a restrained pairing. The blouse did not change. The combination changed, and the change was planned at the cutting table rather than discovered in a fitting room. A reader who starts with the object rather than with a reputation meets the method at once, in cloth and in a price. Shirting cotton cost far less than silk, and a new house with little capital could cut generously from it, test a sleeve, discard a failure and cut again without the loss that a length of silk would have imposed.
 
 <!--more-->
+
+![Givenchy Design Style: Separates, And Why They Worked - Insight Crunch](/assets/images/blog/blog-14.webp)
 The collection around the blouse had no single silhouette at all. Paris collections of the period were often reported through one outline that a house promoted for a season, a line given a letter or a name and then varied. Here the reporting problem was different. A blouse, several skirts, jackets and dresses shared cloths and finishes, yet no one outline gathered them into a single statement. That absence poses the question that runs through the first part of this article. If a collection has no single silhouette, what exactly is the designer designing? The question opens here, in section 1, and it closes in section 13, after the garments themselves have supplied the terms for an answer.
 
 One fact from that debut carries the whole argument in miniature, and it is worth stating plainly because a reader can repeat it without distortion. The first collection in 1952 was built from cotton shirting, a cheap cloth chosen because a new house had no capital, and it had no single silhouette at all. Cloth, money and method arrived together. The cheap cloth permitted experiment. Experiment produced pieces that combined. Combination, rather than a promoted outline, became the work. To follow that sequence, the article studies garments one at a time, from catalogue entries and conservation notes, and treats every outfit photograph as a later decision about pairing rather than as evidence of how a piece was cut.
