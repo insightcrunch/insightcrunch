@@ -6,17 +6,17 @@ date: 2026-12-19
 categories: ["Industry"]
 tags: ["business", "reverse-acquihire", "mergers-and-acquisitions", "antitrust", "technology-licensing", "talent-acquisition"]
 excerpt: "A reverse acquihire acquires a firm in substance: the license that moves its technology, the releases that free its people, and the filing that follows."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-76.webp"
 reading_time: 64
-author: "Insight Crunch Team"
+author: "benjamin-scott"
 last_updated: 2026-12-19
+lang: en
 ---
-
 ## The Deal That Buys Everything Except the Company
 
 A reverse acquihire is a transaction in which a large company takes a smaller firm apart along a seam the smaller firm was never built with: the technology moves under a license, the founders and engineers move under employment contracts, the legal claims that might have kept them in place are released, and the corporate shell, with its brand, its debts and its remaining staff, stays exactly where it was. Nothing is purchased in the form company law recognises most easily. No shares change hands, no merger agreement is signed, and the target continues to exist as a legal person after the transaction closes. Yet the acquirer walks away with the two things that gave the target its value, which are the right to use what the target built and the people who know how to build more of it.
 
-![Research team and licensed technology moving between companies in a reverse acquihire - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Research team and licensed technology moving between companies in a reverse acquihire - Insight Crunch](/assets/images/blog/blog-76.webp)
 
 The thesis defended across the sections that follow is that a reverse acquihire is an acquisition in substance and a hiring exercise only in form, and that every hard question the structure raises, from merger notification to valuation to retention, is answered by asking which of those two descriptions the facts support. Where the license carries the productive technology and the hiring carries the team that operates it, the transaction has moved a business from one owner to another in everything but paperwork. Where either half is missing, where a license leaves the licensor free to exploit its own technology or a hiring round moves people with no technology attached, the substance is thinner and the legal treatment changes with it.
 
