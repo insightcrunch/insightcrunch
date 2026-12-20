@@ -6,9 +6,9 @@ date: 2018-04-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "hubert-de-givenchy", "paris-couture", "audrey-hepburn", "lvmh", "french-fashion"]
 excerpt: "A couturier who sold his house and kept designing for seven more years, traced through disputed dates, four apprenticeships, two companies and one long sale."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-23.webp"
 reading_time: 112
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2018-04-09
 lang: en
 ---
@@ -22,6 +22,8 @@ That interval is the fact this biography is built around, because it separates t
 
 <!--more-->
 
+
+![Hubert de Givenchy: The Life Behind The Quietest House - Insight Crunch](/assets/images/blog/blog-23.webp)
 A question opens here and stays open through the first third of this article. Why would a designer with no debt pressing on him and a profitable name sell the house he had built? The easy answers, money and exhaustion, fit the record poorly. The figure reported for the sale was large but the house was not failing, and a man intent on rest does not then work seven further years at the head of the same atelier. Section 9 returns to that question and answers it from the succession problem that surrounded him in the middle 1980s, because the sale looks different once the absence of an heir inside the business is set beside it.
 
 The shape of the career before the contract matters as much as the contract itself. A boy from Beauvais, raised in a titled family that had lost its head when he was a small child, trained in four Paris houses in six years, opened his own house in his middle twenties, and ran it for forty three years in total. The length of that tenure is itself a datum. Most Paris houses changed creative hands repeatedly across the same decades. This one had a single hand from the first collection to the last, and the hand belonged to the man whose name stood over the door, until the name stopped belonging to him.
