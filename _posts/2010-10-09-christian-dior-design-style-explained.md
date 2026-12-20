@@ -6,9 +6,9 @@ date: 2010-10-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "christian-dior", "new-look", "couture-construction", "bar-suit", "paris-couture"]
 excerpt: "Inside a Dior jacket, boning, padding and stiff canvas held a shape that photographs never showed, and that hidden method explains the house style overall."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-64.webp"
 reading_time: 98
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2010-10-09
 lang: en
 ---
@@ -22,6 +22,8 @@ Evidence in this article comes from a particular kind of record. Museum catalogu
 
 <!--more-->
 
+
+![Christian Dior Design Style: The Engineering Underneath - Insight Crunch](/assets/images/blog/blog-64.webp)
 One further discipline governs every page that follows. Descriptions stay with the garment. A narrowed outline is treated as a property of a pattern, a boned layer and a shaped pad, never as a property of a person. Cloth, cut, structure and fabric economics carry the argument from start to finish. Where a popular claim about these clothes cannot be supported from a catalogue entry or a conservation record, the claim is named as unsupported and left aside, however often it has been repeated in print.
 
 ---
