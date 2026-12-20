@@ -2753,3 +2753,26 @@ distance-fade-long-night-night-signal-vary | how-first-transatlantic-wireless-si
 beam-matter-system | how-first-transatlantic-wireless-signal-worked | What was the beam system and why did it matter?
 1901-after-happen-poldhu-station | how-first-transatlantic-wireless-signal-worked | What happened to the Poldhu station after 1901?
 1901-accept-historian-radio-reception | how-first-transatlantic-wireless-signal-worked | Is the 1901 reception accepted by historians of radio?
+## business-reverse-acquihire
+
+### how-reverse-acquihire-works
+acquihire-reverse-simple-term | how-reverse-acquihire-works | What is a reverse acquihire in simple terms?
+acquihire-acquihire-diff-from-regular-reverse | how-reverse-acquihire-works | How does a reverse acquihire differ from a regular acquihire?
+acquihire-called-reverse | how-reverse-acquihire-works | Why is it called a reverse acquihire?
+acquihire-reportable-reverse-test-two-part | how-reverse-acquihire-works | What is the two-part test for a reportable reverse acquihire?
+avoid-license-merg-non-exclusive-notification | how-reverse-acquihire-works | Does a non-exclusive license avoid merger notification?
+acquihire-calculated-fil-reverse-threshold-value | how-reverse-acquihire-works | How is the value of a reverse acquihire calculated for filing thresholds?
+acquihire-closed-fil-happen-if-reportable-reverse-without | how-reverse-acquihire-works | What happens if a reportable reverse acquihire is closed without filing?
+acquihire-as-count-employee-key-reverse | how-reverse-acquihire-works | Who counts as a key employee in a reverse acquihire?
+behind-company-happen-left | how-reverse-acquihire-works | What happens to the company that is left behind?
+conflict-found-have-interest-target | how-reverse-acquihire-works | Do the founders of the target have a conflict of interest?
+acquihire-agree-reverse-startup | how-reverse-acquihire-works | Why do startups agree to a reverse acquihire?
+acquihire-competition-harm-reverse | how-reverse-acquihire-works | Can a reverse acquihire harm competition?
+between-difference-license-own-technology | how-reverse-acquihire-works | What is the difference between a license and owning the technology?
+hired-packag-retention-team-work | how-reverse-acquihire-works | How do retention packages work for the hired team?
+acquihir-artificial-intelligence-only-phenomenon-reverse | how-reverse-acquihire-works | Are reverse acquihires only an artificial intelligence phenomenon?
+deal-play-releas-role-secret-trade | how-reverse-acquihire-works | What role do trade secret releases play in the deal?
+acquihire-europe-reverse-style-transaction-treat | how-reverse-acquihire-works | How does Europe treat reverse acquihire style transactions?
+acquihire-bad-employe-good-hired-reverse | how-reverse-acquihire-works | Is a reverse acquihire good or bad for the hired employees?
+company-sharehold-target-watch | how-reverse-acquihire-works | What should shareholders in a target company watch for?
+acquihir-common-deal-form-remain-reverse-will | how-reverse-acquihire-works | Will reverse acquihires remain a common deal form?

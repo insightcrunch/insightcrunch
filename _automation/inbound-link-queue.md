@@ -455,3 +455,6 @@
 ## nightjar-not-him-047
 - _posts/2026-11-16-nightjar-scour-crossing-016.md - could carry: "The reprimand Harrand wrote in advance of the Scour crossing was later proved, by its own filing route, to have been written blind to protect the crossing rather than to punish it; for the finding that cleared her by naming item four instead, see not him, and not her, and not anyone at all."
 - _posts/2026-11-29-nightjar-innocent-account-029.md - could carry: "Leyden's innocent account of the unaccounted movement was weighed again when oversight required a name and his was the name available; the finding cleared him too, and named a standing agenda item carried since the Third Session. For that finding, see not him, and not her, and not anyone at all."
+## how-reverse-acquihire-works
+- _posts/2026-12-04-how-frand-licensing-works.md - could carry: "A license can also move a business rather than merely price a right, as the reverse acquihire shows when a license of core technology is paired with the departure of the team that built it."
+- _posts/2026-11-20-how-restaurant-franchising-works.md - could carry: "The reverse acquihire runs the franchise separation in reverse, licensing a system inward and absorbing the operators instead of licensing a brand outward to independent operators."
