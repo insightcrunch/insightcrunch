@@ -458,3 +458,7 @@
 ## how-reverse-acquihire-works
 - _posts/2026-12-04-how-frand-licensing-works.md - could carry: "A license can also move a business rather than merely price a right, as the reverse acquihire shows when a license of core technology is paired with the departure of the team that built it."
 - _posts/2026-11-20-how-restaurant-franchising-works.md - could carry: "The reverse acquihire runs the franchise separation in reverse, licensing a system inward and absorbing the operators instead of licensing a brand outward to independent operators."
+
+## how-supply-chain-finance-works
+- _posts/2026-12-19-how-reverse-acquihire-works.md - could carry: "A large buyer can also lend its credit standing down its supply chain, as supply chain finance shows when an approved invoice lets a small supplier borrow at the buyer rate rather than its own."
+- _posts/2025-03-29-ai-for-supply-chain.md - could carry: "The invoice data a supply chain generates also feeds the financing of the chain itself, since an approved payable on a programme platform becomes the asset that pays the supplier early."

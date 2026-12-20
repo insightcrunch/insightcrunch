@@ -2776,3 +2776,27 @@ acquihire-europe-reverse-style-transaction-treat | how-reverse-acquihire-works |
 acquihire-bad-employe-good-hired-reverse | how-reverse-acquihire-works | Is a reverse acquihire good or bad for the hired employees?
 company-sharehold-target-watch | how-reverse-acquihire-works | What should shareholders in a target company watch for?
 acquihir-common-deal-form-remain-reverse-will | how-reverse-acquihire-works | Will reverse acquihires remain a common deal form?
+
+## business-supply-chain-finance
+
+### how-supply-chain-finance-works
+chain-finance-simple-supply-term | how-supply-chain-finance-works | What is supply chain finance in simple terms?
+factor-reverse-work | how-supply-chain-finance-works | How does reverse factoring work?
+chain-cost-finance-pays-supply | how-supply-chain-finance-works | Who pays the cost of supply chain finance?
+buyer-chain-finance-gain-programme-supply | how-supply-chain-finance-works | What does a buyer gain from a supply chain finance programme?
+gain-join-programme-supplier | how-supply-chain-finance-works | What does a supplier gain from joining a programme?
+bank-chain-different-finance-loan-supply | how-supply-chain-finance-works | How is supply chain finance different from a bank loan?
+approv-matter-payable | how-supply-chain-finance-works | What is an approved payable and why does it matter?
+chain-finance-small-supplier-supply-use | how-supply-chain-finance-works | Can small suppliers use supply chain finance?
+chain-finance-funder-risk-supply-take | how-supply-chain-finance-works | What risks does a funder take in supply chain finance?
+2021-collapse-greensill | how-supply-chain-finance-works | Why did Greensill collapse in 2021?
+carillion-early-facility-payment-use | how-supply-chain-finance-works | How did Carillion use an early payment facility?
+buyer-chain-count-debt-finance-supply | how-supply-chain-finance-works | Does supply chain finance count as debt for the buyer?
+apply-arrangement-disclosure-finance-rul-supplier | how-supply-chain-finance-works | What disclosure rules apply to supplier finance arrangements?
+chain-difference-discount-dynamic-finance-supply | how-supply-chain-finance-works | What is the difference between supply chain finance and dynamic discounting?
+finance-order-purchase-relate | how-supply-chain-finance-works | What is purchase order finance and how does it relate?
+decide-discount-early-payment-supplier-whether-worth | how-supply-chain-finance-works | How do suppliers decide whether early payment is worth the discount?
+buyer-fail-financ-happen-if-invoic-while | how-supply-chain-finance-works | What happens if the buyer fails while invoices are financed?
+chain-finance-regulator-supply-worry | how-supply-chain-finance-works | Why do regulators worry about supply chain finance?
+affect-borrow-chain-credit-finance-rat-supplier-supply | how-supply-chain-finance-works | How does supply chain finance affect a supplier credit rating or borrowing?
+before-check-join-programme-supplier | how-supply-chain-finance-works | What should a supplier check before joining a programme?
