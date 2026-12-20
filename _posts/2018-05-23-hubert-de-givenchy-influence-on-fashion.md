@@ -6,9 +6,9 @@ date: 2018-05-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "hubert-de-givenchy", "balenciaga-clients", "audrey-hepburn", "film-costume", "couture-clientele"]
 excerpt: "How a transferred client list, a film camera and a paper pattern carried one Paris house into other wardrobes, workrooms and shops across five decades."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-37.webp"
 reading_time: 97
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2018-05-23
 lang: en
 ---
@@ -21,6 +21,8 @@ A closure of that kind is usually written about as an ending. Read as a transfer
 
 <!--more-->
 
+
+![Givenchy's Influence: A Client List And A Film Camera - Insight Crunch](/assets/images/blog/blog-37.webp)
 The referral can be dated. House closures, announcements and the movement of named clients belong to a particular season in 1968, and the transfer can be placed within a span of weeks rather than spread vaguely across a decade. That precision matters more than the drama of the scene. Most claims made for a designer's influence cannot be dated at all. They rest on resemblance, on a shape seen in one collection and then in another, on a mood that several houses shared in the same season. A client list moving from one address to another is a harder kind of fact, and this article begins with it for that reason.
 
 One question opens here and stays open until the seventh section. What exactly moved between the two houses in 1968, and how much did it carry? A list of names is only paper. Whether those names brought orders, standards, expectations and a particular discipline of dress with them is a separate matter, and it is the matter that decides whether the afternoon in 1968 was a courtesy between two designers or the single best documented act of transmission in the whole record of this house.
