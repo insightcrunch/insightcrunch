@@ -6,9 +6,9 @@ date: 2018-06-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "hubert-de-givenchy", "givenchy-legacy", "audrey-hepburn", "cristobal-balenciaga", "paris-couture"]
 excerpt: "Three months after a death, with only obituaries in print, the case for and against a designer rests on one judgement made inside the trade itself in Paris."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-98.webp"
 reading_time: 99
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2018-06-09
 lang: en
 ---
@@ -22,6 +22,8 @@ That decision is the cold fact at the centre of this article, and it is a strang
 
 <!--more-->
 
+
+![Givenchy's Standing: Designer, Or Dresser Of One Woman - Insight Crunch](/assets/images/blog/blog-98.webp)
 Consider what the clients themselves were being asked to do. A woman who had ordered her clothes from one salon for twenty years was being asked to take her measurements, her habits, her trust and her money to another salon, on the word of a man who would no longer be there to answer for the recommendation. Clients of that standing did not move lightly, and several houses in Paris would have received them gladly and made much of receiving them. The direction was specific because the judgement behind it was specific.
 
 Open the obituaries published in March 2018, when Givenchy died on 10 March 2018 at the age of 91, and the 1968 direction is hard to find. Open the appreciations, the career summaries, the illustrated retrospectives assembled in the days after the death, and the same omission repeats. The case made for the dead designer runs through a film star, a handful of famous dresses and a reputation for elegance. The case made against him, where it is made at all, runs through the same film star and the same dresses, read the other way. Neither side reaches for the judgement of the trade itself.
