@@ -522,6 +522,12 @@ rewritten.
 
 046 Reni Vosk did her first field reading work on the morning of the eleven arrests, reading the eleven collection points in sequence under Mira Kovac's direction, anchored, affect only, under stated stop rules.
 
+047 Item four is an unnamed standing item on the agenda of a committee in Carrowmere that is not an Accord body and whose minutes have never been circulated. It has been carried forward at every sitting since the Third Session, under successive chairs, with no title ever entered against it, and the finding of installment 047 names it aloud as the authorisation oversight required a name for.
+
+047 The Third Session opened fifty two years before the series opens. The Accord was four years old in its Third Session, and item four has been carried from that session forward.
+
+047 Oram Beil is secretary to that committee and keeper of its agendas. He numbers the items, leaves item four without a title because it has never had one, and read Mira Kovac's finding back to the committee when she filed it.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

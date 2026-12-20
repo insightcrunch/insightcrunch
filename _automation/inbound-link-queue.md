@@ -451,3 +451,7 @@
 ## nightjar-buyers-break-046
 - _posts/2026-11-26-nightjar-requisition-chain-026.md - could carry: "The requisition chain ended in a signature nobody would own, and the chain of paper it belonged to ended in eleven buyers taken on one morning; for the morning the chain was rolled up, see the buyers break and the chain does not break."
 - _posts/2026-12-07-nightjar-one-faction-037.md - could carry: "The committee of eleven established that the seller sold to one faction inside each state and never to the state itself; the buyers who bought for those factions were taken together on one morning, and what stood above them was not a person. For that morning, see the buyers break and the chain does not break."
+
+## nightjar-not-him-047
+- _posts/2026-11-16-nightjar-scour-crossing-016.md - could carry: "The reprimand Harrand wrote in advance of the Scour crossing was later proved, by its own filing route, to have been written blind to protect the crossing rather than to punish it; for the finding that cleared her by naming item four instead, see not him, and not her, and not anyone at all."
+- _posts/2026-11-29-nightjar-innocent-account-029.md - could carry: "Leyden's innocent account of the unaccounted movement was weighed again when oversight required a name and his was the name available; the finding cleared him too, and named a standing agenda item carried since the Third Session. For that finding, see not him, and not her, and not anyone at all."
