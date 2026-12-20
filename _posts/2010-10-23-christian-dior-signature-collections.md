@@ -6,9 +6,9 @@ date: 2010-10-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "christian-dior", "couture-collections", "line-chronology", "paris-couture", "museum-holdings"]
 excerpt: "Four published lists of Dior lines disagree on seasons, years and names, so this catalogue rebuilds the sequence from dated evidence and marks every row."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-58.webp"
 reading_time: 98
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2010-10-23
 lang: en
 ---
@@ -22,6 +22,8 @@ Two questions organise everything that follows. Why can four reputable sources f
 
 <!--more-->
 
+
+![Christian Dior Collections: A New Line Every Season - Insight Crunch](/assets/images/blog/blog-58.webp)
 One further promise governs the pages ahead. No tidy chronology will be smuggled in as though the record were settled when the record plainly quarrels with itself. Where museum entries, auction records, dated press reports and the firm's own published chronology converge, the entry gets marked as agreed. Where two credible records point in different directions, the entry gets marked as disputed, with both directions named. Where surviving evidence cannot settle a season or a name, the entry gets marked as unsettled, and the gap stays visible. A reader who finishes this catalogue will own something more useful than a clean list. That reader will own a list whose weak points are labelled, ready to be tested against any garment, photograph or programme that surfaces in a reading room or a saleroom.
 
 ---
