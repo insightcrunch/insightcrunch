@@ -6,19 +6,19 @@ date: 2026-12-20
 categories: ["Industry"]
 tags: ["business", "supply-chain-finance", "reverse-factoring", "trade-finance", "working-capital", "supplier-payments"]
 excerpt: "Supply chain finance turns an approved invoice into early payment: the buyer credit rating prices the money, and the supplier is paid within days, not months."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-101.webp"
 reading_time: 66
-author: "Insight Crunch Team"
+author: "ian-fletcher"
 last_updated: 2026-12-20
+lang: en
 ---
-
 Supply chain finance works by letting a supplier collect payment on an invoice long before the buyer contractually owes it, using the buyer credit strength rather than its own to price the wait. The supplier delivers goods or services, the buyer approves the invoice and confirms that the amount is owed on a stated date, and a bank or funding platform pays the supplier nearly the full amount within days, keeping a discount that reflects the buyer risk over the remaining term. When the due date arrives, the buyer pays the funder the full invoice value, and the circle closes with every party holding the position it wanted: the supplier holds cash, the buyer held its cash for longer, and the funder earned a margin on a short, well documented exposure.
 
 The thesis defended across the sections that follow is that supply chain finance is best understood as a transfer of credit standing along a chain: an approved invoice converts the payment promise of a strong buyer into a financial asset that a weaker supplier can sell at the strong buyer price, and every benefit and every danger of the arrangement follows from that single conversion. Where the conversion is honest, documented and disclosed, it lowers the cost of working capital for the firms least able to raise it. Where the conversion is used to stretch payment terms, disguise borrowing or concentrate risk in opaque funds, the same mechanism becomes a way of moving debt off the page while the obligation remains in the world.
 
 The arrangement answers a structural problem rather than a passing fashion. Large buyers negotiate long payment terms because cash held longer is cash available for operations and investment, while small suppliers, who must pay wages, rent and their own vendors on shorter cycles, borrow against the gap at whatever rate their own balance sheet commands. On December 18, 2026, ADNOC signed a long-term agreement with a subsidiary of Comera Financial Holding to expand a purchase-order financing programme for suppliers and small enterprises in the United Arab Emirates, after a pilot year that began in November 2025, and programmes of that design, in which a large buyer sponsors credit for the firms that supply it, are the subject of the sections below: how the money moves, who provides it, who carries each risk, and where the documented failures came from.
 
-![Supply chain finance approval chain and early supplier payment - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Supply chain finance approval chain and early supplier payment - Insight Crunch](/assets/images/blog/blog-101.webp)
 
 ## The Invoice That Borrows a Stronger Balance Sheet
 
