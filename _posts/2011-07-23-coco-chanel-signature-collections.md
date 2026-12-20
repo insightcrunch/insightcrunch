@@ -6,9 +6,9 @@ date: 2011-07-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "coco-chanel", "chanel-suit", "little-black-dress", "chanel-no-5", "costume-jewellery"]
 excerpt: "A catalogue of famous Chanel garments by type, covering the black dress, the tweed suit, the quilted bag, the two-tone shoe and the numbered perfume in full."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-92.webp"
 reading_time: 89
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2011-07-23
 lang: en
 ---
@@ -19,6 +19,8 @@ Ask a reader to name a collection by Gabrielle Chanel and silence follows. Ask t
 A collection, in the sense used for other designers in the Fashion Legends Authority series, gathers garments under one season, one presentation and one argument about change. Chanel output resists that gathering. Museum catalogue entries, auction records with provenance and period press reports return again and again to the same garment types, made in successive years with adjustments in cloth, trim and detail. The type persisted. The season label faded. A catalogue that forces seasonal order onto such output invents turning points that the objects do not support.
 
 <!--more-->
+
+![Coco Chanel Signature Designs, Catalogued By Garment Type - Insight Crunch](/assets/images/blog/blog-92.webp)
 The point matters for method as much as for memory. When a type recurs for thirty or forty years, fame attaches to the type rather than to any single dated example. A reader can recognise a suit in a photograph without knowing its year, its client or its workroom. Recognition without dating feels like familiarity, yet recognition without dating leaves the central catalogue questions unanswered: when did the type first appear in documented form, what did the type replace, and how can one example be separated from a later version of the same form?
 
 This article answers those questions by type. Coverage ends on 23 July 2011. The founder, born on 19 August 1883, died on 10 January 1971, so the founder-era catalogue has a closed end. Production by the house named Chanel did not close on that date, and sections 29 to 31 draw the boundary between founder-era work and later production with care. One question opens here and closes in section 12: why can almost nobody name a Chanel collection, when everybody can name a Chanel garment? Sections 1 to 4 build the unit that makes an answer possible. Sections 5 to 22 catalogue the types. Later sections test which types qualify as landmarks, record the one presentation that behaved like a collection, and set out a historical method for dating an individual example.
