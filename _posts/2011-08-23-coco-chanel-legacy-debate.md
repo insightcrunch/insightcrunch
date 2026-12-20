@@ -6,9 +6,9 @@ date: 2011-08-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "coco-chanel", "wartime-record", "design-originality", "fashion-debate", "reputation-evidence"]
 excerpt: "A wartime application that failed, a registration reported in print, and garments open to inspection raise three questions with three different answers."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-34.webp"
 reading_time: 101
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2011-08-23
 lang: en
 ---
@@ -21,6 +21,8 @@ Failure of that kind leaves a particular sort of trace. Paper survives in files,
 
 <!--more-->
 
+
+![The Coco Chanel Debate: What Is Settled, What Is Not - Insight Crunch](/assets/images/blog/blog-34.webp)
 Second in importance comes a puzzle about attention. Episodes built on association, residence, friendship or rumour draw long argument, while a failed application with a named purpose and a checked result often receives a shorter treatment, perhaps because failure looks undramatic beside darker speculation. Yet drama is a poor measure of evidential weight. A request that invoked a persecutory legal scheme, whether it succeeded or failed, tells a reader something concrete about a decision taken at a specific moment, under specific rules, for a specific commercial end.
 
 Why is the most concrete item in this record also the one least often discussed? That question opens here and closes in section nine, after the business history behind the letter, the wording of the approach and the transfer that blocked it have each been set out. Along the way, this article keeps three inquiries apart: what wartime evidence establishes, whether the design work was original, and whether an answer to the first inquiry should alter judgement of the second. Mixing those inquiries produces heat without resolution. Keeping them apart allows two of them to be answered and the third to be stated with precision.
