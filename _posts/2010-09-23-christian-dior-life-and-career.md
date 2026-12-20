@@ -6,9 +6,9 @@ date: 2010-09-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "christian-dior", "paris-couture", "marcel-boussac", "new-look", "fashion-biography"]
 excerpt: "A designer who had never run a house dictated terms to a textile magnate, built a worldwide business in a decade, and left a structure that outlived him."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-14.webp"
 reading_time: 94
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2010-09-23
 lang: en
 ---
@@ -22,6 +22,8 @@ The third part concerns what the designer understood about himself. Training as 
 
 <!--more-->
 
+
+![Christian Dior Biography: Ten Years That Remade Paris - Insight Crunch](/assets/images/blog/blog-14.webp)
 Money men in French textiles rarely surrendered naming rights, and surrendering them here mattered beyond vanity. A name on the door tied the designer reputation to the firm fortunes in public, which gave the designer a reason to protect quality and gave clients a person to trust rather than a corporation to invoice. Profit share worked in the same direction, converting a salaried employee into a part owner of outcomes. Boussac accepted terms that aligned the designer interest with the firm interest, and the acceptance, rather than the opening collection, stands as the founding act examined throughout this biography.
 
 ---
