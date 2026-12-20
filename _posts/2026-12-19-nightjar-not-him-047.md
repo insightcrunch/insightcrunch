@@ -6,15 +6,15 @@ date: 2026-12-19
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Item four has sat blank on an agenda since the third session, carried forward by every chair in turn, and oversight now demands a person's name for it."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-46.webp"
 reading_time: 102
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-12-19
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Not Him, and Not Her, and Not Anyone At All - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Not Him, and Not Her, and Not Anyone At All - Insight Crunch](/assets/images/blog/blog-46.webp)
 
 The room smelled of lamp oil and old paper before it smelled of anything else, and Oram Beil noticed it the way he noticed it every sitting morning, with the small private satisfaction of a man whose senses had been trained by repetition rather than by talent. Beneath the oil there was the smell of the river coming up through the stone of Carrowmere when the wind turned, a green and mineral smell, and beneath that the smell of the ink he mixed himself in a shallow dish, iron dark and faintly sour, and the smell of his own sleeve where the cuff had taken the ink so many times that washing only spread it thinner. He set the dish at the left of the blotter. He set the pen at the right. He set the ruler between them, because the ruler was where the ruler belonged, and then he opened the agenda book at the page where the last sitting had closed, and the page gave off a soft breath of dust that caught at the back of his throat and made him cough once, quietly, into his hand, the way a man coughs in a room that has never learned to forgive noise.
 
