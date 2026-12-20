@@ -6,9 +6,9 @@ date: 2011-08-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "coco-chanel", "fashion-influence", "chanel-suit", "paris-couture", "american-buyers"]
 excerpt: "A February collection was judged coolly in Paris and bought in America, and that split is the clearest surviving evidence of how influence moved markets."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-61.webp"
 reading_time: 100
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2011-08-09
 lang: en
 ---
@@ -24,6 +24,8 @@ Across the Atlantic, buyers behaved in the opposite way. American department sto
 
 <!--more-->
 
+
+![Coco Chanel's Influence, Traced Through The Market - Insight Crunch](/assets/images/blog/blog-61.webp)
 Hold the two verdicts side by side and a fact emerges that neither verdict contains on its own. The garments were identical. Nothing about a jacket changed between the salon and the order book. What differed was the machinery that received it: in one city a critical establishment defending a silhouette it had championed, in the other a buying establishment looking for reproducible clothing for a large and mobile customer. If the word influence means anything testable, it has to describe what happened in the second city rather than what was said in the first. Orders move cloth. Orders put a jacket into production, into stores in several states, into the windows of shops that copy store windows, and into the wardrobes of women who never read a Paris review.
 
 That is why this article begins with a buying decision rather than with a reputation. The reputation is enormous, and it is mostly asserted rather than traced. Sentences about this designer changing fashion appear in profiles, reference works and obituaries in very large numbers, and a striking proportion of them name no mechanism, no date and no witness outside the house itself. A claim repeated for decades acquires the appearance of a documented fact while remaining, underneath, one claim printed many times. The February showing of 1954 is valuable precisely because it leaves paper: reviews on one side, orders on the other, and a measurable divergence between them.
