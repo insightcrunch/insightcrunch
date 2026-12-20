@@ -6,9 +6,9 @@ date: 2010-11-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "christian-dior", "designer-licensing", "new-look", "paris-couture", "postwar-fashion"]
 excerpt: "Licences, seasonal lines and a Paris recovery show how a name moved between houses, shops and perfume counters far beyond one couture salon in postwar Paris."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-41.webp"
 reading_time: 97
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2010-11-09
 lang: en
 ---
@@ -24,6 +24,8 @@ Three years separate the two showings, and a death separates them as well. Chris
 
 <!--more-->
 
+
+![How Christian Dior Changed What Designers Could Sell - Insight Crunch](/assets/images/blog/blog-41.webp)
 Why does a misattributed letter matter enough to open an article about transmission between designers? Because the letter offers a clean test. If the best known formal association in the whole Dior record points, on inspection, to another designer's hand, then every other claim made for the founder needs the same inspection rather than a polite nod. Some claims survive that inspection in strong form. Others shrink. One or two collapse into evidence about something else entirely, such as fame, retail reach or the speed of copying in a hungry postwar market. Sorting which is which is the work of the pages that follow, and the sorting begins by refusing to treat fame, copying and transmission as the same thing.
 
 ---
