@@ -9,10 +9,9 @@ excerpt: "A February collection was judged coolly in Paris and bought in America
 image: "/assets/images/blog/blog-61.webp"
 reading_time: 100
 author: "amanda-ross"
-last_updated: 2011-08-09
+last_updated: 2026-12-21
 lang: en
 ---
-
 ---
 ## One collection, two receptions
 

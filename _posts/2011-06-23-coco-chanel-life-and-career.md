@@ -9,10 +9,9 @@ excerpt: "A biography built from civil records and named accounts, separating th
 image: "/assets/images/blog/blog-11.webp"
 reading_time: 95
 author: "chloe-martin"
-last_updated: 2011-06-23
+last_updated: 2026-12-21
 lang: en
 ---
-
 ---
 ## Two documents, one person
 

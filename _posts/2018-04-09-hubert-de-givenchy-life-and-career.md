@@ -9,10 +9,9 @@ excerpt: "A couturier who sold his house and kept designing for seven more years
 image: "/assets/images/blog/blog-23.webp"
 reading_time: 112
 author: "amanda-ross"
-last_updated: 2018-04-09
+last_updated: 2026-12-21
 lang: en
 ---
-
 ---
 ## A contract signed in 1988
 

@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-112.webp"
 reading_time: 86
 author: "gregory-marsh"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Adobe from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Adobe separations work: how a software company whose reductions are small, distributed and rarely announced can shrink parts of itself almost invisibly, what its securities filings disclose and what they withhold, how severance cost surfaces in an earnings release without a single job attached to it, and why the paper trail for this company's workforce changes runs through the Securities and Exchange Commission rather than through the state notice registers that anchor most trackers in this programme. Event coverage ages quickly and scatters across filings, data sheets and earnings calls; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Adobe Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-112.webp)

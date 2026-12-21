@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T12:40:30Z",
-  "total_posts": 6030,
-  "flagged_posts": 164,
-  "clean_posts": 5866,
+  "generated": "2026-12-21T14:40:12Z",
+  "total_posts": 6066,
+  "flagged_posts": 165,
+  "clean_posts": 5901,
   "posts": [
     {
       "filename": "2013-08-27-harry-potter-snape-vs-sirius-comparison.md",
@@ -329,6 +329,30 @@
           "in_title": true,
           "in_page_title": false,
           "body_mentions": 1
+        }
+      ],
+      "critical_count": 1,
+      "warning_count": 0
+    },
+    {
+      "filename": "2010-09-23-christian-dior-life-and-career.md",
+      "slug": "christian-dior-life-and-career",
+      "url": "/2010/09/23/christian-dior-life-and-career/",
+      "title": "Christian Dior Biography: Ten Years That Remade Paris",
+      "page_title": "Christian Dior biography where he was born what he did before fashion who funded the house when the New Look was shown how licensing began and who took over after he died",
+      "has_page_title": true,
+      "date": "2010-09-23",
+      "word_count": 22196,
+      "issues": [
+        {
+          "keyword": "paris",
+          "type": "MISSING_FROM_PAGE_TITLE",
+          "severity": "critical",
+          "detail": "\"paris\" is in the title but absent from page_title",
+          "in_slug": false,
+          "in_title": true,
+          "in_page_title": false,
+          "body_mentions": 82
         }
       ],
       "critical_count": 1,

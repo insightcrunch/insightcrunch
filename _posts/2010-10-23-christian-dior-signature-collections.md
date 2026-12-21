@@ -9,7 +9,7 @@ excerpt: "Four published lists of Dior lines disagree on seasons, years and name
 image: "/assets/images/blog/blog-58.webp"
 reading_time: 98
 author: "chloe-martin"
-last_updated: 2010-10-23
+last_updated: 2026-12-21
 lang: en
 ---
 Four published lists of the lines shown at 30 Avenue Montaigne between February 1947 and the autumn of 1957 sit side by side on the desk, and they refuse to agree with one another. One list places the H line across 1954 and 1955. A second confines the same name to a single season, Autumn Winter 1954. A third list gives a reader Tulip running from 1953 into 1954, while a fourth separates Tulipe and Vivante into two distinct entries for 1953 and leaves a different shape altogether. Faced with four respectable pages, a newcomer could copy any one of them, cite it with confidence, and still contradict a neighbour who had copied another page with equal care.

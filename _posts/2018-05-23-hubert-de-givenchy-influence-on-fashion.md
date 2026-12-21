@@ -9,7 +9,7 @@ excerpt: "How a transferred client list, a film camera and a paper pattern carri
 image: "/assets/images/blog/blog-37.webp"
 reading_time: 97
 author: "rachel-foster"
-last_updated: 2018-05-23
+last_updated: 2026-12-21
 lang: en
 ---
 ---

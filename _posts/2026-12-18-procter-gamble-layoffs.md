@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-17.webp"
 reading_time: 86
 author: "william-knight"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Procter & Gamble from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how P&G separations work: a separation programme documented in the company's own securities filings, severance packages that its annual report describes as primarily voluntary and calculated from salary and years of service, a notice record so thin that neither of the company's two current programmes has produced a site-level filing at the standard this tracker requires, and a corporate habit, decades old, of expressing workforce reductions as multi-year productivity programmes rather than as events. Event coverage ages quickly and scatters across investor conferences, annual reports and distributor announcements in markets most readers never see; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![P&G Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-17.webp)

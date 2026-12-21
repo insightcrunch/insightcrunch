@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-78.webp"
 reading_time: 86
 author: "benjamin-scott"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Thor Industries from 2022 onward in one place, and it is updated each time another round qualifies for the record. Thor is the world's largest manufacturer of recreational vehicles and one of the most decentralised large employers in American manufacturing: a holding company in Elkhart, Indiana, whose operating businesses — Airstream, Jayco, Keystone RV, Heartland, Tiffin Motorhomes and a dozen more — run their own plants, their own brands and, in large part, their own employment decisions. That structure decides how its layoffs become visible. No round in this record was announced by Thor Industries under its own name. Every one surfaced under a subsidiary's name, in a state notice list, a British consultation letter, a company statement given to a local newspaper, or a restructuring note in a securities filing that counts dollars instead of people. Event coverage of such rounds scatters across four state registers, two countries' employment law and the trade press of a single industry; the record below is built to hold the pieces together, with every figure tied to the strongest source available for it.
 
 ![Thor Industries Layoffs: Rounds, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-78.webp)

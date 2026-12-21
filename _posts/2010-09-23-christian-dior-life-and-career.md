@@ -9,7 +9,7 @@ excerpt: "A designer who had never run a house dictated terms to a textile magna
 image: "/assets/images/blog/blog-14.webp"
 reading_time: 94
 author: "amanda-ross"
-last_updated: 2010-09-23
+last_updated: 2026-12-21
 lang: en
 ---
 Late in 1946, in a Paris office given over to cloth samples and ledgers, a designer aged forty one sat across from the wealthiest textile manufacturer in France and set out three conditions. The new firm would carry his own name on the door. Control over what the workrooms made would rest with him rather than with the money behind it. Alongside a salary, a share of the profits would come to him as well. Each condition cut against the reputation of the man listening. Marcel Boussac ran mills, racehorses and companies with a grip that company histories describe as close to total, and partners in his ventures accepted direction from him as the price of his capital.

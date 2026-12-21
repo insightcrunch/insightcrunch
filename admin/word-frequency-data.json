@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T12:40:54Z",
+  "generated": "2026-12-21T14:40:35Z",
   "threshold": 50,
-  "totalPosts": 6029,
-  "flaggedPosts": 3447,
+  "totalPosts": 6065,
+  "flaggedPosts": 3461,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
@@ -77559,6 +77559,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-09-21-johann-sebastian-bach-influence-on-music.md"
     },
     {
+      "filename": "2010-09-23-christian-dior-life-and-career.md",
+      "slug": "christian-dior-life-and-career",
+      "title": "Christian Dior Biography: Ten Years That Remade Paris",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10730,
+      "topWord": "founder",
+      "topCount": 143,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-09-23-christian-dior-life-and-career.md"
+    },
+    {
       "filename": "2010-09-25-predict-your-tcs-joining-date.md",
       "slug": "predict-your-tcs-joining-date",
       "title": "Predict Your TCS Joining Date Timeline",
@@ -78669,6 +78687,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-10-07-johann-sebastian-bach-legacy-debate.md"
     },
     {
+      "filename": "2010-10-09-christian-dior-design-style-explained.md",
+      "slug": "christian-dior-design-style-explained",
+      "title": "Christian Dior Design Style: The Engineering Underneath",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12412,
+      "topWord": "garment",
+      "topCount": 163,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-10-09-christian-dior-design-style-explained.md"
+    },
+    {
       "filename": "2010-10-12-gertrude-hamlet-character-analysis.md",
       "slug": "gertrude-hamlet-character-analysis",
       "title": "Gertrude Character Analysis in Hamlet",
@@ -79585,6 +79621,24 @@
           "count": 5
         }
       ]
+    },
+    {
+      "filename": "2010-10-23-christian-dior-signature-collections.md",
+      "slug": "christian-dior-signature-collections",
+      "title": "Christian Dior Collections: A New Line Every Season",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11994,
+      "topWord": "catalogue",
+      "topCount": 132,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-10-23-christian-dior-signature-collections.md"
     },
     {
       "filename": "2010-10-23-horatio-hamlet-character-analysis.md",
@@ -80723,6 +80777,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-11-09-add-rss-feed-subscription-icon-to-google-chrome-address-bar.md"
     },
     {
+      "filename": "2010-11-09-christian-dior-influence-on-fashion.md",
+      "slug": "christian-dior-influence-on-fashion",
+      "title": "How Christian Dior Changed What Designers Could Sell",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11884,
+      "topWord": "paris",
+      "topCount": 136,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-11-09-christian-dior-influence-on-fashion.md"
+    },
+    {
       "filename": "2010-11-12-ghost-hamlet-character-analysis.md",
       "slug": "ghost-hamlet-character-analysis",
       "title": "The Ghost in Shakespeare's Hamlet Character Analysis",
@@ -81243,6 +81315,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-11-21-wolfgang-amadeus-mozart-greatest-compositions.md"
+    },
+    {
+      "filename": "2010-11-23-christian-dior-legacy-debate.md",
+      "slug": "christian-dior-legacy-debate",
+      "title": "Was Christian Dior Original? The Case On Both Sides",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11866,
+      "topWord": "dress",
+      "topCount": 112,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-11-23-christian-dior-legacy-debate.md"
     },
     {
       "filename": "2010-11-23-how-to-set-your-inactive-windows-to-minimize-automatically.md",
@@ -89761,6 +89851,24 @@
       ]
     },
     {
+      "filename": "2011-06-23-coco-chanel-life-and-career.md",
+      "slug": "coco-chanel-life-and-career",
+      "title": "Coco Chanel Biography: The Life She Edited Herself",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10067,
+      "topWord": "record",
+      "topCount": 115,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-06-23-coco-chanel-life-and-career.md"
+    },
+    {
       "filename": "2011-06-24-it-sector-national-delicacy-food-at-barbecue-nation.md",
       "slug": "it-sector-national-delicacy-food-at-barbecue-nation",
       "title": "IT Sector National Delicacy - Food at Barbecue Nation!",
@@ -90089,6 +90197,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-07-07-pyotr-ilyich-tchaikovsky-greatest-compositions.md"
     },
     {
+      "filename": "2011-07-09-coco-chanel-design-style-explained.md",
+      "slug": "coco-chanel-design-style-explained",
+      "title": "Coco Chanel Design Style: A Method Built On Removal",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12012,
+      "topWord": "garment",
+      "topCount": 157,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-07-09-coco-chanel-design-style-explained.md"
+    },
+    {
       "filename": "2011-07-15-aca-exchange-implementation-guide.md",
       "slug": "aca-exchange-implementation-guide",
       "title": "Health Insurance Exchanges: Building the ACA Marketplaces",
@@ -90291,6 +90417,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-07-21-pyotr-ilyich-tchaikovsky-influence-on-music.md"
+    },
+    {
+      "filename": "2011-07-23-coco-chanel-signature-collections.md",
+      "slug": "coco-chanel-signature-collections",
+      "title": "Coco Chanel Signature Designs, Catalogued By Garment Type",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11237,
+      "topWord": "catalogue",
+      "topCount": 150,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-07-23-coco-chanel-signature-collections.md"
     },
     {
       "filename": "2011-07-28-tcs-itis-detailed-analysis.md",
@@ -90893,6 +91037,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-08-07-pyotr-ilyich-tchaikovsky-legacy-debate.md"
     },
     {
+      "filename": "2011-08-09-coco-chanel-influence-on-fashion.md",
+      "slug": "coco-chanel-influence-on-fashion",
+      "title": "Coco Chanel's Influence, Traced Through The Market",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10485,
+      "topWord": "claim",
+      "topCount": 108,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-08-09-coco-chanel-influence-on-fashion.md"
+    },
+    {
       "filename": "2011-08-15-affordable-care-act-myths.md",
       "slug": "affordable-care-act-myths",
       "title": "Affordable Care Act Myths Examined Against the Record",
@@ -91127,6 +91289,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-08-21-louis-armstrong-life-and-career.md"
+    },
+    {
+      "filename": "2011-08-23-coco-chanel-legacy-debate.md",
+      "slug": "coco-chanel-legacy-debate",
+      "title": "The Coco Chanel Debate: What Is Settled, What Is Not",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12585,
+      "topWord": "documented",
+      "topCount": 141,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-08-23-coco-chanel-legacy-debate.md"
     },
     {
       "filename": "2011-08-25-hitler-echoes-bengalis-sentiments-on-paschimbanga.md",
@@ -178583,6 +178763,24 @@
       ]
     },
     {
+      "filename": "2018-04-09-hubert-de-givenchy-life-and-career.md",
+      "slug": "hubert-de-givenchy-life-and-career",
+      "title": "Hubert de Givenchy: The Life Behind The Quietest House",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11039,
+      "topWord": "founder",
+      "topCount": 115,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-04-09-hubert-de-givenchy-life-and-career.md"
+    },
+    {
       "filename": "2018-04-09-trump-ceasefire-mediation-reality.md",
       "slug": "trump-ceasefire-mediation-reality",
       "title": "Trump Ceasefire Mediation Reality",
@@ -179105,6 +179303,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-04-23-global-response-nuclear-war-risk.md"
     },
     {
+      "filename": "2018-04-23-hubert-de-givenchy-design-style-explained.md",
+      "slug": "hubert-de-givenchy-design-style-explained",
+      "title": "Givenchy Design Style: Separates, And Why They Worked",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10895,
+      "topWord": "garment",
+      "topCount": 159,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-04-23-hubert-de-givenchy-design-style-explained.md"
+    },
+    {
       "filename": "2018-04-30-post-sindoor-kashmir-crackdown.md",
       "slug": "post-sindoor-kashmir-crackdown",
       "title": "Post Sindoor Kashmir Crackdown",
@@ -179515,6 +179731,112 @@
         {
           "word": "country",
           "count": 31
+        }
+      ]
+    },
+    {
+      "filename": "2018-05-09-hubert-de-givenchy-signature-collections.md",
+      "slug": "hubert-de-givenchy-signature-collections",
+      "title": "Givenchy Collections: The House Catalogue And The Films",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10273,
+      "topWord": "catalogue",
+      "topCount": 234,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-05-09-hubert-de-givenchy-signature-collections.md",
+      "flaggedWords": [
+        {
+          "word": "catalogue",
+          "count": 234
+        }
+      ],
+      "top20": [
+        {
+          "word": "catalogue",
+          "count": 234
+        },
+        {
+          "word": "dress",
+          "count": 120
+        },
+        {
+          "word": "garments",
+          "count": 117
+        },
+        {
+          "word": "garment",
+          "count": 109
+        },
+        {
+          "word": "collection",
+          "count": 98
+        },
+        {
+          "word": "record",
+          "count": 94
+        },
+        {
+          "word": "section",
+          "count": 93
+        },
+        {
+          "word": "film",
+          "count": 88
+        },
+        {
+          "word": "seasonal",
+          "count": 84
+        },
+        {
+          "word": "article",
+          "count": 79
+        },
+        {
+          "word": "production",
+          "count": 72
+        },
+        {
+          "word": "records",
+          "count": 67
+        },
+        {
+          "word": "season",
+          "count": 67
+        },
+        {
+          "word": "commission",
+          "count": 63
+        },
+        {
+          "word": "paris",
+          "count": 62
+        },
+        {
+          "word": "client",
+          "count": 62
+        },
+        {
+          "word": "givenchy",
+          "count": 59
+        },
+        {
+          "word": "documented",
+          "count": 59
+        },
+        {
+          "word": "studio",
+          "count": 58
+        },
+        {
+          "word": "couture",
+          "count": 58
         }
       ]
     },
@@ -180103,6 +180425,24 @@
           "count": 15
         }
       ]
+    },
+    {
+      "filename": "2018-05-23-hubert-de-givenchy-influence-on-fashion.md",
+      "slug": "hubert-de-givenchy-influence-on-fashion",
+      "title": "Givenchy's Influence: A Client List And A Film Camera",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9886,
+      "topWord": "influence",
+      "topCount": 123,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-05-23-hubert-de-givenchy-influence-on-fashion.md"
     },
     {
       "filename": "2018-05-23-tcs-ilp-ahmedabad-experience-journey.md",
@@ -180713,6 +181053,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-06-08-coinbase-and-the-blockchain-revolution.md"
+    },
+    {
+      "filename": "2018-06-09-hubert-de-givenchy-legacy-debate.md",
+      "slug": "hubert-de-givenchy-legacy-debate",
+      "title": "Givenchy's Standing: Designer, Or Dresser Of One Woman",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10025,
+      "topWord": "record",
+      "topCount": 135,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2018-06-09-hubert-de-givenchy-legacy-debate.md"
     },
     {
       "filename": "2018-06-09-sensational-sequoia.md",
@@ -320837,14 +321195,14 @@
     {
       "filename": "2026-01-27-ups-layoffs-article.md",
       "slug": "ups-layoffs-article",
-      "title": "UPS Layoffs 2026 Explained in Full Detail",
+      "title": "UPS Layoffs: Every Round, Severance and What Changed",
       "categories": [
         "Industry"
       ],
       "lang": "en",
-      "wordCount": 8278,
-      "topWord": "ups",
-      "topCount": 315,
+      "wordCount": 9751,
+      "topWord": "company",
+      "topCount": 261,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -320853,104 +321211,104 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-01-27-ups-layoffs-article.md",
       "flaggedWords": [
         {
-          "word": "ups",
-          "count": 315
+          "word": "company",
+          "count": 261
         }
       ],
       "top20": [
         {
-          "word": "ups",
-          "count": 315
-        },
-        {
-          "word": "amazon",
-          "count": 96
-        },
-        {
-          "word": "logistics",
-          "count": 93
-        },
-        {
-          "word": "delivery",
-          "count": 80
-        },
-        {
           "word": "company",
-          "count": 77
+          "count": 261
         },
         {
-          "word": "network",
-          "count": 75
+          "word": "round",
+          "count": 174
         },
         {
-          "word": "workers",
-          "count": 72
-        },
-        {
-          "word": "automation",
-          "count": 69
+          "word": "programme",
+          "count": 131
         },
         {
           "word": "volume",
-          "count": 66
+          "count": 113
         },
         {
-          "word": "facilities",
+          "word": "announced",
+          "count": 102
+        },
+        {
+          "word": "positions",
+          "count": 95
+        },
+        {
+          "word": "january",
+          "count": 86
+        },
+        {
+          "word": "network",
+          "count": 81
+        },
+        {
+          "word": "ups",
+          "count": 76
+        },
+        {
+          "word": "operational",
+          "count": 71
+        },
+        {
+          "word": "announcement",
+          "count": 68
+        },
+        {
+          "word": "tracker",
+          "count": 68
+        },
+        {
+          "word": "record",
+          "count": 63
+        },
+        {
+          "word": "figure",
+          "count": 63
+        },
+        {
+          "word": "management",
+          "count": 61
+        },
+        {
+          "word": "quarter",
+          "count": 59
+        },
+        {
+          "word": "reduction",
           "count": 58
         },
         {
-          "word": "percent",
-          "count": 58
+          "word": "filing",
+          "count": 57
         },
         {
-          "word": "package",
-          "count": 53
+          "word": "executed",
+          "count": 56
         },
         {
-          "word": "billion",
+          "word": "employees",
           "count": 50
-        },
-        {
-          "word": "revenue",
-          "count": 48
-        },
-        {
-          "word": "teamsters",
-          "count": 48
-        },
-        {
-          "word": "workforce",
-          "count": 45
-        },
-        {
-          "word": "approximately",
-          "count": 44
-        },
-        {
-          "word": "labor",
-          "count": 43
-        },
-        {
-          "word": "restructuring",
-          "count": 42
-        },
-        {
-          "word": "business",
-          "count": 42
         }
       ]
     },
     {
       "filename": "2026-01-28-amazon-layoffs-article.md",
       "slug": "amazon-layoffs-article",
-      "title": "Amazon Layoffs January 2026 Explained in Full",
+      "title": "Amazon Layoffs: Every Round, Severance and What Changed",
       "categories": [
         "Industry"
       ],
       "lang": "en",
-      "wordCount": 8470,
-      "topWord": "amazon",
-      "topCount": 300,
+      "wordCount": 9743,
+      "topWord": "company",
+      "topCount": 321,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -320959,94 +321317,94 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-01-28-amazon-layoffs-article.md",
       "flaggedWords": [
         {
-          "word": "amazon",
-          "count": 300
+          "word": "company",
+          "count": 321
         },
         {
-          "word": "ai",
-          "count": 217
+          "word": "round",
+          "count": 209
         }
       ],
       "top20": [
         {
+          "word": "company",
+          "count": 321
+        },
+        {
+          "word": "round",
+          "count": 209
+        },
+        {
           "word": "amazon",
-          "count": 300
+          "count": 122
         },
         {
-          "word": "ai",
-          "count": 217
+          "word": "roles",
+          "count": 105
         },
         {
-          "word": "layoffs",
-          "count": 108
+          "word": "record",
+          "count": 95
         },
         {
-          "word": "technology",
+          "word": "figure",
+          "count": 94
+        },
+        {
+          "word": "announced",
           "count": 89
         },
         {
-          "word": "company",
-          "count": 83
+          "word": "rounds",
+          "count": 87
+        },
+        {
+          "word": "ledger",
+          "count": 87
+        },
+        {
+          "word": "january",
+          "count": 87
         },
         {
           "word": "corporate",
-          "count": 73
+          "count": 86
+        },
+        {
+          "word": "stated",
+          "count": 83
+        },
+        {
+          "word": "programme",
+          "count": 82
+        },
+        {
+          "word": "announcement",
+          "count": 78
+        },
+        {
+          "word": "total",
+          "count": 68
+        },
+        {
+          "word": "notice",
+          "count": 66
         },
         {
           "word": "workforce",
-          "count": 71
+          "count": 62
         },
         {
           "word": "employees",
-          "count": 61
+          "count": 62
         },
         {
-          "word": "aws",
-          "count": 54
+          "word": "october",
+          "count": 58
         },
         {
-          "word": "workers",
-          "count": 53
-        },
-        {
-          "word": "companies",
-          "count": 51
-        },
-        {
-          "word": "infrastructure",
-          "count": 48
-        },
-        {
-          "word": "billion",
-          "count": 47
-        },
-        {
-          "word": "cloud",
-          "count": 43
-        },
-        {
-          "word": "approximately",
-          "count": 42
-        },
-        {
-          "word": "positions",
-          "count": 42
-        },
-        {
-          "word": "percent",
-          "count": 35
-        },
-        {
-          "word": "market",
-          "count": 35
-        },
-        {
-          "word": "jassy",
-          "count": 34
-        },
-        {
-          "word": "significant",
-          "count": 33
+          "word": "published",
+          "count": 50
         }
       ]
     },
@@ -328087,14 +328445,14 @@
     {
       "filename": "2026-04-25-meta-layoffs-may-2026-8000-jobs-cut-ai-pivot.md",
       "slug": "meta-layoffs-may-2026-8000-jobs-cut-ai-pivot",
-      "title": "Meta Layoffs May 2026: 8000 Jobs Cut, AI Pivot",
+      "title": "Meta Layoffs: Every Round, Severance and What Changed",
       "categories": [
         "Industry"
       ],
       "lang": "en",
-      "wordCount": 10964,
-      "topWord": "meta",
-      "topCount": 246,
+      "wordCount": 9964,
+      "topWord": "company",
+      "topCount": 245,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -328103,94 +328461,94 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-04-25-meta-layoffs-may-2026-8000-jobs-cut-ai-pivot.md",
       "flaggedWords": [
         {
-          "word": "meta",
-          "count": 246
+          "word": "company",
+          "count": 245
         },
         {
-          "word": "ai",
-          "count": 226
+          "word": "round",
+          "count": 225
         }
       ],
       "top20": [
         {
-          "word": "meta",
-          "count": 246
+          "word": "company",
+          "count": 245
         },
         {
-          "word": "ai",
-          "count": 226
+          "word": "round",
+          "count": 225
+        },
+        {
+          "word": "meta",
+          "count": 105
+        },
+        {
+          "word": "ledger",
+          "count": 81
+        },
+        {
+          "word": "programme",
+          "count": 80
+        },
+        {
+          "word": "roles",
+          "count": 79
+        },
+        {
+          "word": "rounds",
+          "count": 69
+        },
+        {
+          "word": "tracker",
+          "count": 67
+        },
+        {
+          "word": "reporting",
+          "count": 67
+        },
+        {
+          "word": "reported",
+          "count": 66
         },
         {
           "word": "employees",
-          "count": 103
+          "count": 64
         },
         {
-          "word": "layoffs",
-          "count": 98
+          "word": "announced",
+          "count": 61
         },
         {
-          "word": "company",
-          "count": 97
+          "word": "reduction",
+          "count": 58
         },
         {
-          "word": "technology",
-          "count": 84
+          "word": "announcement",
+          "count": 56
         },
         {
-          "word": "billion",
-          "count": 70
+          "word": "memo",
+          "count": 54
         },
         {
-          "word": "workforce",
-          "count": 59
+          "word": "warn",
+          "count": 51
         },
         {
-          "word": "data",
-          "count": 59
+          "word": "record",
+          "count": 51
         },
         {
-          "word": "employment",
-          "count": 53
+          "word": "stated",
+          "count": 48
         },
         {
-          "word": "companies",
-          "count": 52
+          "word": "figure",
+          "count": 48
         },
         {
-          "word": "workers",
-          "count": 49
-        },
-        {
-          "word": "percent",
-          "count": 46
-        },
-        {
-          "word": "human",
-          "count": 42
-        },
-        {
-          "word": "revenue",
-          "count": 35
-        },
-        {
-          "word": "employee",
-          "count": 35
-        },
-        {
-          "word": "industry",
-          "count": 35
-        },
-        {
-          "word": "approximately",
-          "count": 34
-        },
-        {
-          "word": "job",
-          "count": 34
-        },
-        {
-          "word": "positions",
-          "count": 32
+          "word": "notice",
+          "count": 45
         }
       ]
     },
@@ -385669,6 +386027,276 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-15-nightjar-processing-floor-045.md"
     },
     {
+      "filename": "2026-12-18-adobe-layoffs.md",
+      "slug": "adobe-layoffs",
+      "title": "Adobe Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9761,
+      "topWord": "adobe",
+      "topCount": 184,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-adobe-layoffs.md"
+    },
+    {
+      "filename": "2026-12-18-broadcom-layoffs.md",
+      "slug": "broadcom-layoffs",
+      "title": "Broadcom Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9647,
+      "topWord": "company",
+      "topCount": 185,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-broadcom-layoffs.md"
+    },
+    {
+      "filename": "2026-12-18-cisco-layoffs.md",
+      "slug": "cisco-layoffs",
+      "title": "Cisco Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9622,
+      "topWord": "plan",
+      "topCount": 298,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-cisco-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "plan",
+          "count": 298
+        },
+        {
+          "word": "company",
+          "count": 233
+        }
+      ],
+      "top20": [
+        {
+          "word": "plan",
+          "count": 298
+        },
+        {
+          "word": "company",
+          "count": 233
+        },
+        {
+          "word": "cisco",
+          "count": 174
+        },
+        {
+          "word": "round",
+          "count": 156
+        },
+        {
+          "word": "fiscal",
+          "count": 100
+        },
+        {
+          "word": "ledger",
+          "count": 97
+        },
+        {
+          "word": "roles",
+          "count": 89
+        },
+        {
+          "word": "notices",
+          "count": 76
+        },
+        {
+          "word": "workforce",
+          "count": 73
+        },
+        {
+          "word": "plans",
+          "count": 70
+        },
+        {
+          "word": "november",
+          "count": 70
+        },
+        {
+          "word": "announced",
+          "count": 68
+        },
+        {
+          "word": "record",
+          "count": 66
+        },
+        {
+          "word": "august",
+          "count": 65
+        },
+        {
+          "word": "figure",
+          "count": 63
+        },
+        {
+          "word": "employees",
+          "count": 63
+        },
+        {
+          "word": "stated",
+          "count": 61
+        },
+        {
+          "word": "warn",
+          "count": 60
+        },
+        {
+          "word": "filings",
+          "count": 59
+        },
+        {
+          "word": "percent",
+          "count": 59
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-citigroup-layoffs.md",
+      "slug": "citigroup-layoffs",
+      "title": "Citigroup Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9375,
+      "topWord": "bank",
+      "topCount": 189,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-citigroup-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "bank",
+          "count": 189
+        }
+      ],
+      "top20": [
+        {
+          "word": "bank",
+          "count": 189
+        },
+        {
+          "word": "programme",
+          "count": 151
+        },
+        {
+          "word": "round",
+          "count": 96
+        },
+        {
+          "word": "ledger",
+          "count": 92
+        },
+        {
+          "word": "announced",
+          "count": 91
+        },
+        {
+          "word": "company",
+          "count": 91
+        },
+        {
+          "word": "quarter",
+          "count": 88
+        },
+        {
+          "word": "roles",
+          "count": 81
+        },
+        {
+          "word": "figure",
+          "count": 64
+        },
+        {
+          "word": "citigroup",
+          "count": 62
+        },
+        {
+          "word": "reported",
+          "count": 61
+        },
+        {
+          "word": "technology",
+          "count": 60
+        },
+        {
+          "word": "record",
+          "count": 60
+        },
+        {
+          "word": "businesses",
+          "count": 58
+        },
+        {
+          "word": "centre",
+          "count": 53
+        },
+        {
+          "word": "charges",
+          "count": 49
+        },
+        {
+          "word": "workforce",
+          "count": 47
+        },
+        {
+          "word": "centres",
+          "count": 46
+        },
+        {
+          "word": "june",
+          "count": 45
+        },
+        {
+          "word": "stated",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-comcast-layoffs.md",
+      "slug": "comcast-layoffs",
+      "title": "Comcast Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9935,
+      "topWord": "company",
+      "topCount": 179,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-comcast-layoffs.md"
+    },
+    {
       "filename": "2026-12-18-coppelia-kahn-coming-of-age-verona.md",
       "slug": "coppelia-kahn-coming-of-age-verona",
       "title": "Coppelia Kahn: Coming of Age in Verona and the Feud's Toll",
@@ -385771,6 +386399,1282 @@
         {
           "word": "daughter",
           "count": 27
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-disney-layoffs.md",
+      "slug": "disney-layoffs",
+      "title": "Disney Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10096,
+      "topWord": "company",
+      "topCount": 244,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-disney-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 244
+        },
+        {
+          "word": "round",
+          "count": 237
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 244
+        },
+        {
+          "word": "round",
+          "count": 237
+        },
+        {
+          "word": "disney",
+          "count": 138
+        },
+        {
+          "word": "programme",
+          "count": 112
+        },
+        {
+          "word": "reporting",
+          "count": 111
+        },
+        {
+          "word": "roles",
+          "count": 87
+        },
+        {
+          "word": "rounds",
+          "count": 84
+        },
+        {
+          "word": "ledger",
+          "count": 81
+        },
+        {
+          "word": "figure",
+          "count": 70
+        },
+        {
+          "word": "announced",
+          "count": 68
+        },
+        {
+          "word": "reduction",
+          "count": 67
+        },
+        {
+          "word": "severance",
+          "count": 65
+        },
+        {
+          "word": "plan",
+          "count": 63
+        },
+        {
+          "word": "tracker",
+          "count": 63
+        },
+        {
+          "word": "workforce",
+          "count": 62
+        },
+        {
+          "word": "studio",
+          "count": 56
+        },
+        {
+          "word": "reported",
+          "count": 51
+        },
+        {
+          "word": "filing",
+          "count": 50
+        },
+        {
+          "word": "approximately",
+          "count": 49
+        },
+        {
+          "word": "news",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-fedex-layoffs.md",
+      "slug": "fedex-layoffs",
+      "title": "FedEx Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9889,
+      "topWord": "company",
+      "topCount": 242,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-fedex-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 242
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 242
+        },
+        {
+          "word": "round",
+          "count": 164
+        },
+        {
+          "word": "workforce",
+          "count": 111
+        },
+        {
+          "word": "fedex",
+          "count": 107
+        },
+        {
+          "word": "notice",
+          "count": 107
+        },
+        {
+          "word": "ledger",
+          "count": 106
+        },
+        {
+          "word": "network",
+          "count": 101
+        },
+        {
+          "word": "warn",
+          "count": 100
+        },
+        {
+          "word": "filed",
+          "count": 96
+        },
+        {
+          "word": "programme",
+          "count": 92
+        },
+        {
+          "word": "stated",
+          "count": 88
+        },
+        {
+          "word": "notices",
+          "count": 84
+        },
+        {
+          "word": "employees",
+          "count": 79
+        },
+        {
+          "word": "rounds",
+          "count": 72
+        },
+        {
+          "word": "supply",
+          "count": 71
+        },
+        {
+          "word": "chain",
+          "count": 71
+        },
+        {
+          "word": "filing",
+          "count": 71
+        },
+        {
+          "word": "record",
+          "count": 70
+        },
+        {
+          "word": "figure",
+          "count": 67
+        },
+        {
+          "word": "closures",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-ford-layoffs.md",
+      "slug": "ford-layoffs",
+      "title": "Ford Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10081,
+      "topWord": "ford",
+      "topCount": 230,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-ford-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "ford",
+          "count": 230
+        }
+      ],
+      "top20": [
+        {
+          "word": "ford",
+          "count": 230
+        },
+        {
+          "word": "company",
+          "count": 189
+        },
+        {
+          "word": "round",
+          "count": 183
+        },
+        {
+          "word": "european",
+          "count": 102
+        },
+        {
+          "word": "programme",
+          "count": 101
+        },
+        {
+          "word": "ledger",
+          "count": 96
+        },
+        {
+          "word": "salaried",
+          "count": 88
+        },
+        {
+          "word": "plant",
+          "count": 81
+        },
+        {
+          "word": "announcement",
+          "count": 74
+        },
+        {
+          "word": "figure",
+          "count": 73
+        },
+        {
+          "word": "workforce",
+          "count": 68
+        },
+        {
+          "word": "announced",
+          "count": 67
+        },
+        {
+          "word": "rounds",
+          "count": 65
+        },
+        {
+          "word": "electric",
+          "count": 62
+        },
+        {
+          "word": "tracker",
+          "count": 59
+        },
+        {
+          "word": "billion",
+          "count": 56
+        },
+        {
+          "word": "severance",
+          "count": 51
+        },
+        {
+          "word": "vehicle",
+          "count": 51
+        },
+        {
+          "word": "charges",
+          "count": 47
+        },
+        {
+          "word": "american",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-how-first-transatlantic-wireless-signal-worked.md",
+      "slug": "how-first-transatlantic-wireless-signal-worked",
+      "title": "How the First Transatlantic Wireless Signal Crossed the Sea",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 7338,
+      "topWord": "signal",
+      "topCount": 92,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-how-first-transatlantic-wireless-signal-worked.md"
+    },
+    {
+      "filename": "2026-12-18-kroger-layoffs.md",
+      "slug": "kroger-layoffs",
+      "title": "Kroger Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10079,
+      "topWord": "company",
+      "topCount": 248,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-kroger-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 248
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 248
+        },
+        {
+          "word": "kroger",
+          "count": 172
+        },
+        {
+          "word": "round",
+          "count": 155
+        },
+        {
+          "word": "store",
+          "count": 139
+        },
+        {
+          "word": "programme",
+          "count": 121
+        },
+        {
+          "word": "corporate",
+          "count": 109
+        },
+        {
+          "word": "ledger",
+          "count": 89
+        },
+        {
+          "word": "notice",
+          "count": 78
+        },
+        {
+          "word": "stores",
+          "count": 71
+        },
+        {
+          "word": "roles",
+          "count": 70
+        },
+        {
+          "word": "announced",
+          "count": 69
+        },
+        {
+          "word": "closure",
+          "count": 66
+        },
+        {
+          "word": "rounds",
+          "count": 64
+        },
+        {
+          "word": "closures",
+          "count": 61
+        },
+        {
+          "word": "record",
+          "count": 61
+        },
+        {
+          "word": "tracker",
+          "count": 60
+        },
+        {
+          "word": "workforce",
+          "count": 58
+        },
+        {
+          "word": "figure",
+          "count": 55
+        },
+        {
+          "word": "notices",
+          "count": 52
+        },
+        {
+          "word": "fulfilment",
+          "count": 52
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-microsoft-layoffs.md",
+      "slug": "microsoft-layoffs",
+      "title": "Microsoft Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9770,
+      "topWord": "company",
+      "topCount": 298,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-microsoft-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 298
+        },
+        {
+          "word": "round",
+          "count": 238
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 298
+        },
+        {
+          "word": "round",
+          "count": 238
+        },
+        {
+          "word": "rounds",
+          "count": 119
+        },
+        {
+          "word": "roles",
+          "count": 100
+        },
+        {
+          "word": "programme",
+          "count": 100
+        },
+        {
+          "word": "microsoft",
+          "count": 92
+        },
+        {
+          "word": "gaming",
+          "count": 91
+        },
+        {
+          "word": "ledger",
+          "count": 90
+        },
+        {
+          "word": "tracker",
+          "count": 89
+        },
+        {
+          "word": "announced",
+          "count": 88
+        },
+        {
+          "word": "linkedin",
+          "count": 87
+        },
+        {
+          "word": "july",
+          "count": 80
+        },
+        {
+          "word": "notice",
+          "count": 62
+        },
+        {
+          "word": "fiscal",
+          "count": 60
+        },
+        {
+          "word": "record",
+          "count": 59
+        },
+        {
+          "word": "january",
+          "count": 57
+        },
+        {
+          "word": "reported",
+          "count": 56
+        },
+        {
+          "word": "workforce",
+          "count": 54
+        },
+        {
+          "word": "memo",
+          "count": 54
+        },
+        {
+          "word": "published",
+          "count": 53
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-mosaic-layoffs.md",
+      "slug": "mosaic-layoffs",
+      "title": "Mosaic Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9943,
+      "topWord": "company",
+      "topCount": 214,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-mosaic-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 214
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 214
+        },
+        {
+          "word": "round",
+          "count": 139
+        },
+        {
+          "word": "workforce",
+          "count": 123
+        },
+        {
+          "word": "record",
+          "count": 92
+        },
+        {
+          "word": "mosaic",
+          "count": 89
+        },
+        {
+          "word": "phosphate",
+          "count": 87
+        },
+        {
+          "word": "rounds",
+          "count": 80
+        },
+        {
+          "word": "ledger",
+          "count": 77
+        },
+        {
+          "word": "notice",
+          "count": 74
+        },
+        {
+          "word": "million",
+          "count": 68
+        },
+        {
+          "word": "site",
+          "count": 61
+        },
+        {
+          "word": "florida",
+          "count": 60
+        },
+        {
+          "word": "warn",
+          "count": 60
+        },
+        {
+          "word": "tracker",
+          "count": 58
+        },
+        {
+          "word": "announced",
+          "count": 54
+        },
+        {
+          "word": "cost",
+          "count": 52
+        },
+        {
+          "word": "sulfur",
+          "count": 49
+        },
+        {
+          "word": "reduction",
+          "count": 49
+        },
+        {
+          "word": "idling",
+          "count": 48
+        },
+        {
+          "word": "programme",
+          "count": 47
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-nightjar-buyers-break-046.md",
+      "slug": "nightjar-buyers-break-046",
+      "title": "Nightjar: The Buyers Break and the Chain Does Not Break",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8727,
+      "topWord": "eleven",
+      "topCount": 96,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-nightjar-buyers-break-046.md"
+    },
+    {
+      "filename": "2026-12-18-pge-layoffs.md",
+      "slug": "pge-layoffs",
+      "title": "PG&E Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9992,
+      "topWord": "company",
+      "topCount": 277,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-pge-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 277
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 277
+        },
+        {
+          "word": "programme",
+          "count": 153
+        },
+        {
+          "word": "round",
+          "count": 132
+        },
+        {
+          "word": "pg",
+          "count": 119
+        },
+        {
+          "word": "workforce",
+          "count": 106
+        },
+        {
+          "word": "tracker",
+          "count": 95
+        },
+        {
+          "word": "employees",
+          "count": 90
+        },
+        {
+          "word": "record",
+          "count": 84
+        },
+        {
+          "word": "ledger",
+          "count": 61
+        },
+        {
+          "word": "represented",
+          "count": 56
+        },
+        {
+          "word": "records",
+          "count": 54
+        },
+        {
+          "word": "notices",
+          "count": 53
+        },
+        {
+          "word": "notice",
+          "count": 49
+        },
+        {
+          "word": "reduction",
+          "count": 48
+        },
+        {
+          "word": "voluntary",
+          "count": 47
+        },
+        {
+          "word": "period",
+          "count": 47
+        },
+        {
+          "word": "reported",
+          "count": 47
+        },
+        {
+          "word": "population",
+          "count": 47
+        },
+        {
+          "word": "layoff",
+          "count": 46
+        },
+        {
+          "word": "service",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-procter-gamble-layoffs.md",
+      "slug": "procter-gamble-layoffs",
+      "title": "P&G Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9501,
+      "topWord": "company",
+      "topCount": 349,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-procter-gamble-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 349
+        },
+        {
+          "word": "programme",
+          "count": 220
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 349
+        },
+        {
+          "word": "programme",
+          "count": 220
+        },
+        {
+          "word": "round",
+          "count": 100
+        },
+        {
+          "word": "tracker",
+          "count": 96
+        },
+        {
+          "word": "fiscal",
+          "count": 90
+        },
+        {
+          "word": "workforce",
+          "count": 81
+        },
+        {
+          "word": "supply",
+          "count": 81
+        },
+        {
+          "word": "separation",
+          "count": 76
+        },
+        {
+          "word": "target",
+          "count": 70
+        },
+        {
+          "word": "june",
+          "count": 67
+        },
+        {
+          "word": "announced",
+          "count": 66
+        },
+        {
+          "word": "record",
+          "count": 58
+        },
+        {
+          "word": "ledger",
+          "count": 54
+        },
+        {
+          "word": "headcount",
+          "count": 52
+        },
+        {
+          "word": "roles",
+          "count": 51
+        },
+        {
+          "word": "stated",
+          "count": 50
+        },
+        {
+          "word": "annual",
+          "count": 50
+        },
+        {
+          "word": "reduction",
+          "count": 50
+        },
+        {
+          "word": "announcement",
+          "count": 50
+        },
+        {
+          "word": "product",
+          "count": 49
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-qualcomm-layoffs.md",
+      "slug": "qualcomm-layoffs",
+      "title": "Qualcomm Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9924,
+      "topWord": "round",
+      "topCount": 236,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-qualcomm-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "round",
+          "count": 236
+        },
+        {
+          "word": "company",
+          "count": 226
+        }
+      ],
+      "top20": [
+        {
+          "word": "round",
+          "count": 236
+        },
+        {
+          "word": "company",
+          "count": 226
+        },
+        {
+          "word": "qualcomm",
+          "count": 102
+        },
+        {
+          "word": "notice",
+          "count": 102
+        },
+        {
+          "word": "california",
+          "count": 101
+        },
+        {
+          "word": "fiscal",
+          "count": 100
+        },
+        {
+          "word": "filing",
+          "count": 97
+        },
+        {
+          "word": "filed",
+          "count": 96
+        },
+        {
+          "word": "record",
+          "count": 92
+        },
+        {
+          "word": "notices",
+          "count": 88
+        },
+        {
+          "word": "tracker",
+          "count": 79
+        },
+        {
+          "word": "ledger",
+          "count": 76
+        },
+        {
+          "word": "filings",
+          "count": 73
+        },
+        {
+          "word": "rounds",
+          "count": 70
+        },
+        {
+          "word": "severance",
+          "count": 62
+        },
+        {
+          "word": "san",
+          "count": 61
+        },
+        {
+          "word": "programme",
+          "count": 58
+        },
+        {
+          "word": "diego",
+          "count": 54
+        },
+        {
+          "word": "stated",
+          "count": 51
+        },
+        {
+          "word": "figure",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-18-thor-industries-layoffs.md",
+      "slug": "thor-industries-layoffs",
+      "title": "Thor Industries Layoffs: Rounds, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10056,
+      "topWord": "company",
+      "topCount": 200,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-18-thor-industries-layoffs.md"
+    },
+    {
+      "filename": "2026-12-19-gap-layoffs.md",
+      "slug": "gap-layoffs",
+      "title": "Gap Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9549,
+      "topWord": "company",
+      "topCount": 268,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-19-gap-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 268
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 268
+        },
+        {
+          "word": "round",
+          "count": 187
+        },
+        {
+          "word": "plan",
+          "count": 149
+        },
+        {
+          "word": "notice",
+          "count": 99
+        },
+        {
+          "word": "headquarters",
+          "count": 97
+        },
+        {
+          "word": "gap",
+          "count": 79
+        },
+        {
+          "word": "store",
+          "count": 78
+        },
+        {
+          "word": "ledger",
+          "count": 78
+        },
+        {
+          "word": "record",
+          "count": 69
+        },
+        {
+          "word": "roles",
+          "count": 68
+        },
+        {
+          "word": "closure",
+          "count": 60
+        },
+        {
+          "word": "million",
+          "count": 60
+        },
+        {
+          "word": "employees",
+          "count": 58
+        },
+        {
+          "word": "inc",
+          "count": 57
+        },
+        {
+          "word": "fiscal",
+          "count": 57
+        },
+        {
+          "word": "rounds",
+          "count": 54
+        },
+        {
+          "word": "filing",
+          "count": 52
+        },
+        {
+          "word": "april",
+          "count": 52
+        },
+        {
+          "word": "warn",
+          "count": 51
+        },
+        {
+          "word": "percent",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-19-how-reverse-acquihire-works.md",
+      "slug": "how-reverse-acquihire-works",
+      "title": "How a Reverse Acquihire Works: Buying People, Not Firms",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 7359,
+      "topWord": "license",
+      "topCount": 101,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-19-how-reverse-acquihire-works.md"
+    },
+    {
+      "filename": "2026-12-19-nightjar-not-him-047.md",
+      "slug": "nightjar-not-him-047",
+      "title": "Nightjar: Not Him, and Not Her, and Not Anyone At All",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8397,
+      "topWord": "room",
+      "topCount": 131,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-19-nightjar-not-him-047.md"
+    },
+    {
+      "filename": "2026-12-20-how-supply-chain-finance-works.md",
+      "slug": "how-supply-chain-finance-works",
+      "title": "How Supply Chain Finance Works: Credit, Invoices, Cash",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 8017,
+      "topWord": "buyer",
+      "topCount": 227,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-20-how-supply-chain-finance-works.md",
+      "flaggedWords": [
+        {
+          "word": "buyer",
+          "count": 227
+        },
+        {
+          "word": "supplier",
+          "count": 175
+        }
+      ],
+      "top20": [
+        {
+          "word": "buyer",
+          "count": 227
+        },
+        {
+          "word": "supplier",
+          "count": 175
+        },
+        {
+          "word": "programme",
+          "count": 146
+        },
+        {
+          "word": "payment",
+          "count": 103
+        },
+        {
+          "word": "finance",
+          "count": 96
+        },
+        {
+          "word": "funder",
+          "count": 79
+        },
+        {
+          "word": "invoice",
+          "count": 75
+        },
+        {
+          "word": "chain",
+          "count": 71
+        },
+        {
+          "word": "risk",
+          "count": 65
+        },
+        {
+          "word": "credit",
+          "count": 62
+        },
+        {
+          "word": "suppliers",
+          "count": 59
+        },
+        {
+          "word": "cash",
+          "count": 56
+        },
+        {
+          "word": "bank",
+          "count": 53
+        },
+        {
+          "word": "terms",
+          "count": 52
+        },
+        {
+          "word": "supply",
+          "count": 51
+        },
+        {
+          "word": "programmes",
+          "count": 50
+        },
+        {
+          "word": "trade",
+          "count": 50
+        },
+        {
+          "word": "discount",
+          "count": 46
+        },
+        {
+          "word": "approval",
+          "count": 45
+        },
+        {
+          "word": "money",
+          "count": 44
         }
       ]
     },

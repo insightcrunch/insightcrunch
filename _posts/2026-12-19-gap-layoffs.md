@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-13.webp"
 reading_time: 86
 author: "benjamin-scott"
 lang: en
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Gap Inc. from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how separations work at a company whose workforce is mostly standing on shop floors: of the roughly 79,000 people Gap Inc. employed at the end of its 2025 fiscal year, about 84 percent worked in retail locations, about 8 percent in distribution centers, and only about 8 percent in headquarters locations. That distribution explains the shape of everything below. A retailer of this size adjusts its store workforce continuously, store by store and season by season, in movements too small and too dispersed for any filing to capture, while its headquarters workforce, a few thousand people concentrated in San Francisco and New York, produces reductions that are announced, filed and counted. Every round in this ledger is therefore a headquarters or flagship round, not because the stores never lose roles, but because headquarters is where a Gap Inc. reduction becomes a document.
 
 ![Gap Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-13.webp)

@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-75.webp"
 reading_time: 86
 author: "william-knight"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Comcast from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Comcast separations work: how a workforce spread across American cable systems, a Philadelphia headquarters, British and European operations and a Hollywood studio announces reductions, what notice the WARN Act and its state counterparts force into the open, how severance has been documented where it has been documented at all, and how a company can separate itself into pieces, as Comcast did with its cable networks in 2026, in ways that redraw the boundary of what a Comcast layoff even is. Event coverage ages quickly and scatters across state notice lists, British consultation announcements and entertainment trade reporting; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Comcast Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-75.webp)

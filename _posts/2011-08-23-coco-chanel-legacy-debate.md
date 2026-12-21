@@ -9,7 +9,7 @@ excerpt: "A wartime application that failed, a registration reported in print, a
 image: "/assets/images/blog/blog-34.webp"
 reading_time: 101
 author: "chloe-martin"
-last_updated: 2011-08-23
+last_updated: 2026-12-21
 lang: en
 ---
 ---

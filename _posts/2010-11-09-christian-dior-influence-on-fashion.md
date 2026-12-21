@@ -9,7 +9,7 @@ excerpt: "Licences, seasonal lines and a Paris recovery show how a name moved be
 image: "/assets/images/blog/blog-41.webp"
 reading_time: 97
 author: "chloe-martin"
-last_updated: 2010-11-09
+last_updated: 2026-12-21
 lang: en
 ---
 A schoolchild asked to draw a dress in the shape of a letter reaches, more often than not, for a triangle that widens from a narrow top to a broad hem, and a teacher names that triangle without hesitation. The letter is A, and the name attached to the letter, in classroom, catalogue and quiz alike, is the name of a Paris couturier who died in 1957. The association feels settled, the kind of fact that needs no checking. Checking is where the trouble starts, because the collection that Christian Dior showed under the A line name in spring 1955 did not carry the shape that the term later came to describe in shops, sewing patterns and schoolbooks.

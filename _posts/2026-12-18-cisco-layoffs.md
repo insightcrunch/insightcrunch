@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-01.webp"
 reading_time: 86
 author: "ryan-walsh"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Cisco Systems from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Cisco separations work: how a restructuring plan moves from a securities filing to a percentage, from a percentage to a charge, from a charge to a notification date and finally to a state WARN letter with an address and a number on it. Cisco is the most practised layoff organisation in this programme. It has run restructuring plans in most years since 2011, it announces them in a fixed liturgy of percentage and charge, and it almost never publishes the number of people a plan will remove. A tracker of Cisco therefore has to be built differently from a tracker of a company that announces headcounts: the figures below are assembled from the company's percentages applied to its own published workforce counts, from the reporting that watched each plan execute, and from the state filings that record, site by site, the part of each global round that landed in California.
 
 ![Cisco Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-01.webp)

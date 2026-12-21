@@ -3,7 +3,7 @@ title: "Citigroup Layoffs: Every Round, Severance and What Changed"
 page_title: "Citigroup Layoffs: The Complete Tracker of Every Round, Severance Terms, WARN Filings, and How Each Round Changed the Company"
 excerpt: "This tracker records every Citigroup layoff round in one place: the roles cut, the severance machinery, the WARN position, and what each round changed."
 date: 2026-12-18
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 image: "/assets/images/blog/blog-17.webp"
 author: "benjamin-scott"
 layout: post
@@ -12,7 +12,6 @@ tags: ["citigroup", "citigroup layoffs", "layoffs", "severance", "warn-act", "ci
 reading_time: 86
 lang: en
 ---
-
 Citigroup's ledger is dominated by a single number, and understanding this page means understanding what that number is and what it is not. In January 2024, standing in front of a quarterly loss and a restructuring charge of about $780 million, the bank's chief financial officer told investors that Citigroup would reduce its headcount by 20,000 roles by the end of 2026 as part of the organisational simplification Chief Executive Jane Fraser had announced the previous September. That figure, one announcement made once, accounts for more than two thirds of every role this tracker counts. Around it sit three further rounds that the evidence standard admits on their own documents: about 5,000 repositioning reductions the same finance chief quantified in June 2023, about 3,500 technology roles cut in China in June 2025, and up to 600 service-centre roles in Poland announced in December 2026. The cumulative total of announced reductions in the ledger is 29,100 roles across four rounds, and the method by which that total is built, announced figures counted once at the moment of announcement and never stacked with the waves that executed them, matters more than the total itself.
 
 ![Citigroup Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-17.webp)

@@ -9,7 +9,7 @@ excerpt: "Two verdicts on one collection, four tests for standing, and a split f
 image: "/assets/images/blog/blog-08.webp"
 reading_time: 99
 author: "amanda-ross"
-last_updated: 2010-11-23
+last_updated: 2026-12-21
 lang: en
 ---
 In February 1947 a Paris collection drew two judgements that pointed in opposite directions, and both judgements arrived from writers with a stake in the outcome. Carmel Snow, editor of the American edition of Harper's Bazaar, treated the showing as a break with wartime dress and gave the collection the name by which the world learned it. Other pens in Paris and London treated the same hemlines, the same padded shaping and the same full skirts as a return ticket to a century that wartime women had gladly left behind. One side sold magazines and a new season. The other side sold an alternative wardrobe and a rival account of what liberation in dress should mean. Neither side wrote from a neutral desk.

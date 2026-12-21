@@ -9,7 +9,7 @@ excerpt: "Supply chain finance turns an approved invoice into early payment: the
 image: "/assets/images/blog/blog-101.webp"
 reading_time: 66
 author: "ian-fletcher"
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 lang: en
 ---
 Supply chain finance works by letting a supplier collect payment on an invoice long before the buyer contractually owes it, using the buyer credit strength rather than its own to price the wait. The supplier delivers goods or services, the buyer approves the invoice and confirms that the amount is owed on a stated date, and a bank or funding platform pays the supplier nearly the full amount within days, keeping a discount that reflects the buyer risk over the remaining term. When the due date arrives, the buyer pays the funder the full invoice value, and the circle closes with every party holding the position it wanted: the supplier holds cash, the buyer held its cash for longer, and the funder earned a margin on a short, well documented exposure.

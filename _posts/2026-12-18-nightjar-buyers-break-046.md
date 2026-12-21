@@ -9,7 +9,7 @@ excerpt: "Eleven buyers in eight member states are taken on one morning, and the
 image: "/assets/images/blog/blog-113.webp"
 reading_time: 101
 author: "rachel-foster"
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 lang: en
 ---
 ## Cold Open

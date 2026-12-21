@@ -10011,6 +10011,12 @@ new-kingdom-of-egypt-guide:
   image: /assets/images/blog/blog-100.webp
   lang: en
 upsc-notification-dates-vacancies:
+- slug: ups-layoffs-article
+  title: 'UPS Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/27/ups-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-02.webp
+  lang: en
 - slug: upsc-vs-gate-cat
   title: 'UPSC vs GATE vs CAT: Choosing Your Exam'
   url: /2001/07/20/upsc-vs-gate-cat/
@@ -10028,12 +10034,6 @@ upsc-notification-dates-vacancies:
   url: /2003/04/29/upsc-result-merit-list/
   category: industry
   image: /assets/images/blog/blog-24.webp
-  lang: en
-- slug: upsc-engineers-technical-background
-  title: 'UPSC for Engineers: Technical Background Advantage'
-  url: /2003/05/22/upsc-engineers-technical-background/
-  category: industry
-  image: /assets/images/blog/blog-82.webp
   lang: en
 upsc-failed-attempts-reset:
 - slug: upsc-mental-health
@@ -32918,6 +32918,31 @@ johann-sebastian-bach-influence-on-music:
   category: leisure
   image: /assets/images/blog/blog-51.webp
   lang: en
+christian-dior-life-and-career:
+- slug: christian-dior-influence-on-fashion
+  title: How Christian Dior Changed What Designers Could Sell
+  url: /2010/11/09/christian-dior-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-41.webp
+  lang: en
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: christian-dior-legacy-debate
+  title: Was Christian Dior Original? The Case On Both Sides
+  url: /2010/11/23/christian-dior-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
+  lang: en
+- slug: christian-dior-signature-collections
+  title: 'Christian Dior Collections: A New Line Every Season'
+  url: /2010/10/23/christian-dior-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 predict-your-tcs-joining-date:
 - slug: tcs-2022-joining-date
   title: Plan While Waiting for TCS Joining Date
@@ -33199,6 +33224,31 @@ johann-sebastian-bach-legacy-debate:
   category: leisure
   image: /assets/images/blog/blog-76.webp
   lang: en
+christian-dior-design-style-explained:
+- slug: christian-dior-life-and-career
+  title: 'Christian Dior Biography: Ten Years That Remade Paris'
+  url: /2010/09/23/christian-dior-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: christian-dior-influence-on-fashion
+  title: How Christian Dior Changed What Designers Could Sell
+  url: /2010/11/09/christian-dior-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-41.webp
+  lang: en
+- slug: christian-dior-legacy-debate
+  title: Was Christian Dior Original? The Case On Both Sides
+  url: /2010/11/23/christian-dior-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
+  lang: en
+- slug: christian-dior-signature-collections
+  title: 'Christian Dior Collections: A New Line Every Season'
+  url: /2010/10/23/christian-dior-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 gertrude-hamlet-character-analysis:
 - slug: hamlet-character-analysis-deep-dive
   title: Hamlet Character Analysis
@@ -33473,6 +33523,31 @@ ilp-chalisa:
   url: /2018/02/19/tcs-ilp-trivandrum-accomodation/
   category: industry
   image: /assets/images/blog/blog-62.webp
+  lang: en
+christian-dior-signature-collections:
+- slug: christian-dior-influence-on-fashion
+  title: How Christian Dior Changed What Designers Could Sell
+  url: /2010/11/09/christian-dior-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-41.webp
+  lang: en
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: christian-dior-life-and-career
+  title: 'Christian Dior Biography: Ten Years That Remade Paris'
+  url: /2010/09/23/christian-dior-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: christian-dior-legacy-debate
+  title: Was Christian Dior Original? The Case On Both Sides
+  url: /2010/11/23/christian-dior-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
   lang: en
 horatio-hamlet-character-analysis:
 - slug: polonius-hamlet-character-analysis
@@ -33930,6 +34005,31 @@ add-rss-feed-subscription-icon-to-google-chrome-address-bar:
   category: leisure
   image: /assets/images/blog/blog-79.webp
   lang: en
+christian-dior-influence-on-fashion:
+- slug: christian-dior-life-and-career
+  title: 'Christian Dior Biography: Ten Years That Remade Paris'
+  url: /2010/09/23/christian-dior-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: christian-dior-legacy-debate
+  title: Was Christian Dior Original? The Case On Both Sides
+  url: /2010/11/23/christian-dior-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
+  lang: en
+- slug: christian-dior-signature-collections
+  title: 'Christian Dior Collections: A New Line Every Season'
+  url: /2010/10/23/christian-dior-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 ghost-hamlet-character-analysis:
 - slug: laertes-hamlet-character-analysis
   title: Laertes Character Analysis in Shakespeare's Hamlet
@@ -34154,6 +34254,31 @@ wolfgang-amadeus-mozart-greatest-compositions:
   url: /2010/12/07/wolfgang-amadeus-mozart-influence-on-music/
   category: leisure
   image: /assets/images/blog/blog-42.webp
+  lang: en
+christian-dior-legacy-debate:
+- slug: christian-dior-influence-on-fashion
+  title: How Christian Dior Changed What Designers Could Sell
+  url: /2010/11/09/christian-dior-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-41.webp
+  lang: en
+- slug: christian-dior-life-and-career
+  title: 'Christian Dior Biography: Ten Years That Remade Paris'
+  url: /2010/09/23/christian-dior-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: christian-dior-signature-collections
+  title: 'Christian Dior Collections: A New Line Every Season'
+  url: /2010/10/23/christian-dior-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
   lang: en
 how-to-set-your-inactive-windows-to-minimize-automatically:
 - slug: add-facial-recognition-even-to-your-prehistoric-pc
@@ -37421,6 +37546,31 @@ tcs-clarifies-rumor-on-demand-for-outsourcing-in-2011:
   category: industry
   image: /assets/images/blog/blog-32.webp
   lang: en
+coco-chanel-life-and-career:
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: coco-chanel-signature-collections
+  title: Coco Chanel Signature Designs, Catalogued By Garment Type
+  url: /2011/07/23/coco-chanel-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: coco-chanel-legacy-debate
+  title: 'The Coco Chanel Debate: What Is Settled, What Is Not'
+  url: /2011/08/23/coco-chanel-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
+- slug: coco-chanel-design-style-explained
+  title: 'Coco Chanel Design Style: A Method Built On Removal'
+  url: /2011/07/09/coco-chanel-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
 it-sector-national-delicacy-food-at-barbecue-nation:
 - slug: is-sector-5-ready
   title: Is Sector 5 ready?
@@ -37627,6 +37777,31 @@ pyotr-ilyich-tchaikovsky-greatest-compositions:
   category: leisure
   image: /assets/images/blog/blog-76.webp
   lang: en
+coco-chanel-design-style-explained:
+- slug: ralph-lauren-design-style-explained
+  title: 'Ralph Lauren Design Style: The Method Behind The Look'
+  url: /2026/07/09/ralph-lauren-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: coco-chanel-life-and-career
+  title: 'Coco Chanel Biography: The Life She Edited Herself'
+  url: /2011/06/23/coco-chanel-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: coco-chanel-legacy-debate
+  title: 'The Coco Chanel Debate: What Is Settled, What Is Not'
+  url: /2011/08/23/coco-chanel-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
 aca-exchange-implementation-guide:
 - slug: affordable-care-act-coverage-impact
   title: What the Affordable Care Act Did to Health Coverage
@@ -37782,6 +37957,31 @@ pyotr-ilyich-tchaikovsky-influence-on-music:
   url: /2010/05/07/world-music-traditions-explained/
   category: leisure
   image: /assets/images/blog/blog-14.webp
+  lang: en
+coco-chanel-signature-collections:
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: coco-chanel-life-and-career
+  title: 'Coco Chanel Biography: The Life She Edited Herself'
+  url: /2011/06/23/coco-chanel-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: coco-chanel-legacy-debate
+  title: 'The Coco Chanel Debate: What Is Settled, What Is Not'
+  url: /2011/08/23/coco-chanel-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
+- slug: coco-chanel-design-style-explained
+  title: 'Coco Chanel Design Style: A Method Built On Removal'
+  url: /2011/07/09/coco-chanel-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
   lang: en
 tcs-itis-detailed-analysis:
 - slug: tcs-itis-pra-questions-and-answers
@@ -37983,6 +38183,31 @@ pyotr-ilyich-tchaikovsky-legacy-debate:
   category: leisure
   image: /assets/images/blog/blog-69.webp
   lang: en
+coco-chanel-influence-on-fashion:
+- slug: coco-chanel-signature-collections
+  title: Coco Chanel Signature Designs, Catalogued By Garment Type
+  url: /2011/07/23/coco-chanel-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: coco-chanel-life-and-career
+  title: 'Coco Chanel Biography: The Life She Edited Herself'
+  url: /2011/06/23/coco-chanel-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: coco-chanel-legacy-debate
+  title: 'The Coco Chanel Debate: What Is Settled, What Is Not'
+  url: /2011/08/23/coco-chanel-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-34.webp
+  lang: en
+- slug: coco-chanel-design-style-explained
+  title: 'Coco Chanel Design Style: A Method Built On Removal'
+  url: /2011/07/09/coco-chanel-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
 affordable-care-act-myths:
 - slug: immigration-law-supreme-court-cases
   title: 'Immigration Law in the Supreme Court: Decisions Guide'
@@ -38182,6 +38407,31 @@ louis-armstrong-life-and-career:
   url: /2011/10/21/louis-armstrong-legacy-debate/
   category: leisure
   image: /assets/images/blog/blog-63.webp
+  lang: en
+coco-chanel-legacy-debate:
+- slug: coco-chanel-life-and-career
+  title: 'Coco Chanel Biography: The Life She Edited Herself'
+  url: /2011/06/23/coco-chanel-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: coco-chanel-signature-collections
+  title: Coco Chanel Signature Designs, Catalogued By Garment Type
+  url: /2011/07/23/coco-chanel-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: coco-chanel-design-style-explained
+  title: 'Coco Chanel Design Style: A Method Built On Removal'
+  url: /2011/07/09/coco-chanel-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
   lang: en
 hitler-echoes-bengalis-sentiments-on-paschimbanga:
 - slug: secret-powers-of-time
@@ -45150,6 +45400,12 @@ sarfaesi-act-2002-explained:
   url: /2021/05/01/arbitration-conciliation-act-1996-guide/
   category: industry
   image: /assets/images/blog/blog-14.webp
+  lang: en
+- slug: msme-development-act-2006-explained
+  title: The MSME Development Act 2006 and the Forty Five Day Rule
+  url: /2020/04/15/msme-development-act-2006-explained/
+  category: industry
+  image: /assets/images/blog/blog-19.webp
   lang: en
 colin-creevey-complete-character-analysis:
 - slug: hermione-granger-complete-character-analysis
@@ -52412,23 +52668,23 @@ history-of-fashion-design-explained:
   category: leisure
   image: /assets/images/blog/blog-12.webp
   lang: en
-- slug: craft-traditions-behind-fashion
-  title: The Hand Crafts Hidden Inside Luxury Fashion Clothes
-  url: /2015/06/23/craft-traditions-behind-fashion/
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
   category: leisure
-  image: /assets/images/blog/blog-21.webp
+  image: /assets/images/blog/blog-107.webp
   lang: en
-- slug: fashion-media-and-its-power
-  title: How Fashion Magazines Decided What Counted As Good
-  url: /2017/01/09/fashion-media-and-its-power/
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
   category: leisure
-  image: /assets/images/blog/blog-39.webp
+  image: /assets/images/blog/blog-23.webp
   lang: en
-- slug: how-a-fashion-collection-is-made
-  title: How A Fashion Collection Is Made From Sketch To Store
-  url: /2015/08/23/how-a-fashion-collection-is-made/
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
   category: leisure
-  image: /assets/images/blog/blog-74.webp
+  image: /assets/images/blog/blog-64.webp
   lang: en
 complete-analysis-brave-new-world:
 - slug: themes-brave-new-world-technology
@@ -53835,6 +54091,12 @@ why-is-meta-not-hiring:
   category: industry
   image: /assets/images/blog/blog-111.webp
   lang: en
+- slug: is-meta-a-good-place-to-work
+  title: Is Meta a good place to work?
+  url: /2014/08/13/is-meta-a-good-place-to-work/
+  category: industry
+  image: /assets/images/blog/blog-108.webp
+  lang: en
 themes-revenge-love-wuthering-heights:
 - slug: complete-analysis-wuthering-heights
   title: Complete Analysis of Wuthering Heights
@@ -54590,6 +54852,12 @@ meta-layoffs-2022:
   url: /2022/12/24/meta-layoffs-and-hiring-freeze/
   category: industry
   image: /assets/images/blog/blog-111.webp
+  lang: en
+- slug: is-meta-going-to-have-layoffs
+  title: Is Meta going to have layoffs?
+  url: /2015/08/20/is-meta-going-to-have-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-31.webp
   lang: en
 grand-canyon-4-day-itinerary:
 - slug: grand-canyon-north-vs-south-rim
@@ -57959,6 +58227,12 @@ craft-traditions-behind-fashion:
   category: leisure
   image: /assets/images/blog/blog-82.webp
   lang: en
+- slug: hubert-de-givenchy-design-style-explained
+  title: 'Givenchy Design Style: Separates, And Why They Worked'
+  url: /2018/04/23/hubert-de-givenchy-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
 - slug: fashion-media-and-its-power
   title: How Fashion Magazines Decided What Counted As Good
   url: /2017/01/09/fashion-media-and-its-power/
@@ -57970,12 +58244,6 @@ craft-traditions-behind-fashion:
   url: /2015/07/09/haute-couture-vs-ready-to-wear/
   category: leisure
   image: /assets/images/blog/blog-12.webp
-  lang: en
-- slug: the-business-of-luxury-fashion
-  title: How The Luxury Fashion Business Actually Makes Money
-  url: /2018/01/09/the-business-of-luxury-fashion/
-  category: leisure
-  image: /assets/images/blog/blog-95.webp
   lang: en
 maurya-empire-ancient-india:
 - slug: mughal-empire-india-history
@@ -58227,23 +58495,23 @@ haute-couture-vs-ready-to-wear:
   category: leisure
   image: /assets/images/blog/blog-82.webp
   lang: en
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-107.webp
+  lang: en
 - slug: how-a-fashion-collection-is-made
   title: How A Fashion Collection Is Made From Sketch To Store
   url: /2015/08/23/how-a-fashion-collection-is-made/
   category: leisure
   image: /assets/images/blog/blog-74.webp
   lang: en
-- slug: craft-traditions-behind-fashion
-  title: The Hand Crafts Hidden Inside Luxury Fashion Clothes
-  url: /2015/06/23/craft-traditions-behind-fashion/
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
   category: leisure
-  image: /assets/images/blog/blog-21.webp
-  lang: en
-- slug: ralph-lauren-design-style-explained
-  title: 'Ralph Lauren Design Style: The Method Behind The Look'
-  url: /2026/07/09/ralph-lauren-design-style-explained/
-  category: leisure
-  image: /assets/images/blog/blog-64.webp
+  image: /assets/images/blog/blog-23.webp
   lang: en
 the-crusades-explained-complete-guide:
 - slug: saladin-and-the-crusades
@@ -58739,29 +59007,29 @@ the-renaissance-explained-complete:
   image: /assets/images/blog/blog-89.webp
   lang: en
 what-makes-a-fashion-designer-last:
+- slug: christian-dior-influence-on-fashion
+  title: How Christian Dior Changed What Designers Could Sell
+  url: /2010/11/09/christian-dior-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-41.webp
+  lang: en
 - slug: the-business-of-luxury-fashion
   title: How The Luxury Fashion Business Actually Makes Money
   url: /2018/01/09/the-business-of-luxury-fashion/
   category: leisure
   image: /assets/images/blog/blog-95.webp
   lang: en
+- slug: christian-dior-signature-collections
+  title: 'Christian Dior Collections: A New Line Every Season'
+  url: /2010/10/23/christian-dior-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-58.webp
+  lang: en
 - slug: how-fashion-houses-outlive-founders
   title: How Fashion Houses Survive The Death Of Their Founder
   url: /2015/12/09/how-fashion-houses-outlive-founders/
   category: leisure
   image: /assets/images/blog/blog-114.webp
-  lang: en
-- slug: craft-traditions-behind-fashion
-  title: The Hand Crafts Hidden Inside Luxury Fashion Clothes
-  url: /2015/06/23/craft-traditions-behind-fashion/
-  category: leisure
-  image: /assets/images/blog/blog-21.webp
-  lang: en
-- slug: how-fashion-trends-spread
-  title: How Fashion Trends Spread, And Who Really Starts Them
-  url: /2018/01/23/how-fashion-trends-spread/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
   lang: en
 protestant-reformation-explained:
 - slug: napoleonic-wars-explained-complete
@@ -59262,6 +59530,12 @@ how-fashion-weeks-work:
   url: /2015/12/09/how-fashion-houses-outlive-founders/
   category: leisure
   image: /assets/images/blog/blog-114.webp
+  lang: en
+- slug: how-fashion-trends-spread
+  title: How Fashion Trends Spread, And Who Really Starts Them
+  url: /2018/01/23/how-fashion-trends-spread/
+  category: leisure
+  image: /assets/images/blog/blog-83.webp
   lang: en
 american-revolution-explained-complete:
 - slug: declaration-of-independence-explained
@@ -68691,6 +68965,12 @@ dhurandhar-film-complete-analysis:
   category: industry
   image: /assets/images/blog/blog-83.webp
   lang: en
+- slug: dhurandhar-pakistan-reaction-ban
+  title: Pakistan Reaction to Dhurandhar Film
+  url: /2017/07/24/dhurandhar-pakistan-reaction-ban/
+  category: industry
+  image: /assets/images/blog/blog-69.webp
+  lang: en
 dhurandhar-characters-real-inspirations:
 - slug: dhurandhar-film-complete-analysis
   title: Dhurandhar Film Complete Analysis
@@ -71859,6 +72139,12 @@ the-business-of-luxury-fashion:
   category: leisure
   image: /assets/images/blog/blog-57.webp
   lang: en
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-23.webp
+  lang: en
 - slug: what-makes-a-fashion-designer-last
   title: Why Some Fashion Designers Last And Others Disappear
   url: /2015/08/09/what-makes-a-fashion-designer-last/
@@ -71870,12 +72156,6 @@ the-business-of-luxury-fashion:
   url: /2015/12/09/how-fashion-houses-outlive-founders/
   category: leisure
   image: /assets/images/blog/blog-114.webp
-  lang: en
-- slug: craft-traditions-behind-fashion
-  title: The Hand Crafts Hidden Inside Luxury Fashion Clothes
-  url: /2015/06/23/craft-traditions-behind-fashion/
-  category: leisure
-  image: /assets/images/blog/blog-21.webp
   lang: en
 anti-defection-law-india-explained:
 - slug: tenth-schedule-defection-practice
@@ -73114,6 +73394,31 @@ feluda-film-adaptation-analysis-bn:
   category: leisure
   image: /assets/images/blog/blog-76.webp
   lang: bn
+hubert-de-givenchy-life-and-career:
+- slug: hubert-de-givenchy-legacy-debate
+  title: 'Givenchy''s Standing: Designer, Or Dresser Of One Woman'
+  url: /2018/06/09/hubert-de-givenchy-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-98.webp
+  lang: en
+- slug: hubert-de-givenchy-influence-on-fashion
+  title: 'Givenchy''s Influence: A Client List And A Film Camera'
+  url: /2018/05/23/hubert-de-givenchy-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-37.webp
+  lang: en
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-107.webp
+  lang: en
+- slug: christian-dior-life-and-career
+  title: 'Christian Dior Biography: Ten Years That Remade Paris'
+  url: /2010/09/23/christian-dior-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
+  lang: en
 trump-ceasefire-mediation-reality:
 - slug: us-role-india-pakistan-mediation
   title: US Role India Pakistan Mediation 2025
@@ -73393,6 +73698,31 @@ global-response-nuclear-war-risk:
   category: industry
   image: /assets/images/blog/blog-27.webp
   lang: en
+hubert-de-givenchy-design-style-explained:
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-107.webp
+  lang: en
+- slug: hubert-de-givenchy-legacy-debate
+  title: 'Givenchy''s Standing: Designer, Or Dresser Of One Woman'
+  url: /2018/06/09/hubert-de-givenchy-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-98.webp
+  lang: en
+- slug: coco-chanel-life-and-career
+  title: 'Coco Chanel Biography: The Life She Edited Herself'
+  url: /2011/06/23/coco-chanel-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
 post-sindoor-kashmir-crackdown:
 - slug: post-sindoor-acceleration
   title: Post Sindoor Acceleration 2025 2026
@@ -73567,6 +73897,31 @@ india-trade-suspension-pakistan:
   url: /2012/08/06/ceasefire-aftermath-analysis/
   category: industry
   image: /assets/images/blog/blog-95.webp
+  lang: en
+hubert-de-givenchy-signature-collections:
+- slug: hubert-de-givenchy-influence-on-fashion
+  title: 'Givenchy''s Influence: A Client List And A Film Camera'
+  url: /2018/05/23/hubert-de-givenchy-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-37.webp
+  lang: en
+- slug: hubert-de-givenchy-legacy-debate
+  title: 'Givenchy''s Standing: Designer, Or Dresser Of One Woman'
+  url: /2018/06/09/hubert-de-givenchy-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-98.webp
+  lang: en
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: hubert-de-givenchy-design-style-explained
+  title: 'Givenchy Design Style: Separates, And Why They Worked'
+  url: /2018/04/23/hubert-de-givenchy-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-14.webp
   lang: en
 nuclear-signals-during-conflict:
 - slug: nuclear-powers-at-war-implications
@@ -73743,6 +74098,31 @@ indigenizing-detective-genre-ray-bengali-bn:
   category: leisure
   image: /assets/images/blog/blog-117.webp
   lang: bn
+hubert-de-givenchy-influence-on-fashion:
+- slug: hubert-de-givenchy-legacy-debate
+  title: 'Givenchy''s Standing: Designer, Or Dresser Of One Woman'
+  url: /2018/06/09/hubert-de-givenchy-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-98.webp
+  lang: en
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-107.webp
+  lang: en
+- slug: ralph-lauren-influence-on-fashion
+  title: Ralph Lauren Influence On Fashion, Traced And Tested
+  url: /2026/08/09/ralph-lauren-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-24.webp
+  lang: en
 tcs-ilp-ahmedabad-experience-journey:
 - slug: the-best-birthday-gift
   title: TCS Joining - The Best Birthday Gift
@@ -73967,6 +74347,31 @@ coinbase-and-the-blockchain-revolution:
   url: /2011/09/13/accenture-vs-mckinsey-company-inside-view/
   category: industry
   image: /assets/images/blog/blog-02.webp
+  lang: en
+hubert-de-givenchy-legacy-debate:
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: hubert-de-givenchy-influence-on-fashion
+  title: 'Givenchy''s Influence: A Client List And A Film Camera'
+  url: /2018/05/23/hubert-de-givenchy-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-37.webp
+  lang: en
+- slug: hubert-de-givenchy-signature-collections
+  title: 'Givenchy Collections: The House Catalogue And The Films'
+  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-107.webp
+  lang: en
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
   lang: en
 sensational-sequoia:
 - slug: immersing-in-the-mystery-of-dakota
@@ -100828,12 +101233,6 @@ meta-layoffs-and-hiring-freeze:
   category: industry
   image: /assets/images/blog/blog-99.webp
   lang: en
-- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
-  title: 'Meta Layoffs May 2026: 8000 Jobs Cut, AI Pivot'
-  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
-  category: industry
-  image: /assets/images/blog/blog-90.webp
-  lang: en
 fix-azure-dns-resolution:
 - slug: azure-dns-private-zones-explained
   title: Azure DNS and Private DNS Zones Explained
@@ -110654,12 +111053,6 @@ azure-async-messaging-patterns:
   url: /2022/01/10/azure-app-service-deep-dive/
   category: technology
   image: /assets/images/blog/blog-67.webp
-  lang: en
-- slug: azure-service-bus-deep-dive
-  title: 'Azure Service Bus: The Engineering Deep Dive'
-  url: /2022/03/21/azure-service-bus-deep-dive/
-  category: technology
-  image: /assets/images/blog/blog-45.webp
   lang: en
 gaokao-chemistry-reaction-principles:
 - slug: gaokao-chemistry-organic
@@ -121457,54 +121850,54 @@ best-ai-tools-data-analysis:
   image: /assets/images/blog/blog-05.webp
   lang: en
 ups-layoffs-article:
-- slug: it-sector-layoffs-2026-global-analysis
-  title: 'IT Sector Layoffs 2026: Job Cuts at Tech Companies Analysis'
-  url: /2026/03/28/it-sector-layoffs-2026-global-analysis/
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
   category: industry
-  image: /assets/images/blog/blog-07.webp
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
   lang: en
 - slug: amazon-layoffs-article
-  title: Amazon Layoffs January 2026 Explained in Full
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
   url: /2026/01/28/amazon-layoffs-article/
   category: industry
   image: /assets/images/blog/blog-87.webp
   lang: en
-- slug: oracle-layoffs-article
-  title: 'Oracle Layoffs: Every Round, Severance and What Changed'
-  url: /2026/03/31/oracle-layoffs-article/
-  category: industry
-  image: /assets/images/blog/blog-28.webp
-  lang: en
-- slug: boeing-layoffs
-  title: 'Boeing Layoffs: Every Round, Severance and What Changed'
-  url: /2026/11/21/boeing-layoffs/
-  category: industry
-  image: /assets/images/blog/blog-27.webp
-  lang: en
 amazon-layoffs-article:
-- slug: how-do-freshers-get-jobs-at-amazon
-  title: How do freshers get jobs at Amazon?
-  url: /2022/11/28/how-do-freshers-get-jobs-at-amazon/
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
   category: industry
-  image: /assets/images/blog/blog-10.webp
+  image: /assets/images/blog/blog-21.webp
   lang: en
-- slug: amazon-force
-  title: Amazon force
-  url: /2022/12/08/amazon-force/
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
   category: industry
-  image: /assets/images/blog/blog-87.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
-- slug: amazon-work-from-home-reviews
-  title: Amazon work from home reviews
-  url: /2022/10/21/amazon-work-from-home-reviews/
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
   category: industry
-  image: /assets/images/blog/blog-69.webp
+  image: /assets/images/blog/blog-75.webp
   lang: en
-- slug: is-it-hard-to-apply-at-amazon
-  title: Is it hard to apply at Amazon?
-  url: /2011/12/17/is-it-hard-to-apply-at-amazon/
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
   category: industry
-  image: /assets/images/blog/blog-77.webp
+  image: /assets/images/blog/blog-90.webp
   lang: en
 gaokao-chinese-language-preparation:
 - slug: gaokao-exam-pattern-format
@@ -123023,12 +123416,6 @@ it-sector-layoffs-2026-global-analysis:
   category: industry
   image: /assets/images/blog/blog-27.webp
   lang: en
-- slug: amazon-layoffs-article
-  title: Amazon Layoffs January 2026 Explained in Full
-  url: /2026/01/28/amazon-layoffs-article/
-  category: industry
-  image: /assets/images/blog/blog-87.webp
-  lang: en
 - slug: infosys-mysore-training
   title: 'Infosys Mysore Training: What to Expect'
   url: /2021/07/21/infosys-mysore-training/
@@ -123041,11 +123428,11 @@ it-sector-layoffs-2026-global-analysis:
   category: industry
   image: /assets/images/blog/blog-75.webp
   lang: en
-- slug: ups-layoffs-article
-  title: UPS Layoffs 2026 Explained in Full Detail
-  url: /2026/01/27/ups-layoffs-article/
+- slug: oracle-layoffs-every-question-answered
+  title: Oracle Layoffs 2026 Every Question Answered
+  url: /2026/04/03/oracle-layoffs-every-question-answered/
   category: industry
-  image: /assets/images/blog/blog-02.webp
+  image: /assets/images/blog/blog-32.webp
   lang: en
 - slug: anthropic-role-it-sector-layoffs-2026
   title: Anthropic AI and the IT Layoff Wave in the Global Job Market
@@ -123166,11 +123553,17 @@ oracle-layoffs-article:
   category: industry
   image: /assets/images/blog/blog-55.webp
   lang: en
-- slug: oracle-layoffs-every-question-answered
-  title: Oracle Layoffs 2026 Every Question Answered
-  url: /2026/04/03/oracle-layoffs-every-question-answered/
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
   category: industry
-  image: /assets/images/blog/blog-32.webp
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
   lang: en
 - slug: oracle-layoffs-strategic-analysis
   title: Oracle Layoffs 2026 Strategic Analysis and Industry Fallout
@@ -123179,6 +123572,12 @@ oracle-layoffs-article:
   image: /assets/images/blog/blog-48.webp
   lang: en
 anthropic-role-it-sector-layoffs-2026:
+- slug: it-sector-layoffs-2026-global-analysis
+  title: 'IT Sector Layoffs 2026: Job Cuts at Tech Companies Analysis'
+  url: /2026/03/28/it-sector-layoffs-2026-global-analysis/
+  category: industry
+  image: /assets/images/blog/blog-07.webp
+  lang: en
 - slug: future-covert-ops-technology
   title: Future of Covert Operations Technology
   url: /2019/07/29/future-covert-ops-technology/
@@ -123191,17 +123590,11 @@ anthropic-role-it-sector-layoffs-2026:
   category: industry
   image: /assets/images/blog/blog-107.webp
   lang: en
-- slug: h1b-fee-exemptions-renewals-students
-  title: 'H-1B Fee Exemptions: Renewals and Students'
-  url: /2026/07/25/h1b-fee-exemptions-renewals-students/
+- slug: gap-layoffs
+  title: 'Gap Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/19/gap-layoffs/
   category: industry
-  image: /assets/images/blog/blog-18.webp
-  lang: en
-- slug: h1b-100000-fee-struck-down-ruling
-  title: 'H-1B $100,000 Fee Struck Down: What the Ruling Means'
-  url: /2026/06/08/h1b-100000-fee-struck-down-ruling/
-  category: industry
-  image: /assets/images/blog/blog-104.webp
+  image: /assets/images/blog/blog-13.webp
   lang: en
 oracle-layoffs-strategic-analysis:
 - slug: oracle-layoffs-article
@@ -123222,11 +123615,11 @@ oracle-layoffs-strategic-analysis:
   category: industry
   image: /assets/images/blog/blog-92.webp
   lang: en
-- slug: amazon-layoffs-article
-  title: Amazon Layoffs January 2026 Explained in Full
-  url: /2026/01/28/amazon-layoffs-article/
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
   category: industry
-  image: /assets/images/blog/blog-87.webp
+  image: /assets/images/blog/blog-54.webp
   lang: en
 poland-vs-russia-military-balance:
 - slug: could-russia-defeat-poland-militarily
@@ -123285,23 +123678,23 @@ oracle-layoffs-every-question-answered:
   category: industry
   image: /assets/images/blog/blog-28.webp
   lang: en
-- slug: boeing-layoffs
-  title: 'Boeing Layoffs: Every Round, Severance and What Changed'
-  url: /2026/11/21/boeing-layoffs/
-  category: industry
-  image: /assets/images/blog/blog-27.webp
-  lang: en
-- slug: pepsico-layoffs
-  title: 'PepsiCo Layoffs: Every Round, Severance and What Changed'
-  url: /2026/11/21/pepsico-layoffs/
-  category: industry
-  image: /assets/images/blog/blog-55.webp
-  lang: en
-- slug: oracle-layoffs-strategic-analysis
-  title: Oracle Layoffs 2026 Strategic Analysis and Industry Fallout
-  url: /2026/04/01/oracle-layoffs-strategic-analysis/
+- slug: disney-layoffs
+  title: 'Disney Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/disney-layoffs/
   category: industry
   image: /assets/images/blog/blog-48.webp
+  lang: en
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
   lang: en
 second-quarto-1599-good-quarto:
 - slug: romeo-and-juliet-first-folio-1623
@@ -123785,29 +124178,29 @@ memorial-reconstruction-bad-quarto-myth:
   image: /assets/images/blog/blog-27.webp
   lang: en
 meta-layoffs-may-2026-8000-jobs-cut-ai-pivot:
-- slug: meta-layoffs-and-hiring-freeze
-  title: Meta Layoffs and Hiring Freeze
-  url: /2022/12/24/meta-layoffs-and-hiring-freeze/
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
   category: industry
-  image: /assets/images/blog/blog-111.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
-- slug: meta-layoffs-2022
-  title: Meta Layoffs 2022
-  url: /2014/11/14/meta-layoffs-2022/
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
   category: industry
-  image: /assets/images/blog/blog-43.webp
+  image: /assets/images/blog/blog-87.webp
   lang: en
-- slug: is-meta-going-to-have-layoffs
-  title: Is Meta going to have layoffs?
-  url: /2015/08/20/is-meta-going-to-have-layoffs/
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
   category: industry
-  image: /assets/images/blog/blog-31.webp
+  image: /assets/images/blog/blog-75.webp
   lang: en
-- slug: is-meta-a-good-place-to-work
-  title: Is Meta a good place to work?
-  url: /2014/08/13/is-meta-a-good-place-to-work/
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
   category: industry
-  image: /assets/images/blog/blog-108.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 gatsby-flashback-chronology:
 - slug: gatsby-metaphor-simile
@@ -135655,17 +136048,17 @@ ralph-lauren-design-style-explained:
   category: leisure
   image: /assets/images/blog/blog-117.webp
   lang: en
+- slug: coco-chanel-design-style-explained
+  title: 'Coco Chanel Design Style: A Method Built On Removal'
+  url: /2011/07/09/coco-chanel-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
 - slug: ralph-lauren-life-and-career
   title: 'Ralph Lauren Biography: The Making Of An American Empire'
   url: /2026/06/23/ralph-lauren-life-and-career/
   category: leisure
   image: /assets/images/blog/blog-79.webp
-  lang: en
-- slug: ralph-lauren-legacy-debate
-  title: 'Ralph Lauren: Designer Or Merchant? The Case Both Ways'
-  url: /2026/08/23/ralph-lauren-legacy-debate/
-  category: leisure
-  image: /assets/images/blog/blog-80.webp
   lang: en
 france-vs-morocco-analysis:
 - slug: canada-vs-morocco-analysis
@@ -137199,6 +137592,12 @@ gatsby-vagueness-mystery:
   image: /assets/images/blog/blog-25.webp
   lang: en
 why-media-companies-merge:
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: how-business-development-companies-work
   title: How Business Development Companies Work and What They Hold
   url: /2026/11/12/how-business-development-companies-work/
@@ -137216,12 +137615,6 @@ why-media-companies-merge:
   url: /2020/02/15/competition-act-2002-explained/
   category: industry
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: competition-amendment-act-2023-explained
-  title: 'The Competition Amendment Act 2023: What Changed and When'
-  url: /2020/03/01/competition-amendment-act-2023-explained/
-  category: industry
-  image: /assets/images/blog/blog-113.webp
   lang: en
 how-vote-by-mail-works:
 - slug: how-employment-green-card-sponsorship-works
@@ -138098,17 +138491,17 @@ how-prepackaged-bankruptcy-works:
   category: industry
   image: /assets/images/blog/blog-62.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: insolvency-bankruptcy-code-2016-guide
   title: 'Insolvency and Bankruptcy Code 2016: The Complete Guide'
   url: /2012/04/01/insolvency-bankruptcy-code-2016-guide/
   category: industry
   image: /assets/images/blog/blog-06.webp
-  lang: en
-- slug: dhurandhar-pakistan-reaction-ban
-  title: Pakistan Reaction to Dhurandhar Film
-  url: /2017/07/24/dhurandhar-pakistan-reaction-ban/
-  category: industry
-  image: /assets/images/blog/blog-69.webp
   lang: en
 hazlitt-characters-romeo-and-juliet:
 - slug: coleridge-lectures-romeo-and-juliet
@@ -138729,6 +139122,12 @@ how-corporate-spin-offs-work:
   category: industry
   image: /assets/images/blog/blog-47.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: why-media-companies-merge
   title: 'Why Media Companies Merge: Consolidation Explained'
   url: /2026/10/05/why-media-companies-merge/
@@ -138740,12 +139139,6 @@ how-corporate-spin-offs-work:
   url: /2026/10/22/how-prepackaged-bankruptcy-works/
   category: industry
   image: /assets/images/blog/blog-75.webp
-  lang: en
-- slug: uri-surgical-strikes-new-doctrine
-  title: Uri to Surgical Strikes New Doctrine
-  url: /2019/09/23/uri-surgical-strikes-new-doctrine/
-  category: industry
-  image: /assets/images/blog/blog-20.webp
   lang: en
 nightjar-charge-that-failed-006:
 - slug: nightjar-seal-that-wasnt-011
@@ -139079,6 +139472,12 @@ how-business-development-companies-work:
   category: industry
   image: /assets/images/blog/blog-62.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: why-media-companies-merge
   title: 'Why Media Companies Merge: Consolidation Explained'
   url: /2026/10/05/why-media-companies-merge/
@@ -139090,12 +139489,6 @@ how-business-development-companies-work:
   url: /2006/04/12/ap-classes-for-business-finance/
   category: industry
   image: /assets/images/blog/blog-20.webp
-  lang: en
-- slug: msme-development-act-2006-explained
-  title: The MSME Development Act 2006 and the Forty Five Day Rule
-  url: /2020/04/15/msme-development-act-2006-explained/
-  category: industry
-  image: /assets/images/blog/blog-19.webp
   lang: en
 nightjar-slow-fade-012:
 - slug: nightjar-recovered-and-lost-027
@@ -139229,6 +139622,12 @@ nightjar-carrowmere-run-014:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-she-will-not-come-044
   title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
   url: /2026/12/14/nightjar-she-will-not-come-044/
@@ -139240,12 +139639,6 @@ nightjar-carrowmere-run-014:
   url: /2026/12/10/nightjar-what-it-takes-040/
   category: leisure
   image: /assets/images/blog/blog-29.webp
-  lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
-  category: leisure
-  image: /assets/images/blog/blog-115.webp
   lang: en
 how-cinematography-works:
 - slug: how-production-design-works
@@ -139304,23 +139697,23 @@ how-chapter-7-liquidation-works:
   category: industry
   image: /assets/images/blog/blog-75.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: ibc-implementation-record
   title: 'IBC Implementation Record: Recovery, Delay and Behaviour'
   url: /2012/04/15/ibc-implementation-record/
   category: industry
   image: /assets/images/blog/blog-59.webp
   lang: en
-- slug: us-extraordinary-rendition
-  title: US Extraordinary Rendition Program
-  url: /2019/05/06/us-extraordinary-rendition/
+- slug: how-supply-chain-finance-works
+  title: 'How Supply Chain Finance Works: Credit, Invoices, Cash'
+  url: /2026/12/20/how-supply-chain-finance-works/
   category: industry
-  image: /assets/images/blog/blog-111.webp
-  lang: en
-- slug: insolvency-bankruptcy-code-2016-guide
-  title: 'Insolvency and Bankruptcy Code 2016: The Complete Guide'
-  url: /2012/04/01/insolvency-bankruptcy-code-2016-guide/
-  category: industry
-  image: /assets/images/blog/blog-06.webp
+  image: /assets/images/blog/blog-101.webp
   lang: en
 nightjar-scour-crossing-016:
 - slug: nightjar-paper-origin-023
@@ -139404,6 +139797,12 @@ how-federal-reserve-master-accounts-work:
   image: /assets/images/blog/blog-63.webp
   lang: en
 nightjar-oversight-file-017:
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-one-faction-037
   title: 'Nightjar: One Faction Inside Every Single Member State'
   url: /2026/12/07/nightjar-one-faction-037/
@@ -139421,12 +139820,6 @@ nightjar-oversight-file-017:
   url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
   image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-house-of-quiet-034
-  title: 'Nightjar: The House of Quiet and the Woman Inside It'
-  url: /2026/12/04/nightjar-house-of-quiet-034/
-  category: leisure
-  image: /assets/images/blog/blog-55.webp
   lang: en
 how-government-speech-doctrine-works:
 - slug: how-presidential-removal-power-works
@@ -139503,11 +139896,11 @@ how-optical-discs-work:
   category: technology
   image: /assets/images/blog/blog-15.webp
   lang: en
-- slug: azure-blob-storage-engineering-guide
-  title: 'Azure Blob Storage: The Engineering Guide'
-  url: /2022/05/09/azure-blob-storage-engineering-guide/
+- slug: how-first-transatlantic-wireless-signal-worked
+  title: How the First Transatlantic Wireless Signal Crossed the Sea
+  url: /2026/12/18/how-first-transatlantic-wireless-signal-worked/
   category: technology
-  image: /assets/images/blog/blog-87.webp
+  image: /assets/images/blog/blog-39.webp
   lang: en
 nightjar-living-example-019:
 - slug: nightjar-nine-movements-028
@@ -139622,17 +140015,17 @@ boeing-layoffs:
   category: industry
   image: /assets/images/blog/blog-28.webp
   lang: en
-- slug: oracle-layoffs-every-question-answered
-  title: Oracle Layoffs 2026 Every Question Answered
-  url: /2026/04/03/oracle-layoffs-every-question-answered/
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
   category: industry
-  image: /assets/images/blog/blog-32.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
-- slug: amazon-layoffs-article
-  title: Amazon Layoffs January 2026 Explained in Full
-  url: /2026/01/28/amazon-layoffs-article/
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
   category: industry
-  image: /assets/images/blog/blog-87.webp
+  image: /assets/images/blog/blog-54.webp
   lang: en
 buffer-states-and-great-power-war:
 - slug: what-ukraine-tells-us-about-poland
@@ -139722,17 +140115,17 @@ pepsico-layoffs:
   category: industry
   image: /assets/images/blog/blog-28.webp
   lang: en
-- slug: oracle-layoffs-every-question-answered
-  title: Oracle Layoffs 2026 Every Question Answered
-  url: /2026/04/03/oracle-layoffs-every-question-answered/
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
   category: industry
-  image: /assets/images/blog/blog-32.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
-- slug: amazon-layoffs-article
-  title: Amazon Layoffs January 2026 Explained in Full
-  url: /2026/01/28/amazon-layoffs-article/
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
   category: industry
-  image: /assets/images/blog/blog-87.webp
+  image: /assets/images/blog/blog-54.webp
   lang: en
 how-service-of-process-works:
 - slug: how-government-speech-doctrine-works
@@ -139872,23 +140265,23 @@ how-app-store-commissions-work:
   category: industry
   image: /assets/images/blog/blog-38.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: ap-classes-for-business-finance
   title: AP Classes for Business and Finance Careers
   url: /2006/04/12/ap-classes-for-business-finance/
   category: industry
   image: /assets/images/blog/blog-20.webp
   lang: en
-- slug: warren-buffett-investing-method
-  title: How Warren Buffett Built Berkshire Hathaway by Buying Well
-  url: /2026/12/02/warren-buffett-investing-method/
+- slug: how-supply-chain-finance-works
+  title: 'How Supply Chain Finance Works: Credit, Invoices, Cash'
+  url: /2026/12/20/how-supply-chain-finance-works/
   category: industry
-  image: /assets/images/blog/blog-62.webp
-  lang: en
-- slug: digital-sat-bluebook-app-complete-guide
-  title: 'Bluebook App: The Complete Guide'
-  url: /1996/02/05/digital-sat-bluebook-app-complete-guide/
-  category: industry
-  image: /assets/images/blog/blog-109.webp
+  image: /assets/images/blog/blog-101.webp
   lang: en
 nightjar-lawful-purchase-024:
 - slug: nightjar-courier-not-maker-021
@@ -139953,15 +140346,15 @@ nightjar-unowned-signature-025:
   category: leisure
   image: /assets/images/blog/blog-47.webp
   lang: en
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-teshkar-opening-031
   title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
   url: /2026/12/01/nightjar-teshkar-opening-031/
-  category: leisure
-  image: /assets/images/blog/blog-99.webp
-  lang: en
-- slug: nightjar-processing-floor-045
-  title: 'Nightjar: The Processing Floor Beneath the Water Line'
-  url: /2026/12/15/nightjar-processing-floor-045/
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
@@ -140003,17 +140396,17 @@ nightjar-requisition-chain-026:
   category: leisure
   image: /assets/images/blog/blog-03.webp
   lang: en
+- slug: nightjar-buyers-break-046
+  title: 'Nightjar: The Buyers Break and the Chain Does Not Break'
+  url: /2026/12/18/nightjar-buyers-break-046/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-covering-fire-030
   title: 'Nightjar: Covering Fire for Somebody Else Entirely'
   url: /2026/11/30/nightjar-covering-fire-030/
   category: leisure
   image: /assets/images/blog/blog-56.webp
-  lang: en
-- slug: nightjar-recovered-and-lost-027
-  title: 'Nightjar: Recovered, and Lost Again in the Same Hour'
-  url: /2026/11/27/nightjar-recovered-and-lost-027/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
   lang: en
 granville-barker-preface-analysis:
 - slug: coleridge-lectures-romeo-and-juliet
@@ -140359,17 +140752,17 @@ nightjar-first-solo-032:
   category: leisure
   image: /assets/images/blog/blog-08.webp
   lang: en
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
   category: leisure
   image: /assets/images/blog/blog-29.webp
-  lang: en
-- slug: nightjar-workshop-intact-039
-  title: 'Nightjar: The Workshop That Outlived the Man Himself'
-  url: /2026/12/09/nightjar-workshop-intact-039/
-  category: leisure
-  image: /assets/images/blog/blog-68.webp
   lang: en
 warren-buffett-investing-method:
 - slug: insurance-act-1938-reform-india
@@ -140378,23 +140771,23 @@ warren-buffett-investing-method:
   category: industry
   image: /assets/images/blog/blog-39.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
+- slug: how-supply-chain-finance-works
+  title: 'How Supply Chain Finance Works: Credit, Invoices, Cash'
+  url: /2026/12/20/how-supply-chain-finance-works/
+  category: industry
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: ap-classes-for-business-finance
   title: AP Classes for Business and Finance Careers
   url: /2006/04/12/ap-classes-for-business-finance/
   category: industry
   image: /assets/images/blog/blog-20.webp
-  lang: en
-- slug: irdai-act-1999-explained
-  title: 'The IRDAI Act 1999: India''s Insurance Regulator Explained'
-  url: /2021/02/01/irdai-act-1999-explained/
-  category: industry
-  image: /assets/images/blog/blog-14.webp
-  lang: en
-- slug: how-app-store-commissions-work
-  title: 'How App Store Commissions Work: The Thirty Percent Cut'
-  url: /2026/11/24/how-app-store-commissions-work/
-  category: industry
-  image: /assets/images/blog/blog-82.webp
   lang: en
 how-webhooks-work:
 - slug: how-cascading-failures-work-in-cloud-systems
@@ -140540,11 +140933,11 @@ nightjar-correct-decision-035:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-last-outside-043
-  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
-  url: /2026/12/13/nightjar-last-outside-043/
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
   category: leisure
-  image: /assets/images/blog/blog-109.webp
+  image: /assets/images/blog/blog-46.webp
   lang: en
 how-post-quantum-cryptography-works:
 - slug: how-ransomware-recovery-works
@@ -140572,6 +140965,12 @@ how-post-quantum-cryptography-works:
   image: /assets/images/blog/blog-113.webp
   lang: en
 nightjar-afraid-of-us-036:
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
@@ -140589,12 +140988,6 @@ nightjar-afraid-of-us-036:
   url: /2026/12/01/nightjar-teshkar-opening-031/
   category: leisure
   image: /assets/images/blog/blog-99.webp
-  lang: en
-- slug: nightjar-one-faction-037
-  title: 'Nightjar: One Faction Inside Every Single Member State'
-  url: /2026/12/07/nightjar-one-faction-037/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
   lang: en
 nightjar-one-faction-037:
 - slug: nightjar-last-outside-043
@@ -140620,12 +141013,6 @@ nightjar-one-faction-037:
   url: /2026/12/04/nightjar-house-of-quiet-034/
   category: leisure
   image: /assets/images/blog/blog-55.webp
-  lang: en
-- slug: nightjar-oversight-file-017
-  title: 'Nightjar: The Oversight File With Her Own Name on It'
-  url: /2026/11/17/nightjar-oversight-file-017/
-  category: leisure
-  image: /assets/images/blog/blog-03.webp
   lang: en
 real-models-for-gatsby:
 - slug: james-gatz-before-gatsby
@@ -140665,17 +141052,17 @@ why-winecoff-hotel-fire-was-deadly:
   category: industry
   image: /assets/images/blog/blog-53.webp
   lang: en
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
 - slug: intellectual-property-law-india-guide
   title: 'Intellectual Property Law in India: A Complete Guide'
   url: /2019/08/01/intellectual-property-law-india-guide/
   category: industry
   image: /assets/images/blog/blog-78.webp
-  lang: en
-- slug: ap-sciences-for-pre-med-students
-  title: AP Sciences for Pre-Med Students
-  url: /2007/12/15/ap-sciences-for-pre-med-students/
-  category: industry
-  image: /assets/images/blog/blog-60.webp
   lang: en
 how-chicago-convention-works:
 - slug: dhurandhar-international-release
@@ -140721,11 +141108,11 @@ nightjar-cornered-maker-038:
   category: leisure
   image: /assets/images/blog/blog-68.webp
   lang: en
-- slug: nightjar-recorded-resigned-041
-  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
-  url: /2026/12/11/nightjar-recorded-resigned-041/
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
   category: leisure
-  image: /assets/images/blog/blog-115.webp
+  image: /assets/images/blog/blog-46.webp
   lang: en
 how-nobel-prize-literature-chosen:
 - slug: how-booker-prize-works
@@ -140809,6 +141196,12 @@ nightjar-what-it-takes-040:
   category: leisure
   image: /assets/images/blog/blog-55.webp
   lang: en
+- slug: nightjar-buyers-break-046
+  title: 'Nightjar: The Buyers Break and the Chain Does Not Break'
+  url: /2026/12/18/nightjar-buyers-break-046/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-first-solo-032
   title: 'Nightjar: The First Solo Detail in a Mountain Town'
   url: /2026/12/02/nightjar-first-solo-032/
@@ -140820,18 +141213,6 @@ nightjar-what-it-takes-040:
   url: /2026/12/15/nightjar-processing-floor-045/
   category: leisure
   image: /assets/images/blog/blog-99.webp
-  lang: en
-- slug: nightjar-correct-decision-035
-  title: 'Nightjar: A Correct Decision and the Schedule It Bought'
-  url: /2026/12/05/nightjar-correct-decision-035/
-  category: leisure
-  image: /assets/images/blog/blog-08.webp
-  lang: en
-- slug: nightjar-afraid-of-us-036
-  title: 'Nightjar: The Minister Who Is Afraid of the Wrong People'
-  url: /2026/12/06/nightjar-afraid-of-us-036/
-  category: leisure
-  image: /assets/images/blog/blog-20.webp
   lang: en
 how-video-privacy-protection-act-works:
 - slug: how-implied-causes-of-action-work
@@ -140859,6 +141240,12 @@ how-video-privacy-protection-act-works:
   image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-recorded-resigned-041:
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-teshkar-opening-031
   title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
   url: /2026/12/01/nightjar-teshkar-opening-031/
@@ -140876,12 +141263,6 @@ nightjar-recorded-resigned-041:
   url: /2026/11/20/nightjar-badge-and-burn-020/
   category: leisure
   image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: nightjar-one-faction-037
-  title: 'Nightjar: One Faction Inside Every Single Member State'
-  url: /2026/12/07/nightjar-one-faction-037/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
   lang: en
 russias-gray-zone-war-on-poland:
 - slug: russian-disinformation-aimed-at-poland
@@ -140959,6 +141340,12 @@ how-temporary-protected-status-works:
   image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-forged-registry-042:
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
 - slug: nightjar-last-outside-043
   title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
   url: /2026/12/13/nightjar-last-outside-043/
@@ -140976,12 +141363,6 @@ nightjar-forged-registry-042:
   url: /2026/12/15/nightjar-processing-floor-045/
   category: leisure
   image: /assets/images/blog/blog-99.webp
-  lang: en
-- slug: nightjar-one-faction-037
-  title: 'Nightjar: One Faction Inside Every Single Member State'
-  url: /2026/12/07/nightjar-one-faction-037/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
   lang: en
 nightjar-last-outside-043:
 - slug: nightjar-one-faction-037
@@ -141065,6 +141446,12 @@ nightjar-processing-floor-045:
   category: leisure
   image: /assets/images/blog/blog-29.webp
   lang: en
+- slug: nightjar-buyers-break-046
+  title: 'Nightjar: The Buyers Break and the Chain Does Not Break'
+  url: /2026/12/18/nightjar-buyers-break-046/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-teshkar-opening-031
   title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
   url: /2026/12/01/nightjar-teshkar-opening-031/
@@ -141077,11 +141464,130 @@ nightjar-processing-floor-045:
   category: leisure
   image: /assets/images/blog/blog-108.webp
   lang: en
-- slug: nightjar-last-outside-043
-  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
-  url: /2026/12/13/nightjar-last-outside-043/
-  category: leisure
-  image: /assets/images/blog/blog-109.webp
+adobe-layoffs:
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: qualcomm-layoffs
+  title: 'Qualcomm Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/qualcomm-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-29.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+broadcom-layoffs:
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: adobe-layoffs
+  title: 'Adobe Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/adobe-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-112.webp
+  lang: en
+cisco-layoffs:
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+citigroup-layoffs:
+- slug: pge-layoffs
+  title: 'PG&E Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/pge-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-54.webp
+  lang: en
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+comcast-layoffs:
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
   lang: en
 coppelia-kahn-coming-of-age-verona:
 - slug: harry-levin-form-and-formality
@@ -141107,6 +141613,436 @@ coppelia-kahn-coming-of-age-verona:
   url: /2026/12/11/susan-snyder-comedy-to-tragedy/
   category: leisure
   image: /assets/images/blog/blog-70.webp
+  lang: en
+disney-layoffs:
+- slug: kroger-layoffs
+  title: 'Kroger Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/kroger-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+fedex-layoffs:
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: microsoft-layoffs
+  title: 'Microsoft Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/microsoft-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+ford-layoffs:
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+how-first-transatlantic-wireless-signal-worked:
+- slug: azure-storage-accounts-complete-guide
+  title: 'Azure Storage Accounts: The Complete Guide'
+  url: /2022/01/31/azure-storage-accounts-complete-guide/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
+- slug: how-webhooks-work
+  title: 'How Webhooks Work: The Signed Callback Between Systems'
+  url: /2026/12/03/how-webhooks-work/
+  category: technology
+  image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: azure-service-bus-deep-dive
+  title: 'Azure Service Bus: The Engineering Deep Dive'
+  url: /2022/03/21/azure-service-bus-deep-dive/
+  category: technology
+  image: /assets/images/blog/blog-45.webp
+  lang: en
+- slug: how-data-centers-work
+  title: 'How Data Centers Work: Power, Cooling, and the Internet'
+  url: /2026/10/07/how-data-centers-work/
+  category: technology
+  image: /assets/images/blog/blog-28.webp
+  lang: en
+kroger-layoffs:
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: disney-layoffs
+  title: 'Disney Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/disney-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-48.webp
+  lang: en
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+microsoft-layoffs:
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+mosaic-layoffs:
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: kroger-layoffs
+  title: 'Kroger Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/kroger-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+nightjar-buyers-break-046:
+- slug: nightjar-what-it-takes-040
+  title: 'Nightjar: What the Method Takes and Who It Takes It From'
+  url: /2026/12/10/nightjar-what-it-takes-040/
+  category: leisure
+  image: /assets/images/blog/blog-29.webp
+  lang: en
+- slug: nightjar-processing-floor-045
+  title: 'Nightjar: The Processing Floor Beneath the Water Line'
+  url: /2026/12/15/nightjar-processing-floor-045/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: nightjar-correct-decision-035
+  title: 'Nightjar: A Correct Decision and the Schedule It Bought'
+  url: /2026/12/05/nightjar-correct-decision-035/
+  category: leisure
+  image: /assets/images/blog/blog-08.webp
+  lang: en
+pge-layoffs:
+- slug: disney-layoffs
+  title: 'Disney Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/disney-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-48.webp
+  lang: en
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: amazon-layoffs-article
+  title: 'Amazon Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/28/amazon-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-87.webp
+  lang: en
+- slug: citigroup-layoffs
+  title: 'Citigroup Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/citigroup-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: thor-industries-layoffs
+  title: 'Thor Industries Layoffs: Rounds, Severance and What Changed'
+  url: /2026/12/18/thor-industries-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-78.webp
+  lang: en
+procter-gamble-layoffs:
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: disney-layoffs
+  title: 'Disney Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/disney-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-48.webp
+  lang: en
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: ups-layoffs-article
+  title: 'UPS Layoffs: Every Round, Severance and What Changed'
+  url: /2026/01/27/ups-layoffs-article/
+  category: industry
+  image: /assets/images/blog/blog-02.webp
+  lang: en
+- slug: broadcom-layoffs
+  title: 'Broadcom Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/broadcom-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+qualcomm-layoffs:
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: adobe-layoffs
+  title: 'Adobe Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/adobe-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-112.webp
+  lang: en
+- slug: procter-gamble-layoffs
+  title: 'P&G Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/procter-gamble-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+thor-industries-layoffs:
+- slug: ford-layoffs
+  title: 'Ford Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/ford-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-42.webp
+  lang: en
+- slug: adobe-layoffs
+  title: 'Adobe Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/adobe-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-112.webp
+  lang: en
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+gap-layoffs:
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: kroger-layoffs
+  title: 'Kroger Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/kroger-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-39.webp
+  lang: en
+- slug: comcast-layoffs
+  title: 'Comcast Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/comcast-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-75.webp
+  lang: en
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+how-reverse-acquihire-works:
+- slug: why-media-companies-merge
+  title: 'Why Media Companies Merge: Consolidation Explained'
+  url: /2026/10/05/why-media-companies-merge/
+  category: industry
+  image: /assets/images/blog/blog-32.webp
+  lang: en
+- slug: how-corporate-spin-offs-work
+  title: 'How Corporate Spin-Offs Work: The Mechanics of Splitting'
+  url: /2026/11/06/how-corporate-spin-offs-work/
+  category: industry
+  image: /assets/images/blog/blog-62.webp
+  lang: en
+- slug: how-business-development-companies-work
+  title: How Business Development Companies Work and What They Hold
+  url: /2026/11/12/how-business-development-companies-work/
+  category: industry
+  image: /assets/images/blog/blog-47.webp
+  lang: en
+- slug: competition-amendment-act-2023-explained
+  title: 'The Competition Amendment Act 2023: What Changed and When'
+  url: /2020/03/01/competition-amendment-act-2023-explained/
+  category: industry
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+nightjar-not-him-047:
+- slug: nightjar-recorded-resigned-041
+  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
+  url: /2026/12/11/nightjar-recorded-resigned-041/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+- slug: nightjar-one-faction-037
+  title: 'Nightjar: One Faction Inside Every Single Member State'
+  url: /2026/12/07/nightjar-one-faction-037/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: nightjar-what-it-takes-040
+  title: 'Nightjar: What the Method Takes and Who It Takes It From'
+  url: /2026/12/10/nightjar-what-it-takes-040/
+  category: leisure
+  image: /assets/images/blog/blog-29.webp
+  lang: en
+- slug: nightjar-oversight-file-017
+  title: 'Nightjar: The Oversight File With Her Own Name on It'
+  url: /2026/11/17/nightjar-oversight-file-017/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
+- slug: nightjar-afraid-of-us-036
+  title: 'Nightjar: The Minister Who Is Afraid of the Wrong People'
+  url: /2026/12/06/nightjar-afraid-of-us-036/
+  category: leisure
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+how-supply-chain-finance-works:
+- slug: how-reverse-acquihire-works
+  title: 'How a Reverse Acquihire Works: Buying People, Not Firms'
+  url: /2026/12/19/how-reverse-acquihire-works/
+  category: industry
+  image: /assets/images/blog/blog-76.webp
+  lang: en
+- slug: ap-classes-for-business-finance
+  title: AP Classes for Business and Finance Careers
+  url: /2006/04/12/ap-classes-for-business-finance/
+  category: industry
+  image: /assets/images/blog/blog-20.webp
+  lang: en
+- slug: how-app-store-commissions-work
+  title: 'How App Store Commissions Work: The Thirty Percent Cut'
+  url: /2026/11/24/how-app-store-commissions-work/
+  category: industry
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+- slug: warren-buffett-investing-method
+  title: How Warren Buffett Built Berkshire Hathaway by Buying Well
+  url: /2026/12/02/warren-buffett-investing-method/
+  category: industry
+  image: /assets/images/blog/blog-62.webp
   lang: en
 lost-generation-great-gatsby:
 - slug: zelda-fitzgerald-gatsby

@@ -9,7 +9,7 @@ excerpt: "A catalogue of Givenchy seasonal collections, film wardrobes, public c
 image: "/assets/images/blog/blog-107.webp"
 reading_time: 94
 author: "rachel-foster"
-last_updated: 2018-05-09
+last_updated: 2026-12-21
 lang: en
 ---
 ---

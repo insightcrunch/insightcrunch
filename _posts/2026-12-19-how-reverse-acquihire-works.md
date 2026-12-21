@@ -9,7 +9,7 @@ excerpt: "A reverse acquihire acquires a firm in substance: the license that mov
 image: "/assets/images/blog/blog-76.webp"
 reading_time: 64
 author: "benjamin-scott"
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 lang: en
 ---
 ## The Deal That Buys Everything Except the Company

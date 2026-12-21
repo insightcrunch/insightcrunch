@@ -9,10 +9,9 @@ excerpt: "Three months after a death, with only obituaries in print, the case fo
 image: "/assets/images/blog/blog-98.webp"
 reading_time: 99
 author: "diana-patel"
-last_updated: 2018-06-09
+last_updated: 2026-12-21
 lang: en
 ---
-
 ---
 ## A judgement made in 1968
 

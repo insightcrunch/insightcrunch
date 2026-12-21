@@ -9,11 +9,10 @@ excerpt: "A construction account of removal in tailored dress: absent canvas, re
 image: "/assets/images/blog/blog-103.webp"
 reading_time: 95
 author: "chloe-martin"
-last_updated: 2011-07-09
+last_updated: 2026-12-21
 lang: en
 
 ---
-
 ---
 ## A jacket with nothing holding it up
 

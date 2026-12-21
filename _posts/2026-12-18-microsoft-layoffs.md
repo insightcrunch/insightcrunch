@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-113.webp"
 reading_time: 86
 author: "kevin-reeves"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Microsoft from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Microsoft separations work: how notice is given in the company's home state of Washington and beyond, what severance has been documented round by round, how equity and health coverage have been treated, what the WARN Act filings show site by site, and how the company's subsidiaries — LinkedIn above all, and the gaming business assembled around Xbox, ZeniMax and Activision Blizzard — run reductions of their own inside the parent company's record. Event coverage ages quickly and scatters across chief-executive memos, subsidiary letters, earnings calls and state notice registers; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Microsoft Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-113.webp)

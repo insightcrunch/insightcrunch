@@ -9,7 +9,7 @@ excerpt: "The first transatlantic wireless signal crossed an ocean as three Mors
 image: "/assets/images/blog/blog-39.webp"
 reading_time: 64
 author: "marcus-hall"
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 lang: en
 ---
 ## Three Dots on a Winter Hill

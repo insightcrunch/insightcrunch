@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-48.webp"
 reading_time: 86
 author: "david-thornton"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at The Walt Disney Company from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Disney separations work: a severance plan the company files with its securities regulators and pays by rank and years of service, a workforce in which more than half of all employees are covered by collective bargaining agreements, a guild system that runs its own dismissal-pay schedules alongside the company plan, and a state notice record that captures only fragments of rounds the company announces in a single sentence. Event coverage ages quickly and scatters across earnings calls, trade publications and state registers; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Disney Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-48.webp)

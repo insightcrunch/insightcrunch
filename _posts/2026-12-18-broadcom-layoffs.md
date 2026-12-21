@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-55.webp"
 reading_time: 85
 author: "david-thornton"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Broadcom from 2022 onward in one place, and it is updated each time the company runs another one. Broadcom is the programme's clearest case of a company whose layoff history cannot be read from its own announcements, because the company almost never announces one. It publishes no layoff totals, confirms headcount reductions only in the aggregate language of securities filings, and lets the legal machinery of notice do the disclosing instead. What exists on the public record is therefore a documentary trail of a particular kind: state WARN notices filed site by site, a restructuring charge in the accounts that grew quarter by quarter until the company declared the work substantially complete, and a merger agreement that fixed the severance floor for the acquired workforce for exactly twelve months and then let it lapse. This tracker is built from those documents. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Broadcom separations work.
 
 ![Broadcom Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-55.webp)

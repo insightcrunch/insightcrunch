@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-42.webp"
 reading_time: 86
 author: "william-knight"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Ford Motor Company from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Ford separations work: how a workforce divided between unionised American plants, salaried engineering ranks and German works-council factories is reduced through three entirely different legal and contractual systems, what notice each system forces into the open, how severance has been documented where it has been documented at all, and how the largest American carmaker by revenue spent five years first building an electric-vehicle workforce and then methodically unbuilding parts of it. Event coverage ages quickly and scatters across securities filings, works-council consultations and plant-gate reporting; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Ford Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-42.webp)

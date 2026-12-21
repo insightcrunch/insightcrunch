@@ -9,7 +9,7 @@ excerpt: "A white cotton blouse, four skirts and no single silhouette: how Given
 image: "/assets/images/blog/blog-14.webp"
 reading_time: 96
 author: "diana-patel"
-last_updated: 2018-04-23
+last_updated: 2026-12-21
 lang: en
 ---
 ---

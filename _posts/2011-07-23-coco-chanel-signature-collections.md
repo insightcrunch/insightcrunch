@@ -9,7 +9,7 @@ excerpt: "A catalogue of famous Chanel garments by type, covering the black dres
 image: "/assets/images/blog/blog-92.webp"
 reading_time: 89
 author: "amanda-ross"
-last_updated: 2011-07-23
+last_updated: 2026-12-21
 lang: en
 ---
 ---

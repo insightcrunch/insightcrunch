@@ -9,7 +9,7 @@ excerpt: "Inside a Dior jacket, boning, padding and stiff canvas held a shape th
 image: "/assets/images/blog/blog-64.webp"
 reading_time: 98
 author: "rachel-foster"
-last_updated: 2010-10-09
+last_updated: 2026-12-21
 lang: en
 ---
 A conservator turns a jacket from 1947 lining side outward and the famous outline vanishes. In its place sits a piece of quiet engineering. A boned foundation layer is stitched into the lining, holding a curve that the outer cloth merely covers. A shaped pad sits at the hip, built up from layered wadding and covered in a plain fabric that no client ever saw. Stiffened canvas runs across the front panels, giving the cloth a firmness that the silk surface does not possess on its own. Seams that looked decorative from outside turn out to be structural, anchoring one layer to another so the whole assembly holds together under its own weight.

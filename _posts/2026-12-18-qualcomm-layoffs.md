@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-29.webp"
 reading_time: 86
 author: "gregory-marsh"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at Qualcomm from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Qualcomm separations work: how a fabless chip designer headquartered on a single San Diego campus documents its reductions in state filings rather than in press releases, what its securities filings reveal about severance through the restructuring charges it books, how notice is timed against the California statute that forces the paperwork into the open, and how a workforce can be cut in round after round while the company's own headcount total, lifted by acquisitions and by hiring in growth businesses, ends the period higher than it began. Event coverage ages quickly and scatters across state notice lists and annual reports; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Qualcomm Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-29.webp)

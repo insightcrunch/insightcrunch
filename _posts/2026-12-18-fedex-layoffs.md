@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-21.webp"
 reading_time: 86
 author: "nathan-cole"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at FedEx from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how FedEx separations work: how a company of more than half a million full- and part-time workers announces reductions, what the WARN Act and its state counterparts force into the open, how severance has been documented where it has been documented at all, and how a delivery network built twice, once for air express and once for ground, is being rebuilt once, with the surplus stations of the doubled network closing in a long sequence of state filings. Event coverage ages quickly and scatters across fifty state notice registers, two securities filings and the trade press of the freight industry; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![FedEx Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-21.webp)

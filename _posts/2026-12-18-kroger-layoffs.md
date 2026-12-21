@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-39.webp"
 reading_time: 86
 author: "david-thornton"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at The Kroger Co. from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Kroger separations work: how a grocery workforce of more than four hundred thousand people, most of them working in stores under collective bargaining agreements, is reduced at the margins rather than at the centre, what the WARN Act notices filed banner by banner and state by state reveal about store and fulfilment closures, how severance has been documented in the one round where the company's own filing prices it, and how a failed merger, a chief executive's abrupt resignation and an abandoned automation network each produced their own distinct species of job cut. Event coverage ages quickly and scatters across state notice lists, trade publications and earnings filings; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Kroger Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-39.webp)

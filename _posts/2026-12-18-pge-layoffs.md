@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-54.webp"
 reading_time: 86
 author: "david-thornton"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
-
 This page tracks every layoff round at PG&E from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how PG&E separations work: how a union contract negotiated inside a bankruptcy case barred involuntary layoffs of represented employees for half a decade and channelled every reduction the company made in those years into voluntary, contractual and unrepresented routes, what the severance formula in the physical bargaining agreement actually pays, how the California WARN record captures a statewide reduction as sixty-five one-site notices filed a day after their own effective date, and how a workforce can grow by three thousand people across a period in which the company also ran the only two reduction programmes in its modern record that meet this tracker's evidence standard. Event coverage ages quickly and scatters across state notice lists, earnings footnotes and union contract summaries; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![PG&E Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-54.webp)
