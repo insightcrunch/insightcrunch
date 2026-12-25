@@ -9,7 +9,7 @@ excerpt: "Innocence and experience in Great Gatsby is the novel's hidden spine, 
 image: "/assets/images/blog/blog-79.webp"
 reading_time: 47
 author: "rachel-foster"
-last_updated: 2026-08-17
+last_updated: 2026-12-25
 lang: en
 ---
 ## The Disenchantment at the Heart of the Novel
