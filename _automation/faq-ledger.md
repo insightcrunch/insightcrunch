@@ -1595,6 +1595,28 @@ accord-session-span-two-year | nightjar-not-him-047 | Why does a Session of the 
 assign-bodi-carrowmere-committee-meet-room-there | nightjar-not-him-047 | How are committee rooms at Carrowmere assigned to bodies meeting there?
 agenda-item-title | nightjar-not-him-047 | What does a title on an agenda item do?
 
+### nightjar-deliberate-loss-048
+destruction-melora-procedure-schedul-used | nightjar-deliberate-loss-048 | What is the scheduled destruction procedure used in Melora?
+fifty-operate-record-rule-seal-year | nightjar-deliberate-loss-048 | How do sealed records and the fifty year rule operate?
+office-officer-right-witnes | nightjar-deliberate-loss-048 | What are the witness rights of an officer of the Office?
+all-hold-material-paper-weight-worst | nightjar-deliberate-loss-048 | Why does paper hold weight worst of all materials?
+accord-require-unanimity-vote | nightjar-deliberate-loss-048 | What does unanimity require in a vote of the Accord?
+be-before-carri-destruction-must-out-photograph | nightjar-deliberate-loss-048 | Why must a destruction be photographed before it is carried out?
+between-destruction-difference-order-vote | nightjar-deliberate-loss-048 | What is the difference between destruction by vote and destruction by order?
+after-ash-destruction-happen-remain-schedul | nightjar-deliberate-loss-048 | What happens to the ash and remains after a scheduled destruction?
+destruction-dur-duti-registrar-schedul | nightjar-deliberate-loss-048 | What are the duties of a registrar during a scheduled destruction?
+dur-gallery-observe-open-proceed | nightjar-deliberate-loss-048 | Who may observe from the gallery during an open proceeding?
+after-delegation-proceed-report-treat | nightjar-deliberate-loss-048 | How are reports by delegations after a proceeding treated?
+dur-effect-proceed-remain-silent-witnes | nightjar-deliberate-loss-048 | What is the effect of a witness remaining silent during a proceeding?
+between-copy-difference-instrument | nightjar-deliberate-loss-048 | What is the difference between an instrument and a copy of an instrument?
+calculat-limit-remainder-right-time | nightjar-deliberate-loss-048 | How is the remainder of a time limited right calculated?
+chamber-custody-transferr | nightjar-deliberate-loss-048 | What is chamber custody and how is it transferred?
+circulation-establish-minut | nightjar-deliberate-loss-048 | What does circulation of minutes establish?
+apply-expir-open-record-seal-term | nightjar-deliberate-loss-048 | Who may apply to open a sealed record when its term expires?
+after-attestation-destruction-file-open-witnes | nightjar-deliberate-loss-048 | What attestation does a witness file after an open destruction?
+destruction-dur-interval-last-long-photographic | nightjar-deliberate-loss-048 | How long may a photographic interval last during a destruction?
+differently-formal-gallery-observer-record-witness | nightjar-deliberate-loss-048 | Why are gallery observers and formal witnesses recorded differently?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

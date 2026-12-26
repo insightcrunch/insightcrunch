@@ -528,6 +528,12 @@ rewritten.
 
 047 Oram Beil is secretary to that committee and keeper of its agendas. He numbers the items, leaves item four without a title because it has never had one, and read Mira Kovac's finding back to the committee when she filed it.
 
+048 The founding instrument that created item four was destroyed at Melora by the unanimous public vote of the body that made it, in daylight, after Mira Kovac read it for ninety seconds during the registrar's photography. Its photographic record survives and is sealed for fifty years from the day of destruction.
+
+048 Ilde Mor is the registrar at Melora charged with scheduled destructions. She lays out an instrument sheet by sheet and seal by seal, photographs it for the record, and attests the destruction. No rule of her office requires her, or anyone, to read the document.
+
+048 A scheduled destruction in Melora runs in seven signed steps, from identification to the sealing of the photographic record. The record of a destroyed instrument is sealed for fifty years, beyond the lifetime of anyone who sat in the chamber.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

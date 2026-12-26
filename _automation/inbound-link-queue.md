@@ -462,3 +462,7 @@
 ## how-supply-chain-finance-works
 - _posts/2026-12-19-how-reverse-acquihire-works.md - could carry: "A large buyer can also lend its credit standing down its supply chain, as supply chain finance shows when an approved invoice lets a small supplier borrow at the buyer rate rather than its own."
 - _posts/2025-03-29-ai-for-supply-chain.md - could carry: "The invoice data a supply chain generates also feeds the financing of the chain itself, since an approved payable on a programme platform becomes the asset that pays the supplier early."
+
+## nightjar-deliberate-loss-048
+- _posts/2026-11-27-nightjar-recovered-and-lost-027.md - could carry: "The object that would name the chain was destroyed during its recovery; a later object, the founding instrument itself, was recovered only to be destroyed openly by unanimous vote at Melora, its record sealed for fifty years. For that destruction, see the object the Accord destroyed by itself."
+- _posts/2026-12-19-nightjar-not-him-047.md - could carry: "Item four, named aloud in the committee room as the authorisation oversight required a name for, had been created by a founding instrument kept at Melora; the Accord destroyed that instrument by unanimous vote and sealed its photographic record for fifty years. For the destruction, see the object the Accord destroyed by itself."
