@@ -6,13 +6,15 @@ date: 2026-12-26
 categories: ["Industry"]
 tags: ["abbvie", "abbvie layoffs", "layoffs", "severance", "warn-act", "allergan"]
 excerpt: "This tracker records every AbbVie layoff round in one place: the roles cut, the severance and notice machinery, the WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-80.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "nathan-cole"
 lang: en
 last_updated: 2026-12-26
 ---
 This page tracks every layoff round at AbbVie from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how AbbVie separations work: a company that almost never announces a workforce total, whose reductions surface instead in state WARN filings, in restructuring charges buried in annual reports, and in the slow contraction of sites it inherited from the largest acquisition in its history. Event coverage of pharmaceutical layoffs ages quickly and scatters across state notice lists and trade publications; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![AbbVie Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-80.webp)
 
 
 A tracker for a company with a one-row table may look like a disproportionate instrument, and the disproportion is deliberate, because the instrument's purpose is prospective as much as retrospective. AbbVie's December 2026 notices were found by a watch that reads filings rather than headlines, in a week when no announcement existed to be reported; without a standing page, the signal would have been a line in a log, and the four filed rounds that precede it would have stayed scattered across a state database, two subsidiary names and three years of trade coverage. The page assembles them once, under rules stated in advance, so that the next signal, whenever it comes and at whatever size, lands on a record that already knows how to receive it: which name it was filed under, which campus it belongs to, what the floor does with it, and what would promote it to the table. Companies that announce programmes can be tracked from their announcements. Companies that file can only be tracked by instruments built for filings, and AbbVie is the programme's clearest case of the second kind.
