@@ -6,15 +6,15 @@ date: 2026-12-25
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "The founding instrument that created item four is read for ninety seconds in Melora, then destroyed by unanimous vote, its record sealed for fifty years."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-21.webp"
 reading_time: 104
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-12-25
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Object the Accord Destroyed By Itself - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Object the Accord Destroyed By Itself - Insight Crunch](/assets/images/blog/blog-21.webp)
 
 The chamber in Melora smells of cold stone and warm dust before it smells of anything else, and Ilde Mor registers the order of it the way she registers every order, without deciding to. Stone first, because the walls have held the night in them and give it back slowly through the morning, a clean mineral cold that sits at the back of the throat. Dust second, because the light from the high narrow windows falls in broad still bands across the long table and lifts nothing, and the dust is in the light all the same, visible and unmoving, the dust of paper kept for longer than any keeper now living has served. Beneath those two there is lamp oil from the lamps trimmed for a sitting that will be held by daylight, and the faint sour breath of the photographic chemicals waiting in their covered trays at the side bench, and the smell of her own gloves, leather warmed by her hands, and beneath everything the green smell of the river below the city coming up through vents cut when the chamber was built for a purpose nobody in her office still pretends to remember in detail.
 
