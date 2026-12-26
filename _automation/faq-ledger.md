@@ -2822,3 +2822,27 @@ buyer-fail-financ-happen-if-invoic-while | how-supply-chain-finance-works | What
 chain-finance-regulator-supply-worry | how-supply-chain-finance-works | Why do regulators worry about supply chain finance?
 affect-borrow-chain-credit-finance-rat-supplier-supply | how-supply-chain-finance-works | How does supply chain finance affect a supplier credit rating or borrowing?
 before-check-join-programme-supplier | how-supply-chain-finance-works | What should a supplier check before joining a programme?
+
+## history-khaemwaset
+
+### khaemwaset-first-egyptologist
+call-egyptologist-first-he-khaemwaset | khaemwaset-first-egyptologist | Who was Khaemwaset and why is he called the first Egyptologist?
+beyond-khaemwaset-monument-restore-saqqara | khaemwaset-first-egyptologist | What monuments did Khaemwaset restore at Saqqara and beyond?
+khaemwaset-old-pyramid-restor-them | khaemwaset-first-egyptologist | How old were the pyramids when Khaemwaset restored them?
+inscription-one-restoration-say-typically | khaemwaset-first-egyptologist | What is a restoration inscription and what does one typically say?
+actually-high-memphi-priest-ptah | khaemwaset-first-egyptologist | What did the high priest of Ptah at Memphis actually do?
+change-khaemwaset-serapeum-under | khaemwaset-first-egyptologist | How did the Serapeum change under Khaemwaset?
+distort-historical-prince-setne-tal-they | khaemwaset-first-egyptologist | What are the Setne tales and how do they distort the historical prince?
+any-book-khaemwaset-survive-treatis-write | khaemwaset-first-egyptologist | Did Khaemwaset write any books or treatises that survive?
+his-know-really-restoration-scholar-work | khaemwaset-first-egyptologist | How do scholars know which restorations were really his work?
+1851-auguste-find-mariette-serapeum | khaemwaset-first-egyptologist | What did Auguste Mariette find in the Serapeum in 1851?
+ii-khaemwaset-merneptah-ramess-relat | khaemwaset-first-egyptologist | How was Khaemwaset related to Ramesses II and Merneptah?
+body-happen-khaemwaset-tomb | khaemwaset-first-egyptologist | What happened to the body and tomb of Khaemwaset?
+care-dead-egyptian-king-nam-preserv-priest | khaemwaset-first-egyptologist | Why did Egyptian priests care about preserving the names of dead kings?
+accurate-builder-his-identification-inscription-pyramid | khaemwaset-first-egyptologist | How accurate were the identifications of pyramid builders in his inscriptions?
+call-criticism-egyptologist-khaemwaset-strongest | khaemwaset-first-egyptologist | What is the strongest criticism of calling Khaemwaset an Egyptologist?
+antiquarian-babylon-compare-early-khaemwaset-nabonidu | khaemwaset-first-egyptologist | How does Khaemwaset compare with Nabonidus of Babylon as an early antiquarian?
+festival-play-programme-restoration-role-sed | khaemwaset-first-egyptologist | What role did the sed festival play in the restoration programme?
+apis-bull-bury-khaemwaset-many | khaemwaset-first-egyptologist | How many Apis bulls did Khaemwaset bury and when?
+his-historian-life-reconstruct-sourc-use-work | khaemwaset-first-egyptologist | What sources do historians use to reconstruct his life and work?
+conservation-egyptology-khaemwaset-matter-still | khaemwaset-first-egyptologist | Why does Khaemwaset still matter to Egyptology and conservation?

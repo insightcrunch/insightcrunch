@@ -466,3 +466,7 @@
 ## nightjar-deliberate-loss-048
 - _posts/2026-11-27-nightjar-recovered-and-lost-027.md - could carry: "The object that would name the chain was destroyed during its recovery; a later object, the founding instrument itself, was recovered only to be destroyed openly by unanimous vote at Melora, its record sealed for fifty years. For that destruction, see the object the Accord destroyed by itself."
 - _posts/2026-12-19-nightjar-not-him-047.md - could carry: "Item four, named aloud in the committee room as the authorisation oversight required a name for, had been created by a founding instrument kept at Melora; the Accord destroyed that instrument by unanimous vote and sealed its photographic record for fifty years. For the destruction, see the object the Accord destroyed by itself."
+
+## khaemwaset-first-egyptologist
+- _posts/2005-02-01-ramesses-ii-greatest-pharaoh.md - could carry: "Among the king's many sons, one turned from the monuments his father raised to the far older monuments of other kings, restoring their names at Saqqara; for that work, see the prince called the first Egyptologist."
+- _posts/2000-07-01-abydos-first-royal-tombs-of-egypt.md - could carry: "The care of ancient royal tombs did not end with their builders: more than a thousand years after the first royal tombs, a Ramesside prince made the identification and repair of old royal monuments a priestly programme of its own."
