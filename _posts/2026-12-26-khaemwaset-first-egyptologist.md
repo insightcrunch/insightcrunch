@@ -6,17 +6,17 @@ date: 2026-12-26
 categories: ["Industry"]
 tags: ["ancient-egypt", "khaemwaset", "ramesses-ii", "saqqara", "monument-restoration", "egyptology"]
 excerpt: "Khaemwaset, the first Egyptologist in the old phrase, restored pyramids a thousand years old and signed each repair back to its builder in carved stone."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-12.webp"
 reading_time: 68
-author: "Insight Crunch Team"
+author: "david-thornton"
 last_updated: 2026-12-26
+lang: en
 ---
-
 Khaemwaset earned the name of first Egyptologist not by studying Egypt from outside but by treating its oldest monuments as a record that had to be identified, repaired and signed back to their makers, and the surviving inscriptions show a working priest performing that identification as an act of cult, craft administration and dynastic memory at once. The prince was a fourth son of Ramesses II, born about 1281 BCE to Queen Isetnofret, and he spent his career at Memphis, where pyramids raised a millennium before his birth stood within sight of his temple.
 
 The claim rests on stone rather than on sentiment. On pyramid after pyramid at Saqqara, Abusir, Giza and Dahshur, work gangs under his direction cleared sand, reset masonry and carved a formal notice giving the name of the original builder, the name of the reigning king and the fact of the renewal. Kenneth Kitchen called the longest of those notices, on the southern face of the pyramid of Unas, the biggest museum label in the world, and the joke holds a serious point: a label identifies an object, names its maker and helps a later viewer read what stands before them.
 
-![Khaemwaset restoration inscriptions at Saqqara and the Serapeum galleries - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Khaemwaset restoration inscriptions at Saqqara and the Serapeum galleries - Insight Crunch](/assets/images/blog/blog-12.webp)
 
 Nothing in that work required a prince to leave Memphis at all. The office Khaemwaset held, high priest of Ptah, gave him craftsmen, quarries, scribes and a theological reason to care about old sacred buildings, while his father gave him a court culture that measured legitimacy against deep antiquity. The surviving record, read closely, separates the documented programme from the legend that later grew around the same man, a magician in popular tales who hunted forbidden books inside tombs he had, in life, been busy repairing.
 
