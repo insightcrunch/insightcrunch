@@ -5,27 +5,18 @@ page_title: "Best Singles Events in San Francisco (Updated Weekly): Speed Dating
 date: 2026-10-14
 categories: ["Leisure"]
 tags: ["singles-events", "dating-events", "speed-dating", "singles-mixers", "nightlife", "san-francisco"]
-excerpt: "Twenty verified singles events in San Francisco for December 7 to 20, 2026: speed dating, museum nights, salsa socials and a queer speed dating night in SF."
+excerpt: "Twenty verified singles events in San Francisco for December 21, 2026 to January 3, 2027: speed dating, salsa nights, Nutcracker and a New Year dinner."
 image: "/assets/images/blog/blog-114.webp"
-reading_time: 73
+reading_time: 69
 author: "amanda-ross"
-last_updated: 2026-12-06
+last_updated: 2026-12-20
 lang: en
 ---
 ## Singles Events in San Francisco: The Next Two Weeks
+San Francisco's best singles scene hides inside its museums and bars, but this fortnight it hides somewhere else as well: inside the holiday itself. If you are searching for singles events in San Francisco, speed dating in San Francisco, or where to meet singles in SF between Christmas and the New Year, start here, and start with an honest warning this edition verified rather than assumed: the city's two famous Thursday museum nights are both dark in this window. NightLife at the California Academy of Sciences is on a holiday break until January 14, 2027, and the Exploratorium has no After Dark on December 24, so neither appears below; any guide that lists them for these dates has not checked. What replaces them is a dating calendar with real depth. Wednesday, December 23 doubles up, a wine lovers' speed date on Geary Street and CitySwoon in the Marina. Sunday, December 27 pairs MyCheekyDate at The Jay with Lindy in the Park and the Sunday soul skate. CitySwoon's pre-NYE night in Telegraph Hill holds December 29, the 40s/50s New Years speed dating fills ERIA on December 30, and New Year's Eve itself offers both a 6:00 PM speed dating edition that ends by 8:00 PM and a hosted singles dinner. The window closes with the year's first speed dating on Saturday, January 2, 2027.
 
-San Francisco's best singles scene hides inside its museums and bars, and this fortnight it runs deep into the holiday season. The Exploratorium stages two Thursday late nights in the window, the phone-free Unplug and Play on December 10 and a Solstice celebration on December 17, the California Academy of Sciences answers on December 10 with a NightLife built around insects, and around them sits a full calendar of speed dating in San Francisco: a Timeleft singles dinner in the Marina on December 8, a Merry Speed Dating edition on December 9, CitySwoon editions in the Castro on December 10 and the Mission on December 16, a Christmas speed dating night in the Haight on December 11, three separate dating rooms on Saturday, December 12, a wine lovers' speed date on December 17 and a lesbian, bi, trans and queer speed dating night in the Mission on December 19. If you are searching for singles events in San Francisco or where to meet singles in SF, start here.
-
-![Singles events in San Francisco - Insight Crunch](/assets/images/blog/blog-114.webp)
-
-**This edition covers Monday, December 7 to Sunday, December 20, 2026.** The list is refreshed every Sunday with a new rolling two-week window, so expired events disappear and new ones take their place. Every event below is labeled: a **Singles event** exists to help you meet a partner, while a **Singles-friendly** event is a social night where arriving alone is normal and conversation is easy. Audience labels (age ranges, LGBTQ+ and more) come straight from each organizer's listing. Prices and times are as listed by the organizer; check the event page before you go, because popular speed dating nights sell out one gender's tickets first. A note on the calendar: Hanukkah runs from Friday, December 4 to Saturday, December 12, so its closing nights fall inside this window, and Let's Glow SF lights up downtown through December 13.
-
-Twenty events is a lot to choose from, so think about what kind of single you are this fortnight. If you want introductions handed to you on a schedule, the speed dating block is your friend: ten dating events, from a Marina dinner table to a Castro bar to a Haight pub, covering age bands from 24 to 52, plus a hotel lounge edition for 29-to-42 and a queer speed dating night that closes the window. If you would rather meet people sideways, the museum nights, the Monday salsa series, the Thursday bachata party, two big Space 550 dance nights and the Sunday swing dancing and soul skate all let a conversation start with the room instead of with your job title. And if you want the fortnight's biggest free room, Let's Glow SF fills downtown with projection art and walking crowds through December 13, free throughout.
-
-The calendar sorts itself into three lanes. The first is direct dating: the speed dating nights, the singles dinner and the free mixer, where everyone present is single and looking. The second is chemistry by activity: the bachata party, Dance Fridays, the SALSON holiday party, the swing dancing in the park and the soul skate, where a partner is a possible outcome rather than the stated agenda. The third is scene-building: the museum nights, the downtown light festival and the Monday salsa institution, big recurring gatherings where the real prize is becoming part of a crowd. A good fortnight uses all three lanes, because the person you meet in lane three often becomes the person you are glad to see again in lane one.
-
-Do not try to attend everything. Pick two or three events that match your energy, book the ticketed ones early, and treat each as a complete night out rather than a pass-or-fail exam. San Francisco rewards regulars: the same faces cycle through the same Thursday museum nights and weekly socials, and the second time you see someone is often when the real conversation happens. The sections after the listings go deeper on the local scene, neighborhood by neighborhood, plus practical guides to succeeding at these formats and handling the nights that do not go your way. First, the events themselves.
-
+Every event below was checked for this window on a listing actually retrieved for this edition. Where a listing did not publish a time, venue or price, this guide says not listed rather than guessing. Holiday closures are stated where they fall: Winter Walk closes at 5:00 PM on Christmas Eve and stays closed on Christmas Day, the Union Square rink closes early at 9:30 PM on December 31, and Dance Fridays' January 1 listing should be confirmed against the organizer's schedule, as its 2027 grand reopening follows on January 8.
+**This edition covers Monday, December 21, 2026 to Sunday, January 3, 2027.** The list is refreshed every Sunday with a new rolling two-week window, so expired events disappear and new ones take their place. In short, the window runs Monday, December 21 to Sunday, January 3, 2027.
 ## How Dating Works in San Francisco
 
 San Francisco is a city of newcomers who arrived for work and stayed for the views, and its dating scene carries that signature. A large share of the single population moved here in their twenties or thirties, which means many people are building a social life and a dating life at the same time, from the same small set of rooms. That is an advantage for anyone willing to show up in person: the stranger next to you at a museum night is quite likely in the same boat, recently arrived or recently single, and quietly hoping someone starts a conversation.
@@ -48,294 +39,239 @@ One more local truth: this is a city that socializes through institutions. The E
 
 | Event | Date | Type | Cost |
 |---|---|---|---|
-| Timeleft Singles Dinner in San Francisco (Marina) | Tue, Dec 8 | Singles event | $19.99 |
-| Merry Speed Dating SF, Ages 25-39 | Wed, Dec 9 | Singles event | $28.52–$33.85 |
-| Smart Speed Dating in the Castro, Ages 38-52 (CitySwoon) | Thu, Dec 10 | Singles event | $39 |
-| Sparks Under the Lights: Christmas Speed Dating, Ages 30-50 | Fri, Dec 11 | Singles event | $25 |
-| San Francisco Speed Dating — Ages 24-39 (DateFaster) | Sat, Dec 12 | Singles event | $12.50–$65.86 |
+| SF Wine Lovers Speed Date - Millennials and Gen Z | Wednesday, December 23 | Singles event | not listed |
+| Speed Dating @ Rick & Roxy's, Ages 40-55 (CitySwoon) | Wednesday, December 23 | Singles event | $39 |
+| San Francisco Dating Event for Singles 32-46 (MyCheekyDate) | Sunday, December 27 | Singles event | $32.95 early bird, then $36 (plus fees) |
+| Single Skaters Mingle Mixer | Tuesday, December 29 | Singles event | not listed |
+| Pre-NYE Date Night in Telegraph Hill, Ages 35-49 (CitySwoon) | Tuesday, December 29 | Singles event | $39 |
 
 ## Singles Events in San Francisco (Dating Events and Mixers)
-
-### 1. Timeleft Singles Dinner in San Francisco (Marina)
-
-**When:** Tuesday, December 8, 2026, 7:00 PM · **Where:** Marina District, San Francisco (restaurant revealed in the app before the evening) · **Cost:** $19.99
-**Type:** Singles event · **Good for:** All singles
-
-Timeleft's singles dinner is the anti-speed-date: instead of five-minute rotations, you share a whole dinner with a small table of singles, balanced between men and women and grouped by age band, at a restaurant the organizer books in the Marina. The organizer's San Francisco singles page lists Tuesday, December 8 at 7:00 PM as the next date, with a further edition on Tuesday, December 15, and everyone at the table booked a singles event. Nobody can message you one-to-one before you meet, and the venue address appears in the app before the evening rather than on the public listing, which is why the neighborhood, not a street address, is what the organizer publishes in advance.
-
-A full dinner changes the chemistry of meeting strangers. Conversation has time to get past the opener, you learn how someone treats a server, what they order, whether they laugh at the right moments, and the table format means a quiet minute is carried by the group rather than dying on two people. The Marina setting suits it: polished, walkable, full of wine bars for a table that wants a second act after dessert. The crowd is app-fatigued by design, people who would rather judge a person across a table than across a profile grid.
-
-Success tip: arrive hungry and curious, and work the whole table rather than fixing on one person early. Dinner tables reward the guest who draws out the quiet end of the table; by dessert, the person everyone enjoyed talking with is the one who made everyone else talk. If the table gels, suggest the group move together for one drink nearby rather than singling someone out at the table, and remember the December 15 edition gives this table a built-in sequel a week later.
-
-[Event details and tickets](https://timeleft.com/san-francisco/singles/)
+9 of this fortnight's twenty events carry the singles label in San Francisco, and every one of them was verified for this window, Monday, December 21 to Sunday, January 3, 2027, on a listing retrieved for this edition. Book early where a listing says booking is essential, and confirm any field marked not listed on the event page itself.
 
 
-### 2. Merry Speed Dating SF, Ages 25-39
+### 1. SF Wine Lovers Speed Date - Millennials and Gen Z
 
-**When:** Wednesday, December 9, 2026, 7:00–9:00 PM (check-in from 6:45 PM) · **Where:** ERIA Marina, 2300 Chestnut Street, Marina District · **Cost:** $28.52–$33.85
-**Type:** Singles event · **Good for:** Ages 25–39
+**When:** Wednesday, December 23, 2026, 7:00 PM - 10:00 PM · **Where:** Rye Cocktail Bar, 688 Geary Street, San Francisco · **Cost:** not listed
+**Type:** Singles event · **Good for:** Ages 24-35 and 36-46
 
-The Bay Area Speed Dating, Mixers & Matchmaking group gives its mid-window Wednesday a holiday name and a Marina address: Merry Speed Dating SF, for singles ages 25 to 39, at ERIA Marina on Chestnut Street. Check-in begins at 6:45 PM, with time to mingle and buy a drink to support the venue before the rotations start, and the group directs daters to its Eventbrite page to confirm a spot, noting that the event is promoted on other platforms and that walk-ins are welcome only if spots remain open. The format is the group's familiar one: short, hosted one-on-one conversations across the evening, in a room balanced for the age band on the poster.
+The SF Wine Lovers Speed Date returns to Rye Cocktail Bar on Geary Street in a new edition dated Wednesday, December 23, 2026, on Eventbrite's San Francisco speed dating listings, carrying forward the event that anchored the previous edition on December 17. The format pairs short hosted speed dates with a wine-bar setting and splits the room into younger and older bands, listed previously as ages 24 to 35 and 36 to 46; the discovery listing retrieved for the December 23 edition does not publish a ticket price, so the cost is written here as not listed and should be confirmed on the event page.
 
-Chestnut Street is the Marina's social main street, and a Wednesday night there has a particular ease: dinner crowds thinning, wine bars filling, and a dating room that draws people who chose a weeknight on purpose in the middle of the holiday season. December does quiet work for this format. Everyone in the room has a season in progress, parties, trips, family logistics, which gives the first minutes of every mini-date real material instead of résumé recitation, and a match made on December 9 still has eleven days of lights, museum nights and dance parties in this same calendar to turn into a second meeting.
-
-Success tip: arrive during the 6:45 PM check-in window rather than at 7:00 PM sharp. The mingle before the first rotation is where the room relaxes, and the host's early conversations with you shape how settled you look when the dating starts. Book on Eventbrite in advance rather than gambling on a walk-in spot, because holiday editions of Marina speed dating are exactly the nights that fill.
-
-[Event details and tickets](https://www.meetup.com/bay-area-speed-dating-mixers-matchmaking/)
-
-
-### 3. Smart Speed Dating in the Castro, Ages 38-52 (CitySwoon)
-
-**When:** Thursday, December 10, 2026, 7:00–9:30 PM · **Where:** Blackbird, 2124 Market Street, Castro · **Cost:** $39
-**Type:** Singles event · **Good for:** Ages 38–52
-
-CitySwoon brings its matched format to Blackbird in the Castro for the 38-to-52 crowd: a short profile completed in advance, around eight mini-dates selected live from the room, check-in on your phone with no nametags or match cards, and mutual matches opening for free messaging afterwards. Booking is essential and a fully completed profile with a clearly visible photo is required to participate. This is the fortnight's most grown-up speed dating room, a Thursday night in the city's most storied dating neighborhood, pitched at daters who know what they are looking for and have stopped apologizing for it.
-
-Blackbird, on Market Street in the heart of the Castro, is a serious cocktail bar, dark wood, a long rail and a crowd that treats drinks as a craft, and a Thursday crowd here mixes neighborhood regulars with daters who crossed the city for the format. The 38-to-52 band keeps the life-stage arithmetic honest: careers built, families in various configurations, nobody performing a first act. The Castro setting adds its own ease; this is a neighborhood that has been hosting strangers' first conversations, warmly and without fuss, for half a century.
-
-Success tip: treat the profile as the first date. In a matched format, the quality of your rounds depends on the honesty and specificity of what you submit beforehand, so write it the night before, not in the taxi. Between rounds, stay in the room rather than in your phone; the minutes at the bar are where the algorithm's picks turn into actual chemistry, and Blackbird's rail is one of the best between-rounds perches in the city.
-
-[Event details and tickets](http://events.humanitix.com/smart-speed-dating-in-the-castro-ages-38-52)
-
-
-### 4. Sparks Under the Lights: Christmas Speed Dating, Ages 30-50
-
-**When:** Friday, December 11, 2026, 6:00–10:00 PM · **Where:** Wave, 663 Haight Street, San Francisco · **Cost:** $25
-**Type:** Singles event · **Good for:** Ages 30–50
-
-The Love Star gives the fortnight its most festive dating night: Sparks Under the Lights, a Christmas speed dating evening for Bay Area singles aged 30 to 50 at Wave on Haight Street. The evening opens at 6:00 PM with check-in and an icebreaker, then moves into curated speed dating rounds of five-to-seven-minute one-on-one conversations, with festive conversation prompts on every table so no one has to manufacture an opener. The organizer promises a balanced, curated group of local singles, holiday attire or a touch of red and green encouraged but never required, and tickets are sold through The Love Star for $25, with the Meetup page carrying the listing.
-
-Wave sits in the Lower Haight, a neighborhood that has always preferred character to polish, and a Christmas edition there lands differently from a hotel ballroom version: warmer, odder, more local. The four-hour span matters socially. Unlike a tight two-hour rotation, this night leaves room before and after the rounds for the room to become a party, which is where the second conversations, the ones that actually predict a second meeting, tend to happen. The 30-to-50 band is the widest on this calendar, and the festive frame gives its mixed ages a shared subject from the first minute.
-
-Success tip: use the prompts, then leave them. The table prompts are training wheels for the first two rounds; by round three, the daters getting remembered are the ones asking follow-ups about the answer they just heard. Stay for the social time after the rounds rather than leaving on the last bell, because a curated room that has all dated each other is at its most relaxed, and most honest, in the hour after the format ends.
-
-[Event details and tickets](https://www.meetup.com/zelo-dating/)
-
-
-### 5. San Francisco Speed Dating — Ages 24-39 (DateFaster)
-
-**When:** Saturday, December 12, 2026, 2:00–4:00 PM · **Where:** San Francisco, CA (venue to be announced) · **Cost:** $12.50–$65.86
-**Type:** Singles event · **Good for:** Ages 24–39
-
-DateFaster brings its San Francisco speed dating to a Saturday afternoon slot for the 24-to-39 band: five-to-six-minute dates with local singles, private matching, and matches emailed the next day. The organizer frames the afternoon for people who are new to San Francisco, recently single, tired of dating apps, or simply looking for a different way to meet people, and its listing is candid that the venue is to be announced, with full details on its San Francisco speed dating page, so check the event page before you set out rather than guessing a neighborhood. Tickets run in tiers from $12.50 to $65.86, and the organizer offers an exchange for another eligible DateFaster date if you cannot attend on December 12.
-
-A Saturday afternoon is a genuinely different dating animal from a Saturday night, and that is its charm. Daylight, coffee energy rather than cocktail energy, and an evening still entirely unspent if a conversation deserves a second act. Afternoon rooms also select for a calmer kind of dater: nobody performs Saturday-night glamour at 2:00 PM, so what you meet is closer to the person's ordinary, likeable self, which is the self you would actually be dating. The next-day email matching keeps the afternoon itself pressure-free; there is no card to agonize over at the venue, just conversations to have properly while you are in them.
-
-Success tip: treat the unannounced venue as a planning task, not a surprise. Check the event page the day before, note the neighborhood, and have one nearby walk or coffee option in mind. Then use the afternoon slot deliberately: if a match comes back by email the next day, you can propose something for Sunday, December 13, while the conversation is still warm, with Lindy in the Park and the last night of Let's Glow SF both running that day.
-
-[Event details and tickets](https://www.eventbrite.com/e/san-francisco-speed-dating-ages-24-39-tickets-2004937060720)
-
-
-### 6. Connections at The Jay: Speed Dating, Ages 29-42
-
-**When:** Saturday, December 12, 2026, 5:00–6:30 PM · **Where:** The Jay Hotel, Third Floor Lounge, 433 Clay Street, San Francisco · **Cost:** not listed
-**Type:** Singles event · **Good for:** Ages 29–42
-
-The Jay, the downtown hotel on Clay Street, runs its own speed dating in its Third Floor Lounge: Connections at The Jay, designed for singles ages 29 to 42, an early-evening session from 5:00 to 6:30 PM built around a cocktail or mocktail and a run of brief one-to-one meetings with a potential match. The hotel's own event page describes the deal plainly: come solo, come curious, keep the conversation going if there is a spark, or simply enjoy meeting someone new in a relaxed, social setting, with drinks bought individually and not included in any ticket. The page does not list a ticket price, so check with the hotel before you go.
-
-A hotel lounge is a distinct dating atmosphere: polished but anonymous, with the soft lighting and good glassware of a room designed for strangers to feel briefly at home. The 5:00 PM start is the format's quiet genius. It is early enough to feel low-stakes, a drink and a few conversations rather than a whole night committed, and it ends at 6:30 PM with the entire Saturday night still ahead, which means a connection that catches has somewhere natural to go: dinner, the free mixer across downtown at 7:00 PM, or the holiday lights a few blocks away. The crowd skews professional and downtown, people who like their dating the way they like their hotels, well run and good looking.
-
-Success tip: treat the ninety minutes as an aperitif, not the whole evening, and plan your second act before you arrive. Knowing you have somewhere to suggest, a walk through the Let's Glow projections, a drink at a bar you actually like, turns a good final conversation into an invitation instead of a goodbye, and confidence about the next step is the most attractive thing in any speed dating room.
-
-[Event details and tickets](https://jayhotelsf.com/event/12-19-connections-at-the-jay-speed-dating/)
-
-
-### 7. Singles Mingle @ House of Shields in SF 21+ FREE ENTRY!
-
-**When:** Saturday, December 12, 2026, 7:00–10:00 PM · **Where:** House of Shields, 39 New Montgomery Street, San Francisco · **Cost:** Free
-**Type:** Singles event · **Good for:** Adults 21+
-
-Singles Mingle anchors the window's Saturday night with the simplest format on this calendar: a free, casual singles mixer at the House of Shields, one of San Francisco's oldest bars, dating to 1908, downtown on New Montgomery Street. Entry is free, no tickets or RSVP are required, and the host, Adeline, runs the night with wristbands and icebreaker games rather than rotations; the listing is explicit that this is not speed dating. The group's stated mission is to get singles off dating apps and into rooms with each other, through monthly events where people can meet, make friends and enjoy a lively social atmosphere, and you can RSVP on Meetup or simply show up.
-
-A historic saloon does social work that a rented event space cannot. The House of Shields has the long bar, the old wood and the downtown bones of a room that has been hosting strangers' conversations for more than a century, and a free, drop-in format fills it with a broader crowd than any ticketed night: the curious, the recently arrived, the friends who came as moral support and stayed. Wristbands quietly solve the room's only real problem, which is knowing who is actually there to meet people, and the icebreaker games give the first conversation a running start without putting anyone on a clock.
-
-Success tip: arrive in the first hour, while wristbands are fresh and the room is still forming its groups, and use the games rather than enduring them; they are the night's circulation engine. Because there is no matching system afterwards, close conversations yourself: a name exchanged at the bar rail is worth more here than an hour of pleasant chat that ends in the coat check line.
-
-[Event details and tickets](https://www.meetup.com/singles-mingle-getting-people-together/events/317351490/)
-
-
-### 8. Speed Dating 2.0 in the Mission District, Ages 30-45 (CitySwoon)
-
-**When:** Wednesday, December 16, 2026, 7:00–9:30 PM · **Where:** Elixir Bar, 3200 16th Street, Mission District · **Cost:** $39
-**Type:** Singles event · **Good for:** Ages 30–45
-
-CitySwoon's second edition of the fortnight lands in the Mission: Speed Dating 2.0 at Elixir Bar on 16th Street, for ages 30 to 45, with the same matched system as the Castro night, a short profile completed in advance, around eight mini-dates selected live from the room, phone check-in with no nametags or match cards, and mutual matches opening for free messaging afterwards. Booking is essential, and a fully completed profile with a clearly visible photo is required to participate. The organizer singles Elixir out as one of its favorite venues, noting one of the largest whisky selections in the city.
-
-Elixir is one of San Francisco's oldest saloons, a Victorian-era bar reborn as a serious cocktail room, all dark wood, tin ceiling and a back bar that gives the room its glow. A Wednesday night in the Mission runs warmer and later than a downtown weeknight: dinner crowds on Valencia, taqueria lines, and a dating room of people who crossed into the city's sunniest neighborhood on purpose. The 30-to-45 band is the Mission's natural dating demographic, established enough to know what they want, young enough to still be building the life it fits into.
-
-Success tip: do the Castro-night homework even if you skipped the Castro night: complete the profile properly the day before, because the live matching can only select from what you gave it. Then use Elixir itself in conversation. A room with this much history hands every date an opener, the whisky list, the building, the neighborhood, and dates that start with the room tend to outlast dates that start with a résumé.
-
-[Event details and tickets](https://events.humanitix.com/speed-dating-2-0-in-the-mission-district-ages-30-45-ypmt4bve)
-
-
-### 9. SF Wine Lovers Speed Date — Millennials and Gen Z
-
-**When:** Thursday, December 17, 2026, 7:00–10:00 PM · **Where:** Rye Cocktail Bar, 688 Geary Street, San Francisco · **Cost:** Free–$55.17
-**Type:** Singles event · **Good for:** Ages 24–35 and 36–46
-
-This speed date builds its room around a shared glass: a wine lovers' edition at Rye Cocktail Bar on Geary Street, run in two age groups, 24 to 35 and 36 to 46, which you select when booking. The organizer expects a large crowd, sells no tickets at the door, and prices the night in tiers, from a free women's early-bird ticket through early-bird and last-minute tickets to a ticket-and-membership tier at $55.17. The format runs a series of relaxed eight-minute mini-dates within your age group, followed by open socializing, across three hours from 7:00 to 10:00 PM, with the bar's own list doing part of the hosting.
-
-Rye, in the Tenderloin-adjacent theater district stretch of Geary, is a serious cocktail room, brick, low light, bartenders who treat drinks as a craft, and a wine-and-spirits crowd that skews conversational. A themed room changes the small talk for the better: what is in your glass, what you would order next, and the best bottle you ever split are openers with actual texture, and they reveal taste without anyone reciting a résumé. December's edition shares its Thursday with the Exploratorium's Solstice night across town, which makes it the drinking half of the fortnight's most cultured evening.
-
-Success tip: book early, because the free and early-bird tiers go first and the door sells nothing. Then pace yourself like a professional: three hours and a wine theme can blur the back half of the rotation, so alternate with water, eat beforehand, and take your notes between rounds while the early conversations are still distinct in your mind.
+Rye is a Tenderloin-edge cocktail bar of brick, wood and low light, the kind of room where a wine theme is not a gimmick but the house language, and a pre-Christmas Wednesday gives the night a loose, end-of-term feeling: work is done, travel has not yet scattered everyone, and the city is in a mood. Expect wine-curious professionals rather than dating-circuit regulars. The concrete tip is to have one honest wine opinion ready, not expertise, just a preference you can explain; in a themed room the theme is the conversation, and the person who can say why they like what they like is remembered long after the person who performed knowledge.
 
 [Event details and tickets](https://www.eventbrite.com/e/sf-wine-lovers-speed-date-millennials-and-gen-z-tickets-2004698693758)
 
+### 2. Speed Dating @ Rick & Roxy's, Ages 40-55 (CitySwoon)
 
-### 10. San Francisco Lesbian, Bi, Trans & Queer+ Speed Dating
+**When:** Wednesday, December 23, 2026, 7:00 PM - 9:30 PM · **Where:** Rick & Roxy's, 2131 Lombard Street, Marina District, San Francisco · **Cost:** $39
+**Type:** Singles event · **Good for:** Ages 40-55
 
-**When:** Saturday, December 19, 2026, 6:00–8:00 PM · **Where:** Jolene's Bar and Restaurant, 2700 16th Street, San Francisco · **Cost:** $17.85–$44.52
-**Type:** Singles event · **Good for:** LGBTQ+ singles
+CitySwoon's Speed Dating @ Rick & Roxy's, for ages 40 to 55, is listed on Eventbrite's and Humanitix's San Francisco calendars for Wednesday, December 23, 2026, at Rick & Roxy's, 2131 Lombard Street in the Marina. CitySwoon's format is the phone-checked-in, platform-matched one used across this series: no nametags or matchcards, around eight live-selected mini-dates across the evening, hosts guiding the room, mutual matches opened the next day, and CitySwoon's standard $39 ticket and completed-profile requirement applying, as on its other San Francisco listings retrieved for this edition.
 
-The window closes its dating calendar in the Mission with a speed dating night built for lesbian, bi, trans and queer+ singles at Jolene's Bar and Restaurant on 16th Street. Event listings for Saturday, December 19 put the session from 6:00 to 8:00 PM with tickets from $17.85 to $44.52, in the city's best-known women-led queer bar, a room with karaoke, a dance floor and a pool table that functions as one of the Mission's queer living rooms. The format is the familiar one, a hosted run of short one-to-one conversations across two hours, but the room is the point: everyone present shares the context that mainstream dating rooms make queer daters supply for themselves.
+Rick & Roxy's is a Marina neighborhood bar with a retro soul, and Lombard Street two days before Christmas is San Francisco in a good mood: Chestnut Street's restaurants full, the bay a short walk away, and a crowd of established locals in the room. A 40-to-55 band the night before Christmas Eve selects for people who are in the city for the holidays by choice and making the most of it. The concrete tip mirrors every CitySwoon room in this guide: finish your profile, with a clear photo, well before the night, because the live matching that decides your evening runs on it, and a half-empty profile gets half an evening.
 
-Jolene's does social work no rented venue can imitate. It is a neighborhood institution first and an event space second, which means the night inherits a crowd's worth of regulars, a staff used to looking after its people, and an atmosphere where nobody is the only anything in the room. A two-hour early-evening slot suits it: structured dating first, then the bar's own Saturday night rolling on around anyone who wants to stay, so a good round has a natural second act built into the same address.
+[Event details and tickets](https://www.eventbrite.com/d/ca--san-francisco/speed-date/)
 
-Success tip: arrive a little early and let the room settle you. Queer speed dating rooms run warm and funny, and the daters who do best are the ones who join the room's register, playful, direct, kind about nerves, rather than performing cool. If a round goes well, the move is simple: say you are staying for a drink after, and be findable at the bar when the rotations end.
+### 3. San Francisco Dating Event for Singles 32-46 (MyCheekyDate)
 
-[Event details and tickets](https://www.eventbrite.com/d/ca--san-francisco/gay-parties/)
+**When:** Sunday, December 27, 2026, 6:00 PM · **Where:** The Jay Hotel, 433 Clay Street, San Francisco · **Cost:** $32.95 early bird, then $36 (plus fees)
+**Type:** Singles event · **Good for:** Ages 32-46
+
+MyCheekyDate's own San Francisco page lists a Sunday edition for ages 32 to 46 on Sunday, December 27, 2026 at 6:00 PM at The Jay Hotel, 433 Clay Street, priced at $32.95 early bird and then $36 plus Eventbrite fees, with the matching Eventbrite listing carried as the San Francisco Singles Night for ages 32 to 46 on December 27. The format is host-led speed dating for people who value humor and personality: a string of short one-to-one chats in a calm hotel lounge, nothing marking the tables as speed dating, no lanyards, bell or stage, and a pick passed on only when it is mutual.
+
+The Jay's third-floor lounge is a Financial District room of soft chairs and low volume, an easy walk from the Embarcadero, and a Sunday evening there two days after Christmas has a particular clarity: everyone in the room chose to end their holiday weekend meeting someone. Expect downtown and East Bay professionals in their thirties and forties, in post-Christmas good humor. The concrete tip is to arrive for the start rather than drifting in; cheeky-format rooms build their rhythm early, the host's introductions in the first minutes set your whole evening, and a Sunday 6:00 PM start means a clicked conversation can still become a waterfront walk the same night.
+
+[Event details and tickets](https://www.mycheekydate.com/speed-dating-san-francisco)
+
+### 4. Single Skaters Mingle Mixer
+
+**When:** Tuesday, December 29, 2026, 7:45 PM · **Where:** San Francisco (venue confirmed on the Meetup listing) · **Cost:** not listed
+**Type:** Singles event · **Good for:** All singles
+
+Meetup's Bay Area speed dating and singles listings carry a Single Skaters Mingle Mixer on the evening of Tuesday, December 29, 2026, Pacific time. The listing information retrieved for this edition does not publish a venue or ticket price in the material available, so both are written here as not listed, and skaters should confirm the rink, the exact start time and any ticket or skate-hire cost on the Meetup listing before setting out. The premise needs no explanation and is all the better for it: a singles mixer on ice, where everyone is slightly unsteady and nobody can take themselves seriously.
+
+As a dating format, skating solves the two hardest problems of a mixer at once. It gives strangers a shared activity with built-in laughter, and it makes brief conversations natural, because you meet people in motion, in passing, again and again around the rink, rather than in one high-stakes approach. San Francisco in the last days of December is full of rinks and good cheer, and a Tuesday night crowd will be locals reclaiming their city from the holiday. The concrete tip is practical: if you cannot skate, say so immediately and cheerfully to the first person who offers an arm; on ice, cheerful helplessness is not a flaw in the evening, it is the evening's best opening line.
+
+[Event details and tickets](https://www.meetup.com/lovebeginsatsf/)
+
+### 5. Pre-NYE Date Night in Telegraph Hill, Ages 35-49 (CitySwoon)
+
+**When:** Tuesday, December 29, 2026, 7:00 PM - 9:30 PM · **Where:** Indie Wine & Beer Bar, SF Wine Center, 175 Green Street, San Francisco · **Cost:** $39
+**Type:** Singles event · **Good for:** Ages 35-49
+
+CitySwoon closes its San Francisco year with the Pre-NYE Date Night in Telegraph Hill for ages 35 to 49 at Indie Wine & Beer Bar in the SF Wine Center, 175 Green Street, on Tuesday, December 29, 2026, from 7:00 to 9:30 PM, billed by the organizer as its final event of 2026. The Humanitix listing gives the format in full: around eight live-selected mini-dates, phone check-in, no nametags or pens, hosts on the room, a $39 ticket, and a completed CitySwoon profile with a clear photo required to take part.
+
+Indie Wine & Beer occupies a spacious wine-center room with a patio on the edge of Telegraph Hill, below Coit Tower, in one of the city's oldest Italian neighborhoods; North Beach's cafes and bars are a short walk for any conversation that wants to continue. A pre-NYE date night has a built-in accelerant no other night offers, which is that everyone in the room is quietly deciding how they want their year to end and their next one to begin. The concrete tip is to let that work for you honestly: ask what people are hoping for from the new year, and answer the question properly yourself when it comes back; on December 29, that is not small talk, it is the whole conversation.
+
+[Event details and tickets](https://events.humanitix.com/pre-nye-date-night-in-telegraph-hill-ages-35-49)
+
+### 6. New Years Speed Dating for 40s/50s
+
+**When:** Wednesday, December 30, 2026, 7:00 PM - 9:00 PM (registration from 6:45 PM) · **Where:** ERIA Marina, 2300 Chestnut Street, San Francisco · **Cost:** $35 early bird / $45 advance / $55 door
+**Type:** Singles event · **Good for:** Ages 40s/50s
+
+The Society of Single Professionals' New Years Speed Dating for 40s/50s runs on Wednesday, December 30, 2026 at ERIA Marina, 2300 Chestnut Street, with registration from 6:45 PM, an introduction at 7:00 PM and speed dating from 7:15 to 9:00 PM in five-minute conversations, according to the organizer's Meetup listing. Tickets are $35 early bird, $45 in advance and $55 at the door if space permits, the listing asks everyone to buy at least one drink so the venue invites the series back, and it warns plainly that a Meetup RSVP is not a ticket and that a spot not checked in by 7:15 PM is given away.
+
+ERIA sits on Chestnut Street in the heart of the Marina, a neighborhood room rather than a destination club, and this organizer's 40s/50s nights are among the Bay Area's longest-running dating institutions, which means the room knows what it is doing and so, mostly, does the crowd. New Year's Eve-eve is a shrewd date for this band: the next night's noise is optional, this one is not. The concrete tip is in the listing itself: buy the advance ticket rather than relying on the door, and be in the room before 7:15 PM; in a strict-rotation format, the checked-in list is the evening, and there is no late version of it.
+
+[Event details and tickets](https://www.meetup.com/lovebeginsatsf/)
+
+### 7. New Year's Eve Speed Dating, Ages 29-42 (MyCheekyDate)
+
+**When:** Thursday, December 31, 2026, 6:00 PM - 8:00 PM · **Where:** The Jay Hotel, 433 Clay Street, San Francisco · **Cost:** not listed
+**Type:** Singles event · **Good for:** Ages 29-42
+
+MyCheekyDate's San Francisco page lists a dedicated New Year's Eve edition for ages 29 to 42 on Thursday, December 31, 2026 at 6:00 PM at The Jay Hotel, 433 Clay Street, carried on Eventbrite as the New Year's Eve speed dating evening for that age band. The organizer's page retrieved for this edition does not publish a ticket price for the New Year's Eve edition specifically, so the cost is written here as not listed; the format is the house one, host-led short chats in the hotel's lounge, low-key on purpose, with mutual-only matches afterward.
+
+A 6:00 PM start on December 31 is the cleverest scheduling on this entire list. The dating is done by 8:00 PM, which means the evening can become anything: a clicked conversation can continue into the city's big night, an unclicked one still leaves you free for your own plans, and nobody has to perform midnight enthusiasm at a stranger. The Jay's Financial District calm is the right launchpad, minutes from the Embarcadero fireworks crowds. The concrete tip is to make one plan, not two: decide before you arrive whether a good match gets an invitation to continue the night or a number for January, because deciding in the moment, at 8:00 PM on New Year's Eve, is how both options get fumbled.
+
+[Event details and tickets](https://www.mycheekydate.com/speed-dating-san-francisco)
+
+### 8. A Toast to a New Crush: New Year's Eve Singles Dinner in SF
+
+**When:** Thursday, December 31, 2026, time not listed · **Where:** San Francisco (restaurant revealed by the organizer) · **Cost:** not listed
+**Type:** Singles event · **Good for:** All singles
+
+Eventbrite's San Francisco singles listings carry A Toast to a New Crush, a New Year's Eve Singles Dinner in San Francisco, dated Thursday, December 31, 2026. The discovery listing retrieved for this edition does not publish a start time, restaurant or ticket price, so those fields are written here as not listed, and diners should confirm all three on the event page before booking. The concept, a hosted singles dinner on the biggest night of the year, follows the small-table format that runs through this guide: a booked restaurant, a balanced table of singles, and a whole meal's worth of conversation instead of rotations.
+
+For a single person, New Year's Eve dinner is a quietly radical plan. It replaces the two worst versions of the night, the overpriced club table and the sofa, with a good meal, new people and an ending early enough that midnight is still yours to spend as the table decides. San Francisco restaurants do December 31 in two seatings and a celebratory mood, and a table of strangers with the same idea is rarely short of talk. The concrete tip is to book the moment the listing confirms its details rather than waiting for a better December 31 idea to appear; hosted NYE dinners are capacity-limited by a single table, and this one will not be expandable at the last minute.
+
+[Event details and tickets](https://www.eventbrite.com/d/ca--san-francisco/singles/)
+
+### 9. San Francisco Singles Night, Saturday Ages 45-59 (MyCheekyDate)
+
+**When:** Saturday, January 2, 2027, 5:00 PM - 7:00 PM · **Where:** The Jay Hotel, 433 Clay Street, San Francisco · **Cost:** $37-$40.25
+**Type:** Singles event · **Good for:** Ages 45-59
+
+The first Saturday of 2027 brings MyCheekyDate's San Francisco Singles Night for ages 45 to 59 to The Jay Hotel on Saturday, January 2, 2027, from 5:00 to 7:00 PM, with Eventbrite tickets listed at $37 to $40.25. The organizer describes it as speed dating for singles who value humor and personality: two hours, one age group, a string of quick one-to-one chats starting at 5:00 PM in the hotel's Financial District lounge, hosted throughout, with refunds if the organizer cancels or reschedules, and matches handled the cheeky way, mutual or nothing.
+
+There is something quietly excellent about a January 2 date night. The holidays are over, the resolutions are fresh, the city is calm and cheap again, and everyone in the room has had the same thought at the same time: start the year by actually meeting someone. A 45-to-59 band at The Jay draws an established, unhurried crowd, and the early Saturday start leaves dinner afterward wide open. The concrete tip is to treat any good conversation as a January plan rather than a January 2 obligation: suggest a specific, small, soon thing, a coffee, a walk, a museum hour, and let the year's first date be easy to say yes to.
+
+[Event details and tickets](https://www.eventbrite.com/e/san-francisco-singles-night-saturday-ages-4559-mycheekydate-tickets-2006895733162)
 
 ## Singles-Friendly Events in San Francisco (Social Nights Where Meeting People Is Easy)
+11 singles-friendly nights complete the twenty in San Francisco this fortnight: social rooms, dance floors, markets, rinks and performances where meeting someone is easy because nobody is trying too hard. Every date below was verified in-window for Monday, December 21 to Sunday, January 3, 2027.
 
-### 11. SalsaCrazy Mondays — Salsa Classes + Salsa Bachata Dancing SF
 
-**When:** Monday, December 7, 2026, 6:30–11:30 PM (lessons from 7:00 PM) · **Where:** Neck of the Woods, 406 Clement Street, Inner Richmond · **Cost:** From $10
+### 10. SalsaCrazy Mondays - Salsa Classes + Salsa Bachata Dancing SF
+
+**When:** Monday, December 21, 2026, 6:30 PM - 11:30 PM (lessons from 7:00 PM) · **Where:** Neck of the Woods, 406 Clement Street, Inner Richmond, San Francisco · **Cost:** From $10 (dancing only, early bird) / $20 at the door
 **Type:** Singles-friendly · **Good for:** Adults 21+
 
-San Francisco's longest-running salsa institution opens the window as the first night of its December series. SalsaCrazy Mondays has run for more than twenty years at Neck of the Woods on Clement Street, and its December 2026 progressive series explicitly meets on December 7, 14 and 21, so this Monday is a verified series night, not an assumption. Doors are at 6:30 PM, the beginner lesson starts at 7:00 PM and is taught step by step, the intermediate lesson follows at 8:00 PM, and social dancing runs from 9:00 PM until 11:30 PM. No partner and no experience are needed; the lessons rotate partners, so arriving alone is the normal way to attend. Single-night tickets start from $10, with class and dancing bundles above that. The series continues on December 14, inside this same window, which gives a good first visit an immediate sequel.
+SalsaCrazy Mondays, a San Francisco salsa tradition of more than twenty years, runs a dedicated single-night edition on Monday, December 21, 2026 at Neck of the Woods, 406 Clement Street, with doors at 6:30 PM, a step-by-step beginning salsa lesson at 7:00 PM, an intermediate lesson at 8:00 PM and salsa and bachata social dancing from 9:00 to 11:30 PM, according to the organizer's Eventbrite listing for that exact date. Single-night tickets run from $10 for early-bird dancing-only admission after 9:00 PM to $20 at the door, with lesson-inclusive tickets listed separately on the same page.
 
-The room is the opposite of a velvet-rope club. Neck of the Woods is a neighborhood live-music bar, the crowd mixes first-timers who have never danced with regulars who have been coming for years, and the teaching style is famously patient. A series-opening Monday has a particular gift for newcomers: everyone is starting the December course together, the beginners are all equally new, and the room's regulars are in their most welcoming, recruiting mood of the month.
+Neck of the Woods is a two-level Clement Street room in the Inner Richmond, and Monday salsa there is the neighborhood's own institution: a mixed crowd of students, regulars and the simply curious, in a format where the lesson rotates partners constantly and the social dancing afterward is the point of the whole structure. December 21 is also the final night of the December progressive series, which gives the room an end-of-term warmth. The concrete tip is to take the 7:00 PM beginner lesson even if you have danced before; the rotation is where you will meet the room, and by the time the social starts at 9:00 PM you will already have danced with half of it.
 
-Success tip: take the lesson, even if you only want the party. The rotation introduces you to a dozen people by name in the first hour, with the steps giving everyone something to laugh about, and those same partners are the people you will dance with, and talk to, for the rest of the night. If the room suits you, the series is the real move: nothing in dating compounds like being expected somewhere weekly.
+[Event details and tickets](https://www.eventbrite.com/e/salsa-lessons-and-live-salsa-live-bachata-dance-saturdays-holiday-party-tickets-2002759987034?aff=ds12p500remnp)
 
-[Event details and tickets](https://eventbrite.com/e/salsa-classes-december-2026-3-week-progressive-salsa-dance-lessons-sf-tickets-2003683507308?aff=fb-3wk-dec7-lal-text-100eb)
+### 11. Smuin's The Christmas Ballet
 
-
-### 12. Bachata Party at The Cigar Bar & Grill (Inessence Dance Co.)
-
-**When:** Thursday, December 10, 2026, 7:00–11:00 PM · **Where:** The Cigar Bar & Grill, 850 Montgomery Street, Jackson Square · **Cost:** $8–$10
-**Type:** Singles-friendly · **Good for:** Adults 21+
-
-Dance nights solve the singles problem with choreography: you do not need an opener, you need to show up for the lesson. The Cigar Bar's Thursday bachata party runs weekly in Jackson Square, and the Thursday, December 10 edition is hosted by Inessence Dance Co., with a welcoming, mixed-level lesson from 7:00 PM and social dancing with DJs until 11:00 PM, priced at $8 in advance and $10 as a walk-in. The structure is the magic. In the lesson you rotate partners every few minutes, so by the end of the first hour you have already danced with, laughed with and learned the names of a dozen people, and the social hours that follow feel like a party with friends rather than a room of strangers.
-
-The Cigar Bar and Grill occupies an old Jackson Square space near the Financial District, with a courtyard feel, brick and low light, worlds away from a dance studio's fluorescent mirrors. The crowd mixes dedicated salsa and bachata dancers with total beginners who came for exactly this on-ramp, and the culture of Latin social dancing is famously welcoming to newcomers: dances are short, invitations are normal, and rotation means nobody is anyone's property for the night. Inessence, the company hosting this edition, built its name on exactly that beginner-friendly teaching style.
-
-Success tip: come for the lesson even if you think you can dance. The lesson is where the social sorting happens, where partners learn you are friendly, coordinated or at least game, and where the invitations for the social hours get seeded. Dance with many people, keep each dance light, and save your longer conversations for the breaks between songs.
-
-[Event details and tickets](https://abcdancer.com/events/event/bachata-thursdays-at-cigar-bar-grill-328c68fb)
-
-
-### 13. NightLife: Buggin' Out (California Academy of Sciences)
-
-**When:** Thursday, December 10, 2026, 6:00–10:00 PM · **Where:** California Academy of Sciences, 55 Music Concourse Drive, Golden Gate Park · **Cost:** not listed
-**Type:** Singles-friendly · **Good for:** Adults 21+ only
-
-The Academy's NightLife in this window is Buggin' Out, its insect-themed edition, on Thursday, December 10 from 6:00 to 10:00 PM. NightLife is the Academy's weekly adults-only late opening, 21 and over with photo ID, with cocktails, live music and after-hours access to the rainforest dome, the aquarium and the planetarium under the museum's living roof, and a themed program that changes every week. Buggin' Out turns the spotlight on the museum's smallest residents, the insects and invertebrates most visitors walk straight past in daylight. Note the season: the Academy hibernates NightLife from mid-December through early January, so December 10 is the fortnight's only Academy night, and it draws the crowd that might otherwise have split across two Thursdays.
-
-Socially, NightLife's scale works in a solo visitor's favor. The building is a small city: rainforest, aquarium, planetarium, bars and a living roof, and the evening's natural rhythm is circulation. Meet someone at the rainforest railing, lose them at the planetarium, find them by the shark lagoon, now with a shared exhibit as an opener that never expires. An insect theme, worn lightly, gives the room a playful ease; it is hard to perform sophistication while admiring a beetle, and that is precisely the point.
-
-Success tip: see the headline exhibits early, catch a planetarium show as a shared experience in the middle hours, and spend the last hour where the crowd gathers rather than still touring. Museum nights reward the person who stops moving at the right moment; the final hour, in one place you like, is when the evening's familiar faces come back around to you.
-
-[Event details and tickets](https://www.calacademy.org/nightlife)
-
-
-### 14. After Dark: Unplug and Play (Exploratorium)
-
-**When:** Thursday, December 10, 2026, 6:00–10:00 PM · **Where:** Exploratorium, Pier 15, Embarcadero · **Cost:** $22.95
-**Type:** Singles-friendly · **Good for:** Adults 18+
-
-The Exploratorium's first Thursday in this window is After Dark: Unplug and Play, on Thursday, December 10 from 6:00 to 10:00 PM. The museum bills it as a monthly invitation to hang out and try something new: put your phone away and connect in real life, learn something new at science trivia, make art together at the offline hangout corner, and explore hundreds of exhibits diving into the experience of being human. The annual winter exhibition Glow is also running in the building, with radiant artworks large and small, inside the usual adults-only, 18-and-over After Dark frame that takes over Pier 15 every Thursday night, with general tickets at $22.95.
-
-The theme is almost suspiciously well designed for meeting people. A night that explicitly asks a whole museum to put its phones away removes the modern singles event's biggest competitor from everyone's hands, and the offline hangout corner and the trivia tables give strangers structured, low-stakes ways to be in conversation without anyone having to perform an approach. The waterfront building does the atmospheric rest: the bay outside the glass, cocktails in hand, and four hours long enough for the museum night's classic pattern, meet at an exhibit, lose each other, find each other again, more memorable the second time.
-
-Success tip: honor the theme literally and keep your phone in your coat all night. It changes your posture, your eye contact and your availability in ways people register without knowing why, and it makes you one of the few people in any room in the city that evening who is fully findable. Anchor the last hour near the Glow artworks, where the crowd slows down and the conversations get longer.
-
-[Event details and tickets](https://www.exploratorium.edu/visit/calendar/after-dark-unplug-play-dec2026)
-
-
-### 15. Dance Fridays: Salsa, Bachata Dancing + Dance Lessons
-
-**When:** Friday, December 11, 2026, 7:45 PM–1:30 AM · **Where:** Space 550, 550 Barneveld Avenue · **Cost:** $16.74–$32.90
-**Type:** Singles-friendly · **Good for:** Adults 21+
-
-Dance Fridays is San Francisco's largest salsa and bachata nightclub night, with two rooms of dancing, live DJs, and beginning and intermediate lessons included every Friday. Doors are at 7:45 PM, beginning bachata starts at 8:00 PM, beginning salsa at 8:45 PM and intermediate bachata at 9:00 PM in the back room, and dancing runs until 1:30 AM. Every lesson rotates partners, which means the night's introductions are built into its first hour, before the party proper even begins. The Friday, December 11 edition is the series' dated Eventbrite listing for this window, and the series runs again on Friday, December 18 at the same hours, so a first visit that goes well has its sequel inside the same fortnight.
-
-Two rooms matter socially. Each room has its own music, its own level and its own micro-crowd, so a dancer can migrate through the night: bachata in one room for close, slower conversations-in-motion, salsa in the main room for energy. Space 550, on the city's southeastern industrial edge, is a genuine nightclub space, big hardwood floors, real sound and lighting, a full bar and room to actually dance, which draws the Bay Area's serious social dancers alongside a steady stream of first-timers.
-
-Success tip: rotate rooms the way you rotate partners. Singles who park in one room meet one room's worth of people; singles who circulate meet the party. Take one early lesson to bank your introductions, then let the main floor pull you back at its peak, when the two rooms, the DJs and the crowd all arrive at full strength at the same time.
-
-[Event details and tickets](https://www.eventbrite.com/e/salsa-bachata-dancing-dance-lessons-san-franciscos-1-dance-club-tickets-2002853770543)
-
-
-### 16. SALSON Live Salsa + Live Bachata — Dance Saturdays Holiday Party
-
-**When:** Saturday, December 12, 2026, 7:45 PM–1:30 AM · **Where:** Space 550, 550 Barneveld Avenue, San Francisco · **Cost:** $21.99–$40
-**Type:** Singles-friendly · **Good for:** Adults 21+
-
-Space 550 hosts the fortnight's biggest dance party on Saturday, December 12: the Dance Saturdays Holiday Party, with the band SALSON playing live salsa and live bachata on the main floor, a rare chance to hear both styles from one big live band. Doors are at 7:45 PM, beginning salsa and bachata lessons start at 8:00 PM with no partner, special shoes or experience required, and dancing runs until 1:30 AM across three party rooms, with a full bar and coat check. The organizer is explicit about the crowd it wants: first-timers, music lovers, social dancers and longtime regulars, 21 and over, most of them arriving solo or in loose groups rather than as couples.
-
-Live music changes a dance night's social physics. A band gives the room a shared heartbeat and shared breaks, and the pauses between sets are when a dance floor turns into a conversation, everyone catching breath, comparing favorite songs, planning the next dance. Three rooms let the night breathe at different tempos, and the holiday framing, festive dress encouraged, gives strangers an easy first subject. It is also, simply, the loudest, happiest room on this calendar, the Saturday night for people who want their meeting-people to feel like a celebration rather than an appointment.
-
-Success tip: take the 8:00 PM beginner lessons even if your real plan is the party. They are where the night's solo arrivals sort themselves into a crowd, and the partners from the lesson are the familiar faces you will keep meeting at the bar and on the floor all night. Pace yourself across the sets; the room peaks late, and the last hour is when the regulars and the survivors have the best conversations.
-
-[Event details and tickets](https://www.eventbrite.com/e/salson-live-salsa-live-bachata-dance-saturdays-holiday-party-tickets-2002759987034?aff=efbevent)
-
-
-### 17. Let's Glow SF 2026
-
-**When:** Monday, December 7 to Sunday, December 13, 2026, 5:30–10:00 PM nightly (festival runs December 4–13; opening night projections 7:00–10:00 PM) · **Where:** Downtown San Francisco (six buildings, opening celebration at Harry Bridges Plaza, Ferry Building) · **Cost:** Free
+**When:** Tuesday, December 22, 2026, 7:30 PM (San Francisco run December 10-24, 2026) · **Where:** Blue Shield of California Theater, Yerba Buena Center for the Arts, 700 Howard Street, San Francisco · **Cost:** not listed
 **Type:** Singles-friendly · **Good for:** All singles
 
-Let's Glow SF, the nation's largest free holiday projection arts festival, fills downtown San Francisco for ten nights, December 4 to 13, in its sixth year, which means every night of this edition's first week is a Glow night. Animated projections by 19 international artists and studios transform six downtown buildings, including the Hobart Building, the Pacific Coast Stock Exchange building and the top of Salesforce Tower, playing on a continuous loop each evening so visitors can explore at their own pace. The full walking route is about 1.1 miles. From December 5 to 13 the projections run nightly from 5:30 to 10:00 PM, and the festival is completely free.
+Smuin Ballet's The Christmas Ballet plays its San Francisco run at the Blue Shield of California Theater at Yerba Buena Center for the Arts, 700 Howard Street, from December 10 to 24, 2026, with in-window performances including Tuesday, December 22 at 7:30 PM and a closing matinee on Thursday, December 24 at 2:00 PM, according to the season calendars checked for this edition; those calendars do not publish a single ticket price, so the cost is written here as not listed. Smuin's Christmas Ballet is the city's knowing alternative to the big Nutcracker: a first half of classical holiday ballet and a second half that turns playful, contemporary and gently comic.
 
-As a singles room, a projection festival has one unbeatable feature: it gives a crowd of strangers a shared route and a shared subject for ten straight nights. The crowd walks the same loop, stops at the same buildings, and looks up at the same walls, which means the person beside you at the Hobart Building is quite likely beside you again at the next stop, with the last projection still fresh as an opener. Downtown in December does the atmospheric rest: lit streets, dinner crowds spilling out of Financial District restaurants, and a festival that turns an ordinary weeknight walk into an occasion people actually dress for.
+Yerba Buena is SoMa's cultural living room, and a Tuesday-night ballet audience there is adult, local and social, with the theater's lobby and the surrounding gardens and bars built for an intermission and an afterward. If the War Memorial Nutcracker is San Francisco's grand tradition, Smuin is its witty friend, and for meeting people the smaller house wins: fewer families, more friend groups, more conversation. The concrete tip is to choose the December 22 evening show over the Christmas Eve matinee for exactly that reason, and to arrive early enough for a drink in the YBCA forum, where the pre-show crowd is at its most talkative.
 
-Success tip: walk the route twice in the window, once early in the week and once in the final nights, and walk it slowly. The loop rewards lingering at one building through a full projection cycle rather than sprinting the mile; conversations start at railings and crossings, not mid-stride. Go on a weeknight for the local crowd, and let the second walk be the one where familiar faces from the first have a reason to say hello.
+[Event details and tickets](https://gobayarea.com/this-weekend?area=San+Francisco%2CSouth+Bay%2CNorth+Bay&labels=Family+friendly%2CChristmas+%2F+Winter+holidays)
 
-[Event details and tickets](https://www.eventbrite.com/e/lets-glow-sf-2026-tickets-2004206444427)
+### 12. Winter Walk SF
 
-
-### 18. Lindy in the Park Swing Dance Party
-
-**When:** Sunday, December 13, 2026, 11:00 AM–2:00 PM (free beginner lesson at noon) · **Where:** JFK Drive, Golden Gate Park, near the de Young Museum · **Cost:** Free
+**When:** Wednesday, December 23, 2026, 11:00 AM - 7:00 PM (market runs December 9-27, 2026; closes 5:00 PM December 24, closed December 25) · **Where:** Maiden Lane and Grant Avenue, Union Square, San Francisco · **Cost:** Free
 **Type:** Singles-friendly · **Good for:** All singles
 
-Golden Gate Park's Sunday institution needs no organizer's permission to be a singles event; it simply is one. Lindy in the Park takes over the closed-to-traffic stretch of JFK Drive near the de Young Museum every Sunday, weather permitting, with DJed swing music from 11:00 AM to 2:00 PM and a free beginner lesson at noon. No partner is required, the dancers range from vintage-dressed devotees who have kept this tradition alive for years to total beginners taking their first steps on the asphalt, and the whole thing costs nothing. The party runs again the following Sunday, December 20, at the same hours, so a first visit that goes well has a sequel built in on the window's closing day.
+Winter Walk, San Francisco's European-style holiday market, closes two blocks of Maiden Lane and Grant Avenue in Union Square to cars from December 9 to 27, 2026, filling them with wooden market chalets, food stalls and a bar pouring hot cocoa and cocktails, open 11:00 AM to 7:00 PM Monday to Wednesday and until 8:00 PM Thursday to Sunday. The market closes early, at 5:00 PM, on Christmas Eve and does not open on Christmas Day, per the organizer information in the guides checked for this edition, so Wednesday, December 23 is its last full weekday.
 
-The setting does the social work. Dancing outdoors in the city's great park, between the museum and the Music Concourse, strips away every barrier a bar puts up: no cover, no tab, no darkness to hide in, just music, motion and a rotating cast of partners. Sunday morning selects for a particular kind of single, the kind whose idea of a good weekend includes fresh air and a new skill, and the lesson's rotation means you will know a dozen names by 12:30.
+Union Square in the last days before Christmas is downtown San Francisco at its most alive: the great tree lit, the ice rink full across the square, shoppers in genuine good spirits, and a market whose whole design, stalls, standing tables, mulled drinks, is an engine for standing next to strangers. It is free, it is outdoors, and it asks nothing of you, which makes it the lowest-pressure singles environment in this entire guide. The concrete tip is to go in the last hour of light, when the chalets glow and the after-work crowd arrives, and to buy something small from a stall early; a person holding a gift they just chose has both a conversation starter and, often, a question they are happy to be asked for help with.
 
-Success tip: take the noon lesson even if you arrive confident, because the lesson is where the day's introductions happen, and then stay on the social floor afterwards rather than drifting off. Bring a layer, the park's microclimate is real, and if rain threatens, check before you go: this is the one event on the calendar that the weather can cancel.
+[Event details and tickets](https://sfguide.co/things-to-do-in-san-francisco-in-december-2026/)
 
-[Event details and tickets](https://sf.funcheap.com/category/location/san-francisco-bay-area/san-francisco/)
+### 13. San Francisco Ballet's Nutcracker
 
-
-### 19. Sunday Night Soul Roll at the Church of 8 Wheels
-
-**When:** Sunday, December 13, 2026, 8:00–10:00 PM (recurs Sundays) · **Where:** Church of 8 Wheels, 554 Fillmore Street, Lower Haight · **Cost:** $13.59–$24.13 (skate rental $5, not included)
+**When:** Saturday, December 26, 2026, 2:00 PM and 7:00 PM (run December 4-27, 2026) · **Where:** War Memorial Opera House, 301 Van Ness Avenue, San Francisco · **Cost:** not listed
 **Type:** Singles-friendly · **Good for:** All singles
 
-The Church of 8 Wheels, San Francisco's roller disco inside a deconsecrated church in the Lower Haight, closes the weekend in its mellowest register: Sunday Night Soul Roll, two hours of skating to sweet soul music under stained glass and disco lights. The series' multi-date Eventbrite listing, priced at $13.59 to $24.13 with skate rental available for $5 on top, runs through late December, covering Sunday, December 13 within its active range, and the session runs again on Sunday, December 20 to close the window.
+San Francisco Ballet's Nutcracker, Helgi Tomasson's production and the descendant of the first full Nutcracker staged in America, plays the War Memorial Opera House, 301 Van Ness Avenue, from December 4 to 27, 2026, with most days carrying 2:00 and 7:00 PM performances, Christmas Eve shows at 11:00 AM and 4:00 PM, and a final day on Sunday, December 27 that includes a sensory-friendly performance. Ticket prices are not published as a single figure in the sources checked for this edition, so the cost is written here as not listed; the ballet's own box office lists the full range by seat.
 
-The venue does the social work for you. A roller rink is a circulating machine: everyone is moving, everyone is at roughly the same speed, and conversation happens in laps, in the rest areas and in the shared comedy of staying upright. Sunday changes the crowd in your favor; the weekend's party people have gone home, and what remains is regulars, neighbors and the kind of solo skater who chose soul music and a church full of wheels as their Sunday night, which is to say people with excellent taste in evenings.
+This Nutcracker is set in San Francisco itself, which gives the evening a local warmth no touring production can match, and the War Memorial is the city's grandest room: chandeliers, a sweeping lobby, and an audience that dresses for it. Saturday, December 26 offers both a matinee and an evening performance, and the evening one is the social choice, an adult crowd emerging from Christmas ready for beauty and a drink at intermission. The concrete tip is to use the intermission properly: the production runs about an hour and three-quarters with one interval, and the lobby in that interval, everyone discussing the snow scene at once, is the most naturally conversational twenty minutes in San Francisco's December.
 
-Success tip: rent the skates even if you are wobbly, and stay for both hours. Spectators watch a party; skaters are in one. The rink's rhythm creates natural re-encounters, the same faces pass you every few minutes, so a smile on lap three can become a conversation at the water fountain on lap ten without anyone having to manufacture an approach. Soul music slows everyone's guard down; let it.
+[Event details and tickets](https://sfguide.co/things-to-do-in-san-francisco-in-december-2026/)
+
+### 14. Pura Salsa - Salsa Class and Social Dance Party
+
+**When:** Saturday, December 26, 2026, evening (into Sunday, December 27) · **Where:** San Francisco (venue confirmed on the Eventbrite listing) · **Cost:** not listed
+**Type:** Singles-friendly · **Good for:** Adults 21+
+
+Eventbrite's San Francisco salsa listings carry Pura Salsa, a salsa class and social dance party with a DJ and live percussion, dated Saturday, December 26 into Sunday, December 27, 2026. The discovery listing retrieved for this edition does not publish the venue, start time or ticket price in the material available, so those fields are written here as not listed, and dancers should confirm all three on the event page before heading out. The format, class first and social after, is the standard and proven architecture of San Francisco's Latin dance nights.
+
+The Saturday after Christmas is one of the great social-dance nights of the year: family obligations are discharged, out-of-town friends are in the city, and every dance floor in town fills with people who have been waiting all week to move. A class-plus-social format means a beginner arriving alone is never stranded; the class teaches you the steps and introduces you to a rotation of partners, and the social lets you find the ones you want to dance with again. The concrete tip is to pace your dances early in the night and save energy for the last hour, when the floor thins to the committed, the music is at its best, and asking a familiar face from the class for a final dance is the easiest thing in the world.
+
+[Event details and tickets](https://www.eventbrite.com/d/ca--san-francisco/salsa-party/)
+
+### 15. Lindy in the Park Swing Dance Party
+
+**When:** Sunday, December 27, 2026, 11:00 AM - 2:00 PM (free beginner lesson at noon; recurs Sundays) · **Where:** JFK Drive, Golden Gate Park, near the de Young Museum, San Francisco · **Cost:** Free
+**Type:** Singles-friendly · **Good for:** All singles
+
+Lindy in the Park, San Francisco's free outdoor swing dance party, runs every sunny Sunday on car-free JFK Drive in Golden Gate Park near the de Young Museum, from 11:00 AM to 2:00 PM with a free beginner lesson at noon, and the city's event calendars list editions on Sunday, December 27, 2026 and again on Sunday, January 3, 2027, the two Sundays of this window. It costs nothing, requires no partner and no booking, and has been a weekly institution for years.
+
+Of every event in this guide, Lindy may be the purest singles environment: outdoors, in daylight, free, joyful, and built on a dance whose entire culture is asking strangers to dance and thanking them afterward. The crowd spans students to retirees, the music is swing at its most infectious, and Golden Gate Park in late December, eucalyptus and low winter sun, is beautiful in a way visitors never expect. The concrete tip is to take the noon beginner lesson on your first visit rather than watching from the edge; the lesson puts you in rotation with every other beginner there, and the social dancing that follows is simply the lesson's conversations continued at tempo.
+
+[Event details and tickets](https://sf.funcheap.com/category/event/event-types/club-dj/)
+
+### 16. Sunday Night Soul Roll at the Church of 8 Wheels
+
+**When:** Sunday, December 27, 2026, 8:00 PM - 10:00 PM (recurs Sundays) · **Where:** Church of 8 Wheels, 554 Fillmore Street, Lower Haight, San Francisco · **Cost:** not listed
+**Type:** Singles-friendly · **Good for:** All singles
+
+Sunday Night Soul Roll fills the Church of 8 Wheels, a converted church at 554 Fillmore Street in the Lower Haight, with roller skating to soul and disco on Sunday nights from 8:00 to 10:00 PM, recurring weekly, so Sunday, December 27, 2026 is this window's edition, with a second on Sunday, January 3, 2027. The previous edition of this guide listed the session at $13.59 to $24.13 plus skate hire; the organizer's current listing was not retrieved with a price for this edition, so the cost is written here as not listed and should be confirmed on the Church of 8 Wheels calendar before you go.
+
+A roller disco in a deconsecrated church, stained glass above and a wooden floor below, is San Francisco eccentricity at its most joyful, and as a singles environment it has the same virtue as the ice mixer earlier in this list, doubled: everyone is slightly ridiculous, everyone is laughing, and conversation restarts itself every lap. The crowd is young, local and costumed at the edges. The concrete tip is to rent the skates and commit to the floor rather than watching from the pews; the watchers have a fine time, but the skaters have the night, and a shared wobble at the rail has started more conversations at 8 Wheels than any introduction ever has.
 
 [Event details and tickets](https://www.eventbrite.com/e/sunday-night-soul-roll-8-pm-to-1000-pm-tickets-1330526944909)
 
+### 17. Safeway Holiday Ice Rink in Union Square
 
-### 20. After Dark: Solstice (Exploratorium)
+**When:** Monday, December 28, 2026, 10:00 AM - 11:00 PM (daily through January 18, 2027; closes 9:30 PM on December 31) · **Where:** Union Square, 333 Post Street, San Francisco · **Cost:** $22 (adults, skates included)
+**Type:** Singles-friendly · **Good for:** All singles
 
-**When:** Thursday, December 17, 2026, 6:00–10:00 PM · **Where:** Exploratorium, Pier 15, Embarcadero · **Cost:** $22.95
-**Type:** Singles-friendly · **Good for:** Adults 18+
+The Safeway Holiday Ice Rink fills Union Square at 333 Post Street daily from November 4, 2026 to January 18, 2027, open 10:00 AM to 11:00 PM with sessions starting every hour and a half, at $22 for adults and $17 for children 8 and under with skates included, per the rink guides checked for this edition; on December 31 the rink closes early, at 9:30 PM. Monday, December 28 is a sweet spot in its calendar, after the Christmas rush and before the New Year crowds, in the middle of a downtown dressed for the season.
 
-The Exploratorium's second Thursday in this window is After Dark: Solstice, on Thursday, December 17 from 6:00 to 10:00 PM, a few days before the winter solstice itself. As the days grow shorter and the nights longer, the museum invites adults to celebrate the longest night of the year: play with light and shadow, dive into winter traditions from around the world, and encounter artworks inspired by the darkest night, all inside the seasonal Glow exhibition and the usual adults-only, 18-and-over After Dark frame at Pier 15. General tickets are $22.95, and members and donors get in free.
+Skating under the great Union Square tree, with the cable cars turning at Powell Street a block away, is the city's most postcard-perfect winter hour, and as a singles setting it has the classic rink virtues: motion, laughter, a rail to share, and a natural end to every conversation that lets the good ones be resumed next lap. Sessions sell out through the holiday weeks, so book online ahead. The concrete tip is to book an evening session rather than a daytime one if meeting people is the aim; the after-work and after-dinner crowds are adult, local and lingering, and the rink under lights, with Winter Walk's chalets two minutes away for a hot drink afterward, is a ready-made second act.
 
-A solstice theme gives a museum night a rare thing, a shared subject with genuine feeling in it. Everyone in the building has an opinion about winter, darkness and light, and the light-and-shadow exhibits turn that opinion into play within minutes. Where the previous Thursday's Unplug and Play ran on presence, Solstice runs on atmosphere: the same waterfront halls, the same bay outside the glass, but a crowd gathered, consciously, around the turn of the year, which makes conversations start a degree warmer and run a degree longer than an ordinary Thursday.
+[Event details and tickets](https://sfguide.co/things-to-do-in-san-francisco-in-december-2026/)
 
-Success tip: go early and work the light-and-shadow exhibits first, while the whole room is still having its first reactions; first reactions are the easiest conversations in any museum. Then anchor yourself for the last hour near one Glow artwork you genuinely loved. People circulate back, and being findable beside the exhibit you can talk about with real feeling is the closest thing museum nights have to a home base.
+### 18. New Year's Eve: Two Latin Dance Floors
 
-[Event details and tickets](https://kinokorealestate.com/blog/after-dark-thursday-nights-san-francisco-adult-fun-at-the-exploratorium)
+**When:** Thursday, December 31, 2026, evening (into Friday, January 1, 2027) · **Where:** The EndUp, 401 6th Street, San Francisco · **Cost:** not listed
+**Type:** Singles-friendly · **Good for:** Adults 21+
 
+Eventbrite's San Francisco salsa listings carry a New Year's Eve 2027 party built on two Latin dance floors at The EndUp, 401 6th Street, dated Thursday, December 31, 2026 into Friday, January 1, 2027. The discovery listing retrieved for this edition does not publish a start time or ticket price, so both are written here as not listed; confirm them on the event page before booking. The EndUp is one of San Francisco's storied dance clubs, a SoMa institution with an outdoor patio that has hosted the city's dancers for decades.
+
+For dancers, a Latin New Year's Eve solves the night's central problem: instead of standing in a club holding a drink and waiting for midnight, you spend the evening doing something you love with people who love it too, and midnight simply arrives in the middle of a good night. Two floors mean two tempos and two crowds to move between, and The EndUp's patio gives the night air and conversation space that pure dance floors lack. The concrete tip is to arrive early enough to dance before the midnight crush; the floor's social peak at a dancers' NYE is the hour before midnight, not after it, and the partners you have danced with by 11:00 PM are the people your countdown will actually mean something with.
+
+[Event details and tickets](https://www.eventbrite.com/d/ca--san-francisco/salsa-party/)
+
+### 19. Dance Fridays: Salsa & Bachata Dancing + Lessons
+
+**When:** Friday, January 1, 2027, 7:45 PM - 1:30 AM · **Where:** Space 550, 550 Barneveld Avenue, San Francisco · **Cost:** not listed
+**Type:** Singles-friendly · **Good for:** Adults 21+
+
+San Francisco's events calendar for January lists Dance Fridays, the city's biggest weekly salsa and bachata night, at Space 550 on Friday, January 1, 2027 at 7:45 PM, with beginning bachata and salsa lessons from 8:00 PM and open social dancing in two rooms until 1:30 AM, the format the organizer publishes for the night. The same organizer's 2027 grand reopening is listed for January 8, and its December holiday party ran December 18, so dancers should confirm the January 1 edition on the organizer's schedule page before setting out; the calendar listing retrieved for this edition does not publish a ticket price, so the cost is written here as not listed.
+
+Dance Fridays at Space 550 is a full-scale dance club built for one thing: two rooms, salsa in one and bachata in the other, lessons that put beginners straight into rotation, and a crowd that can reach several hundred dancers on a big night. A New Year's Day edition, if it runs as listed, would be the dancers' answer to the city's quietest day: everyone else is recovering, and the floor belongs to the committed. The concrete tip, beyond confirming the night first, is to take both lessons, bachata at 8:00 and salsa at 8:45; between them you will have rotated through most of the room's early crowd, and the social dancing afterward becomes a reunion rather than a cold start.
+
+[Event details and tickets](https://caldiscovery.com/san-francisco-ca/next-month.html)
+
+### 20. New Year's Day Sunrise Street Festival 2027
+
+**When:** Friday, January 1, 2027, 11:00 AM - 4:00 PM · **Where:** Lower Haight Social Club at The Peacock Lounge, Lower Haight, San Francisco · **Cost:** not listed
+**Type:** Singles-friendly · **Good for:** All singles
+
+San Francisco's January 1 calendars list a New Year's Day Sunrise Street Festival for 2027 in the Lower Haight, presented as the Lower Haight Social Club at The Peacock Lounge, running Friday, January 1, 2027 from 11:00 AM to 4:00 PM in the Funcheap listings checked for this edition. Those listings do not publish a ticket price, so the cost is written here as not listed. A street festival on the morning after, in one of the city's most neighborhood-scaled districts, is a deliberate piece of programming: it gives January 1 a social shape for anyone who does not want the year to start on a sofa.
+
+The Lower Haight is San Francisco's unpolished, lived-in counterweight to downtown: record shops, cafes, murals and a crowd that actually lives there. A daytime festival there draws locals, night-shift workers, the freshly resolved and the simply awake, and its five-hour span lets you arrive at any point and find it already warm. As a singles setting it is the gentlest possible start to a year, daylight, outdoors, no tickets, no performance. The concrete tip is to go in the first hour if you can; festival crowds are most open at the start, vendors and organizers are fresh and talkative, and the year's first good conversation lands differently when it happens before noon on January 1.
+
+[Event details and tickets](https://sf.funcheap.com/category/event/event-types/club-dj/)
 
 ## Where to Meet Singles in San Francisco, Neighborhood by Neighborhood
 
@@ -407,6 +343,9 @@ A note on the museum nights specifically, because they are this city's signature
 
 Then there is the follow-through, where activity events are quietly superior to bars. A museum night ends at a fixed hour with a happy crowd spilling onto the Embarcadero or into Golden Gate Park; a fair afternoon ends with whole crews comparing purchases; a market afternoon ends with whole crews comparing purchases. Build the bridge while the structure supports you: "same time next week" for the recurring nights, a number exchanged at the natural close rather than manufactured mid-event. Regularity is the deepest tactic of all. The second visit to any recurring event on this list is worth three first visits anywhere, because familiarity turns "that friendly person from the dance lesson" into someone with a name, a team and a reason to be glad you came back.
 
+
+This window adds one tactic to every standing rule in this section: use the year's end as shared material, honestly. Everyone in every room in this fortnight is doing the same quiet accounting, what the year gave them, what it did not, what they intend to do differently, and that makes San Francisco's normally guarded daters unusually willing to have a real conversation with a stranger. Ask what someone is hoping the new year changes, and answer the question properly yourself when it returns. The people who do well in these rooms are rarely the most polished; they are the most specific, about their neighborhood, their work, their actual pleasures, and specific is what a guarded city rewards. And if a room disappoints, this fortnight forgives quickly: there is another dance floor, another market, another dating room within days, and the year's first edition of almost everything arrives in the window's final weekend, carrying a whole city's fresh resolve with it.
+
 ## How to Handle Rejection Without Losing Your Nerve
 
 Every person you will ever meet at these events has a rejection story, including the ones who look like they were born knowing how to do this. What separates people who keep meeting people from people who quit is not talent. It is how they metabolize the no. Here is the honest mechanics of it.
@@ -434,20 +373,23 @@ Food and drink quietly do some of this work for you in San Francisco, a city whe
 The practical thread through all of it: lead with curiosity, be specific in your interest, and never make another person your ambassador or your exhibit. Ask about the tradition, the dance, the sign, the neighborhood, and then talk about yourself with the same openness. San Francisco's scenes have been cross-pollinating for a century; the city's whole romantic history is people from different worlds meeting in its rooms. You are not doing something unusual by joining that. You are doing the most San Francisco thing there is.
 
 ## This Fortnight in San Francisco
+Every two-week window has its own weather, and Monday, December 21, 2026 to Sunday, January 3, 2027 is San Francisco's quietest and, for a single person, possibly its best. The city empties just enough. Desks clear, visitors are mostly visiting family rather than touring, and the people who remain are the people who live here, in a mood softened by the season. The fortnight opens on the dance floor, SalsaCrazy Mondays at Neck of the Woods on December 21, the final night of its December series, and with Smuin's Christmas Ballet and Winter Walk filling the days before Christmas. Wednesday, December 23 is the dating calendar's first peak, wine lovers on Geary and CitySwoon in the Marina on the same night.
 
-Every two-week window has its own weather, and December 7 to 20, 2026 opens with salsa and closes with queer speed dating in the Mission. Monday, December 7 starts the SalsaCrazy December series in the Inner Richmond and catches Let's Glow SF in its final week downtown, and Tuesday, December 8 answers with Timeleft's singles dinner in the Marina, the fortnight's calmest room.
+Christmas Eve and Christmas Day are the window's honest gap, and this guide does not pretend otherwise: the markets close early or entirely, the museums run daytime hours, and the evening belongs to family, faith and rest, with Smuin's closing matinee on December 24 the day's one listed performance. The city then returns all at once. Saturday, December 26 pairs the Nutcracker's evening performance with a salsa social, Sunday, December 27 stacks a Jay Hotel dating room between a free swing party in the park and a soul skate in a church, and the last days of the year run Telegraph Hill, ERIA and two New Year's Eve dating formats in sequence. Kwanzaa runs December 26 to January 1 inside this window. The fortnight closes as it should, not with a bang but with a beginning: a sunrise street festival and a dance floor on January 1, and the year's first speed dating, for ages 45 to 59, on January 2.
 
-Thursday, December 10 is the fortnight's deepest night: the Exploratorium's phone-free Unplug and Play against NightLife's Buggin' Out at the Academy, with the Jackson Square bachata party and CitySwoon's 38-to-52 edition at Blackbird in the Castro all running the same evening. Friday, December 11 pairs the Christmas speed dating night at Wave in the Haight with Dance Fridays at Space 550. Saturday, December 12 is the window's biggest day: DateFaster's afternoon speed dating, Connections at The Jay at 5:00 PM, the free Singles Mingle at the House of Shields at 7:00 PM and the SALSON live-band holiday party at Space 550, four rooms in one day. Sunday, December 13 slows the tempo with Lindy in the Park in the morning, the soul skate that night and the final night of Let's Glow SF.
+A note on pacing, because this window rewards restraint. San Francisco in the last days of December runs on a skeleton version of itself: half the offices are dark, the restaurant you want is either fully booked or unexpectedly walk-in easy, and the city's social energy concentrates into fewer, warmer rooms. Build the fortnight around two anchors, one dating room in each week, and treat the dance floors, markets and rinks as the flexible layer that fills around them. The recurring nights are forgiving in exactly the right way: miss SalsaCrazy on December 21 and its January series is already forming, miss Lindy on December 27 and it returns on January 3, the window's final morning. The single-sitting rooms, Telegraph Hill, ERIA, the New Year's Eve dinner, are the opposite, and they are the ones to book the moment you finish reading.
 
-The second week belongs to the regulars and the closers. SalsaCrazy's series continues on Monday, December 14, CitySwoon moves to Elixir in the Mission on Wednesday, December 16, and Thursday, December 17 pairs the Exploratorium's Solstice night with the wine lovers' speed date on Geary Street. Dance Fridays runs again on Friday, December 18, and the window closes on Saturday, December 19 with the lesbian, bi, trans and queer speed dating night at Jolene's, with Lindy in the Park and the soul skate both running their Sunday editions on December 20 for anyone who wants a last, unhurried lap. Hanukkah, which began on December 4, closes on December 12 inside this window. Plan it as two movements, novelty first, familiarity second, and let the recurring rooms do what they do best.
+The weather, for once, is a co-conspirator. Late December is San Francisco's clear, cold, golden season, when the fog mostly stays offshore and the views from Telegraph Hill and the Embarcadero do the work that summer postcards promise and summer rarely delivers. A city this beautiful at this hour of the year makes modest plans feel cinematic: a market at dusk, a rink under a tree, a walk between a dating room and a wine bar. If you are single in San Francisco, this fortnight is not the city's off-season. It is the locals' season, and the list above is written for the people who stayed.
+
+
+One last practical word about this particular fortnight: book the bookable things the day you read this, not the day you feel like it. The Telegraph Hill and ERIA rooms, the New Year's Eve dinner table and the Nutcracker's evening performances all sell on holiday timelines, which means they sell while everyone else is traveling, cooking or pretending to work. The free and recurring layers, Winter Walk, Lindy in the Park, the soul skate and the rink's weekday sessions, will still be there whenever you arrive. A fortnight built that way, anchors booked early and flexible layers left open, is a fortnight that survives real life, which in the last two weeks of December is the only kind there is.
 
 ## What a Fortnight of Dating Events Costs in San Francisco
+San Francisco has a reputation for expensive everything, so the honest arithmetic of this calendar is a pleasant surprise. Start with the free end: Winter Walk in Union Square is free, Lindy in the Park on December 27 and January 3 is free, and both are among the best rooms in the guide at any price. SalsaCrazy Mondays starts from $10 for dancing-only admission, the Union Square ice rink is $22 with skates included, and the structured dating rooms cluster tightly: Timeleft-style dinners aside, CitySwoon's Marina and Telegraph Hill nights are $39, the New Years speed dating at ERIA runs $35 early bird to $55 at the door, MyCheekyDate's December 27 edition is $32.95 early bird and its January 2 edition $37 to $40.25. Several listings do not publish a price on the pages retrieved for this edition, the wine lovers' speed date, both ballet nights, the skaters' mixer, the New Year's Eve dinner, the Latin dance floors party, Dance Fridays and the sunrise festival, so confirm those on their event pages before budgeting them.
 
-San Francisco has a reputation for expensive everything, so the honest arithmetic of this calendar is a pleasant surprise. Start with the free end: the Singles Mingle at the House of Shields on December 12 is free, Lindy in the Park on December 13 and 20 is free, Let's Glow SF runs free every night through December 13, and the wine lovers' speed date on December 17 includes a free women's early-bird tier. The bachata party at the Cigar Bar on December 10 is the calendar's cheapest ticket at $8 in advance and $10 at the door. SalsaCrazy Mondays starts from $10, Sunday Night Soul Roll runs $13.59 to $24.13 plus $5 if you need skates, Dance Fridays runs $16.74 to $32.90, the SALSON holiday party runs $21.99 to $40, and both Exploratorium nights are $22.95. The Academy's Buggin' Out page lists no price in this edition, and neither does The Jay's page for its December 12 speed dating, so check those before assuming.
+Budget the fortnight the way you would budget two nice dinners, spread across five or six nights out, and remember that the recurring cheap nights, Monday salsa, the Sunday swing party and the soul skate, are where a sustainable habit gets built. As a worked example, a complete and genuinely good fortnight from this list, SalsaCrazy on Monday, one CitySwoon night, Lindy in the Park, the ice rink and the January 2 speed dating, comes to roughly $110 to $130 in tickets across fourteen days, less than one forgettable dinner for two in the city that made expensive dinners famous.
 
-The structured end is where the fortnight's money sits. Timeleft's singles dinner is $19.99, the Christmas speed dating night at Wave is $25, Merry Speed Dating in the Marina runs $28.52 to $33.85, CitySwoon's Castro and Mission nights are $39 each, the queer speed dating night at Jolene's runs $17.85 to $44.52, DateFaster's Saturday afternoon runs in tiers from $12.50 to $65.86, and the wine lovers' speed date tops the calendar at $55.17 for its ticket-and-membership tier, though its early-bird tiers start far lower.
-
-Budget the fortnight the way you would budget two nice dinners, spread across five or six nights out, and remember that the recurring cheap nights, bachata Thursdays, Monday salsa and the Sunday soul skate, are where a sustainable habit gets built. As a worked example, here is a complete, serious fortnight for around the price of one forgettable dinner date: SalsaCrazy Mondays from $10, free Lindy in the Park on Sunday the 13th, the free Singles Mingle on Saturday the 12th, free Let's Glow SF walks downtown in the first week, the bachata party at $8 in advance, and the soul skate that first Sunday at the $13.59 tier. That is six outings, dozens of real conversations, and change left over from forty dollars, in the city everyone calls unaffordable. The expensive thing in San Francisco dating was never the events; it was the months spent not going to them.
+Getting around is the one cost San Francisco reliably waives in this window. Almost everything in this list sits within a short walk of a Muni or BART stop, the dating rooms cluster in the Marina, Telegraph Hill and the Financial District, and the holiday week's lighter traffic makes even the cross-town trips, out to Neck of the Woods in the Inner Richmond or Space 550 in the southeast, painless by the city's standards. Budget your money for tickets and one good drink per room, budget your attention for the people in them, and let the transit pass in your pocket be the fortnight's best-value purchase. On December 31, in particular, the train home is not a compromise; it is the mark of someone who planned the night properly.
 
 ## The Standing Scene: San Francisco Institutions That Run All Year
 
