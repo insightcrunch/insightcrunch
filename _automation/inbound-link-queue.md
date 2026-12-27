@@ -470,3 +470,7 @@
 ## khaemwaset-first-egyptologist
 - _posts/2005-02-01-ramesses-ii-greatest-pharaoh.md - could carry: "Among the king's many sons, one turned from the monuments his father raised to the far older monuments of other kings, restoring their names at Saqqara; for that work, see the prince called the first Egyptologist."
 - _posts/2000-07-01-abydos-first-royal-tombs-of-egypt.md - could carry: "The care of ancient royal tombs did not end with their builders: more than a thousand years after the first royal tombs, a Ramesside prince made the identification and repair of old royal monuments a priestly programme of its own."
+
+## nightjar-founding-clause-049
+- _posts/2026-11-01-nightjar-edge-of-nothing-002.md - could carry: "The signature that spent Calloway's career in Melora bought her silence about a building; years later, under her own name again, she read the charter clause that had stood behind it all and set its four lines in type herself. For that clause, see the founding clause that made it all lawful."
+- _posts/2026-12-25-nightjar-deliberate-loss-048.md - could carry: "The four lines read in ninety seconds before the instrument was destroyed were a charter clause still in force, and eleven states afterwards voted to confirm that it remains so. For the vote, see the founding clause that made it all lawful."

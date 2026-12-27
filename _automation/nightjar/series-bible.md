@@ -534,6 +534,12 @@ rewritten.
 
 048 A scheduled destruction in Melora runs in seven signed steps, from identification to the sealing of the photographic record. The record of a destroyed instrument is sealed for fifty years, beyond the lifetime of anyone who sat in the chamber.
 
+049 The founding clause of the Accord charter stands in four lines: the Accord shall preserve the practice committed to its keeping; for that preservation it may use any means the sitting chair judges necessary; a person whose gift serves that preservation is such a means, and may be tasked, held and spent as the preservation requires; and the clause stands until the Accord, by vote of its member states, declares it spent. Every chair applied it consistently across five decades.
+
+049 The eleven member states voted in confirmation at Melora and confirmed that the founding clause remains in force. The vote was the admission that the charter had authorised the practice from the beginning, and nothing in the Accord's arrangements changed as a result of it.
+
+049 Commissioner Ilse Harrand gave up her position in the act of putting the founding clause and the confirmation vote into the open, deliberately and without being asked. It was her last act before oversight absorbed the Ninth Office.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

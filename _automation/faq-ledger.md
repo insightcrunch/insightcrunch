@@ -1617,6 +1617,28 @@ after-attestation-destruction-file-open-witnes | nightjar-deliberate-loss-048 | 
 destruction-dur-interval-last-long-photographic | nightjar-deliberate-loss-048 | How long may a photographic interval last during a destruction?
 differently-formal-gallery-observer-record-witness | nightjar-deliberate-loss-048 | Why are gallery observers and formal witnesses recorded differently?
 
+### nightjar-founding-clause-049
+accord-apart-articl-claus-convention-draft-found-meridian-operational-set-under | nightjar-founding-clause-049 | Under what drafting convention were the founding clauses of the Meridian Accord set apart from its operational articles?
+categori-chair-expenditure-first-invocation-invok-mean-necessary-reach-sitt | nightjar-founding-clause-049 | When a sitting chair invokes necessary means, which categories of expenditure does the invocation reach first?
+abstain-confirmation-majority-record-require-state-that-vote | nightjar-founding-clause-049 | What majority does a confirmation vote require, and how is a state that abstains recorded?
+accord-channel-distinguish-person-private-publication-release-through | nightjar-founding-clause-049 | What distinguishes publication by a private person from release through an Accord channel?
+accord-chair-determin-leav-mid-office-session-succession | nightjar-founding-clause-049 | How is the succession of Accord chairs determined when a chair leaves the office mid Session?
+administer-arbitration-court-dispute-given-melora-not-parti-stat-that | nightjar-founding-clause-049 | Why does Melora administer the arbitration courts for states that are not parties to a given dispute?
+form-list-nine-ninth-office-officer-paper-task | nightjar-founding-clause-049 | In what form are the nine officers of the Ninth Office listed on a tasking paper?
+add-afterward-entri-made-read-record-time-weight | nightjar-founding-clause-049 | Which entries in a weight record are made at the time of reading and which are added afterwards?
+become-each-four-item-procedure-question-rather-settl-sitt-stand-than | nightjar-founding-clause-049 | By what procedure did item four become a standing item rather than a question settled at each sitting?
+carri-channel-correspondence-govern-harbour-person-protect-safeguard | nightjar-founding-clause-049 | What safeguards govern the harbour channel when it carries correspondence for a protected person?
+complete-destruction-once-photographic-record-schedul-stor | nightjar-founding-clause-049 | How are the photographic records of a scheduled destruction stored once the destruction is complete?
+inspect-melora-occupy-premis-quarter-strongroom-their-trad | nightjar-founding-clause-049 | Which trades occupy the strongroom quarter of Melora and how are their premises inspected?
+accord-bench-differ-pres-press-print-record-used | nightjar-founding-clause-049 | How does a bench press differ from the presses used for Accord record printing?
+absorb-fil-happen-office-oversight-that | nightjar-founding-clause-049 | What happens to the files of an office when oversight absorbs that office?
+about-found-generation'-method-record-session-show-surviv-third-work | nightjar-founding-clause-049 | What does the surviving record of the Third Session show about the founding generation's working methods?
+about-after-case-clos-evidence-give-has-office-officer | nightjar-founding-clause-049 | When may an officer of the Office give evidence about a case after the case has closed?
+barrow-mill-organise-stat-their-town-watch-water | nightjar-founding-clause-049 | How do the mill towns of the Barrow States organise their water and their watch?
+ask-be-limit-settl-stiller-suppres | nightjar-founding-clause-049 | What are the settled limits on what a Stiller may be asked to suppress?
+accord-distinguish-document-pass-rout-seal-through-under | nightjar-founding-clause-049 | Through which routes may a document pass under the Accord seal and how are the routes distinguished?
+audit-book-chair'-enter | nightjar-founding-clause-049 | What is entered in a chair's book and by whom, and how is the book audited?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method
