@@ -2868,3 +2868,27 @@ festival-play-programme-restoration-role-sed | khaemwaset-first-egyptologist | W
 apis-bull-bury-khaemwaset-many | khaemwaset-first-egyptologist | How many Apis bulls did Khaemwaset bury and when?
 his-historian-life-reconstruct-sourc-use-work | khaemwaset-first-egyptologist | What sources do historians use to reconstruct his life and work?
 conservation-egyptology-khaemwaset-matter-still | khaemwaset-first-egyptologist | Why does Khaemwaset still matter to Egyptology and conservation?
+
+## war-new-carthage
+
+### how-scipio-captured-new-carthage
+209-bce-capture-carthage-new-scipio | how-scipio-captured-new-carthage | How did Scipio capture New Carthage in 209 BCE?
+carthage-important-new-punic-second-so-war | how-scipio-captured-new-carthage | Why was New Carthage so important in the Second Punic War?
+carthage-it-lagoon-matter-new | how-scipio-captured-new-carthage | What was the lagoon at New Carthage and why did it matter?
+carthage-commanded-defence-new | how-scipio-captured-new-carthage | Who commanded the defence of New Carthage?
+as-capture-carthage-new-polybius-reliable-source | how-scipio-captured-new-carthage | How reliable is Polybius as a source for the capture of New Carthage?
+carthage-could-cross-fall-new-really-so-soldiers-tide | how-scipio-captured-new-carthage | Did the tide really fall at New Carthage so soldiers could cross?
+after-capture-carthage-happened-its-new-people | how-scipio-captured-new-carthage | What happened to the people of New Carthage after its capture?
+free-hostages-iberian-instead-keeping-scipio-them | how-scipio-captured-new-carthage | Why did Scipio free the Iberian hostages instead of keeping them?
+carthage-last-long-new-siege | how-scipio-captured-new-carthage | How long did the siege of New Carthage last?
+carthage-new-rome-supplies-take-treasure | how-scipio-captured-new-carthage | What treasure and supplies did Rome take at New Carthage?
+carthage-change-course-fall-iberia-new-war | how-scipio-captured-new-carthage | How did the fall of New Carthage change the course of the war in Iberia?
+carthage-gaius-his-laelius-new-role | how-scipio-captured-new-carthage | Who was Gaius Laelius and what was his role at New Carthage?
+allucius-bride-captive-scipio-story | how-scipio-captured-new-carthage | What is the story of Scipio and the captive bride of Allucius?
+ancient-capture-carthage-compare-famous-new-other-sieges | how-scipio-captured-new-carthage | How does the capture of New Carthage compare with other famous ancient sieges?
+archaeologists-capture-cartagena-connected-found-have | how-scipio-captured-new-carthage | What have archaeologists found at Cartagena connected with the capture?
+about-argue-crossing-historians-lagoon-planned-whether | how-scipio-captured-new-carthage | Why do historians argue about whether the lagoon crossing was planned?
+after-carthage-immediately-new-scipio-taking | how-scipio-captured-new-carthage | What did Scipio do immediately after taking New Carthage?
+captured-carthage-he-new-old-scipio | how-scipio-captured-new-carthage | How old was Scipio when he captured New Carthage?
+besides-capture-carthage-describe-new-polybius-sources | how-scipio-captured-new-carthage | What sources besides Polybius describe the capture of New Carthage?
+carthage-draw-historians-lesson-main-military-new | how-scipio-captured-new-carthage | What is the main lesson military historians draw from New Carthage?

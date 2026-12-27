@@ -474,3 +474,7 @@
 ## nightjar-founding-clause-049
 - _posts/2026-11-01-nightjar-edge-of-nothing-002.md - could carry: "The signature that spent Calloway's career in Melora bought her silence about a building; years later, under her own name again, she read the charter clause that had stood behind it all and set its four lines in type herself. For that clause, see the founding clause that made it all lawful."
 - _posts/2026-12-25-nightjar-deliberate-loss-048.md - could carry: "The four lines read in ninety seconds before the instrument was destroyed were a charter clause still in force, and eleven states afterwards voted to confirm that it remains so. For the vote, see the founding clause that made it all lawful."
+
+## how-scipio-captured-new-carthage
+- _posts/2015-05-05-alexander-the-great-life-conquests.md - could carry: "The model of converting a captured port into the base of the next advance was applied in Iberia when Scipio took New Carthage in a day and made its harbour, treasury and dockyards serve the army that had stormed it."
+- _posts/2015-06-04-roman-republic-to-empire-transition.md - could carry: "The irregular command that took New Carthage in 209 BCE, a young proconsul with a devoted army and a personal legend, was an early shape of the pressures that would in time transform the republic itself."
