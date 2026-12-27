@@ -6,14 +6,16 @@ date: 2026-12-27
 categories: ["Industry"]
 tags: ["lpl financial", "lpl financial layoffs", "layoffs", "severance", "warn-act", "commonwealth financial network", "atria wealth solutions"]
 excerpt: "This tracker records every LPL Financial layoff round in one place: roles cut, severance and notice machinery, WARN filings, and what each round changed."
-image: "/assets/images/blog/blog-12.webp"
+image: "/assets/images/blog/blog-57.webp"
 reading_time: 86
-author: "marcus-hall"
+author: "robert-quinn"
 lang: en
 last_updated: 2026-12-27
 ---
 
 This page tracks every layoff round at LPL Financial from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how LPL separations work: how the largest independent broker-dealer in the United States gives notice, what its state filings reveal and conceal, how severance has been documented where it has been documented at all, and how a company whose revenue-generating workforce consists mostly of independent contractors who are not its employees comes to have layoffs at all. Event coverage of wealth-management layoffs ages quickly and scatters across state notice lists and the trade press of a single industry; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
+
+![LPL Financial Layoffs: Rounds, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-57.webp)
 
 The cumulative picture is four tracked rounds totalling at least 836 roles. The ledger's weight sits in two places. At one end is the reduction that created this tracker: 297 home-office roles at Commonwealth Financial Network in Waltham, Massachusetts, documented in a state WARN notice received in December 2026, the human tail of the largest acquisition in LPL's history. At the other is the company's own firm-wide streamlining of February 2026, about 300 roles, the only round in the ledger that LPL ran across its whole home-office workforce at once. Between those poles sit two rounds from 2025 that belong to the same acquisition machinery at an earlier stage: 169 filed roles at Atria Wealth Solutions, the firm LPL bought in 2024 and absorbed outright, and 70 filed roles at LPL's own San Diego headquarters in a reduction aimed at its management layer. No qualifying round exists in the record for 2022, 2023 or 2024, years in which the company's reported workforce grew every year; the page states that absence as a finding rather than leaving a silent gap.
 
