@@ -6,15 +6,15 @@ date: 2026-12-26
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "The four lines Mira read are a charter clause still in force, and eleven states vote on whether to say so, while Harrand gives up her position to publish them."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-43.webp"
 reading_time: 110
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2026-12-26
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Founding Clause That Made It All Lawful - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Founding Clause That Made It All Lawful - Insight Crunch](/assets/images/blog/blog-43.webp)
 
 The rooms above the bookshop smelled of paper before they smelled of anything else, and Inez Calloway registered the order of it without deciding to, the way she had registered the order of things in every room she had ever audited. Paper first, because the shelves below sent their breath up through the floorboards all night, dry sizing and old glue and the faint iron of ink that had been dry for longer than she had lived in Melora, and beneath the paper there was tea gone cold in a cup she had set down and forgotten, and beneath the tea there was beeswax from the candle she burned against the morning gloom of the strongroom quarter, and beneath the wax there was the river, green and slow, coming through the shutters from the harbour side of the city, and beneath the river there was stone, the stone of the building itself, which had stood in the quarter since before the Accord had a charter to print. She stood at her table in the first light of the Thirtieth Session with the printed charter open under her hands and did not yet know that the morning had already divided itself, as mornings in her auditing life had so often divided themselves, into the part before she read a thing and the part after.
 
