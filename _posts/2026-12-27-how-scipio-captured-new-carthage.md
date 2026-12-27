@@ -6,17 +6,17 @@ date: 2026-12-27
 categories: ["Industry"]
 tags: ["second-punic-war", "scipio-africanus", "new-carthage", "roman-warfare", "siege-warfare", "ancient-history"]
 excerpt: "Scipio captured New Carthage in one day by striking its lagoon wall at low water, a secret learned from local fishermen and kept until the assault began."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-09.webp"
 reading_time: 64
-author: "Insight Crunch Team"
+author: "benjamin-scott"
 last_updated: 2026-12-27
+lang: en
 ---
-
 Scipio captured New Carthage in one day because the assault was decided before it began: a winter of intelligence work had located the one approach the defenders believed nature had closed, a shallow lagoon whose water fell far enough, under a hard north wind and the ebb, for infantry to wade it, and the whole plan was built to put five hundred men on that unguarded wall while the garrison fought for its life on the opposite side of the city. The capture of New Carthage in 209 BCE was therefore not a feat of siegecraft in the ordinary sense. No siege train ground the walls down, no blockade starved the harbour, and no long investment gave the three Carthaginian armies in Iberia time to converge. A fortified port that Carthage treated as the secure hinge of its Iberian empire fell between a morning assault and an evening surrender, and it fell to information handled better than stone.
 
 The thesis defended across the sections that follow is a single sentence: New Carthage was taken by intelligence and tempo, not by weight of arms, because Scipio attacked the defenders' picture of their own city rather than the city itself. Every element of the operation served that attack on a mental map. The target was chosen for what its fall would do to Carthaginian logistics and Iberian loyalties. The approach march was fast enough to arrive before warning. The first assault was pressed hard enough to pull every defender to the landward wall. The decisive crossing used a stretch of water the garrison counted as a wall in its own right. Even the settlement after the surrender, the freeing of hostages and the protection of the population once the killing was stopped, extended the same logic into politics: the city was captured twice, once from its garrison and once from its place in the minds of the Iberian peoples who watched which empire deserved their allegiance.
 
-![Scipio assault on New Carthage lagoon wall in 209 BCE - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Scipio assault on New Carthage lagoon wall in 209 BCE - Insight Crunch](/assets/images/blog/blog-09.webp)
 
 What follows reconstructs the operation in the order an analyst would want it: the strategic problem, the ground, the sources and their limits, the intelligence harvest, the plan, the assault phase by phase, the settlement, the consequences, and the honest argument against the tidy version of the story that Roman memory preferred. The evidence is unusually good for an ancient battle and unusually compromised at the same time, since the fullest account comes from a historian who knew the commander's family and admired it. That tension runs through everything, and the sections on the sources and on the complication keep it in view rather than smoothing it away.
 
