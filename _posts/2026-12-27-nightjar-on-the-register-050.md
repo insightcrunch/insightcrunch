@@ -6,15 +6,15 @@ date: 2026-12-27
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "The slow walker of the chamber corridor is found at last, an old clerk who kept a register for thirty one years, and Mira's name stands on it, in his hand."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-61.webp"
 reading_time: 109
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2026-12-27
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Her Own Name, in Somebody Else's Handwriting - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Her Own Name, in Somebody Else's Handwriting - Insight Crunch](/assets/images/blog/blog-61.webp)
 
 The filing room in Carrowmere smelled of warm dust before it smelled of anything else, and Sabel Orry registered the order of it without deciding to, as she registered every morning she worked there. Dust first, lifted from the ledgers when the night porter opened the shutters. Paper second, dry and faintly sweet, the breath of returns left in their trays to lose the damp of the road. Beneath the paper there was ink, iron and gall, from the pot she unstoppered at the same minute each morning, and beneath the ink there was stone, cold at the floor even in the warm months, because the filing rooms of the Meridian Accord in Carrowmere had been built as strongrooms before they had been given to clerks, and a room remembers its first purpose in its temperature long after its furniture has been changed. She hung her coat where she always hung it. She took the key to the returns cabinet from the nail where the night porter left it, and she began, as she began on every working morning of the Thirtieth Session, with the routine practitioner updates.
 
