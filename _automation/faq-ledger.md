@@ -2914,3 +2914,27 @@ after-carthage-immediately-new-scipio-taking | how-scipio-captured-new-carthage 
 captured-carthage-he-new-old-scipio | how-scipio-captured-new-carthage | How old was Scipio when he captured New Carthage?
 besides-capture-carthage-describe-new-polybius-sources | how-scipio-captured-new-carthage | What sources besides Polybius describe the capture of New Carthage?
 carthage-draw-historians-lesson-main-military-new | how-scipio-captured-new-carthage | What is the main lesson military historians draw from New Carthage?
+
+## literature-le-carre
+
+### how-john-le-carre-changed-spy-novel
+carré-change-john-le-novel-spy | how-john-le-carre-changed-spy-novel | How did John le Carré change the spy novel?
+books-carré-genre-john-le-outside-spy-write | how-john-le-carre-changed-spy-novel | Did John le Carré write books outside the spy genre?
+george-smiley-who | how-john-le-carre-changed-spy-novel | Who is George Smiley?
+carré's-fiction-le-mean-mole | how-john-le-carre-changed-spy-novel | What does mole mean in le Carré's fiction?
+books-carré's-circus-le | how-john-le-carre-changed-spy-novel | What is the Circus in le Carré's books?
+carré-cornwell-david-john-le-name-under-write | how-john-le-carre-changed-spy-novel | Why did David Cornwell write under the name John le Carré?
+karla-trilogy | how-john-le-carre-changed-spy-novel | What is the Karla trilogy?
+book-carré-le-new-reader-should-start-which | how-john-le-carre-changed-spy-novel | Which le Carré book should a new reader start with?
+about-accurate-carré's-le-mi6-novels | how-john-le-carre-changed-spy-novel | How accurate are le Carré's novels about MI6?
+carré-end-john-le-line | how-john-le-carre-changed-spy-novel | What is The End of the Line by John le Carré?
+came-cold-important-so-spy-who | how-john-le-carre-changed-spy-novel | Why was The Spy Who Came in from the Cold so important?
+betray-carré-john-kim-le-philby | how-john-le-carre-changed-spy-novel | Did Kim Philby betray John le Carré?
+carré-cold-coming-le-mean | how-john-le-carre-changed-spy-novel | What does coming in from the cold mean in le Carré?
+books-carré-john-le-many-write | how-john-le-carre-changed-spy-novel | How many books did John le Carré write?
+carré's-lamplighter-le-slang | how-john-le-carre-changed-spy-novel | What is a lamplighter in le Carré's slang?
+booker-carré-john-knighthood-le-prize-refuse | how-john-le-carre-changed-spy-novel | Why did John le Carré refuse a knighthood and the Booker Prize?
+end-happens-people-smiley-smiley's | how-john-le-carre-changed-spy-novel | What happens to Smiley at the end of Smiley's People?
+carré-john-le-pigeon-tunnel | how-john-le-carre-changed-spy-novel | What is The Pigeon Tunnel by John le Carré?
+carré-his-john-le-novels-research | how-john-le-carre-changed-spy-novel | How did John le Carré research his novels?
+considered-his-masterpiece-soldier-spy-tailor-tinker | how-john-le-carre-changed-spy-novel | Why is Tinker Tailor Soldier Spy considered his masterpiece?

@@ -482,3 +482,7 @@
 ## nightjar-on-the-register-050
 - _posts/2026-11-01-nightjar-clean-room-001.md - could carry: "The clerk who found room nine locked from inside grew into the filing rooms of the Accord, and years later her routine reconciliation put a familiar name in front of the one person who had stood in that room feeling nothing. For the register that carried the name, see her own name in somebody else's handwriting."
 - _posts/2026-12-26-nightjar-founding-clause-049.md - could carry: "The one person who walked slowly in the chamber corridor while eleven hurried was the register's keeper of thirty one years, and what he had to confess was a list, kept lawfully, with a familiar name on it. For the confession, see her own name in somebody else's handwriting."
+
+## how-john-le-carre-changed-spy-novel
+- _posts/2019-07-22-fiction-vs-reality-spy-ops.md - could carry: "The distance between the glamour of Bond and the paperwork of real intelligence work is the ground John le Carré claimed, and his Smiley novels are the fullest map of that distance in fiction."
+- _posts/2016-03-10-cold-war-explained-complete-guide.md - could carry: "The bipolar contest the guide describes found its defining fiction in le Carré's Circus, where the Cold War was fought through files, moles and the men who kept both."
