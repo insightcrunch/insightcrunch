@@ -540,6 +540,12 @@ rewritten.
 
 049 Commissioner Ilse Harrand gave up her position in the act of putting the founding clause and the confirmation vote into the open, deliberately and without being asked. It was her last act before oversight absorbed the Ninth Office.
 
+050 The register of available Weighers is ruled in nine columns, the ninth headed Callable, and was maintained for thirty one years by the committee's clerk, Perrin Ostrey. It is updated whenever a Weigher is registered, moved or found, because the founding clause requires the Accord to be able to act.
+
+050 Mira Kovac was entered on the register of available Weighers at twenty three, on the day of her recruitment, and remains on it. Her row carries the short stroke of the keeper's hand in the ninth column.
+
+050 Perrin Ostrey confessed to Mira Kovac, acting as a private person after the Ninth Office was wound into oversight, that he had kept the register for thirty one years and that nothing in its keeping was unlawful. The confession named no offence and could be used for nothing.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

@@ -1639,6 +1639,28 @@ ask-be-limit-settl-stiller-suppres | nightjar-founding-clause-049 | What are the
 accord-distinguish-document-pass-rout-seal-through-under | nightjar-founding-clause-049 | Through which routes may a document pass under the Accord seal and how are the routes distinguished?
 audit-book-chair'-enter | nightjar-founding-clause-049 | What is entered in a chair's book and by whom, and how is the book audited?
 
+### nightjar-on-the-register-050
+clerk-committee'-one-ostrey-perrin-thirty-year | nightjar-on-the-register-050 | Who was Perrin Ostrey, the committee's clerk of thirty one years?
+accord-available-list-mean | nightjar-on-the-register-050 | What does available mean on an Accord list?
+end-ninth-office | nightjar-on-the-register-050 | What ended when the Ninth Office ended?
+not-office-person-private-that | nightjar-on-the-register-050 | What may a private person do that an office may not?
+accord-each-leave-member-season-state | nightjar-on-the-register-050 | Where does the season leave each member state of the Accord?
+accord-be-copi-kept-machine-made-paper-register | nightjar-on-the-register-050 | Why are Accord registers kept on paper when copies could be made by machine?
+chair-come-committee-hold-preservation | nightjar-on-the-register-050 | How does the chair of the preservation committee come to hold the chair?
+file-one-practitioner-requir-update | nightjar-on-the-register-050 | What is a practitioner update, and who is required to file one?
+accord-between-difference-recruitment-registration-usage | nightjar-on-the-register-050 | What is the difference between registration and recruitment in Accord usage?
+committee'-condition-inspect-preservation-register-under | nightjar-on-the-register-050 | Who may inspect the preservation committee's register, and under what conditions?
+declar-govern-happen-instrument-register-spent-that | nightjar-on-the-register-050 | What happens to a register when the instrument that governs it is declared spent?
+custody-leaf-one-written | nightjar-on-the-register-050 | What is a custody leaf, and what is written on one?
+accord-calendar-rather-reckon-session-than-year | nightjar-on-the-register-050 | Why does the Accord reckon its year in Sessions rather than in calendar years?
+confession-disclos-no-offence-stand-that | nightjar-on-the-register-050 | What is the standing of a confession that discloses no offence?
+dead-practice-record-register | nightjar-on-the-register-050 | How are the dead recorded in registers of the practice?
+confirmation-melora-procedure-vote | nightjar-on-the-register-050 | What is the Melora procedure for a vote of confirmation?
+clerk-he-keep-nam-owe-person-register | nightjar-on-the-register-050 | What does a clerk owe the persons named in a register he keeps?
+call-clause-found-made-refuse-under-weigher | nightjar-on-the-register-050 | When may a Weigher refuse a call made under the founding clause?
+enter-kept-practice-room-rule-teshkar | nightjar-on-the-register-050 | What is the Teshkar rule on entering a room where the practice is kept?
+becom-dissolv-notebook-office-officers'-personal | nightjar-on-the-register-050 | What becomes of officers' personal notebooks when an office is dissolved?
+
 ## persons-patrick-stewart
 
 ### patrick-stewart-acting-method

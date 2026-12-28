@@ -478,3 +478,7 @@
 ## how-scipio-captured-new-carthage
 - _posts/2015-05-05-alexander-the-great-life-conquests.md - could carry: "The model of converting a captured port into the base of the next advance was applied in Iberia when Scipio took New Carthage in a day and made its harbour, treasury and dockyards serve the army that had stormed it."
 - _posts/2015-06-04-roman-republic-to-empire-transition.md - could carry: "The irregular command that took New Carthage in 209 BCE, a young proconsul with a devoted army and a personal legend, was an early shape of the pressures that would in time transform the republic itself."
+
+## nightjar-on-the-register-050
+- _posts/2026-11-01-nightjar-clean-room-001.md - could carry: "The clerk who found room nine locked from inside grew into the filing rooms of the Accord, and years later her routine reconciliation put a familiar name in front of the one person who had stood in that room feeling nothing. For the register that carried the name, see her own name in somebody else's handwriting."
+- _posts/2026-12-26-nightjar-founding-clause-049.md - could carry: "The one person who walked slowly in the chamber corridor while eleven hurried was the register's keeper of thirty one years, and what he had to confess was a list, kept lawfully, with a familiar name on it. For the confession, see her own name in somebody else's handwriting."
