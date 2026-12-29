@@ -6,16 +6,15 @@ date: 2026-12-29
 categories: ["Technology"]
 tags: ["denisovans", "palaeoproteomics", "ancient-proteins", "human-evolution", "archaeological-science", "protein-sequencing"]
 excerpt: "Ancient proteins identify Denisovans by reading collagen and enamel variants in fragments too small, too old or too damaged to yield usable DNA at all."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-101.webp"
 reading_time: 84
-author: "Insight Crunch Team"
+author: "robert-quinn"
 last_updated: 2026-12-29
+lang: en
 ---
-
-
 Ancient proteins identify Denisovans by reading the amino acid sequence preserved in bone collagen and tooth enamel, matching single amino acid variants against the sequences predicted from the Denisovan genome, and placing the fossil on a family tree built from those variants when no usable DNA survives in the specimen at all. A fragment too small to name by shape, from a cave layer too warm or too old for DNA, can still carry a collagen variant that one human group holds and its neighbours do not. The thesis defended across the sections that follow is a single sentence: Denisovans are the first human group to be defined by molecules before anatomy, and ancient proteins extend that definition to the great majority of the fossil record that yields no DNA, because a protein sequence carries taxonomic signal in exactly the fragments that morphology and DNA both abandon.
 
-![Denisovan bone fragments and protein sequences recovered from cave deposits - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Denisovan bone fragments and protein sequences recovered from cave deposits - Insight Crunch](/assets/images/blog/blog-101.webp)
 
 The scale of the claim rests on an unglamorous fact about decay. DNA is a long, fragile instruction written in a molecule that water, heat and microbes dismantle, while collagen is the most abundant protein in bone, built to resist force, and enamel is the hardest substance the human body produces. Where the instruction has dissolved, the building material often remains, and the building material was itself written from the instruction, so its sequence remembers the genome that produced it. Palaeoproteomics, the study of ancient proteins, reads that memory with mass spectrometry, and its screening arm, ZooMS, sorts anonymous fragments by collagen fingerprint before any sequencing begins. Between the genome that named the group in 2010 and the five fossils identified at Bianfu Cave in Yunnan Province, the method has redrawn the map of a population that left almost no skeleton behind.
 
