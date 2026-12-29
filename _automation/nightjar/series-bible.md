@@ -546,6 +546,12 @@ rewritten.
 
 050 Perrin Ostrey confessed to Mira Kovac, acting as a private person after the Ninth Office was wound into oversight, that he had kept the register for thirty one years and that nothing in its keeping was unlawful. The confession named no offence and could be used for nothing.
 
+051 The register of available Weighers is ruled in nine columns, whose headings in order are Name, Origin, Discipline, Found, Charge, Keeper, Status, Tithe and Callable. The headings were recovered from the inside of Teodor Hesse's kitchen cupboard door, where he had written them in pencil in his own hand. What the headings Charge and Tithe record is not known.
+
+051 Teodor Hesse entered the registry as a junior clerk and was promoted once, in his fourth year, to reconciler, a grade the registry invented for work it could not describe to its own auditors. He reconciled the register of available Weighers for nineteen years and memorised its headings, never its rows.
+
+051 Every letter franked at a Carrowmere post counter is entered in that counter's franking book in the order of its stamping, with the hour, the destination district and the class of carriage recorded against the mark. The books are bound in oilcloth, ruled to eleven columns, written up at the close of each counter day, and retained for the life of the office.
+
 ## 11. Changelog
 
 Deliberate retcons only, which should be rare.

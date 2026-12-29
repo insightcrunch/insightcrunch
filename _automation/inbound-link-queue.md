@@ -486,3 +486,7 @@
 ## how-john-le-carre-changed-spy-novel
 - _posts/2019-07-22-fiction-vs-reality-spy-ops.md - could carry: "The distance between the glamour of Bond and the paperwork of real intelligence work is the ground John le Carré claimed, and his Smiley novels are the fullest map of that distance in fiction."
 - _posts/2016-03-10-cold-war-explained-complete-guide.md - could carry: "The bipolar contest the guide describes found its defining fiction in le Carré's Circus, where the Cold War was fought through files, moles and the men who kept both."
+
+## nightjar-nine-columns-051
+- _posts/2026-11-01-nightjar-clean-room-001.md - could carry: "The clerk who found room nine locked from inside was still carrying copies out of Accord buildings years later, and the last copy she carried cost her the job itself. For the clerk who reconciled the register and the nine words he left on a cupboard door, see nine words on the inside of a cupboard door."
+- _posts/2026-12-27-nightjar-on-the-register-050.md - could carry: "The register whose ninth column Perrin Ostrey kept for thirty one years had eight more headings in front of it, and the man who reconciled them for nineteen years wrote them where only the right reader would look. For the nine headings, see nine words on the inside of a cupboard door."
