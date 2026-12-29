@@ -2960,3 +2960,28 @@ end-happens-people-smiley-smiley's | how-john-le-carre-changed-spy-novel | What 
 carré-john-le-pigeon-tunnel | how-john-le-carre-changed-spy-novel | What is The Pigeon Tunnel by John le Carré?
 carré-his-john-le-novels-research | how-john-le-carre-changed-spy-novel | How did John le Carré research his novels?
 considered-his-masterpiece-soldier-spy-tailor-tinker | how-john-le-carre-changed-spy-novel | Why is Tinker Tailor Soldier Spy considered his masterpiece?
+
+## science-denisovans
+
+### how-ancient-proteins-identify-denisovans
+
+defined-denisovans-molecules-they-who | how-ancient-proteins-identify-denisovans | Who were the Denisovans and why are they defined by molecules?
+bones-compared-denisovan-few-known-neanderthal-so | how-ancient-proteins-identify-denisovans | Why are so few Denisovan bones known compared with Neanderthal bones?
+cave-denisovans-first-found-place-siberia | how-ancient-proteins-identify-denisovans | Why was a cave in Siberia the first place Denisovans were found?
+ancient-humans-mean-palaeoproteomics-study | how-ancient-proteins-identify-denisovans | What does palaeoproteomics mean in the study of ancient humans?
+col1a2-it-matter-r996k-variant | how-ancient-proteins-identify-denisovans | What is the COL1A2 R996K variant and why does it matter?
+dna-fossils-not-proteins-survive-where | how-ancient-proteins-identify-denisovans | Why do proteins survive in fossils where DNA does not?
+among-animal-bianfu-bones-cave-denisovan-fossils-found | how-ancient-proteins-identify-denisovans | How were the Denisovan fossils at Bianfu Cave found among animal bones?
+about-bone-denisovan-first-forearm-reveal-skeleton | how-ancient-proteins-identify-denisovans | What does the first Denisovan forearm bone reveal about the skeleton?
+bianfu-cave-dated-denisovan-fossils-old-they | how-ancient-proteins-identify-denisovans | How old are the Bianfu Cave Denisovan fossils and how were they dated?
+denisovans-family-fossil-group-protein-trees | how-ancient-proteins-identify-denisovans | How do protein family trees group a fossil with the Denisovans?
+archaic-denisovans-humans-population-separate-species | how-ancient-proteins-identify-denisovans | Are Denisovans a separate species or a population of archaic humans?
+as-denisovan-dna-identified-mandible-without-xiahe | how-ancient-proteins-identify-denisovans | How was the Xiahe mandible identified as Denisovan without DNA?
+denisovan-dna-it-living-people-show-survives | how-ancient-proteins-identify-denisovans | What Denisovan DNA survives in living people and what does it show?
+denisovan-evidence-neanderthal-separates | how-ancient-proteins-identify-denisovans | What separates a Denisovan from a Neanderthal in the evidence?
+assigned-cranium-denisovans-harbin-it-settled | how-ancient-proteins-identify-denisovans | How was the Harbin cranium assigned to the Denisovans and is it settled?
+add-cave-denisovan-dna-fossil-record-sediment | how-ancient-proteins-identify-denisovans | What does Denisovan DNA from cave sediment add to the fossil record?
+ancient-can-denisovan-female-fossil-male-proteins-show-whether | how-ancient-proteins-identify-denisovans | Can ancient proteins show whether a Denisovan fossil was male or female?
+been-confirmed-denisovan-fossils-have-many-molecules | how-ancient-proteins-identify-denisovans | How many Denisovan fossils have been confirmed by molecules?
+denisovan-evidence-falsify-identification-protein-would | how-ancient-proteins-identify-denisovans | What evidence would falsify a Denisovan protein identification?
+claim-denisovan-fossil-judge-new-reader-should-that | how-ancient-proteins-identify-denisovans | How should a reader judge a new claim that a fossil is Denisovan?

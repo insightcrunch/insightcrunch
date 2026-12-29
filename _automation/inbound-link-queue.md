@@ -490,3 +490,8 @@
 ## nightjar-nine-columns-051
 - _posts/2026-11-01-nightjar-clean-room-001.md - could carry: "The clerk who found room nine locked from inside was still carrying copies out of Accord buildings years later, and the last copy she carried cost her the job itself. For the clerk who reconciled the register and the nine words he left on a cupboard door, see nine words on the inside of a cupboard door."
 - _posts/2026-12-27-nightjar-on-the-register-050.md - could carry: "The register whose ninth column Perrin Ostrey kept for thirty one years had eight more headings in front of it, and the man who reconciled them for nineteen years wrote them where only the right reader would look. For the nine headings, see nine words on the inside of a cupboard door."
+
+### how-ancient-proteins-identify-denisovans
+
+- _posts/2026-10-23-how-ancient-dna-works.md could carry, in its section on substrates that preserve molecules: a sentence noting that where DNA fails entirely, collagen and enamel proteins from the same bone can still carry a taxonomic identification, as the Denisovan identifications show.
+- _posts/2026-12-26-khaemwaset-first-egyptologist.md could carry, in its section on naming an ancient individual from fragmentary evidence: a sentence contrasting identification by inscription with identification by molecule, where a cave fragment with no inscription at all is assigned to the Denisovans by its collagen variants.
