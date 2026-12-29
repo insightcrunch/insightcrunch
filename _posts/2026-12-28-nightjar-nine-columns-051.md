@@ -6,15 +6,15 @@ date: 2026-12-28
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "A clerk who reconciled the register for nineteen years is dead in a room that holds nothing, and the nine headings he memorised are on a cupboard door."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-113.webp"
 reading_time: 95
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2026-12-28
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: Nine Words on the Inside of a Cupboard Door - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: Nine Words on the Inside of a Cupboard Door - Insight Crunch](/assets/images/blog/blog-113.webp)
 
 Teodor Hesse put his papers in order at six in the evening, at the kitchen table, with the care of a man who had never learned to leave a surface untidy and expect to find it the same in the morning. The light outside the small window had gone the colour of wet stone. Inside, the lamp above the table made a clean circle, and everything he meant to touch that evening he brought into the circle first, one thing at a time, so that nothing would be reached for in the dark and nothing would be knocked and startle him.
 
