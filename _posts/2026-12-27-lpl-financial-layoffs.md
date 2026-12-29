@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-57.webp"
 reading_time: 86
 author: "robert-quinn"
 lang: en
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 ---
-
 This page tracks every layoff round at LPL Financial from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how LPL separations work: how the largest independent broker-dealer in the United States gives notice, what its state filings reveal and conceal, how severance has been documented where it has been documented at all, and how a company whose revenue-generating workforce consists mostly of independent contractors who are not its employees comes to have layoffs at all. Event coverage of wealth-management layoffs ages quickly and scatters across state notice lists and the trade press of a single industry; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![LPL Financial Layoffs: Rounds, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-57.webp)

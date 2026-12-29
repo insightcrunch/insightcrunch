@@ -10,9 +10,8 @@ image: "/assets/images/blog/blog-90.webp"
 reading_time: 87
 author: "james-carter"
 lang: en
-last_updated: 2026-12-18
+last_updated: 2026-12-29
 ---
-
 This page tracks every layoff round at Meta Platforms from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how Meta separations work: how notice is given, what severance has been documented round by round, how equity and health coverage have been treated, what the WARN Act filings show site by site, and how a workforce can shrink by tens of thousands of roles in announced programmes while its year-end headcount, in some years, still rises. Event coverage ages quickly and scatters across memos, filings and earnings calls; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 
 ![Meta Layoffs: Every Round, Severance and What Changed - Insight Crunch](/assets/images/blog/blog-90.webp)

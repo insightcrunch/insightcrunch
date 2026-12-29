@@ -10,7 +10,7 @@ image: "/assets/images/blog/blog-80.webp"
 reading_time: 86
 author: "nathan-cole"
 lang: en
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 ---
 This page tracks every layoff round at AbbVie from 2022 onward in one place, and it is updated each time the company runs another one. It records what each round cut, where the cuts fell, and under what stated reasoning, alongside the standing machinery that governs how AbbVie separations work: a company that almost never announces a workforce total, whose reductions surface instead in state WARN filings, in restructuring charges buried in annual reports, and in the slow contraction of sites it inherited from the largest acquisition in its history. Event coverage of pharmaceutical layoffs ages quickly and scatters across state notice lists and trade publications; the record below is built to stay accurate as the history grows, with every figure tied to the strongest source available for it.
 

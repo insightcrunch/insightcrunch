@@ -9,7 +9,7 @@ excerpt: "The four lines Mira read are a charter clause still in force, and elev
 image: "/assets/images/blog/blog-43.webp"
 reading_time: 110
 author: "rachel-foster"
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 lang: en
 ---
 ## Cold Open

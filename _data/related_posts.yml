@@ -40480,6 +40480,12 @@ tcs-itis-and-itis-frequently-asked-questions:
   category: industry
   image: /assets/images/blog/blog-94.webp
   lang: en
+- slug: khaemwaset-first-egyptologist
+  title: 'Khaemwaset: The Prince Called the First Egyptologist'
+  url: /2026/12/26/khaemwaset-first-egyptologist/
+  category: industry
+  image: /assets/images/blog/blog-12.webp
+  lang: en
 resistance-front-trf-explained:
 - slug: pahalgam-attack-minute-by-minute
   title: Pahalgam Attack Minute by Minute
@@ -81522,6 +81528,12 @@ parliament-attack-nuclear-brink:
   category: industry
   image: /assets/images/blog/blog-57.webp
   lang: en
+- slug: how-scipio-captured-new-carthage
+  title: How Scipio Captured New Carthage in One Day in Iberia
+  url: /2026/12/27/how-scipio-captured-new-carthage/
+  category: industry
+  image: /assets/images/blog/blog-09.webp
+  lang: en
 covid-19-governance-indian-politics-2020:
 - slug: caa-nrc-contestation-2019-2020
   title: The CAA NRC Contestation 2019 to 2020 in Indian Politics
@@ -95469,12 +95481,6 @@ azure-storage-accounts-complete-guide:
   url: /2024/02/19/azure-storage-security-encryption/
   category: technology
   image: /assets/images/blog/blog-84.webp
-  lang: en
-- slug: how-optical-discs-work
-  title: How Optical Discs Store and Play Back a Whole Film
-  url: /2026/11/19/how-optical-discs-work/
-  category: technology
-  image: /assets/images/blog/blog-62.webp
   lang: en
 great-gatsby-themes-overview:
 - slug: great-gatsby-complete-analytical-guide
@@ -137923,11 +137929,11 @@ best-singles-events-austin:
   category: leisure
   image: /assets/images/blog/blog-77.webp
   lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-40.webp
+  image: /assets/images/blog/blog-30.webp
   lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -137942,29 +137948,29 @@ best-singles-events-austin:
   image: /assets/images/blog/blog-11.webp
   lang: en
 best-singles-events-chicago:
-- slug: best-singles-events-in-america
-  title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-in-america/
-  category: leisure
-  image: /assets/images/blog/blog-117.webp
-  lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-houston/
   category: leisure
   image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
+  lang: en
+- slug: best-singles-events-new-york-city
+  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-new-york-city/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
   lang: en
 best-singles-events-dallas:
 - slug: best-singles-events-austin
@@ -137973,11 +137979,30 @@ best-singles-events-dallas:
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
 - slug: best-singles-events-denver
   title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-denver/
   category: leisure
   image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+best-singles-events-denver:
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -137985,30 +138010,42 @@ best-singles-events-dallas:
   category: leisure
   image: /assets/images/blog/blog-31.webp
   lang: en
+- slug: best-singles-events-austin
+  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-austin/
+  category: leisure
+  image: /assets/images/blog/blog-83.webp
+  lang: en
+- slug: best-singles-events-las-vegas
+  title: 'Best Singles Events in Las Vegas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-las-vegas/
+  category: leisure
+  image: /assets/images/blog/blog-33.webp
+  lang: en
 - slug: best-singles-events-in-america
   title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-in-america/
   category: leisure
   image: /assets/images/blog/blog-117.webp
   lang: en
-best-singles-events-denver:
+best-singles-events-houston:
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
 - slug: best-singles-events-dallas
   title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-dallas/
   category: leisure
   image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-new-york-city
-  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-new-york-city/
-  category: leisure
-  image: /assets/images/blog/blog-72.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
   lang: en
 - slug: best-singles-events-miami
   title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -138016,12 +138053,18 @@ best-singles-events-denver:
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
-best-singles-events-houston:
-- slug: best-singles-events-las-vegas
-  title: 'Best Singles Events in Las Vegas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-las-vegas/
+best-singles-events-in-america:
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-33.webp
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-dallas
+  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-dallas/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
   lang: en
 - slug: best-singles-events-austin
   title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -138029,17 +138072,49 @@ best-singles-events-houston:
   category: leisure
   image: /assets/images/blog/blog-83.webp
   lang: en
-- slug: best-singles-events-in-america
-  title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-in-america/
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
   category: leisure
-  image: /assets/images/blog/blog-117.webp
+  image: /assets/images/blog/blog-31.webp
   lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
+best-singles-events-las-vegas:
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
   category: leisure
-  image: /assets/images/blog/blog-77.webp
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
+  lang: en
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
+  category: leisure
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+best-singles-events-los-angeles:
+- slug: best-singles-events-denver
+  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-denver/
+  category: leisure
+  image: /assets/images/blog/blog-30.webp
+  lang: en
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 - slug: best-singles-events-san-francisco
   title: 'Best Singles Events in San Francisco: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -138047,111 +138122,36 @@ best-singles-events-houston:
   category: leisure
   image: /assets/images/blog/blog-114.webp
   lang: en
-best-singles-events-in-america:
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
-  lang: en
 - slug: best-singles-events-dallas
   title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-dallas/
   category: leisure
   image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
-- slug: best-singles-events-los-angeles
-  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-los-angeles/
-  category: leisure
-  image: /assets/images/blog/blog-53.webp
-  lang: en
-best-singles-events-las-vegas:
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
-  category: leisure
-  image: /assets/images/blog/blog-40.webp
-  lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
-  lang: en
-- slug: best-singles-events-denver
-  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-denver/
-  category: leisure
-  image: /assets/images/blog/blog-30.webp
-  lang: en
-best-singles-events-los-angeles:
-- slug: best-singles-events-in-america
-  title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-in-america/
-  category: leisure
-  image: /assets/images/blog/blog-117.webp
-  lang: en
-- slug: best-singles-events-chicago
-  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-chicago/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
-- slug: best-singles-events-denver
-  title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-denver/
-  category: leisure
-  image: /assets/images/blog/blog-30.webp
   lang: en
 best-singles-events-miami:
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
-- slug: best-singles-events-houston
-  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-houston/
-  category: leisure
-  image: /assets/images/blog/blog-31.webp
-  lang: en
 - slug: best-singles-events-denver
   title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-denver/
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
-- slug: best-singles-events-in-america
-  title: 'Best Singles Events in America: 200 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-in-america/
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
   category: leisure
-  image: /assets/images/blog/blog-117.webp
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+- slug: best-singles-events-san-francisco
+  title: 'Best Singles Events in San Francisco: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-san-francisco/
+  category: leisure
+  image: /assets/images/blog/blog-114.webp
+  lang: en
+- slug: best-singles-events-new-york-city
+  title: 'Best Singles Events in New York City: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-new-york-city/
+  category: leisure
+  image: /assets/images/blog/blog-72.webp
   lang: en
 best-singles-events-new-york-city:
 - slug: best-singles-events-denver
@@ -138160,36 +138160,30 @@ best-singles-events-new-york-city:
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
-  category: leisure
-  image: /assets/images/blog/blog-83.webp
-  lang: en
-- slug: best-singles-events-dallas
-  title: 'Best Singles Events in Dallas: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-dallas/
-  category: leisure
-  image: /assets/images/blog/blog-77.webp
-  lang: en
 - slug: best-singles-events-miami
   title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-miami/
   category: leisure
   image: /assets/images/blog/blog-40.webp
   lang: en
-best-singles-events-san-francisco:
 - slug: best-singles-events-houston
   title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
   url: /2026/10/14/best-singles-events-houston/
   category: leisure
   image: /assets/images/blog/blog-31.webp
   lang: en
-- slug: best-singles-events-austin
-  title: 'Best Singles Events in Austin: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-austin/
+- slug: best-singles-events-chicago
+  title: 'Best Singles Events in Chicago: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-chicago/
   category: leisure
-  image: /assets/images/blog/blog-83.webp
+  image: /assets/images/blog/blog-11.webp
+  lang: en
+best-singles-events-san-francisco:
+- slug: best-singles-events-miami
+  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-miami/
+  category: leisure
+  image: /assets/images/blog/blog-40.webp
   lang: en
 - slug: best-singles-events-denver
   title: 'Best Singles Events in Denver: 20 Ways to Meet Someone in the Next Two Weeks'
@@ -138197,11 +138191,17 @@ best-singles-events-san-francisco:
   category: leisure
   image: /assets/images/blog/blog-30.webp
   lang: en
-- slug: best-singles-events-miami
-  title: 'Best Singles Events in Miami: 20 Ways to Meet Someone in the Next Two Weeks'
-  url: /2026/10/14/best-singles-events-miami/
+- slug: best-singles-events-los-angeles
+  title: 'Best Singles Events in Los Angeles: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-los-angeles/
   category: leisure
-  image: /assets/images/blog/blog-40.webp
+  image: /assets/images/blog/blog-53.webp
+  lang: en
+- slug: best-singles-events-houston
+  title: 'Best Singles Events in Houston: 20 Ways to Meet Someone in the Next Two Weeks'
+  url: /2026/10/14/best-singles-events-houston/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
   lang: en
 how-film-restoration-works:
 - slug: letters-to-juliet-film-tradition
@@ -138529,6 +138529,12 @@ hazlitt-characters-romeo-and-juliet:
   image: /assets/images/blog/blog-106.webp
   lang: en
 how-ancient-dna-works:
+- slug: how-ancient-proteins-identify-denisovans
+  title: How Ancient Proteins Identify Denisovans Without DNA
+  url: /2026/12/29/how-ancient-proteins-identify-denisovans/
+  category: technology
+  image: /assets/images/blog/blog-101.webp
+  lang: en
 - slug: jagadish-chandra-bose-contributions
   title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
   url: /2026/11/30/jagadish-chandra-bose-contributions/
@@ -138546,12 +138552,6 @@ how-ancient-dna-works:
   url: /2026/10/19/how-sample-return-missions-work/
   category: technology
   image: /assets/images/blog/blog-56.webp
-  lang: en
-- slug: how-sovereign-cloud-works
-  title: How Sovereign Cloud Works and Who Really Controls Data
-  url: /2026/11/03/how-sovereign-cloud-works/
-  category: technology
-  image: /assets/images/blog/blog-107.webp
   lang: en
 how-copyright-termination-rights-work:
 - slug: how-frand-licensing-works
@@ -139353,17 +139353,17 @@ how-booker-prize-works:
   category: leisure
   image: /assets/images/blog/blog-46.webp
   lang: en
+- slug: how-john-le-carre-changed-spy-novel
+  title: How John le Carré Rebuilt the Spy Novel Around Doubt
+  url: /2026/12/28/how-john-le-carre-changed-spy-novel/
+  category: leisure
+  image: /assets/images/blog/blog-85.webp
+  lang: en
 - slug: gatsby-canon-high-school
   title: Gatsby in the Canon of High School Reading
   url: /2028/11/20/gatsby-canon-high-school/
   category: leisure
   image: /assets/images/blog/blog-79.webp
-  lang: en
-- slug: complete-analysis-frankenstein-shelley
-  title: Complete Analysis of Frankenstein
-  url: /2014/08/18/complete-analysis-frankenstein-shelley/
-  category: leisure
-  image: /assets/images/blog/blog-36.webp
   lang: en
 nightjar-private-register-010:
 - slug: nightjar-last-interview-009
@@ -139509,11 +139509,11 @@ nightjar-slow-fade-012:
   category: leisure
   image: /assets/images/blog/blog-109.webp
   lang: en
-- slug: nightjar-she-will-not-come-044
-  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
-  url: /2026/12/14/nightjar-she-will-not-come-044/
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
   category: leisure
-  image: /assets/images/blog/blog-17.webp
+  image: /assets/images/blog/blog-21.webp
   lang: en
 how-presidential-removal-power-works:
 - slug: how-government-speech-doctrine-works
@@ -139734,11 +139734,11 @@ nightjar-scour-crossing-016:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-house-of-quiet-034
-  title: 'Nightjar: The House of Quiet and the Woman Inside It'
-  url: /2026/12/04/nightjar-house-of-quiet-034/
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
   category: leisure
-  image: /assets/images/blog/blog-55.webp
+  image: /assets/images/blog/blog-43.webp
   lang: en
 zelda-fitzgerald-gatsby:
 - slug: fitzgerald-life-shaped-gatsby
@@ -139797,6 +139797,12 @@ how-federal-reserve-master-accounts-work:
   image: /assets/images/blog/blog-63.webp
   lang: en
 nightjar-oversight-file-017:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
 - slug: nightjar-not-him-047
   title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
   url: /2026/12/19/nightjar-not-him-047/
@@ -139814,12 +139820,6 @@ nightjar-oversight-file-017:
   url: /2026/12/05/nightjar-correct-decision-035/
   category: leisure
   image: /assets/images/blog/blog-08.webp
-  lang: en
-- slug: nightjar-she-will-not-come-044
-  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
-  url: /2026/12/14/nightjar-she-will-not-come-044/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
   lang: en
 how-government-speech-doctrine-works:
 - slug: how-presidential-removal-power-works
@@ -139915,17 +139915,17 @@ nightjar-living-example-019:
   category: leisure
   image: /assets/images/blog/blog-11.webp
   lang: en
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
 - slug: nightjar-unowned-signature-025
   title: 'Nightjar: The Signature That Nobody At All Will Own'
   url: /2026/11/25/nightjar-unowned-signature-025/
   category: leisure
   image: /assets/images/blog/blog-07.webp
-  lang: en
-- slug: nightjar-she-will-not-come-044
-  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
-  url: /2026/12/14/nightjar-she-will-not-come-044/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
   lang: en
 ac-bradley-excluded-romeo-and-juliet:
 - slug: romeo-and-juliet-shakespeare-first-tragedy
@@ -140171,11 +140171,11 @@ nightjar-taken-first-022:
   category: leisure
   image: /assets/images/blog/blog-108.webp
   lang: en
-- slug: nightjar-cornered-maker-038
-  title: 'Nightjar: The Cornered Maker and What He Says First'
-  url: /2026/12/08/nightjar-cornered-maker-038/
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
   category: leisure
-  image: /assets/images/blog/blog-17.webp
+  image: /assets/images/blog/blog-61.webp
   lang: en
 fitzgerald-life-shaped-gatsby:
 - slug: gatsby-vs-tender-is-the-night
@@ -140302,11 +140302,11 @@ nightjar-lawful-purchase-024:
   category: leisure
   image: /assets/images/blog/blog-49.webp
   lang: en
-- slug: nightjar-nine-movements-028
-  title: 'Nightjar: Nine Movements and One Unaccounted Night'
-  url: /2026/11/28/nightjar-nine-movements-028/
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
   category: leisure
-  image: /assets/images/blog/blog-07.webp
+  image: /assets/images/blog/blog-21.webp
   lang: en
 how-public-trust-doctrine-works:
 - slug: how-government-speech-doctrine-works
@@ -140640,6 +140640,12 @@ long-island-real-west-egg:
   image: /assets/images/blog/blog-96.webp
   lang: en
 nightjar-covering-fire-030:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
 - slug: nightjar-taken-first-022
   title: 'Nightjar: The Man That Somebody Else Took First of All'
   url: /2026/11/22/nightjar-taken-first-022/
@@ -140657,12 +140663,6 @@ nightjar-covering-fire-030:
   url: /2026/11/26/nightjar-requisition-chain-026/
   category: leisure
   image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-nine-movements-028
-  title: 'Nightjar: Nine Movements and One Unaccounted Night'
-  url: /2026/11/28/nightjar-nine-movements-028/
-  category: leisure
-  image: /assets/images/blog/blog-07.webp
   lang: en
 cost-of-arming-ukraine-from-poland:
 - slug: what-poland-learned-from-ukraine
@@ -140727,17 +140727,17 @@ nightjar-teshkar-opening-031:
   category: leisure
   image: /assets/images/blog/blog-68.webp
   lang: en
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-correct-decision-035
   title: 'Nightjar: A Correct Decision and the Schedule It Bought'
   url: /2026/12/05/nightjar-correct-decision-035/
   category: leisure
   image: /assets/images/blog/blog-08.webp
-  lang: en
-- slug: nightjar-processing-floor-045
-  title: 'Nightjar: The Processing Floor Beneath the Water Line'
-  url: /2026/12/15/nightjar-processing-floor-045/
-  category: leisure
-  image: /assets/images/blog/blog-99.webp
   lang: en
 nightjar-first-solo-032:
 - slug: nightjar-cornered-maker-038
@@ -140815,6 +140815,18 @@ how-webhooks-work:
   image: /assets/images/blog/blog-44.webp
   lang: en
 nightjar-allowed-to-run-033:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
 - slug: nightjar-she-will-not-come-044
   title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
   url: /2026/12/14/nightjar-she-will-not-come-044/
@@ -140826,18 +140838,6 @@ nightjar-allowed-to-run-033:
   url: /2026/12/08/nightjar-cornered-maker-038/
   category: leisure
   image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-house-of-quiet-034
-  title: 'Nightjar: The House of Quiet and the Woman Inside It'
-  url: /2026/12/04/nightjar-house-of-quiet-034/
-  category: leisure
-  image: /assets/images/blog/blog-55.webp
-  lang: en
-- slug: nightjar-workshop-intact-039
-  title: 'Nightjar: The Workshop That Outlived the Man Himself'
-  url: /2026/12/09/nightjar-workshop-intact-039/
-  category: leisure
-  image: /assets/images/blog/blog-68.webp
   lang: en
 harry-levin-form-and-formality:
 - slug: goldberg-open-rs-queer-theory
@@ -140896,6 +140896,12 @@ nightjar-house-of-quiet-034:
   category: leisure
   image: /assets/images/blog/blog-17.webp
   lang: en
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
@@ -140907,12 +140913,6 @@ nightjar-house-of-quiet-034:
   url: /2026/12/07/nightjar-one-faction-037/
   category: leisure
   image: /assets/images/blog/blog-90.webp
-  lang: en
-- slug: nightjar-workshop-intact-039
-  title: 'Nightjar: The Workshop That Outlived the Man Himself'
-  url: /2026/12/09/nightjar-workshop-intact-039/
-  category: leisure
-  image: /assets/images/blog/blog-68.webp
   lang: en
 nightjar-correct-decision-035:
 - slug: nightjar-one-faction-037
@@ -140933,11 +140933,11 @@ nightjar-correct-decision-035:
   category: leisure
   image: /assets/images/blog/blog-93.webp
   lang: en
-- slug: nightjar-not-him-047
-  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
-  url: /2026/12/19/nightjar-not-him-047/
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
   category: leisure
-  image: /assets/images/blog/blog-46.webp
+  image: /assets/images/blog/blog-61.webp
   lang: en
 how-post-quantum-cryptography-works:
 - slug: how-ransomware-recovery-works
@@ -140983,11 +140983,11 @@ nightjar-afraid-of-us-036:
   category: leisure
   image: /assets/images/blog/blog-08.webp
   lang: en
-- slug: nightjar-teshkar-opening-031
-  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
-  url: /2026/12/01/nightjar-teshkar-opening-031/
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
   category: leisure
-  image: /assets/images/blog/blog-99.webp
+  image: /assets/images/blog/blog-43.webp
   lang: en
 nightjar-one-faction-037:
 - slug: nightjar-last-outside-043
@@ -140995,6 +140995,12 @@ nightjar-one-faction-037:
   url: /2026/12/13/nightjar-last-outside-043/
   category: leisure
   image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
   lang: en
 - slug: nightjar-correct-decision-035
   title: 'Nightjar: A Correct Decision and the Schedule It Bought'
@@ -141007,12 +141013,6 @@ nightjar-one-faction-037:
   url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
   image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-house-of-quiet-034
-  title: 'Nightjar: The House of Quiet and the Woman Inside It'
-  url: /2026/12/04/nightjar-house-of-quiet-034/
-  category: leisure
-  image: /assets/images/blog/blog-55.webp
   lang: en
 real-models-for-gatsby:
 - slug: james-gatz-before-gatsby
@@ -141108,11 +141108,11 @@ nightjar-cornered-maker-038:
   category: leisure
   image: /assets/images/blog/blog-68.webp
   lang: en
-- slug: nightjar-not-him-047
-  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
-  url: /2026/12/19/nightjar-not-him-047/
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
   category: leisure
-  image: /assets/images/blog/blog-46.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
 how-nobel-prize-literature-chosen:
 - slug: how-booker-prize-works
@@ -141152,17 +141152,17 @@ nightjar-workshop-intact-039:
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
+  lang: en
 - slug: nightjar-badge-and-burn-020
   title: 'Nightjar: The Badge, the Burn and the Locked Stair'
   url: /2026/11/20/nightjar-badge-and-burn-020/
   category: leisure
   image: /assets/images/blog/blog-11.webp
-  lang: en
-- slug: nightjar-house-of-quiet-034
-  title: 'Nightjar: The House of Quiet and the Woman Inside It'
-  url: /2026/12/04/nightjar-house-of-quiet-034/
-  category: leisure
-  image: /assets/images/blog/blog-55.webp
   lang: en
 how-ray-harryhausen-dynamation-worked:
 - slug: how-pans-labyrinth-was-made
@@ -141240,6 +141240,12 @@ how-video-privacy-protection-act-works:
   image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-recorded-resigned-041:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
 - slug: nightjar-not-him-047
   title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
   url: /2026/12/19/nightjar-not-him-047/
@@ -141252,17 +141258,11 @@ nightjar-recorded-resigned-041:
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
-- slug: nightjar-she-will-not-come-044
-  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
-  url: /2026/12/14/nightjar-she-will-not-come-044/
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
   category: leisure
-  image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-badge-and-burn-020
-  title: 'Nightjar: The Badge, the Burn and the Locked Stair'
-  url: /2026/11/20/nightjar-badge-and-burn-020/
-  category: leisure
-  image: /assets/images/blog/blog-11.webp
+  image: /assets/images/blog/blog-43.webp
   lang: en
 russias-gray-zone-war-on-poland:
 - slug: russian-disinformation-aimed-at-poland
@@ -141340,6 +141340,18 @@ how-temporary-protected-status-works:
   image: /assets/images/blog/blog-108.webp
   lang: en
 nightjar-forged-registry-042:
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
 - slug: nightjar-not-him-047
   title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
   url: /2026/12/19/nightjar-not-him-047/
@@ -141352,42 +141364,30 @@ nightjar-forged-registry-042:
   category: leisure
   image: /assets/images/blog/blog-109.webp
   lang: en
-- slug: nightjar-she-will-not-come-044
-  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
-  url: /2026/12/14/nightjar-she-will-not-come-044/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-processing-floor-045
-  title: 'Nightjar: The Processing Floor Beneath the Water Line'
-  url: /2026/12/15/nightjar-processing-floor-045/
-  category: leisure
-  image: /assets/images/blog/blog-99.webp
-  lang: en
 nightjar-last-outside-043:
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
 - slug: nightjar-one-faction-037
   title: 'Nightjar: One Faction Inside Every Single Member State'
   url: /2026/12/07/nightjar-one-faction-037/
   category: leisure
   image: /assets/images/blog/blog-90.webp
   lang: en
-- slug: nightjar-correct-decision-035
-  title: 'Nightjar: A Correct Decision and the Schedule It Bought'
-  url: /2026/12/05/nightjar-correct-decision-035/
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
   category: leisure
-  image: /assets/images/blog/blog-08.webp
+  image: /assets/images/blog/blog-43.webp
   lang: en
-- slug: nightjar-what-it-takes-040
-  title: 'Nightjar: What the Method Takes and Who It Takes It From'
-  url: /2026/12/10/nightjar-what-it-takes-040/
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
   category: leisure
-  image: /assets/images/blog/blog-29.webp
-  lang: en
-- slug: nightjar-forged-registry-042
-  title: 'Nightjar: The Registry That Was Forged Across Decades'
-  url: /2026/12/12/nightjar-forged-registry-042/
-  category: leisure
-  image: /assets/images/blog/blog-103.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
 nightjar-she-will-not-come-044:
 - slug: nightjar-house-of-quiet-034
@@ -141440,29 +141440,29 @@ wwi-shadow-great-gatsby:
   image: /assets/images/blog/blog-73.webp
   lang: en
 nightjar-processing-floor-045:
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
 - slug: nightjar-what-it-takes-040
   title: 'Nightjar: What the Method Takes and Who It Takes It From'
   url: /2026/12/10/nightjar-what-it-takes-040/
   category: leisure
   image: /assets/images/blog/blog-29.webp
   lang: en
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
 - slug: nightjar-buyers-break-046
   title: 'Nightjar: The Buyers Break and the Chain Does Not Break'
   url: /2026/12/18/nightjar-buyers-break-046/
   category: leisure
   image: /assets/images/blog/blog-113.webp
-  lang: en
-- slug: nightjar-teshkar-opening-031
-  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
-  url: /2026/12/01/nightjar-teshkar-opening-031/
-  category: leisure
-  image: /assets/images/blog/blog-99.webp
-  lang: en
-- slug: nightjar-allowed-to-run-033
-  title: 'Nightjar: The Network That Somebody Is Letting Run'
-  url: /2026/12/03/nightjar-allowed-to-run-033/
-  category: leisure
-  image: /assets/images/blog/blog-108.webp
   lang: en
 adobe-layoffs:
 - slug: pge-layoffs
@@ -141490,6 +141490,12 @@ adobe-layoffs:
   image: /assets/images/blog/blog-87.webp
   lang: en
 broadcom-layoffs:
+- slug: abbvie-layoffs
+  title: 'AbbVie Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/26/abbvie-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-80.webp
+  lang: en
 - slug: procter-gamble-layoffs
   title: 'P&G Layoffs: Every Round, Severance and What Changed'
   url: /2026/12/18/procter-gamble-layoffs/
@@ -141507,12 +141513,6 @@ broadcom-layoffs:
   url: /2026/12/18/microsoft-layoffs/
   category: industry
   image: /assets/images/blog/blog-113.webp
-  lang: en
-- slug: adobe-layoffs
-  title: 'Adobe Layoffs: Every Round, Severance and What Changed'
-  url: /2026/12/18/adobe-layoffs/
-  category: industry
-  image: /assets/images/blog/blog-112.webp
   lang: en
 cisco-layoffs:
 - slug: pge-layoffs
@@ -141764,6 +141764,12 @@ microsoft-layoffs:
   category: industry
   image: /assets/images/blog/blog-21.webp
   lang: en
+- slug: lpl-financial-layoffs
+  title: 'LPL Financial Layoffs: Rounds, Severance and What Changed'
+  url: /2026/12/27/lpl-financial-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-57.webp
+  lang: en
 mosaic-layoffs:
 - slug: comcast-layoffs
   title: 'Comcast Layoffs: Every Round, Severance and What Changed'
@@ -141808,11 +141814,11 @@ nightjar-buyers-break-046:
   category: leisure
   image: /assets/images/blog/blog-99.webp
   lang: en
-- slug: nightjar-correct-decision-035
-  title: 'Nightjar: A Correct Decision and the Schedule It Bought'
-  url: /2026/12/05/nightjar-correct-decision-035/
+- slug: nightjar-she-will-not-come-044
+  title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
+  url: /2026/12/14/nightjar-she-will-not-come-044/
   category: leisure
-  image: /assets/images/blog/blog-08.webp
+  image: /assets/images/blog/blog-17.webp
   lang: en
 pge-layoffs:
 - slug: disney-layoffs
@@ -141875,12 +141881,6 @@ procter-gamble-layoffs:
   url: /2026/01/27/ups-layoffs-article/
   category: industry
   image: /assets/images/blog/blog-02.webp
-  lang: en
-- slug: broadcom-layoffs
-  title: 'Broadcom Layoffs: Every Round, Severance and What Changed'
-  url: /2026/12/18/broadcom-layoffs/
-  category: industry
-  image: /assets/images/blog/blog-55.webp
   lang: en
 qualcomm-layoffs:
 - slug: cisco-layoffs
@@ -141983,35 +141983,29 @@ how-reverse-acquihire-works:
   image: /assets/images/blog/blog-113.webp
   lang: en
 nightjar-not-him-047:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
+  lang: en
 - slug: nightjar-recorded-resigned-041
   title: 'Nightjar: Recorded as Resigned and Never Seen Again'
   url: /2026/12/11/nightjar-recorded-resigned-041/
   category: leisure
   image: /assets/images/blog/blog-115.webp
   lang: en
-- slug: nightjar-first-solo-032
-  title: 'Nightjar: The First Solo Detail in a Mountain Town'
-  url: /2026/12/02/nightjar-first-solo-032/
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
   category: leisure
-  image: /assets/images/blog/blog-93.webp
-  lang: en
-- slug: nightjar-one-faction-037
-  title: 'Nightjar: One Faction Inside Every Single Member State'
-  url: /2026/12/07/nightjar-one-faction-037/
-  category: leisure
-  image: /assets/images/blog/blog-90.webp
-  lang: en
-- slug: nightjar-what-it-takes-040
-  title: 'Nightjar: What the Method Takes and Who It Takes It From'
-  url: /2026/12/10/nightjar-what-it-takes-040/
-  category: leisure
-  image: /assets/images/blog/blog-29.webp
-  lang: en
-- slug: nightjar-oversight-file-017
-  title: 'Nightjar: The Oversight File With Her Own Name on It'
-  url: /2026/11/17/nightjar-oversight-file-017/
-  category: leisure
-  image: /assets/images/blog/blog-03.webp
+  image: /assets/images/blog/blog-113.webp
   lang: en
 - slug: nightjar-afraid-of-us-036
   title: 'Nightjar: The Minister Who Is Afraid of the Wrong People'
@@ -142119,6 +142113,199 @@ marjorie-garber-romeo-and-juliet:
   category: leisure
   image: /assets/images/blog/blog-65.webp
   lang: en
+nightjar-deliberate-loss-048:
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
+  lang: en
+- slug: nightjar-nine-columns-051
+  title: 'Nightjar: Nine Words on the Inside of a Cupboard Door'
+  url: /2026/12/28/nightjar-nine-columns-051/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: nightjar-forged-registry-042
+  title: 'Nightjar: The Registry That Was Forged Across Decades'
+  url: /2026/12/12/nightjar-forged-registry-042/
+  category: leisure
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+abbvie-layoffs:
+- slug: mosaic-layoffs
+  title: 'Mosaic Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/mosaic-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: cisco-layoffs
+  title: 'Cisco Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/cisco-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-01.webp
+  lang: en
+- slug: pepsico-layoffs
+  title: 'PepsiCo Layoffs: Every Round, Severance and What Changed'
+  url: /2026/11/21/pepsico-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+- slug: broadcom-layoffs
+  title: 'Broadcom Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/broadcom-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+khaemwaset-first-egyptologist:
+- slug: rise-and-kill-first-doctrine
+  title: Rise and Kill First Doctrine Explained
+  url: /2019/04/29/rise-and-kill-first-doctrine/
+  category: industry
+  image: /assets/images/blog/blog-22.webp
+  lang: en
+- slug: tcs-fresher-life
+  title: 'Life at TCS: Your First Year Mapped Out'
+  url: /2023/12/08/tcs-fresher-life/
+  category: industry
+  image: /assets/images/blog/blog-06.webp
+  lang: en
+- slug: first-constitutional-amendment-1951
+  title: The First Constitutional Amendment of 1951 Explained
+  url: /2019/01/14/first-constitutional-amendment-1951/
+  category: industry
+  image: /assets/images/blog/blog-19.webp
+  lang: en
+- slug: poland-or-baltics-first-target
+  title: 'Poland or the Baltics: Who Russia Hits First'
+  url: /2025/01/11/poland-or-baltics-first-target/
+  category: industry
+  image: /assets/images/blog/blog-03.webp
+  lang: en
+nightjar-founding-clause-049:
+- slug: nightjar-on-the-register-050
+  title: 'Nightjar: Her Own Name, in Somebody Else''s Handwriting'
+  url: /2026/12/27/nightjar-on-the-register-050/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: nightjar-recorded-resigned-041
+  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
+  url: /2026/12/11/nightjar-recorded-resigned-041/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
+  lang: en
+how-scipio-captured-new-carthage:
+- slug: parliament-attack-nuclear-brink
+  title: Parliament Attack Nuclear Brink 2001
+  url: /2019/08/26/parliament-attack-nuclear-brink/
+  category: industry
+  image: /assets/images/blog/blog-25.webp
+  lang: en
+- slug: covert-ops-success-failure
+  title: Covert Ops Success Failure Patterns
+  url: /2019/07/01/covert-ops-success-failure/
+  category: industry
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: sat-history-1926-to-digital-era
+  title: 'SAT History: 1926 to the Digital Era'
+  url: /1995/12/17/sat-history-1926-to-digital-era/
+  category: industry
+  image: /assets/images/blog/blog-85.webp
+  lang: en
+- slug: ap-art-history-complete-guide
+  title: 'AP Art History Complete Guide: 250 Works'
+  url: /2007/07/20/ap-art-history-complete-guide/
+  category: industry
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+lpl-financial-layoffs:
+- slug: meta-layoffs-may-2026-8000-jobs-cut-ai-pivot
+  title: 'Meta Layoffs: Every Round, Severance and What Changed'
+  url: /2026/04/25/meta-layoffs-may-2026-8000-jobs-cut-ai-pivot/
+  category: industry
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: fedex-layoffs
+  title: 'FedEx Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/fedex-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: gap-layoffs
+  title: 'Gap Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/19/gap-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-13.webp
+  lang: en
+- slug: qualcomm-layoffs
+  title: 'Qualcomm Layoffs: Every Round, Severance and What Changed'
+  url: /2026/12/18/qualcomm-layoffs/
+  category: industry
+  image: /assets/images/blog/blog-29.webp
+  lang: en
+nightjar-on-the-register-050:
+- slug: nightjar-founding-clause-049
+  title: 'Nightjar: The Founding Clause That Made It All Lawful'
+  url: /2026/12/26/nightjar-founding-clause-049/
+  category: leisure
+  image: /assets/images/blog/blog-43.webp
+  lang: en
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: nightjar-deliberate-loss-048
+  title: 'Nightjar: The Object the Accord Destroyed By Itself'
+  url: /2026/12/25/nightjar-deliberate-loss-048/
+  category: leisure
+  image: /assets/images/blog/blog-21.webp
+  lang: en
+- slug: nightjar-recorded-resigned-041
+  title: 'Nightjar: Recorded as Resigned and Never Seen Again'
+  url: /2026/12/11/nightjar-recorded-resigned-041/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
+  lang: en
+- slug: nightjar-oversight-file-017
+  title: 'Nightjar: The Oversight File With Her Own Name on It'
+  url: /2026/11/17/nightjar-oversight-file-017/
+  category: leisure
+  image: /assets/images/blog/blog-03.webp
+  lang: en
 flappers-new-woman-gatsby:
 - slug: jordan-baker-modern-woman
   title: 'Jordan Baker: The Dishonest Modern Woman'
@@ -142149,6 +142336,81 @@ flappers-new-woman-gatsby:
   url: /2027/01/25/consumer-culture-1920s-gatsby/
   category: leisure
   image: /assets/images/blog/blog-91.webp
+  lang: en
+how-john-le-carre-changed-spy-novel:
+- slug: how-booker-prize-works
+  title: 'How the Booker Prize Works: Judges, Rules and Effect'
+  url: /2026/11/10/how-booker-prize-works/
+  category: leisure
+  image: /assets/images/blog/blog-116.webp
+  lang: en
+- slug: fall-of-berlin-wall-1989-explained
+  title: The Fall of the Berlin Wall in 1989
+  url: /2016/04/29/fall-of-berlin-wall-1989-explained/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
+  lang: en
+- slug: nuclear-arms-race-explained
+  title: The Nuclear Arms Race Explained
+  url: /2016/04/19/nuclear-arms-race-explained/
+  category: leisure
+  image: /assets/images/blog/blog-104.webp
+  lang: en
+- slug: mccarthyism-red-scare-explained
+  title: McCarthyism and the Red Scare Explained
+  url: /2016/04/09/mccarthyism-red-scare-explained/
+  category: leisure
+  image: /assets/images/blog/blog-12.webp
+  lang: en
+nightjar-nine-columns-051:
+- slug: nightjar-not-him-047
+  title: 'Nightjar: Not Him, and Not Her, and Not Anyone At All'
+  url: /2026/12/19/nightjar-not-him-047/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+- slug: nightjar-teshkar-opening-031
+  title: 'Nightjar: The Teshkar Opening and a Map of Nothing'
+  url: /2026/12/01/nightjar-teshkar-opening-031/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
+- slug: nightjar-first-solo-032
+  title: 'Nightjar: The First Solo Detail in a Mountain Town'
+  url: /2026/12/02/nightjar-first-solo-032/
+  category: leisure
+  image: /assets/images/blog/blog-93.webp
+  lang: en
+how-ancient-proteins-identify-denisovans:
+- slug: how-ancient-dna-works
+  title: 'How Ancient DNA Works: Reading Genomes From Old Bones'
+  url: /2026/10/23/how-ancient-dna-works/
+  category: technology
+  image: /assets/images/blog/blog-73.webp
+  lang: en
+- slug: jagadish-chandra-bose-contributions
+  title: 'Jagadish Chandra Bose: Waves, Crystals and Living Plants'
+  url: /2026/11/30/jagadish-chandra-bose-contributions/
+  category: technology
+  image: /assets/images/blog/blog-58.webp
+  lang: en
+- slug: how-x-rays-work
+  title: 'How X-Rays Work: Seeing Inside the Body Without Opening It'
+  url: /2026/11/09/how-x-rays-work/
+  category: technology
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: how-optical-discs-work
+  title: How Optical Discs Store and Play Back a Whole Film
+  url: /2026/11/19/how-optical-discs-work/
+  category: technology
+  image: /assets/images/blog/blog-62.webp
   lang: en
 drones-over-poland-accident-or-probe:
 - slug: when-gray-zone-becomes-open-war

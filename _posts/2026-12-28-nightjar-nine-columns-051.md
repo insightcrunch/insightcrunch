@@ -9,7 +9,7 @@ excerpt: "A clerk who reconciled the register for nineteen years is dead in a ro
 image: "/assets/images/blog/blog-113.webp"
 reading_time: 95
 author: "amanda-ross"
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 lang: en
 ---
 ## Cold Open

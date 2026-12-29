@@ -9,7 +9,7 @@ excerpt: "The founding instrument that created item four is read for ninety seco
 image: "/assets/images/blog/blog-21.webp"
 reading_time: 104
 author: "chloe-martin"
-last_updated: 2026-12-25
+last_updated: 2026-12-29
 lang: en
 ---
 ## Cold Open

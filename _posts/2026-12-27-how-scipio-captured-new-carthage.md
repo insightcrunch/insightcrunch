@@ -9,7 +9,7 @@ excerpt: "Scipio captured New Carthage in one day by striking its lagoon wall at
 image: "/assets/images/blog/blog-09.webp"
 reading_time: 64
 author: "benjamin-scott"
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 lang: en
 ---
 Scipio captured New Carthage in one day because the assault was decided before it began: a winter of intelligence work had located the one approach the defenders believed nature had closed, a shallow lagoon whose water fell far enough, under a hard north wind and the ebb, for infantry to wade it, and the whole plan was built to put five hundred men on that unguarded wall while the garrison fought for its life on the opposite side of the city. The capture of New Carthage in 209 BCE was therefore not a feat of siegecraft in the ordinary sense. No siege train ground the walls down, no blockade starved the harbour, and no long investment gave the three Carthaginian armies in Iberia time to converge. A fortified port that Carthage treated as the secure hinge of its Iberian empire fell between a morning assault and an evening surrender, and it fell to information handled better than stone.

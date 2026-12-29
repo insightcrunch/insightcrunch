@@ -9,7 +9,7 @@ excerpt: "John le Carré changed the spy novel by trading glamour for files, pat
 image: "/assets/images/blog/blog-85.webp"
 reading_time: 70
 author: "amanda-ross"
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 lang: en
 ---
 John le Carré changed the spy novel by replacing the glamorous agent with the tired professional and the chase with the file. In the books published under that pen name between 1961 and 2021, espionage is office work conducted under moral pressure, the hero is a short, badly dressed listener named George Smiley, and the force most likely to destroy an agent is the agent's own service. The thesis defended across the sections that follow is a single sentence: le Carré rebuilt espionage fiction around doubt because he understood that secrecy in the modern state is a bureaucratic condition before it is an adventure, and that a genre honest about files, committees and betrayal would outlast a genre built on competence and glamour.

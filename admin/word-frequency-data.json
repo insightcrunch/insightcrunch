@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-25T13:22:34Z",
+  "generated": "2026-12-29T14:46:30Z",
   "threshold": 50,
-  "totalPosts": 6065,
-  "flaggedPosts": 3461,
+  "totalPosts": 6075,
+  "flaggedPosts": 3463,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
   "worstCount": 787,
   "worstPost": "What Analytical Marxism Got Wrong",
-  "avgTopCount": 174.6,
+  "avgTopCount": 174.5,
   "posts": [
     {
       "filename": "1995-10-24-sat-master-strategy-complete-plan.md",
@@ -378762,9 +378762,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8782,
-      "topWord": "december",
-      "topCount": 174,
+      "wordCount": 7631,
+      "topWord": "austin",
+      "topCount": 136,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378780,9 +378780,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9393,
+      "wordCount": 8510,
       "topWord": "dating",
-      "topCount": 147,
+      "topCount": 130,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378798,9 +378798,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9095,
-      "topWord": "dating",
-      "topCount": 176,
+      "wordCount": 8122,
+      "topWord": "dallas",
+      "topCount": 156,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378816,9 +378816,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8734,
-      "topWord": "room",
-      "topCount": 129,
+      "wordCount": 7779,
+      "topWord": "denver",
+      "topCount": 117,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378834,9 +378834,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8804,
-      "topWord": "night",
-      "topCount": 147,
+      "wordCount": 8213,
+      "topWord": "houston",
+      "topCount": 141,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378852,107 +378852,15 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8140,
-      "topWord": "december",
-      "topCount": 196,
-      "flagged": true,
+      "wordCount": 8306,
+      "topWord": "dating",
+      "topCount": 158,
+      "flagged": false,
       "suppressed": false,
       "suppressReason": "",
       "suppressSnapshot": null,
       "suppressStale": false,
-      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-in-america.md",
-      "flaggedWords": [
-        {
-          "word": "december",
-          "count": 196
-        },
-        {
-          "word": "dating",
-          "count": 168
-        }
-      ],
-      "top20": [
-        {
-          "word": "december",
-          "count": 196
-        },
-        {
-          "word": "dating",
-          "count": 168
-        },
-        {
-          "word": "room",
-          "count": 137
-        },
-        {
-          "word": "singles",
-          "count": 117
-        },
-        {
-          "word": "city",
-          "count": 102
-        },
-        {
-          "word": "speed",
-          "count": 102
-        },
-        {
-          "word": "rooms",
-          "count": 98
-        },
-        {
-          "word": "night",
-          "count": 84
-        },
-        {
-          "word": "fortnight",
-          "count": 70
-        },
-        {
-          "word": "events",
-          "count": 68
-        },
-        {
-          "word": "ages",
-          "count": 65
-        },
-        {
-          "word": "guide",
-          "count": 62
-        },
-        {
-          "word": "lights",
-          "count": 60
-        },
-        {
-          "word": "chicago",
-          "count": 56
-        },
-        {
-          "word": "houston",
-          "count": 51
-        },
-        {
-          "word": "denver",
-          "count": 50
-        },
-        {
-          "word": "miami",
-          "count": 49
-        },
-        {
-          "word": "tier",
-          "count": 47
-        },
-        {
-          "word": "pm",
-          "count": 45
-        },
-        {
-          "word": "mixer",
-          "count": 44
-        }
-      ]
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-in-america.md"
     },
     {
       "filename": "2026-10-14-best-singles-events-las-vegas.md",
@@ -378962,9 +378870,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9588,
+      "wordCount": 7827,
       "topWord": "singles",
-      "topCount": 166,
+      "topCount": 135,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378980,9 +378888,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8423,
+      "wordCount": 8378,
       "topWord": "event",
-      "topCount": 163,
+      "topCount": 161,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -378998,15 +378906,103 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 9807,
+      "wordCount": 8153,
       "topWord": "miami",
-      "topCount": 190,
-      "flagged": false,
+      "topCount": 180,
+      "flagged": true,
       "suppressed": false,
       "suppressReason": "",
       "suppressSnapshot": null,
       "suppressStale": false,
-      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md"
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-10-14-best-singles-events-miami.md",
+      "flaggedWords": [
+        {
+          "word": "miami",
+          "count": 180
+        }
+      ],
+      "top20": [
+        {
+          "word": "miami",
+          "count": 180
+        },
+        {
+          "word": "singles",
+          "count": 113
+        },
+        {
+          "word": "january",
+          "count": 109
+        },
+        {
+          "word": "dating",
+          "count": 91
+        },
+        {
+          "word": "fortnight",
+          "count": 83
+        },
+        {
+          "word": "room",
+          "count": 77
+        },
+        {
+          "word": "pm",
+          "count": 77
+        },
+        {
+          "word": "night",
+          "count": 75
+        },
+        {
+          "word": "december",
+          "count": 66
+        },
+        {
+          "word": "event",
+          "count": 66
+        },
+        {
+          "word": "speed",
+          "count": 59
+        },
+        {
+          "word": "city",
+          "count": 55
+        },
+        {
+          "word": "rooms",
+          "count": 50
+        },
+        {
+          "word": "free",
+          "count": 46
+        },
+        {
+          "word": "person",
+          "count": 46
+        },
+        {
+          "word": "saturday",
+          "count": 43
+        },
+        {
+          "word": "second",
+          "count": 42
+        },
+        {
+          "word": "evening",
+          "count": 42
+        },
+        {
+          "word": "events",
+          "count": 40
+        },
+        {
+          "word": "week",
+          "count": 39
+        }
+      ]
     },
     {
       "filename": "2026-10-14-best-singles-events-new-york-city.md",
@@ -379016,9 +379012,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8283,
+      "wordCount": 8156,
       "topWord": "room",
-      "topCount": 188,
+      "topCount": 210,
       "flagged": true,
       "suppressed": false,
       "suppressReason": "",
@@ -379028,89 +379024,89 @@
       "flaggedWords": [
         {
           "word": "room",
-          "count": 188
+          "count": 210
         }
       ],
       "top20": [
         {
           "word": "room",
-          "count": 188
+          "count": 210
+        },
+        {
+          "word": "january",
+          "count": 131
         },
         {
           "word": "dating",
-          "count": 124
-        },
-        {
-          "word": "december",
-          "count": 113
+          "count": 122
         },
         {
           "word": "night",
-          "count": 108
+          "count": 97
         },
         {
           "word": "rooms",
-          "count": 104
+          "count": 96
         },
         {
           "word": "singles",
-          "count": 91
+          "count": 94
         },
         {
           "word": "event",
-          "count": 75
+          "count": 78
         },
         {
           "word": "city",
-          "count": 69
-        },
-        {
-          "word": "museum",
-          "count": 68
-        },
-        {
-          "word": "free",
-          "count": 63
-        },
-        {
-          "word": "speed",
-          "count": 59
+          "count": 65
         },
         {
           "word": "pm",
-          "count": 57
+          "count": 63
         },
         {
-          "word": "evening",
-          "count": 56
+          "word": "class",
+          "count": 59
+        },
+        {
+          "word": "speed",
+          "count": 52
         },
         {
           "word": "conversation",
-          "count": 55
-        },
-        {
-          "word": "date",
-          "count": 55
-        },
-        {
-          "word": "street",
-          "count": 51
-        },
-        {
-          "word": "edition",
           "count": 50
         },
         {
-          "word": "tickets",
-          "count": 50
-        },
-        {
-          "word": "york",
+          "word": "midtown",
           "count": 49
         },
         {
-          "word": "events",
+          "word": "york",
+          "count": 46
+        },
+        {
+          "word": "flatiron",
+          "count": 46
+        },
+        {
+          "word": "tickets",
+          "count": 46
+        },
+        {
+          "word": "second",
           "count": 45
+        },
+        {
+          "word": "events",
+          "count": 44
+        },
+        {
+          "word": "evening",
+          "count": 42
+        },
+        {
+          "word": "free",
+          "count": 42
         }
       ]
     },
@@ -379122,9 +379118,9 @@
         "Leisure"
       ],
       "lang": "en",
-      "wordCount": 8187,
-      "topWord": "dating",
-      "topCount": 127,
+      "wordCount": 7770,
+      "topWord": "january",
+      "topCount": 129,
       "flagged": false,
       "suppressed": false,
       "suppressReason": "",
@@ -387825,6 +387821,312 @@
       ]
     },
     {
+      "filename": "2026-12-25-nightjar-deliberate-loss-048.md",
+      "slug": "nightjar-deliberate-loss-048",
+      "title": "Nightjar: The Object the Accord Destroyed By Itself",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8703,
+      "topWord": "chamber",
+      "topCount": 111,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-25-nightjar-deliberate-loss-048.md"
+    },
+    {
+      "filename": "2026-12-26-abbvie-layoffs.md",
+      "slug": "abbvie-layoffs",
+      "title": "AbbVie Layoffs: Every Round, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9828,
+      "topWord": "company",
+      "topCount": 203,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-26-abbvie-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 203
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 203
+        },
+        {
+          "word": "abbvie",
+          "count": 175
+        },
+        {
+          "word": "round",
+          "count": 150
+        },
+        {
+          "word": "record",
+          "count": 127
+        },
+        {
+          "word": "notice",
+          "count": 108
+        },
+        {
+          "word": "tracker",
+          "count": 81
+        },
+        {
+          "word": "filed",
+          "count": 81
+        },
+        {
+          "word": "allergan",
+          "count": 80
+        },
+        {
+          "word": "notices",
+          "count": 77
+        },
+        {
+          "word": "aesthetics",
+          "count": 70
+        },
+        {
+          "word": "roles",
+          "count": 66
+        },
+        {
+          "word": "period",
+          "count": 65
+        },
+        {
+          "word": "california",
+          "count": 60
+        },
+        {
+          "word": "programme",
+          "count": 58
+        },
+        {
+          "word": "business",
+          "count": 54
+        },
+        {
+          "word": "december",
+          "count": 53
+        },
+        {
+          "word": "rounds",
+          "count": 53
+        },
+        {
+          "word": "irvine",
+          "count": 52
+        },
+        {
+          "word": "filings",
+          "count": 51
+        },
+        {
+          "word": "workforce",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-26-khaemwaset-first-egyptologist.md",
+      "slug": "khaemwaset-first-egyptologist",
+      "title": "Khaemwaset: The Prince Called the First Egyptologist",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 8079,
+      "topWord": "prince",
+      "topCount": 116,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-26-khaemwaset-first-egyptologist.md"
+    },
+    {
+      "filename": "2026-12-26-nightjar-founding-clause-049.md",
+      "slug": "nightjar-founding-clause-049",
+      "title": "Nightjar: The Founding Clause That Made It All Lawful",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9600,
+      "topWord": "clause",
+      "topCount": 126,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-26-nightjar-founding-clause-049.md"
+    },
+    {
+      "filename": "2026-12-27-how-scipio-captured-new-carthage.md",
+      "slug": "how-scipio-captured-new-carthage",
+      "title": "How Scipio Captured New Carthage in One Day in Iberia",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 6936,
+      "topWord": "carthage",
+      "topCount": 81,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-27-how-scipio-captured-new-carthage.md"
+    },
+    {
+      "filename": "2026-12-27-lpl-financial-layoffs.md",
+      "slug": "lpl-financial-layoffs",
+      "title": "LPL Financial Layoffs: Rounds, Severance and What Changed",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 9746,
+      "topWord": "company",
+      "topCount": 225,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-27-lpl-financial-layoffs.md",
+      "flaggedWords": [
+        {
+          "word": "company",
+          "count": 225
+        },
+        {
+          "word": "round",
+          "count": 198
+        }
+      ],
+      "top20": [
+        {
+          "word": "company",
+          "count": 225
+        },
+        {
+          "word": "round",
+          "count": 198
+        },
+        {
+          "word": "lpl",
+          "count": 165
+        },
+        {
+          "word": "notice",
+          "count": 109
+        },
+        {
+          "word": "roles",
+          "count": 103
+        },
+        {
+          "word": "firm",
+          "count": 94
+        },
+        {
+          "word": "commonwealth",
+          "count": 91
+        },
+        {
+          "word": "office",
+          "count": 89
+        },
+        {
+          "word": "filing",
+          "count": 89
+        },
+        {
+          "word": "rounds",
+          "count": 86
+        },
+        {
+          "word": "ledger",
+          "count": 83
+        },
+        {
+          "word": "advisors",
+          "count": 82
+        },
+        {
+          "word": "employees",
+          "count": 77
+        },
+        {
+          "word": "atria",
+          "count": 72
+        },
+        {
+          "word": "record",
+          "count": 65
+        },
+        {
+          "word": "february",
+          "count": 65
+        },
+        {
+          "word": "financial",
+          "count": 61
+        },
+        {
+          "word": "platform",
+          "count": 55
+        },
+        {
+          "word": "filed",
+          "count": 54
+        },
+        {
+          "word": "notices",
+          "count": 54
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-27-nightjar-on-the-register-050.md",
+      "slug": "nightjar-on-the-register-050",
+      "title": "Nightjar: Her Own Name, in Somebody Else's Handwriting",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8349,
+      "topWord": "room",
+      "topCount": 114,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-27-nightjar-on-the-register-050.md"
+    },
+    {
       "filename": "2026-12-28-flappers-new-woman-gatsby.md",
       "slug": "flappers-new-woman-gatsby",
       "title": "Flappers and the New Woman in the 1920s",
@@ -387841,6 +388143,60 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-28-flappers-new-woman-gatsby.md"
+    },
+    {
+      "filename": "2026-12-28-how-john-le-carre-changed-spy-novel.md",
+      "slug": "how-john-le-carre-changed-spy-novel",
+      "title": "How John le Carré Rebuilt the Spy Novel Around Doubt",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 8318,
+      "topWord": "smiley",
+      "topCount": 106,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-28-how-john-le-carre-changed-spy-novel.md"
+    },
+    {
+      "filename": "2026-12-28-nightjar-nine-columns-051.md",
+      "slug": "nightjar-nine-columns-051",
+      "title": "Nightjar: Nine Words on the Inside of a Cupboard Door",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7517,
+      "topWord": "door",
+      "topCount": 81,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-28-nightjar-nine-columns-051.md"
+    },
+    {
+      "filename": "2026-12-29-how-ancient-proteins-identify-denisovans.md",
+      "slug": "how-ancient-proteins-identify-denisovans",
+      "title": "How Ancient Proteins Identify Denisovans Without DNA",
+      "categories": [
+        "Technology"
+      ],
+      "lang": "en",
+      "wordCount": 10564,
+      "topWord": "cave",
+      "topCount": 134,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-29-how-ancient-proteins-identify-denisovans.md"
     },
     {
       "filename": "2027-01-01-drones-over-poland-accident-or-probe.md",

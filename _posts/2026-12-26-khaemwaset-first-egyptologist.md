@@ -9,7 +9,7 @@ excerpt: "Khaemwaset, the first Egyptologist in the old phrase, restored pyramid
 image: "/assets/images/blog/blog-12.webp"
 reading_time: 68
 author: "david-thornton"
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 lang: en
 ---
 Khaemwaset earned the name of first Egyptologist not by studying Egypt from outside but by treating its oldest monuments as a record that had to be identified, repaired and signed back to their makers, and the surviving inscriptions show a working priest performing that identification as an act of cult, craft administration and dynastic memory at once. The prince was a fourth son of Ramesses II, born about 1281 BCE to Queen Isetnofret, and he spent his career at Memphis, where pyramids raised a millennium before his birth stood within sight of his temple.

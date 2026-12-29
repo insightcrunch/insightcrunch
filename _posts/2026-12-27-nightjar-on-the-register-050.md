@@ -9,7 +9,7 @@ excerpt: "The slow walker of the chamber corridor is found at last, an old clerk
 image: "/assets/images/blog/blog-61.webp"
 reading_time: 109
 author: "chloe-martin"
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 lang: en
 ---
 ## Cold Open
