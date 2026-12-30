@@ -6,9 +6,9 @@ date: 2021-10-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "jean-paul-gaultier", "corsetry", "cone-bra-construction", "mariniere-stripe", "exposed-seams"]
 excerpt: "Jean Paul Gaultier design style explained through corsets worn as outerwear, exposed seams, cone cups, sailor stripes and orthodox tailoring beneath it."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-115.webp"
 reading_time: 86
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2021-10-09
 lang: en
 ---
@@ -26,6 +26,8 @@ Consider the discipline that an exposed channel imposes. A hidden channel tolera
 
 <!--more-->
 
+
+![Gaultier Design Style: The Method Of Turning It Outward - Insight Crunch](/assets/images/blog/blog-115.webp)
 The corset on the table also frames the article in time. Gaultier retired from designing couture in January 2020, after a career that began with a first collection in 1976 and a house founded in 1982, so the body of work examined here was complete before this article's date. On 29 September 2021 the house announced a second guest couturier under its plan for visiting designers to interpret the couture collection, an announcement this article records without describing any collection that followed it. The garments under discussion span the decades before that announcement, and the analysis stays with pieces that catalogues, exhibitions and trade reporting had documented by October 2021.
 
 ---

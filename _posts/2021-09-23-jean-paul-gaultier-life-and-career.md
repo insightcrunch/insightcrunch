@@ -6,9 +6,9 @@ date: 2021-09-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "jean-paul-gaultier", "pierre-cardin", "french-couture", "hermes", "fragrance-business"]
 excerpt: "An untrained teenager posted his drawings to Paris designers, and one reply from Pierre Cardin opened a career that reshaped French fashion for decades."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-57.webp"
 reading_time: 101
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2021-09-23
 lang: en
 ---
@@ -24,6 +24,8 @@ What the envelope could not show was whether its sender understood how a garment
 
 <!--more-->
 
+
+![Jean Paul Gaultier: The Outsider Who Never Trained - Insight Crunch](/assets/images/blog/blog-57.webp)
 A second puzzle hides inside the famous envelope story, and it concerns arithmetic rather than talent. Accounts of the hiring often attach it to a birthday, the eighteenth, which would fix the season of 1970 in which the job began. Yet the birth date on which that birthday depends is itself disputed between two months of 1952, and two reference sources contradict themselves about it on their own pages. The opening loop of this biography is therefore a small question with a long shadow. How old was he exactly when Cardin hired him, and why can nobody settle it? Section eight sets the anecdote against the disputed date and shows what the story depends on. Until then, the honest position is simple: a hiring in 1970 is well documented, an assistantship followed, and the precise birthday framing belongs to the career's mythology as much as to its record.
 
 ---

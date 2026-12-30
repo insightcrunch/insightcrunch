@@ -6,9 +6,9 @@ date: 2021-10-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "jean-paul-gaultier", "haute-couture", "french-fashion", "madonna-cone-bra", "signature-collections"]
 excerpt: "Four separate corsets from one tour became a single remembered object. A catalogue of the collections, the films, the scents and the final Paris show."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-05.webp"
 reading_time: 87
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2021-10-23
 lang: en
 ---
@@ -26,6 +26,8 @@ So this article begins with a correction rather than a celebration. The correcti
 
 <!--more-->
 
+
+![Gaultier Collections: Fifty Years, And One Famous Error - Insight Crunch](/assets/images/blog/blog-05.webp)
 The pink corset matters because a record names its colour. The gold corset matters because a record describes its lacing. The black version matters because its separate existence is what the composite quietly deletes. The blue velvet version matters most of all, because it was made for a dancer, and its existence proves that the cone form on that tour was a wardrobe system applied across a company of performers, not a single costume devised for a single entrance. Four garments, then, and a fifth thing that exists only in memory. Keeping those five apart is the work of sections eleven to sixteen. Keeping the rest of the output apart, season from season and category from category, is the work of everything else.
 
 ---
