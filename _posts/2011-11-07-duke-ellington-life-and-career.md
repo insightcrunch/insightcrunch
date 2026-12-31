@@ -6,17 +6,17 @@ date: 2011-11-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "duke-ellington", "jazz-and-blues", "cotton-club", "billy-strayhorn", "big-band", "washington-dc"]
 excerpt: "Edward Kennedy Ellington kept one orchestra on the road for five decades, funding the payroll from songwriting income when dance bands stopped paying."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-46.webp"
 reading_time: 91
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2011-11-07
+lang: en
 ---
-
 A schoolboy in Washington entered a poster competition run by the National Association for the Advancement of Colored People, won it, and received an offer that most families in his street would have treated as a door opening. The Pratt Institute in Brooklyn, a respected school for commercial art, offered him a scholarship to study there. He declined the offer. No scene in the Duke Ellington life and career explains more with less fuss, because the refusal was not a rejection of art. Drawing and painting stayed with him for the rest of his working life, and colleagues described a man who thought in colour, who titled pieces after visual impressions, and who treated the contrasting tones of brass, reeds and rhythm as pigments on a palette. What the teenager refused was a single, respectable, salaried version of an artistic life. Within a few years he was running a sign painting business by day, taking bookings for dances by telephone, and learning, in the most practical way available, that an artist could also be a proprietor. That double identity, maker and manager in one person, is the thread this biography follows from a Washington parlour to the last tours of a band he kept employed for half a century.
 
 <!--more-->
 
-![Duke Ellington life and career traced from a Washington art scholarship refusal through the Cotton Club, the long payroll years and the sacred concerts - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Duke Ellington life and career traced from a Washington art scholarship refusal through the Cotton Club, the long payroll years and the sacred concerts - Insight Crunch](/assets/images/blog/blog-46.webp)
 
 One claim organises everything that follows, and it is worth stating plainly at the start. Ellington's instrument was not the piano. His instrument was a specific group of musicians, held together year after year, whose individual sounds he knew the way a painter knows the behaviour of particular pigments. Building music for those named players, rather than for abstract sections, produced the most recognisable ensemble sound in jazz. Keeping those players employed, however, cost money that the dance band business stopped reliably providing after the Second World War. Songwriting royalties filled the gap. Publishing income from a catalogue built in the 1920s and 1930s paid hotel bills, rail fares and weekly wages in the 1950s and 1960s, often at a personal loss to the bandleader. The body of work exists, in other words, because one man treated an orchestra as a workshop worth subsidising. Readers who want the wider frame for that claim can start with the [history of jazz and blues music](/2010/03/21/history-of-jazz-and-blues-music/), which sets the band inside the idiom it helped to define.
 

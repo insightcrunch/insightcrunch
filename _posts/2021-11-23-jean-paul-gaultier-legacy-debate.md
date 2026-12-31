@@ -6,9 +6,9 @@ date: 2021-11-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "jean-paul-gaultier", "gaultier-legacy-debate", "paris-couture", "haute-couture", "french-fashion"]
 excerpt: "A closed body of work and a living author make an unusual case: the clothes can be judged in full, while the man who made them cannot be judged at all."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-57.webp"
 reading_time: 97
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2021-11-23
 lang: en
 ---
@@ -20,6 +20,8 @@ January 2020 holds the first date. In Paris, during the couture week of that mon
 
 <!--more-->
 
+
+![The Gaultier Debate: A Finished Body Of Work, Judged - Insight Crunch](/assets/images/blog/blog-57.webp)
 November 2021 holds the second date, and it behaves very differently. Nothing ended then. The designer was alive, aged sixty nine, giving interviews, lending his name to projects and watching other hands take up the house he had built. No obituary literature existed. No estate had been settled, no archive dispersed, no final account rendered by the trade. Between those two dates sits the peculiar condition this article examines: an oeuvre with an end date, attached to a person without one.
 
 Assessment usually waits for both closures at once. Critics write freely about the dead because the record is fixed and the person cannot be harmed by a verdict, and they write cautiously about the living because a career in motion can overturn any judgement printed about it. Gaultier's case splits the pair. The garments will not change. The collections stand in a finished sequence from the first show under his own name in 1976 to the farewell presentation of January 2020, and every piece of evidence either side might cite already exists. Yet the author of that sequence walks around Paris, entitled to the protections any living subject is owed.

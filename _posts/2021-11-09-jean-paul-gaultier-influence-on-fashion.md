@@ -6,9 +6,9 @@ date: 2021-11-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "jean-paul-gaultier", "influence-on-fashion", "corset-outerwear", "guest-couturier", "menswear-history"]
 excerpt: "A Paris house handed its codes to outside designers in rotation. Tracing what other houses took from Gaultier, and what the experiment cannot yet show."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-77.webp"
 reading_time: 86
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2021-11-09
 lang: en
 ---
@@ -30,6 +30,8 @@ So this article proceeds under a discipline its subject rarely receives. Claims 
 
 <!--more-->
 
+
+![Gaultier's Influence: An Experiment Still Being Run - Insight Crunch](/assets/images/blog/blog-77.webp)
 ---
 ## Influence, reach and acknowledgement
 

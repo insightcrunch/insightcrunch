@@ -6,17 +6,17 @@ date: 2026-12-31
 categories: ["Industry"]
 tags: ["christian-nubia", "makuria", "medieval-nubia", "old-dongola", "baqt", "nubian-history"]
 excerpt: "Christian Nubia survived for a thousand years because the kingdom of Makuria turned Nile geography into a negotiated order of treaty, church and trade."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-114.webp"
 reading_time: 83
-author: "Insight Crunch Team"
+author: "ryan-walsh"
 last_updated: 2026-12-31
+lang: en
 ---
-
 Christian Nubia survived for a thousand years because its strongest kingdom, Makuria, turned a difficult frontier into a durable settlement with its northern neighbor and built a church administration capable of holding a long river kingdom together. Survival rested on negotiation and organization rather than isolation. Makuria survived not because it was remote, but because it converted geography into a negotiated order: the baqt made peace profitable for both sides of the frontier, and the church gave that order a literate administration reaching every cataract.
 
 The kingdom endured while empires rose and fell around it because its rulers treated the Nile frontier as a system to be managed. Tribute, trade, diplomacy, fortification, and worship each carried part of the load, and no single defeat could undo an arrangement that both sides had reason to preserve across generations of rulers, bishops, merchants, and soldiers. That combination explains why a kingdom with a modest population held its frontier for century after century without a standing empire behind it.
 
-![Excavated walls and painted plaster of a medieval Nubian church at Old Dongola - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Excavated walls and painted plaster of a medieval Nubian church at Old Dongola - Insight Crunch](/assets/images/blog/blog-114.webp)
 
 ## A Christian Kingdom That Outlasted the Empires Around It
 

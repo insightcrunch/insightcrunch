@@ -6,15 +6,15 @@ date: 2026-12-30
 categories: ["Leisure"]
 tags: ["literature-nightjar", "mira-kovac", "ninth-office", "meridian-accord", "carrowmere", "teshkar"]
 excerpt: "Five rows on the register read Uncalled, and one is a woman in Dravin getting into a hired car at dusk tonight that she booked herself, paid in advance."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-99.webp"
 reading_time: 91
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2026-12-30
+lang: en
 ---
-
 ## Cold Open
 
-![Nightjar: The Four Rows That Read Exactly Like Hers - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Nightjar: The Four Rows That Read Exactly Like Hers - Insight Crunch](/assets/images/blog/blog-99.webp)
 
 Nessa Harrow counted the turns because she had read somewhere that you should.
 
