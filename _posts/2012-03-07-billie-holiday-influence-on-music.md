@@ -6,17 +6,17 @@ date: 2012-03-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "billie-holiday", "jazz-and-blues", "jazz-singing", "frank-sinatra", "vocal-phrasing"]
 excerpt: "Billie Holiday influence moved through interpretation rather than imitation, teaching Sinatra, soul singers and jazz vocalists new ways to phrase a lyric."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-90.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2012-03-07
+lang: en
 ---
-
 Billie Holiday influence is the strangest inheritance in popular singing, because the singers who absorbed the most from her ended up sounding least like her. Frank Sinatra, the most commercially successful singer of the twentieth century, named Holiday, a singer whose records never approached his sales, as the greatest single musical influence on him. What he took was not her voice. He took her method: the right to treat a written melody as raw material, to delay a phrase behind the beat, to bend a line toward speech, and to make a familiar song sound as though it were being thought through for the first time. That distinction, between a sound that cannot be transferred and a method that can, explains the whole shape of her influence.
 
 <!--more-->
 
-![Billie Holiday, whose influence on popular singing travelled through interpretation and phrasing](/assets/images/blog/blog-01.webp)
+![Billie Holiday, whose influence on popular singing travelled through interpretation and phrasing](/assets/images/blog/blog-90.webp)
 
 Holiday, born Eleanora Fagan in Philadelphia on 7 April 1915 and known throughout her career as Lady Day, died in New York on 17 July 1959, aged forty four. Between those dates she built a body of recordings, first for Brunswick and Vocalion in the nineteen thirties, then for Commodore, Decca and Verve, that changed what listeners expected a singer to do. The [life and career behind those recordings](/2012/01/21/billie-holiday-life-and-career/) belongs to a companion article in this series. This article owns the downstream: who learned from her, what exactly they learned, which parts of the inheritance failed when copied directly, and how a critical category, the jazz singer, was constructed around her example and then used to judge everyone else.
 
@@ -82,7 +82,6 @@ The audience for Holiday's nineteen thirties records included a cohort of teenag
 The mechanism of transmission in that decade deserves attention, because it was not the mechanism of later decades. There were no reissue programmes, no boxed sets, no streaming catalogues. A young singer learned from 78 rpm discs, from radio broadcasts, and from standing in clubs where Holiday worked. Records were expensive and wore out. Radio exposure for her was limited by the same racial barriers that governed the industry. Learning from Holiday in 1938 therefore required effort and intent, which is one reason the singers who did it tend to speak of the experience with unusual precision. They had sought her out.
 
 A second channel ran through musicians rather than singers. Instrumentalists who worked with Holiday, or who studied her records, carried her phrasing into bands where staff singers absorbed it at second hand. Lester Young's influence on saxophonists is well documented, and his phrasing and hers were so intertwined in the nineteen thirties that a saxophonist copying Young was also, without knowing it, copying decisions Holiday had made. Influence of this indirect kind is hard to prove in individual cases and foolish to deny in aggregate. It is also the reason any census of her influence based only on singers' public statements will understate the total, a point the final sections return to when testing what an influence claim needs in order to stand.
-
 
 
 Bailey's case deserves a fuller hearing, because it complicates any simple line of descent. She recorded with a light, precise voice, a repertoire drawn from the same songbook, and a rhythmic ease that Holiday's early records resemble in places, and she was broadcasting and recording years before Holiday entered a studio. Some historians of the music treat Bailey as a precursor whose work Holiday absorbed through radio and records in the early nineteen thirties. Others treat the resemblance as parallel development inside the same band culture. The evidence does not settle the question, and this article leaves it open deliberately, because the openness is instructive: among contemporaries, influence is a web, and only later, when one figure's records stay in print and another's vanish, does the web get redrawn as a line with a single source.

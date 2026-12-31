@@ -6,12 +6,12 @@ date: 2011-12-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "duke-ellington", "jazz-and-blues", "arranging", "orchestration", "repertory"]
 excerpt: "Duke Ellington influence travelled through arrangers and orchestrators into film scoring, repertory orchestras and classrooms, quietly reshaping American music."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-74.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2011-12-21
+lang: en
 ---
-
 ---
 
 ## Transcribing a sound off the records
@@ -30,7 +30,7 @@ The men and women who did that work formed a hidden profession inside the visibl
 
 <!--more-->
 
-![Duke Ellington influence traced through arrangers, scores and repertory orchestras](/assets/images/blog/blog-01.webp)
+![Duke Ellington influence traced through arrangers, scores and repertory orchestras](/assets/images/blog/blog-74.webp)
 
 ---
 

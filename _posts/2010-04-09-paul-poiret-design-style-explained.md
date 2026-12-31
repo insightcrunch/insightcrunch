@@ -6,9 +6,9 @@ date: 2010-04-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "paul-poiret", "draping", "kimono-coat", "hobble-skirt", "paris-couture"]
 excerpt: "Paul Poiret hung a dress from the shoulder rather than the waist, and that move in support explains the columnar dress, the kimono coat and the hobble skirt."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-17.webp"
 reading_time: 92
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2010-04-09
 lang: en
 ---
@@ -21,6 +21,8 @@ Two routes present themselves to any maker facing that problem. Weight can rest 
 
 <!--more-->
 
+
+![Poiret's Method: Moving The Weight To The Shoulder - Insight Crunch](/assets/images/blog/blog-17.webp)
 ### How does a dress stay up without a corset?
 
 A dress stays up without a corset when its weight hangs from the shoulders instead of resting on a gripped waist. Seams over the shoulder carry the load downward through the cloth, gravity pulls the fabric straight, and a raised waist seam marks position without bearing the weight or squeezing the body beneath it at all.

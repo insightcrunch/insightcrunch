@@ -6,9 +6,9 @@ date: 2019-04-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "karl-lagerfeld", "chanel-collections", "fendi-collections", "haute-couture", "runway-sets"]
 excerpt: "Eight collections a year for one house alone made a garment by garment list impossible, so this catalogue counts seasons and asks who drew them, in full."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-36.webp"
 reading_time: 98
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2019-04-09
 lang: en
 ---
@@ -22,6 +22,8 @@ No list in circulation covers that year, whichever year a reader picks from the 
 
 <!--more-->
 
+
+![The Lagerfeld Catalogue: Too Large To Be A Catalogue - Insight Crunch](/assets/images/blog/blog-36.webp)
 Scale, rather than scarcity, is the problem this article has to solve. Earlier catalogues in this series faced missing records, contradictory chronologies and objects that turned out to be composites. A Lagerfeld catalogue faces the opposite condition: too much documented output, spread across three houses and six decades, with the documentation thickest exactly where publicity was strongest. Any honest account therefore begins by admitting what kind of object it can be. Garments cannot be listed one by one, because a single year produced thousands of them and a career produced tens of thousands. Seasons can be counted, dated, compared and judged, and attribution can be examined season by season where the record allows it. Where the record fails, the failure itself belongs in the catalogue, marked plainly rather than smoothed over.
 
 Karl Lagerfeld died in Paris on 19 February 2019, forty nine days before the date of this article, and that fact frames the counting without closing it. A Fendi collection carrying his credit was shown in Milan on 21 February 2019, two days after the death, and the Chanel collection followed in Paris on 5 March 2019. Both shows belonged to a working calendar set in motion months earlier, so the catalogue's final entries arrived after the life that produced them had ended. No collection by another designer had been shown at either house by 9 April 2019. A body of work whose last pages were still being delivered, and whose next page had not been written by anyone, is the unusual object under examination here.

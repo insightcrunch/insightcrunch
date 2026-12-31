@@ -6,9 +6,9 @@ date: 2019-05-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "karl-lagerfeld", "chanel", "fendi", "legacy-debate", "fashion-history"]
 excerpt: "Lagerfeld died in February and the argument over his standing began within hours. This article separates the verdict on the work from the verdict on the man."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-66.webp"
 reading_time: 95
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2019-05-09
 lang: en
 ---
@@ -28,6 +28,8 @@ The counter document asked a different question altogether. Lara Witt, writing f
 
 <!--more-->
 
+
+![The Lagerfeld Debate That Began Before The Funeral - Insight Crunch](/assets/images/blog/blog-66.webp)
 Consider what had not happened by the evening of 20 February. The final Chanel collection he had directed, the autumn and winter ready to wear line, had not yet been shown; it reached the runway at the Grand Palais on 5 March. The final Fendi collection under his direction had not been shown either; it appeared in Milan on 21 February, two days after the death, prepared under his direction and presented by a house in mourning. An assessment of a designer that begins before the last two collections have been seen by anyone is not an assessment that has been interrupted. It is a different activity wearing the clothes of assessment, and naming that difference, patiently and without heat, is the work of the sections that follow.
 
 ---

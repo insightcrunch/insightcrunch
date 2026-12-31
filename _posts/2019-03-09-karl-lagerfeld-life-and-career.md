@@ -6,9 +6,9 @@ date: 2019-03-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "karl-lagerfeld", "chanel", "fendi", "paris-fashion", "designer-biography"]
 excerpt: "A Hamburg designer gave three birth years in his own voice, won a Paris prize as a young man, and ran Chanel and Fendi side by side for decades on end."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-66.webp"
 reading_time: 94
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2019-03-09
 lang: en
 ---
@@ -25,6 +25,8 @@ The documentary answer is 10 September 1933 in Hamburg, supported by a baptismal
 
 <!--more-->
 
+
+![Karl Lagerfeld: The Life He Kept Rewriting In Public - Insight Crunch](/assets/images/blog/blog-66.webp)
 A biography usually opens by fixing its subject in place and time, and this one cannot do that in the ordinary way without hiding the most instructive fact in the file. The disagreement is not a gap in the record left by careless reporting. The record was made, remade and remade again by the person it describes, in interviews given across six decades, in at least three languages, to named journalists on dated occasions. Each version can be pinned to the moment of its telling. None of the tellings can be pinned to a register entry except the earliest year, which he spent a lifetime declining to use.
 
 What follows is therefore built on a single discipline. Every claim in this life carries two dates, the date of the event and the date of the telling, and the two are never merged. Where a document, a registry entry, a company record or a dated trade report exists, the document leads. Where only an interview exists, the interview is reported as an interview, with its year attached, and the reader can see exactly how much weight it is being asked to bear.

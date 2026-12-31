@@ -6,12 +6,12 @@ date: 2012-01-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "duke-ellington", "jazz-and-blues", "billy-strayhorn", "music-authorship", "pulitzer-prize"]
 excerpt: "The Duke Ellington authorship debate weighs false credits, Strayhorn manuscripts, long works and a refused prize to ask what the word composer covers."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-92.webp"
 reading_time: 87
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2012-01-07
+lang: en
 ---
-
 ---
 
 ## Two Kinds of False Credit
@@ -20,7 +20,7 @@ The Duke Ellington authorship debate begins with a pair of facts that point in o
 
 <!--more-->
 
-![Duke Ellington legacy debate and the question of who composed the music - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Duke Ellington legacy debate and the question of who composed the music - Insight Crunch](/assets/images/blog/blog-92.webp)
 
 Consider the early standard whose music grew from clarinetist Barney Bigard and a theme he had learned from his New Orleans teacher Lorenzo Tio. The published credit for Mood Indigo names Bigard and Ellington for the music and Mills for words that Mitchell Parish later said he had written and sold for a fixed fee. Three layers of contribution sit under one tidy line, and the line captures only part of each layer. Parish received money once and no royalty stream, a detail that shows how credit lines also distribute income.
 

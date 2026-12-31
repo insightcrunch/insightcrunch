@@ -6,19 +6,19 @@ date: 2012-01-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "billie-holiday", "jazz-and-blues", "vocal-jazz", "swing-era", "harlem"]
 excerpt: "Billie Holiday rose from Baltimore hardship to reshape jazz singing, then lost her New York cabaret card and rebuilt her working life in concert halls."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-56.webp"
 reading_time: 95
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2012-01-21
+lang: en
 ---
-
 ## A permit, a concert hall and a closed door
 
 A singer could fill Carnegie Hall on West 57th Street, take curtain call after curtain call from an audience that had bought every seat in advance, and then walk out into a city where no nightclub that served alcohol could legally employ her. Billie Holiday life and career turns on that contradiction. The barrier was not talent, fame or demand. The barrier was a small identification card, issued by the New York Police Department, without which no performer, waiter or bartender could work in a licensed cabaret. Holiday lost that card after a federal narcotics conviction in 1947, and the loss governed where she could sing for the remaining twelve years of her life.
 
 <!--more-->
 
-![Billie Holiday performing on stage, the concert platform years](/assets/images/blog/blog-01.webp)
+![Billie Holiday performing on stage, the concert platform years](/assets/images/blog/blog-56.webp)
 
 This article argues a single thesis and defends it across the whole life. The most consequential event in the career of Billie Holiday was administrative rather than musical: the revocation of her New York cabaret card in 1947. Prison took months from her. The card took the club circuit, the steadiest income in jazz and the rooms where her art had been formed. Everything after 1947, the concert halls, the theatre tours, the European trips, the reshaped repertoire and the money troubles that followed her to the end, runs through that one decision made by a licensing office rather than by an audience, a label or a bandleader.
 

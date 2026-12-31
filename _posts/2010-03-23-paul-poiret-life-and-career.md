@@ -6,9 +6,9 @@ date: 2010-03-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "paul-poiret", "paris-couture", "parfums-de-rosine", "atelier-martine", "belle-epoque"]
 excerpt: "A Paris couturier rose from a cloth merchant's household to lead fashion in Paris, lost his house and his archive, and left a memoir as the main record."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-33.webp"
 reading_time: 93
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2010-03-23
 lang: en
 ---
@@ -32,6 +32,8 @@ Consider what a kilo sale does to chronology. A dated order book can settle whic
 
 <!--more-->
 
+
+![Paul Poiret: A Memoir That Outlived Its Own Archive - Insight Crunch](/assets/images/blog/blog-33.webp)
 ---
 ## The book that replaced the archive
 

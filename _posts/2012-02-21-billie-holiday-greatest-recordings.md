@@ -6,19 +6,19 @@ date: 2012-02-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "billie-holiday", "jazz-and-blues", "teddy-wilson", "commodore-records", "lady-in-satin"]
 excerpt: "Billie Holiday greatest recordings run from Harlem jukebox dates and a protest song a major label refused to the strings of Decca and the Verve small groups."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-31.webp"
 reading_time: 92
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2012-02-21
+lang: en
 ---
-
 ## Three hours, four songs, no arrangements
 
 A studio on West 57th Street in New York, a winter afternoon in the middle 1930s, and a clock that governed everything. The session had been booked for three hours. Four songs had to be finished inside that window, because the union scale, the studio rental and the label budget all assumed four finished masters and no fifth hour. Nobody had written an arrangement. The songs had arrived from publishers that week, some of them that morning, chosen because a plugger had a title to push or because a film or a stage show had put a tune into circulation. The band was a pickup group of working jazz musicians who had read no music for the date because there was no music to read beyond a lead sheet, a piano part and habit. The records they were about to make were destined for jukeboxes in bars and lunchrooms, for the coin-fed machines that had spread across America after the end of Prohibition, and for a home market that bought a 78 for its song rather than for its singer. Billie Holiday greatest recordings begin in that room, under those conditions, and a large part of the jazz vocal canon was made in rooms that worked in exactly that way.
 
 <!--more-->
 
-![Billie Holiday greatest recordings, the sessions from the Teddy Wilson jukebox dates to Lady in Satin examined](/assets/images/blog/blog-01.webp)
+![Billie Holiday greatest recordings, the sessions from the Teddy Wilson jukebox dates to Lady in Satin examined](/assets/images/blog/blog-31.webp)
 
 The thesis of this article can be stated in one sentence and then tested session by session. The records that built her reputation were made as disposable jukebox product under conditions that left almost no room for preparation, and the conditions are not incidental to their quality, because the method she had developed was built to work exactly that way. A singer whose art consists of rephrasing a melody in the moment, of deciding behind the beat where a line should land and how much of the written tune to keep, does not need a rehearsal in the way an arranged performance needs one. Rehearsal might even cost her something, because a second and third run at a song invites a settled reading, and her readings were strongest when they stayed unsettled. The pages that follow hold that claim up against twenty-six years of sessions, five label regimes, a protest song her own label refused, a string section she asked for herself, a return to small groups under Norman Granz, and a final orchestral album that listeners have argued about since 1958.
 

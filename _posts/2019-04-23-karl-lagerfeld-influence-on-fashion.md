@@ -6,9 +6,9 @@ date: 2019-04-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "karl-lagerfeld", "chanel", "fendi", "creative-director", "fashion-history"]
 excerpt: "Karl Lagerfeld changed how fashion houses hire, stage shows and restart dormant names, even though few designers copied the garments he made for Chanel."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-68.webp"
 reading_time: 112
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2019-04-23
 lang: en
 ---
@@ -29,6 +29,8 @@ Lagerfeld died on 19 February 2019 in Paris, sixty three days before the date of
 
 <!--more-->
 
+
+![Lagerfeld's Influence: He Invented A Job, Not A Look - Insight Crunch](/assets/images/blog/blog-68.webp)
 Three channels carry the argument. The first is formal: did other designers adopt his cuts, constructions or garment types? The second is organisational: did houses adopt the employment arrangement he embodied, hiring an external creative director, sometimes across two houses at once, and expecting that person to revive or redirect an established name? The third is presentational: did the built runway spectacle and the designer as a fixed public character pass into general practice? Each channel gets a separate hearing, because the evidence differs sharply between them. One channel fails the test almost completely. One passes it so thoroughly that the borrowing became invisible. One sits between, adopted as ambition more often than as practice.
 
 A single fact can be carried away from this opening section. Almost no designer copied a Lagerfeld garment, but nearly every major house by April 2019 ran on the arrangement he made normal, a hired creative director brought in from outside. The sections that follow earn that sentence slowly. They begin by separating words that obituary writing habitually merges, because reach, fame and influence are three different quantities, and only the third requires proof of transmission from one working practice to another.

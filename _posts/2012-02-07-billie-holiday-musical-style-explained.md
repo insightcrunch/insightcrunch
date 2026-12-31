@@ -6,17 +6,17 @@ date: 2012-02-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "billie-holiday", "jazz-and-blues", "vocal-phrasing", "behind-the-beat", "tenor-dialogue"]
 excerpt: "Billie Holiday singing style turned a narrow range into method, placing weight in timing, tone colour and phrasing behind the beat for every listener."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-18.webp"
 reading_time: 88
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2012-02-07
+lang: en
 ---
-
 Take a melody and remove most of its intervals. Keep perhaps an octave and a half of usable pitch, flatten the shape of the tune toward speech, strip away the wide leaps that let a singer display altitude, and then put every expressive decision into when a word arrives and what colour it carries on arrival.
 
 <!--more-->
 
-![Billie Holiday musical style, the flattened melody and the word placed behind the beat - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Billie Holiday musical style, the flattened melody and the word placed behind the beat - Insight Crunch](/assets/images/blog/blog-18.webp)
 
 The Billie Holiday singing style is the result of that removal, and its thesis can be stated in one sentence. Holiday had one of the smallest usable ranges of any major singer and built a complete method out of that limit, moving the expressive work from pitch to timing and timbre, which is why her technique transfers to singers whose voices bear no resemblance to hers. Nothing in the method depends on sounding like her. Everything in it depends on decisions a listener can learn to hear: where a phrase begins against the beat, which notes of a written tune survive, which consonant takes the stress, how long a breath allows a line to run, and what shade of tone a word receives at the moment it lands. The records she made between 1933 and 1959 supply the evidence, from the small group sides with Teddy Wilson in the middle 1930s to the string backed sessions of her final years, and the method is audible in the earliest of them in embryo and in the last of them under strain.
 
@@ -71,7 +71,6 @@ Expression in singing has a budget, and a singer spends it somewhere. A wide ran
 Each denomination rewards attention differently. Placement creates expectation and then satisfies or frustrates it, so it works on the listener's sense of time. Duration changes the weight of syllables, so it works on the lyric's grammar. Timbre works on feeling directly, because a voice that thins, darkens or roughens at a given word colours that word before its meaning registers. Stress works on sense, redirecting a sentence toward a new object. A singer commanding all four can perform a song's argument rather than its notes, which is the quality Farah Jasmine Griffin singled out in 2001 when she described Holiday paring a lyric and a melody down until the meaning could not be avoided. Griffin's point was about discipline: the paring was work, repeated and refined, not a mood that descended in the studio.
 
 This reallocation is the revelation at the centre of the technique, and it explains a paradox that runs through the whole catalogue. Singers with instruments twice her size have left records that feel less personal, because their expression is distributed across resources any competent professional shares. Holiday's expression is concentrated in resources that require decisions, phrase by phrase, and decisions are fingerprints. Two singers can hit the same high note in much the same way. No two singers delay the same word by the same fraction, shade it the same colour and stress the same syllable, unless one has studied the other. The method, in other words, is identifiable because it is made of choices, and it is teachable for the same reason. Later sections test that claim against the hardest case, the late recordings, and against the partnership in which the choices were shared with another musician working in a different medium.
-
 
 
 The four denominations can be heard separately if a listener isolates them in turn, and teachers of singing have built exercises on exactly that isolation. Placement can be practised against a metronome with a single repeated note, removing pitch from the exercise entirely. Duration can be practised by speaking a lyric in rhythm and redistributing its long and short syllables before any melody is added. Timbre can be practised on one pitch across a scale of colours from bright to grained. Stress can be practised at a table, with a printed lyric and a pencil. That each resource separates cleanly into an exercise is further evidence that the reallocation was a system, because systems decompose into parts that can be trained.

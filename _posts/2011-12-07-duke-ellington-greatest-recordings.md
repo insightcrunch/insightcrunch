@@ -6,17 +6,17 @@ date: 2011-12-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "duke-ellington", "jazz-and-blues", "blanton-webster-band", "newport", "billy-strayhorn", "big-band"]
 excerpt: "Fifty years of Ellington recordings refuse any single ranking, because each performance, each band and each room produced a different version of the same piece."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-108.webp"
 reading_time: 87
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2011-12-07
+lang: en
 ---
-
 One composition in the Ellington catalogue was committed to disc more than thirty times across four decades, each time by a recognisably different orchestra, and no single performance among those dozens can honestly be called the original of which the others are copies. Duke Ellington greatest recordings is therefore a misleading phrase if it is read as a shopping list of fixed objects. The pieces changed their clothes every time the personnel changed, because Ellington wrote for named players rather than for abstract instrumental chairs, and when a player left, the solo written for his sound either vanished from the book or was rebuilt around a successor with a different tone, a different attack and a different sense of time. A ranking that ignores that fact ranks paper. A ranking that respects it has to rank evenings, sessions and bands, which is a harder and far more interesting task.
 
 <!--more-->
 
-![Duke Ellington greatest recordings surveyed from the Washingtonians and the Cotton Club sides through the Blanton Webster band, Newport and the sacred concerts - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Duke Ellington greatest recordings surveyed from the Washingtonians and the Cotton Club sides through the Blanton Webster band, Newport and the sacred concerts - Insight Crunch](/assets/images/blog/blog-108.webp)
 
 The thesis of this survey can be stated in one sentence. In Ellington's work the unit of judgement is the performance rather than the piece, so the greatest recordings are those occasions where a particular band, on a particular date, turned a familiar composition into something no other lineup could have produced. Everything that follows tests that claim period by period, from the Washingtonians of the middle 1920s to the final sessions of 1973 and 1974. Readers who want the life behind the sessions will find it in the companion account of [Duke Ellington's life and career](/2011/11/07/duke-ellington-life-and-career/), while the wider frame for the idiom sits inside the [history of jazz and blues music](/2010/03/21/history-of-jazz-and-blues-music/). Technique, the question of how the sound was physically made, belongs to a sibling article and is touched here only where a recording cannot be understood without it.
 
