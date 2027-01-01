@@ -6,17 +6,17 @@ date: 2012-07-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "miles-davis", "jazz-and-blues", "kind-of-blue", "bitches-brew", "modal-jazz"]
 excerpt: "Miles Davis greatest recordings read band by band, from the nonet and the Prestige marathon sessions to Kind of Blue and the electric studio albums in full."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-56.webp"
 reading_time: 89
-author: "Insight Crunch Team"
+author: "diana-patel"
 last_updated: 2012-07-21
+lang: en
 ---
-
 Two sessions, a handful of sketches and a band that had already started to come apart produced the best selling jazz album ever made, and that single fact contains the argument of everything that follows. Miles Davis greatest recordings are not best understood as a shelf of separate albums, each one a statement by a solitary trumpet player. They are the records of the bands he assembled, and the famous titles are snapshots of hiring decisions: a pianist recalled for two afternoons, a saxophonist hired away from another band, a producer handed a set of tapes and trusted to build an album from them. This article works through the catalogue band by band, from the nonet sides of 1949 to the studio constructions of the electric years and the comeback records, giving the personnel, the contract situations, the session circumstances and the reception of each body of work, and closing with a listening order that follows the bands rather than the release dates. The thesis is simple enough to state in one sentence and large enough to organise fifty years of records. Davis's catalogue is organised by band rather than by album, and the famous records are documents of personnel decisions, which means the right question about any of them is not what he played but who he had just hired.
 
 <!--more-->
 
-![Miles Davis greatest recordings examined band by band, from the nonet sessions to the electric studio albums](/assets/images/blog/blog-01.webp)
+![Miles Davis greatest recordings examined band by band, from the nonet sessions to the electric studio albums](/assets/images/blog/blog-56.webp)
 
 ---
 

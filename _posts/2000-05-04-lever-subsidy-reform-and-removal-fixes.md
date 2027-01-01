@@ -6,12 +6,12 @@ date: 2000-05-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "subsidy-reform", "fuel-subsidies", "farm-subsidies", "energy-prices", "cash-transfers"]
 excerpt: "Subsidy reform explained: who gains from cheap fuel, power and crops, what happened in Iran, India and Nigeria, and why timing and trust decide the outcome."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-59.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "ian-fletcher"
 last_updated: 2000-05-04
+lang: en
 ---
-
 Tehran, December 2010. Overnight, the price of petrol, diesel, natural gas, electricity and bread rose by several times at once, in some cases by nine times the old level, and the streets stayed calm. A change of that size, in a country where cheap energy had been treated for decades as a birthright, might have been expected to bring crowds into the open within hours. It did not, and the reason sat in bank accounts across the country. Alongside the new prices, a monthly cash payment of about 45 dollars per person had been promised, prepared and made visible, so the higher charge at the pump arrived holding hands with money coming back.
 
 That calm opening is the most instructive scene in the whole history of this lever, because it did not last. Three years later the change had stalled. The payments that bought the quiet had been set higher than the money the higher prices raised, the gap had been covered by printing money, and inflation had eaten into what each payment could buy. Why a reform with the strongest start on record lost its footing is a question this article holds open until the section on failure, where the Iranian evidence is laid out in full. The delay is deliberate. A reader who meets the ending too early learns a slogan about printing money. A reader who first walks through the mechanism, the preconditions and the families of instruments learns why the ending was built into the design from the first night.
@@ -26,7 +26,7 @@ Age also changes the economics. A support in its fifth decade has had fifty plan
 
 One boundary is worth stating at the start. Where protest matters to an argument, it is described in a single sentence, without scenes of unrest. The subject here is a fiscal instrument and the administrative machinery around it, not street politics. What a finance ministry can design, sequence, pay for and defend is the matter in hand.
 
-![Subsidy reform map showing a price held below cost, the public money that fills the gap, and the payment that can replace it](/assets/images/blog/blog-01.webp)
+![Subsidy reform map showing a price held below cost, the public money that fills the gap, and the payment that can replace it](/assets/images/blog/blog-59.webp)
 
 ---
 
@@ -266,7 +266,6 @@ For keeping a household's own record of what support it receives, what a price c
 ## What It Is Repeatedly Mistaken For: Four Neighbours With Different Machinery
 
 A short word on method before the neighbours. The confusions below persist because the instruments share surfaces: the same pump, the same bill, the same bank account, the same budget speech. Shared surfaces invite shared names, and shared names invite parliaments to vote for one instrument while believing they have voted for another. The distinctions that matter are never in the surface. They are in the direction of the money, the population reached and the rule that governs adjustment, and each neighbour below is separated from this lever on exactly those three tests. A reader who applies the tests in that order can classify any new proposal in this field within a paragraph of its announcement, which is a more useful skill than memorizing the labels governments choose for it.
-
 
 
 Subsidy reform is confused with four neighbouring instruments, and each confusion produces a characteristic policy error. The neighbours are treated here briefly, each in its own short account with a link to the article that owns it, because the full machinery of each belongs to its own pillar.

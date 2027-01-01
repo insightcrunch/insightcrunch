@@ -6,17 +6,17 @@ date: 2012-04-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "john-coltrane", "jazz-and-blues", "tenor-saxophone", "modal-jazz", "improvisation"]
 excerpt: "John Coltrane style explained through sheets of sound, modal vamps, soprano lines and the quartet pulse that shaped every long solo he played on record."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-75.webp"
 reading_time: 88
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2012-04-21
+lang: en
 ---
-
 A tenor saxophonist leans into a fast chorus and the notes arrive faster than the ear can separate them, packed so tightly that harmony seems to arrive in slabs rather than in single tones, and a listener reaching for language calls the result sheets of sound. John Coltrane style explained begins with that moment, because the famous phrase names an impression while hiding a procedure. Inside the rush there is order: arpeggios stacked across a chord, scale fragments run in sequence, and substitute harmonies compressed into the space where a bebop player might have placed one elegant line. The density was a working method before it became a reputation.
 
 <!--more-->
 
-![John Coltrane tenor saxophone and the mechanics of sheets of sound, modal playing and the classic quartet - Insight Crunch](/assets/images/blog/blog-01.webp)
+![John Coltrane tenor saxophone and the mechanics of sheets of sound, modal playing and the classic quartet - Insight Crunch](/assets/images/blog/blog-75.webp)
 
 ---
 

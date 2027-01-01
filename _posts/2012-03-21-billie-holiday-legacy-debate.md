@@ -6,17 +6,17 @@ date: 2012-03-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "billie-holiday", "jazz-and-blues", "lady-sings-the-blues", "strange-fruit", "jazz-singers"]
 excerpt: "The Billie Holiday tragedy narrative rests on a memoir assembled by another hand, and testing that story against the record changes how her art reads."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-80.webp"
 reading_time: 91
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2012-03-21
+lang: en
 ---
-
 The Billie Holiday tragedy narrative is the most durable story in jazz, and it rests on weaker foundations than its familiarity suggests. The standard account of Holiday draws on a memoir published under her name in 1956, a book assembled by a collaborator, filled with statements the documentary record contradicts, and shaped for a market that rewarded confession over craft. Alongside that book sits a second distortion. A documented campaign of federal pursuit, running across two decades of her working life, has been retold for half a century as a story about personal weakness, as though the arrests, the prison sentence and the loss of her licence to work in New York clubs were weather rather than policy. Remove the unreliable memoir and restore the pursuit to the record, and a different figure comes into view: a working professional with a transferable technical method, a singer who chose her material with care, and the performer of one of the most consequential political acts in American music. That is the claim this article tests, argument by argument, against the evidence each side can actually produce.
 
 <!--more-->
 
-![Billie Holiday and the debate over the tragedy narrative that frames her legacy - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Billie Holiday and the debate over the tragedy narrative that frames her legacy - Insight Crunch](/assets/images/blog/blog-80.webp)
 
 ---
 ## A Memoir She Did Not Write

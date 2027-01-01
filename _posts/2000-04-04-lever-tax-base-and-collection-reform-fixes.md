@@ -6,12 +6,12 @@ date: 2000-04-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "tax-reform", "tax-collection", "vat-gap", "electronic-invoicing", "tax-evasion"]
 excerpt: "Tax reform explained: how invoices, receipts, audits and fewer exemptions raise money without higher rates, and why honest payers often carry the whole load."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-35.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "gregory-marsh"
 last_updated: 2000-04-04
+lang: en
 ---
-
 A shop counter in Sao Paulo. A buyer pays for goods, and then does a small thing that changes the whole scene: the buyer asks for a receipt. The request is not politeness and it is not habit alone. The receipt carries a number, and that number may bring a rebate or a prize in a draw, so the piece of paper has value to the person holding it. The seller, who might have preferred a quiet sale with no record, hands the paper over. With that small request the buyer becomes, for a few seconds, an inspector working for a state that employs no extra staff at that counter and pays no salary for that moment of checking.
 
 That is the surprise at the heart of this pillar, and it runs against the way arguments about public money usually sound. Debates fix on the percentage charged, because a percentage fits in a headline and a speech. Yet a percentage applied to a sale nobody recorded raises nothing. A percentage applied to a firm nobody registered raises nothing. A percentage printed in a statute book while refunds stall, records vanish and both sides of a bargain prefer silence raises far less than its authors promised. What is charged matters, but three quieter questions decide whether money arrives at all: what falls inside the charge, who stands on the official list, and how the payment is gathered on its way from a till to a treasury.
@@ -20,7 +20,7 @@ That is the surprise at the heart of this pillar, and it runs against the way ar
 
 This article explains that lever once, in full, so that the country articles in this series can use it without rebuilding it each time. It follows one sale through every hand it passes. It sets out what a state must already possess before any of these tools can bite. It walks through fifteen families of instrument, grouped by the job each one does. It then turns to failure, because every family in the map has a known way of stopping, and to evidence, because a handful of measured cases carry more weight than a shelf of confident claims. One case, from Indonesia, waits until the evidence section, and it is larger than the receipt at the Sao Paulo counter suggests any office reform could be.
 
-![Tax reform map showing registration, invoices, receipts, audits and the path from a sale to the treasury](/assets/images/blog/blog-01.webp)
+![Tax reform map showing registration, invoices, receipts, audits and the path from a sale to the treasury](/assets/images/blog/blog-35.webp)
 
 ---
 

@@ -6,17 +6,17 @@ date: 2012-05-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "john-coltrane", "jazz-and-blues", "tenor-saxophone", "modal-jazz", "spiritual-jazz"]
 excerpt: "Coltrane reshaped the tenor saxophone so completely that followers inherited both a language and a problem, traced here across jazz, rock and prayer itself."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-65.webp"
 reading_time: 86
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2012-05-21
+lang: en
 ---
-
 Sunday morning in a San Francisco room begins with prayer, scripture and a saxophone recording treated as sacred text, and John Coltrane influence is the thread that explains how a jazz musician who died at forty, with no plan to found a congregation, became the named saint of a working church. Influence of that kind cannot be measured by counting imitators. Coltrane changed what tenor players practised, what pianists voiced under a soloist, what drummers did with time, what rock bands borrowed for duration and volume, and what a large public believed improvised music could be for. Each of those transfers worked by a different mechanism, and each carried a cost alongside the gift. Players who copied the surface of the playing often missed the problem the surface had been built to solve. Listeners who received the spiritual framing often received no technique at all, yet carried the idea further than any exercise book travelled. Separating those channels, naming who took what from which recording and when they could have heard it, gives a clearer picture than any general claim about greatness.
 
 <!--more-->
 
-![John Coltrane playing tenor saxophone, the instrument his influence reshaped](/assets/images/blog/blog-01.webp)
+![John Coltrane playing tenor saxophone, the instrument his influence reshaped](/assets/images/blog/blog-65.webp)
 
 ---
 ## A church, a liturgy and a saint

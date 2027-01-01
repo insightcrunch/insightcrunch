@@ -6,9 +6,9 @@ date: 2014-01-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "yves-saint-laurent", "le-smoking", "mondrian-dress", "menswear-tailoring", "safari-jacket"]
 excerpt: "How Yves Saint Laurent re-cut dinner jackets, safari jackets and trench coats for women without softening them, and why the Mondrian dresses differ most."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-112.webp"
 reading_time: 96
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2014-01-09
 lang: en
 ---
@@ -26,6 +26,8 @@ Yves Saint Laurent built his design style on transposition: taking a finished ga
 
 <!--more-->
 
+
+![Saint Laurent's Method: Borrowing From Another Wardrobe - Insight Crunch](/assets/images/blog/blog-112.webp)
 Place the two jackets side by side and the first lesson is how little of the difference can be seen from across a room. Both carry a notched satin lapel. Both close low. Both present the same formal code, the evening dress that men wore to dinners, theatres and ceremonies across Europe and North America during the middle decades of the twentieth century. A photograph of either garment, taken alone, would tell a viewer almost nothing about the work that separated them. The work lived in the pattern, and patterns do not photograph.
 
 Consider the shoulder first. A dinner jacket drafted for a man assumes a shoulder line of a certain width and slope, and the sleeve head is cut to sit on that line without strain. Transfer the same draft to different proportions and the sleeve begins to pull, the collar stands away from the neck, and the front edges swing apart or overlap in the wrong place. None of those faults can be corrected by taking the garment in at the seams. Each one originates in the geometry of the draft itself, in angles and lengths decided before any cloth was cut. Correcting them meant drawing the pattern again.

@@ -6,9 +6,9 @@ date: 2010-04-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "paul-poiret", "denise-poiret", "paris-couture", "pochoir-albums", "museum-collections"]
 excerpt: "Paul Poiret's surviving work is traced through one carefully kept wardrobe, a Paris auction and a museum catalogue that reshaped how the record is read."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-96.webp"
 reading_time: 96
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2010-04-23
 lang: en
 ---
@@ -22,6 +22,8 @@ Between those two sales sits the whole difficulty of writing a catalogue for thi
 
 <!--more-->
 
+
+![The Poiret Catalogue Is Really One Woman's Wardrobe - Insight Crunch](/assets/images/blog/blog-96.webp)
 The argument of this article can be stated plainly at the start. The surviving garments are evidence, but they are evidence of a particular kind: they show what one client of the house, who was also the person closest to its founder, received, wore and retained. They do not show the range of sizes, prices, fabrics and finishes that passed through the workrooms for hundreds of other clients, and they cannot show the licensed and reproduced lines that carried the name far beyond Paris. A reader who keeps that distinction in view can use the catalogue well. A reader who drops it will mistake a wardrobe for an archive, and will draw conclusions about production from a sample that production never chose.
 
 ### What happened to Paul Poiret's clothes?

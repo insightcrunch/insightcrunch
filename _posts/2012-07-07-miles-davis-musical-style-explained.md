@@ -6,17 +6,17 @@ date: 2012-07-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "miles-davis", "jazz-and-blues", "trumpet-technique", "modal-jazz", "harmon-mute"]
 excerpt: "Miles Davis trumpet style rests on space, a stemless Harmon mute held close to a microphone, and spare, singing phrasing placed in the middle register."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-07.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "chloe-martin"
 last_updated: 2012-07-07
+lang: en
 ---
-
 A note sounds, short and unadorned, and then nothing follows it. The piano does not rush to fill the gap. The bass holds its course. The drums keep a pulse so quiet that the silence between the trumpet phrases becomes part of the rhythm, and the listener leans toward the speaker the way a person leans toward a low voice in a crowded room. The Miles Davis trumpet style begins in that lean. Davis built a style by subtraction, removing range, volume, vibrato and note density until what remained was space, and because that approach needs something to surround it, his real instrument was always the band he assembled around the absence. Every section of this article tests that claim against a mechanism: a mute, a register, a chord that never arrives, a drummer who refuses to sit still.
 
 <!--more-->
 
-![Miles Davis trumpet style shown through the Harmon mute, middle register phrasing and space - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Miles Davis trumpet style shown through the Harmon mute, middle register phrasing and space - Insight Crunch](/assets/images/blog/blog-07.webp)
 
 ---
 

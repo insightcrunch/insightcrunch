@@ -6,15 +6,15 @@ date: 2000-03-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "municipal-finance", "decentralization", "local-government", "property-tax", "intergovernmental-grants"]
 excerpt: "Municipal finance explained: how cities raise money, why grants help or fail, what land sales hide, and why power without cash leaves local services broken."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-33.webp"
 reading_time: 86
-author: "Insight Crunch Team"
+author: "marcus-hall"
 last_updated: 2000-03-04
+lang: en
 ---
-
 Freetown, the capital of Sierra Leone, once billed property tax by floor area alone, and that single rule produced a quiet absurdity at the heart of municipal finance. A tin shack covering the same ground as a three-story brick house could owe the same amount, because the bill counted square meters and ignored everything else about the building: its height, its materials, its rental value, its connection to paved roads and piped water. Research documented by the International Centre for Tax and Development and the Institute of Development Studies describes how the city rebuilt the system by looking down from above. Satellite images let assessors map homes and score visible features, and the register of taxable properties grew from 57,000 to about 110,000. Potential revenue rose more than fivefold. Potential, though, is a word this article will keep underlining, because a longer register is not yet money collected, and money collected is not yet a service delivered.
 
-![Municipal finance map showing city districts, tax registers and grant flows - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Municipal finance map showing city districts, tax registers and grant flows - Insight Crunch](/assets/images/blog/blog-33.webp)
 
 Why does a billing rule in one West African capital matter to a reader in Toronto, Krakow or Jakarta? Because every town on earth runs some version of the same three-part problem, and Freetown simply made the parts visible. Somebody must raise the money. Somebody must spend it. Somebody must answer when the street light stays dark or the clinic runs out of gloves. Where those three jobs sit in the same hands, accountability has an address. Where they sit in different hands, each hand can point at another, and the pointing itself becomes a governing system. Decentralization, the subject standing behind the billing rule, is the long argument about where those hands ought to sit, and municipal finance is the machinery that decides whether the argument changes anything on the ground.
 

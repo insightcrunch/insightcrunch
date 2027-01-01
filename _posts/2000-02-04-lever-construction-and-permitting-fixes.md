@@ -6,15 +6,15 @@ date: 2000-02-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "permitting-reform", "construction-approval", "environmental-review", "building-permits", "infrastructure"]
 excerpt: "Permitting reform explained: how deadlines, by-right approval and lighter review speed up homes, grids and wind farms, and why a fast yes can still fail."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-83.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "jason-mckenzie"
 last_updated: 2000-02-04
+lang: en
 ---
-
 Los Angeles holds the puzzle that this whole subject turns on. Under a mayoral order issued in 2022, applications for wholly affordable housing in the city were entitled to a decision within 60 days, a sharp break from the six to nine months that applicants had treated as normal. The order worked on its own terms. Reporting gathered for this series put the average decision time at 22 days by late 2025, a figure any permit office in the world would be proud to publish. Yet the same reporting carried a second figure that sits awkwardly beside the first. By May 2026, only 23 percent of the homes approved under the fast lane held a building permit, the document that lets work start on the ground. The rest were approved and stationary. Something between the yes and the first shovel had absorbed the time that the fast lane had saved, and naming that something is the real work of permitting reform.
 
-![Permitting reform timeline showing application, review, decision and construction stages - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Permitting reform timeline showing application, review, decision and construction stages - Insight Crunch](/assets/images/blog/blog-83.webp)
 
 Permitting reform is the set of changes that govern the steps between a lawful project and the right to start building it. The subject is time and certainty, not land use. A separate pillar in this series, [the land use and zoning reform pillar](/2000/01/04/lever-land-use-and-zoning-reform-fixes/), owns the question of what may be built on a parcel and where. This pillar owns a different question: once a use is lawful in principle, how long does the state take to say yes or no, who gets to speak before it decides, what happens when the clock runs out, and how much of the answer can be challenged afterwards. Two projects can sit under identical zoning and face opposite fates because one system decides in weeks with a written checklist and the other decides in years through hearings, studies, referrals and appeals. The difference is not a detail of administration. It is priced into land, into rents, into the cost of a transmission line and into whether a wind farm reaches financial close at all.
 

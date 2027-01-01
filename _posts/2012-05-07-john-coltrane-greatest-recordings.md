@@ -6,17 +6,17 @@ date: 2012-05-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "john-coltrane", "jazz-and-blues", "blue-train", "giant-steps", "a-love-supreme", "impulse-records"]
 excerpt: "John Coltrane greatest recordings traced in order, from Blue Train and Giant Steps to A Love Supreme, showing how each album set up the next one in line."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-48.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "amanda-ross"
 last_updated: 2012-05-07
+lang: en
 ---
-
 Ten years, dozens of albums worth of sessions as a leader, and a change of approach roughly every two years: no catalogue in jazz punishes casual sampling the way this one does. The John Coltrane greatest recordings reward one method above all others, because the catalogue is the clearest case in recorded music of a body of work that rewards chronological listening over selective listening, since each album solves a problem the previous one exposed, and hearing them out of order destroys the only structure the catalogue has. Almost nobody listens to this music the way it was made, which is forwards, one solved problem at a time. This article follows that order from the sideman apprenticeship to the final sessions, naming the personnel, the labels, the circumstances and the reception at each step, so that the chain of problems and answers stays visible from first record to last.
 
 <!--more-->
 
-![John Coltrane greatest recordings traced in chronological order from the Prestige sessions to A Love Supreme - Insight Crunch](/assets/images/blog/blog-01.webp)
+![John Coltrane greatest recordings traced in chronological order from the Prestige sessions to A Love Supreme - Insight Crunch](/assets/images/blog/blog-48.webp)
 
 ---
 ## Dozens of Albums in Ten Years

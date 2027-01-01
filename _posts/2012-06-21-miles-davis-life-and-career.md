@@ -6,17 +6,17 @@ date: 2012-06-21
 categories: ["Leisure"]
 tags: ["immortal-sound", "miles-davis", "jazz-and-blues", "trumpet", "juilliard", "bebop", "bandleading"]
 excerpt: "Miles Davis life and career began in a prosperous East St Louis household and ran through Juilliard, two great quintets, electric bands and a comeback."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-49.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2012-06-21
+lang: en
 ---
-
 An eighteen year old arrived in New York in the autumn of 1944 with a conservatory place, a trumpet, and an allowance paid by his father, a dental surgeon who owned land as well as a practice. Nothing in that arrangement required risk. The place at the Juilliard School offered training, credentials and a respectable route into professional music, and the money behind it meant that failure in a club would not mean hunger. Miles Davis life and career is the story of what that young man did with a freedom most of his contemporaries never had: he walked out of the conservatory, served an apprenticeship beside Charlie Parker, and then spent four decades discarding successful styles that other bandleaders would have kept for safety. The thesis of this biography is that the early cushion helps explain the later restlessness. It did not protect him from addiction, from a police beating outside the club where he was headlining, from illness or from five silent years in the 1970s. It did mean that, at several points where money might have forced another musician to repeat a formula, Davis could afford to stop, to change direction, or to hire players whose ideas unsettled his own.
 
 <!--more-->
 
-![Miles Davis, the trumpeter and bandleader whose life and career ran from bebop to electric jazz](/assets/images/blog/blog-01.webp)
+![Miles Davis, the trumpeter and bandleader whose life and career ran from bebop to electric jazz](/assets/images/blog/blog-49.webp)
 
 ---
 ## An Allowance and a Conservatory Place
@@ -113,7 +113,6 @@ Davis also learned the geography of a segregated profession. Black bands worked 
 By the time he left Parker, Davis had played on records that would be studied for decades, had worked in two big bands, and had led a studio session. He had also begun the association that would shape his next move. Gil Evans, the arranger whose work for the Claude Thornhill orchestra had reimagined what a dance band could sound like, kept a small apartment on West 55th Street in Manhattan that served as a meeting place for young musicians dissatisfied with bebop's increasing emphasis on speed and display. Davis became a regular. What came out of those conversations was a nine piece band, and with it the first of the five great changes of direction that structure this life.
 
 
-
 The bandstand curriculum had a written side as well. Davis read parts in big bands, watched arrangers solve problems in rehearsal, and began to understand that a leader's power often lies in choosing who writes and who plays rather than in playing the most notes himself. That understanding separates him from most improvisers of his generation, many of whom led bands as a platform for their own solos. Davis, from the nonet onward, led by designing settings. The design instinct can be traced to these apprentice years, when he saw at close range how Gillespie's band was voiced, how Eckstine organised a book, and how a single arrangement could make ordinary material sound inevitable. He filed those observations away and used them for forty years, long after the harmony and rhythm of his apprentice years had been left behind.
 ---
 ## The Nonet and the Gil Evans Meeting
@@ -200,7 +199,6 @@ The two day method was not an artistic manifesto. It was a solution to a legal a
 There is a further point about authorship. Because the sessions were treated as work rather than as monuments, the contributions of the sidemen register at full strength. Garland's introductions, Chambers's walking lines and Jones's brush and stick work are not accompaniments to a star; they are the sound of the record. Davis's leadership on these dates consists largely of selection and restraint: choosing the tunes, setting the tempos, deciding who solos where, and playing his own choruses with an economy that leaves the band audible. Bandleaders who lead by subtraction are rare in any era of jazz, and the Prestige dates are the clearest early evidence of the method.
 
 Prestige, for its part, gained four albums from a departing artist and released them across five years, a slow issue schedule that kept the label's catalogue current with Davis's rising Columbia fame. The arrangement suited everyone, which is precisely why it happened. When later writers describe the sessions as a stroke of genius, the description flatters the participants. It was a stroke of professionalism, which in this life is the more interesting quality, because it had to be learned against the evidence of the early 1950s.
-
 
 
 Prestige's side of the marathon story is worth a paragraph, because Bob Weinstock's label has often been cast as the villain of the episode. Weinstock had signed Davis in 1951 when few labels wanted him, had recorded him steadily through the recovery, and had agreed to release him to Columbia on terms that gave Prestige four final albums from the best band the trumpeter had ever led. From the label's side, the bargain was fair dealing between professionals. From Davis's side, the same bargain closed a chapter in which his early records had been made for small advances and modest royalties. Both readings are true, and the episode is a useful corrective to any account of his career that divides the business into patrons and exploiters. Davis learned to negotiate inside that ambiguity, and his later contracts show a man who expected every deal to serve two interests and read the terms accordingly.

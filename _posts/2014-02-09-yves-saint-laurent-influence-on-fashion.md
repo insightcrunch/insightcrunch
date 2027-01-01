@@ -6,9 +6,9 @@ date: 2014-02-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "yves-saint-laurent", "rive-gauche", "ready-to-wear", "french-fashion"]
 excerpt: "A Paris shop selling designer clothes straight off a rail changed how couture houses earned money, reached new buyers and organised the copying trade."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-80.webp"
 reading_time: 92
-author: "placeholder"
+author: "chloe-martin"
 last_updated: 2014-02-09
 lang: en
 ---
@@ -22,6 +22,8 @@ Couture, as Paris organised it before that autumn, sold access as much as clothi
 
 <!--more-->
 
+
+![Saint Laurent's Influence: The Shop, Not The Smoking - Insight Crunch](/assets/images/blog/blog-80.webp)
 The name on the shop matters less, for the opening argument, than the separation the name performed. Rive Gauche was a distinct label with its own boutique, its own collection and its own price architecture, set apart from the couture salon that opened in 1962. Separation let one business sell exclusivity while the other sold volume, without either price list embarrassing the other. Separation also let the second business be franchised, exported and eventually sold, which is what happened to it over the following three decades. A garment cannot be franchised. A retail format can.
 
 ### What did Saint Laurent Rive Gauche change?

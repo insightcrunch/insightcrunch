@@ -6,12 +6,12 @@ date: 2000-07-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "public-investment", "infrastructure", "megaprojects", "cost-overruns", "maintenance"]
 excerpt: "Public investment explained: how states choose, cost and maintain roads, rail, schools and grids, and why a project built cheaply can still waste the money."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-87.webp"
 reading_time: 86
-author: "Insight Crunch Team"
+author: "ryan-walsh"
 last_updated: 2000-07-04
+lang: en
 ---
-
 A new station stands on a high-speed line in Spain. The building work was done well. By the measure that dominates most arguments about large works, the price per kilometer, Spain built its high-speed network at a figure other countries envy. The trains are fast, the platforms are clean, the engineering holds together. And on platform after platform along the thinner routes, few people get on. Nothing about the building went wrong. The concrete was poured to standard, the track was laid straight, the opening happened, the photographs were taken. What failed happened earlier and quieter, at the moment somebody chose this line, on this map, for these towns, and forecast riders who never arrived in the numbers promised.
 
 That single fact is the door into this whole subject. A state can build cheaply, build well, and still build the wrong thing. It can also build at a fair price, open on the promised date, and then lose the value slowly because nobody budgeted for the crew that keeps the asset working in year ten. Public investment, the spending treated in this guide, is the act of a state using shared money to create or renew something that lasts: a road, a rail line, a water network, a school, a clinic, a flood wall, a grid connection. The building is the visible part. The choice, the estimate, the running money and the repair money decide whether the building was worth its price, and those four decisions are where this guide spends its time.
@@ -22,7 +22,7 @@ Two positions run through every section, each at full strength and each in its o
 
 The scope is the choice, the cost and the upkeep of assets a state pays for directly. How contracts for the building work are awarded belongs to the procurement guide in this series, and raising private money against a long concession belongs to the partnerships guide. Those neighbours appear once, in the section on mistaken identity, and nowhere else. What stays here is the prior and longer question: given that a state has money it could spend on a lasting asset, how does it pick the right asset, price it honestly, finish it, staff it, run it and repair it, and how does each of those steps go wrong?
 
-![Public investment map showing a road, a rail line, a water network and a school, and the stages of choice, estimate, building, running and repair](/assets/images/blog/blog-01.webp)
+![Public investment map showing a road, a rail line, a water network and a school, and the stages of choice, estimate, building, running and repair](/assets/images/blog/blog-87.webp)
 
 ---
 

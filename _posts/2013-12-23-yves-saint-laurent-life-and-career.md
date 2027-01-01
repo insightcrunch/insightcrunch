@@ -6,9 +6,9 @@ date: 2013-12-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "yves-saint-laurent", "paris-couture", "christian-dior", "rive-gauche", "fashion-archive"]
 excerpt: "From a twenty one year old heading Dior to a house closed by its founder, a career told through the archive its subject built season by season in Paris."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-20.webp"
 reading_time: 92
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2013-12-23
 lang: en
 ---
@@ -22,6 +22,8 @@ What makes the room unusual is not only its size. One man decided, while the wor
 
 <!--more-->
 
+
+![Yves Saint Laurent: The Career That Archived Itself - Insight Crunch](/assets/images/blog/blog-20.webp)
 The room also poses the question this biography follows from its first page to its last. A record assembled by the person it describes is a gift to anyone who writes about that person, and it is also a problem, because the hand that made the work chose what of the work would be available for judgement. Both things are true at once, and neither cancels the other. The pages that follow treat the archive as the method for telling a life rather than as a warehouse to be admired. Where the holdings can settle a date or a sequence, the article lets them. Where the career turned on money, contracts, illness of a business rather than of a body, quarrels in a boardroom or a signature on a sale document, the garments fall silent, and other kinds of record have to carry the story.
 
 Readers who want the garments themselves, garment by garment, will find that work in the companion catalogue piece. Readers who want the argument about standing will find it in the debate piece. This article keeps to the life and the career arc: where the designer came from, how the break came, how a house was founded and financed, how two kinds of business grew under one name, and how the founder brought the whole enterprise to a deliberate end. The room is where the story starts because the room is the reason the story can be told with unusual precision, and also the reason its precision needs questioning at every step.

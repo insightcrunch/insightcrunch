@@ -6,17 +6,17 @@ date: 2012-06-07
 categories: ["Leisure"]
 tags: ["immortal-sound", "john-coltrane", "jazz-and-blues", "late-coltrane", "free-jazz", "music-criticism"]
 excerpt: "The late Coltrane debate asks whether a listener who cannot follow Ascension has found a fault in the music or a limit in the hearing brought to it at all."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-96.webp"
 reading_time: 106
-author: "Insight Crunch Team"
+author: "rachel-foster"
 last_updated: 2012-06-07
+lang: en
 ---
-
 In November 1961 a working critic heard John Coltrane and Eric Dolphy in a Hollywood club and reached for the strongest word his magazine could carry. The late Coltrane debate begins in that moment, yet the claim defended across the pages that follow is narrower and harder than any verdict on one saxophonist: the arguments about late Coltrane are not arguments about the music but about whether a listener's incomprehension counts as evidence, and both sides have been answering that question without stating it. John Tynan, an associate editor of Down Beat, called the playing anti jazz in the issue dated 23 November 1961. Leonard Feather, the most widely syndicated jazz writer of that period, took the term up and used it in essays of his own. Coltrane answered in print, with Dolphy beside him, in the Down Beat issue of 12 April 1962, and the patience of that answer is part of the evidence. He asked what the phrase meant, offered to explain his aims to any writer willing to meet him, and kept working. A reader returning to the exchange can hear sense on both sides of it, which is precisely why the exchange rewards slow reading rather than a quick siding with the winner that later reputation appears to have appointed.
 
 <!--more-->
 
-![John Coltrane legacy debate and the question of what incomprehension proves - Insight Crunch](/assets/images/blog/blog-01.webp)
+![John Coltrane legacy debate and the question of what incomprehension proves - Insight Crunch](/assets/images/blog/blog-96.webp)
 
 One side of the argument heard form dissolving and said so in plain language. The other side heard a musician extending melody, harmony and duration past the points where familiar signposts stood, and said that a listener's failure to follow a new signpost system proves nothing about the road. Between those two hearings sits every later dispute covered here: the charge of self indulgence, the length of the solos, the standing of Ascension, the weight a stated spiritual purpose should carry, the canonization of a saxophonist as a saint, and the claim that veneration has placed one musician beyond the reach of ordinary judgement. Each dispute looks separate. Each one, examined closely, turns on the same unstated question about what a baffled listener's report is worth.
 

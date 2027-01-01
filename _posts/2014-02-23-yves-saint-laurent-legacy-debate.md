@@ -6,9 +6,9 @@ date: 2014-02-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "yves-saint-laurent", "legacy-debate", "french-couture", "christian-dior", "coco-chanel"]
 excerpt: "Two rival films, one opened archive and a closed body of work force a hard question about where a couture reputation rests and what evidence can settle it."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-93.webp"
 reading_time: 96
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2014-02-23
 lang: en
 ---
@@ -22,6 +22,8 @@ Consider what the pairing does to an ordinary argument about standing. A reputat
 
 <!--more-->
 
+
+![The Saint Laurent Verdict, Now Argued At The Cinema - Insight Crunch](/assets/images/blog/blog-93.webp)
 ### Why were there two Yves Saint Laurent films?
 
 Two productions reached the same subject in the same season because the career had closed, the designer had died in 2008, and French cinema treated a major couture life as material worth competing for, while the foundation holding the garments authorised and assisted only the production that opened in January 2014.

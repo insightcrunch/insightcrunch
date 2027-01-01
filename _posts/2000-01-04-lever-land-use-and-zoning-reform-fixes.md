@@ -6,15 +6,15 @@ date: 2000-01-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "zoning-reform", "land-use-policy", "upzoning", "housing-supply", "urban-planning"]
 excerpt: "Land use and zoning reform explained: how the rules shape what gets built, where upzoning works, where it fails, and what the evidence from seven cities shows."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-90.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "alex-cunningham"
 last_updated: 2000-01-04
+lang: en
 ---
-
 Land use and zoning reform begins with a deceptively plain fact: before a builder can put a wall on a parcel of ground, a public rule has already decided whether that wall may exist, how tall it may stand, how much of the parcel it may cover, and what activity may happen behind it. A shopkeeper who wants to open a bakery in a house, a farmer whose field sits beside a growing suburb, a developer holding a warehouse near a rail station, and a family hoping to split a wide plot into two narrow ones all meet the same instrument in different forms. Each of them holds a piece of territory whose value depends less on soil, bricks, or labor than on a line in a municipal code and a color on an official map. Changing those lines and colors, and changing the standards attached to them, is the whole subject of this article.
 
-![Land use and zoning reform map showing districts, parcels and building limits - Insight Crunch](/assets/images/blog/blog-01.webp)
+![Land use and zoning reform map showing districts, parcels and building limits - Insight Crunch](/assets/images/blog/blog-90.webp)
 
 The instrument deserves a full explanation because nearly every housing debate in the series that follows this pillar runs through it. When a country article in this series discusses homes that were never built, workshops that could not open, or farmland that vanished under asphalt, some part of the explanation usually sits inside a district map, a height limit, a minimum plot size, or a consent procedure. Country articles compress that explanation into a short recap and link here, because the mechanism is long, branching, and easy to state badly. Stated badly, it sounds like a slogan about freeing land. Stated carefully, it is a chain of legal capacity, price signals, arithmetic, administrative decisions, and physical construction, and the chain can snap at any link. This pillar states it carefully, once, so that the compression elsewhere stays honest.
 

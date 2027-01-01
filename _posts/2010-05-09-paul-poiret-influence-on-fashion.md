@@ -6,9 +6,9 @@ date: 2010-05-09
 categories: ["Leisure"]
 tags: ["fashion-legends", "paul-poiret", "paris-couture", "corset-history", "designer-fragrance", "fashion-publicity"]
 excerpt: "Poiret gets credit for ending the corset, yet a Paris dress from an earlier season tells a different story. This article tests priority on dated evidence."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-69.webp"
 reading_time: 98
-author: "placeholder"
+author: "rachel-foster"
 last_updated: 2010-05-09
 lang: en
 ---
@@ -22,6 +22,8 @@ Hold that date in mind, because everything in this article turns on it. In 1899 
 
 <!--more-->
 
+
+![Poiret's Influence: A First That Was Not The First - Insight Crunch](/assets/images/blog/blog-69.webp)
 Consider what a dated journal notice can and cannot prove. It proves that a garment of a described kind was presented to the public in a stated year, in a stated city, by a stated house. It does not prove that clients bought it in large numbers, that rivals copied it within a season, or that the wider trade changed course because of it. Those are separate claims, and each one needs separate evidence. The notice does, however, settle one narrow question beyond argument. A couture dress designed to be worn without a corset existed in Paris in 1899. Any account that gives a later house the credit for inventing that category of garment has a dated object standing in its way.
 
 The gap between the notice and the famous claim is the subject of the pages that follow. On one side sits a printed record, produced at the time, by a journal with no stake in a dispute that had not yet been invented. On the other side sits a sentence repeated in textbooks, exhibition labels, newspaper features and reference works for decades, assigning the end of the corset to one man and one house. Between the two lies a set of questions that fashion writing rarely stops to ask. What would count as proof of being first. Who else was working on the same change, and what dated evidence survives for each of them. How a credit migrates from several hands to one name. And what the man at the centre of the story built that nobody else had built, which turns out to be something quite different from the thing he is famous for ending.

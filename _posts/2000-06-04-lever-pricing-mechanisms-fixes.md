@@ -6,12 +6,12 @@ date: 2000-06-04
 categories: ["Industry"]
 tags: ["global-problem-fixes", "pricing-mechanisms", "congestion-pricing", "price-caps", "water-metering", "utility-tariffs"]
 excerpt: "Pricing mechanisms explained: how congestion charges, water meters, price caps and tariffs change behavior, and why a popular price cap can empty the pumps."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-109.webp"
 reading_time: 85
-author: "Insight Crunch Team"
+author: "marcus-hall"
 last_updated: 2000-06-04
+lang: en
 ---
-
 Budapest in late 2022 held the cheapest petrol in the European Union, and then, within weeks, held almost none at all. Hungary had fixed the pump figure at 480 forints a litre in November 2021, a ceiling motorists loved, and demand answered exactly as a low figure invites it to answer: fuel sales rose 32 percent in the second quarter of 2022 against the same quarter a year earlier. Supply moved the other way. Importers lost money on every litre brought across the border, distributors thinned their deliveries, and queues formed at stations that had fuel only on some days and for some buyers. On 6 December 2022 the government ended the ceiling during a national shortage, and the most popular fuel policy in the country finished as an empty pump. Stockholm tells the opposite story in the same grammar. A congestion fee that drivers opposed before its 2006 trial cut traffic across the cordon by about 21 percent, a referendum then kept the charge with 53 percent of the vote, and support climbed past 70 percent by 2013. One city set a figure and watched the good vanish. Another set a figure and watched a habit change, then watched opinion change behind the habit. What separates those two outcomes is the subject of this article, and the answer is never the number alone. Design, timing, alternatives, measurement and the treatment of people with low incomes sit between a figure on a sign and whatever happens next.
 
 Explaining this lever once, in full, is the purpose of the pages ahead, so that the country articles in this series can use the mechanism in compressed form. Ground covered runs from road cordons and household meters to regulated utility bills, hospital fee schedules and farm support floors. Two positions run through every section, each stated in its own voice and at full strength. Signal, the first position, holds that a figure attached to a scarce good carries information, and that hiding the information produces waste, queues and shortage. Access, the second position, holds that water, power, warmth and care are needs rather than ordinary goods, and that any figure attached to a need rations that need by income. Neither position wins everywhere. Roads and wells reward the first reading. Hospital care and winter heating reward the second. Keeping both readings alive, section by section, is the discipline this guide sets itself.
@@ -22,7 +22,7 @@ Readers arriving from the country articles may wonder why a lever needs a guide 
 
 Distinctions matter early here, because public argument habitually blurs three different sums. Money paid by a user at the point of use is one sum. Public money that fills a gap between that payment and the cost of supply is a second sum, and it belongs to a different lever, treated in the boundary section near the end. Cost itself is a third sum, set by fuel, labor, pipes, wires, maintenance and capital, and no decree changes it by announcement. A pricing mechanism governs the first sum directly and the second sum indirectly. Confusing the three produces the familiar quarrel in which one side celebrates a low bill while the other side points at a rising public debt, with both sides describing the same policy accurately and talking past each other completely.
 
-![Pricing mechanisms map showing a meter, a tariff schedule, a price cap and a congestion cordon](/assets/images/blog/blog-01.webp)
+![Pricing mechanisms map showing a meter, a tariff schedule, a price cap and a congestion cordon](/assets/images/blog/blog-109.webp)
 
 ---
 ## What the Tool Is

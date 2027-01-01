@@ -6,9 +6,9 @@ date: 2010-05-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "paul-poiret", "french-couture", "poiret-revival", "fashion-history", "legacy-debate"]
 excerpt: "A dormant reputation, one Paris auction, a museum argument and a single surviving wardrobe: the evidence weighed carefully for and against a famous couturier."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-44.webp"
 reading_time: 96
-author: "placeholder"
+author: "amanda-ross"
 last_updated: 2010-05-23
 lang: en
 ---
@@ -26,6 +26,8 @@ A Paris auction in May 2005 sold a large surviving wardrobe connected with the h
 
 <!--more-->
 
+
+![The Poiret Verdict: Judging A Three Year Old Revival - Insight Crunch](/assets/images/blog/blog-44.webp)
 What the reader is owed, given that sequence, is a separation between two questions that the revival habitually ran together. The first question concerns the work: what the house made between 1903 and the middle of the 1920s, how the garments were constructed, who else was doing comparable things in the same years, and what other designers took from the example. The second question concerns the revival: what the 2005 sale and the 2007 exhibition claimed, what evidence they put forward, and where the claims ran ahead of the cloth in front of them. A verdict on the work and a verdict on the revival can point in different directions, and this article keeps them apart from the first section to the last, because merging them was the original error from which most of the weaker writing on the subject descends.
 
 ---

@@ -6,9 +6,9 @@ date: 2014-01-23
 categories: ["Leisure"]
 tags: ["fashion-legends", "yves-saint-laurent", "haute-couture", "mondrian-collection", "ballets-russes-collection", "rive-gauche", "fashion-archives"]
 excerpt: "Five thousand garments survive in Paris from more than fifteen thousand made, and the designer chose which ones to keep, season by season, for forty years."
-image: "/assets/images/blog/blog-01.webp"
+image: "/assets/images/blog/blog-84.webp"
 reading_time: 97
-author: "placeholder"
+author: "diana-patel"
 last_updated: 2014-01-23
 lang: en
 ---
@@ -22,6 +22,8 @@ Consider what the smaller number contains. The conserved garments are haute cout
 
 <!--more-->
 
+
+![The Saint Laurent Catalogue: Complete, And Still Chosen - Insight Crunch](/assets/images/blog/blog-84.webp)
 What that deliberateness produces is a problem of a kind this series had not met before earlier catalogues were examined. An incomplete archive invites one kind of caution: the writer warns that evidence is missing and qualifies every claim. A deliberately assembled archive invites the opposite error. Because so much survives, and because it survives in order, a reader can mistake survival for importance and mistake the order of the store room for the order of the career. The garments that fill the rails are the garments somebody chose to fill them with.
 
 Two questions therefore run through every section that follows. First, what did each collection actually contain, judged from objects and from the dated press record of its showing? Second, who decided that the surviving version of that collection would look the way it does? The first question is a catalogue question. The second question changes what the catalogue can prove. Neither question needs a verdict on the designer's standing, and none is offered here: ranking the work belongs to a companion article, while this one keeps to the works themselves, their dates, their contents and their evidence.
