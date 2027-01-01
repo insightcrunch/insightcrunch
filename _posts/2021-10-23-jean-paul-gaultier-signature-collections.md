@@ -9,10 +9,9 @@ excerpt: "Four separate corsets from one tour became a single remembered object.
 image: "/assets/images/blog/blog-05.webp"
 reading_time: 87
 author: "amanda-ross"
-last_updated: 2021-10-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## Four garments, and the one nobody made
 

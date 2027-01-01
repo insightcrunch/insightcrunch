@@ -9,10 +9,9 @@ excerpt: "An untrained teenager posted his drawings to Paris designers, and one 
 image: "/assets/images/blog/blog-57.webp"
 reading_time: 101
 author: "chloe-martin"
-last_updated: 2021-09-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 The envelope held drawings, not credentials. A teenager in a suburb south of Paris put sheets of imagined clothes into the post, addressed them to designers whose names he knew from magazines, and waited. He had no diploma to mention, no teacher to vouch for him, no family contact inside a Paris house, and no experience of a workroom where cloth was cut and fitted. What he sent was the only evidence he could offer: evidence that he could picture a garment whole, give it a character, and imagine the person who might wear it. Most envelopes of that kind disappear into a house and are never answered. One house answered this one.
 
 ---

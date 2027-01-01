@@ -9,7 +9,7 @@ excerpt: "Five rows on the register read Uncalled, and one is a woman in Dravin 
 image: "/assets/images/blog/blog-99.webp"
 reading_time: 91
 author: "diana-patel"
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 lang: en
 ---
 ## Cold Open

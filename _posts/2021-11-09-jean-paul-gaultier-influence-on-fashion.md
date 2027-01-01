@@ -9,10 +9,9 @@ excerpt: "A Paris house handed its codes to outside designers in rotation. Traci
 image: "/assets/images/blog/blog-77.webp"
 reading_time: 86
 author: "rachel-foster"
-last_updated: 2021-11-09
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## An experiment running in public
 

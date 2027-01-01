@@ -9,7 +9,7 @@ excerpt: "Billie Holiday greatest recordings run from Harlem jukebox dates and a
 image: "/assets/images/blog/blog-31.webp"
 reading_time: 92
 author: "diana-patel"
-last_updated: 2012-02-21
+last_updated: 2027-01-01
 lang: en
 ---
 ## Three hours, four songs, no arrangements

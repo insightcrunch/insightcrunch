@@ -9,10 +9,9 @@ excerpt: "Karl Lagerfeld changed how fashion houses hire, stage shows and restar
 image: "/assets/images/blog/blog-68.webp"
 reading_time: 112
 author: "amanda-ross"
-last_updated: 2019-04-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 
 ## A job description, not a garment

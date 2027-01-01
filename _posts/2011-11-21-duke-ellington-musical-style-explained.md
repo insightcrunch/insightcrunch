@@ -9,7 +9,7 @@ excerpt: "Duke Ellington musical style was a roster made audible: named players,
 image: "/assets/images/blog/blog-86.webp"
 reading_time: 88
 author: "diana-patel"
-last_updated: 2011-11-21
+last_updated: 2027-01-01
 lang: en
 ---
 Take a single chord and refuse the obvious way of scoring it. Instead of giving its notes to three trumpets, who would blend into one polished brass colour, hand the top note to a muted trumpet, the middle note to a trombone pushed up into a register where it sounds strained and vocal, and the bottom note to a clarinet sunk into the woody low register that clarinets usually leave empty. Three unrelated timbres now occupy one harmony, and the chord stops sounding like a section playing together. It sounds like three people leaning toward each other across a room. Something grainy enters the sonority, something almost conversational, because each note keeps the fingerprint of the body and the breath that produced it. That is the sound this article explains, and the Duke Ellington musical style begins with the decision to build it that way on purpose.

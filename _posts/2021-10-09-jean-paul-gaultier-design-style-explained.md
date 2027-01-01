@@ -9,10 +9,9 @@ excerpt: "Jean Paul Gaultier design style explained through corsets worn as oute
 image: "/assets/images/blog/blog-115.webp"
 reading_time: 86
 author: "rachel-foster"
-last_updated: 2021-10-09
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## A corset that was never meant to be covered
 

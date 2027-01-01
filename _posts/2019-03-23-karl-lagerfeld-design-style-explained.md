@@ -9,10 +9,9 @@ excerpt: "How Karl Lagerfeld restated the Chanel jacket, tweed, fur and codes he
 image: "/assets/images/blog/blog-96.webp"
 reading_time: 86
 author: "chloe-martin"
-last_updated: 2019-03-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## Two jackets, forty years apart
 

@@ -9,7 +9,7 @@ excerpt: "Paul Poiret hung a dress from the shoulder rather than the waist, and 
 image: "/assets/images/blog/blog-17.webp"
 reading_time: 92
 author: "amanda-ross"
-last_updated: 2010-04-09
+last_updated: 2027-01-01
 lang: en
 ---
 ---

@@ -9,7 +9,7 @@ excerpt: "Billie Holiday singing style turned a narrow range into method, placin
 image: "/assets/images/blog/blog-18.webp"
 reading_time: 88
 author: "chloe-martin"
-last_updated: 2012-02-07
+last_updated: 2027-01-01
 lang: en
 ---
 Take a melody and remove most of its intervals. Keep perhaps an octave and a half of usable pitch, flatten the shape of the tune toward speech, strip away the wide leaps that let a singer display altitude, and then put every expressive decision into when a word arrives and what colour it carries on arrival.

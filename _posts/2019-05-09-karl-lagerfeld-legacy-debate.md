@@ -9,10 +9,9 @@ excerpt: "Lagerfeld died in February and the argument over his standing began wi
 image: "/assets/images/blog/blog-66.webp"
 reading_time: 95
 author: "rachel-foster"
-last_updated: 2019-05-09
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## Two dates in February
 

@@ -9,10 +9,9 @@ excerpt: "A Hamburg designer gave three birth years in his own voice, won a Pari
 image: "/assets/images/blog/blog-66.webp"
 reading_time: 94
 author: "amanda-ross"
-last_updated: 2019-03-09
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 
 ## Three birth years, one voice

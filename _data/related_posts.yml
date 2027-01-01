@@ -15877,6 +15877,12 @@ apush-comparison-continuity-change:
   category: industry
   image: /assets/images/blog/blog-99.webp
   lang: en
+- slug: how-christian-nubia-survived-makuria
+  title: How Christian Nubia Survived for Over a Thousand Years
+  url: /2026/12/31/how-christian-nubia-survived-makuria/
+  category: industry
+  image: /assets/images/blog/blog-114.webp
+  lang: en
 lend-lease-act-fdr-march-1941:
 - slug: atlantic-charter-august-1941
   title: 'Atlantic Charter: FDR-Churchill August 1941'
@@ -29642,29 +29648,54 @@ economic-determinism-debate:
   image: /assets/images/blog/blog-15.webp
   lang: en
 history-of-jazz-and-blues-music:
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
 - slug: louis-armstrong-musical-style-explained
   title: The Musical Style of Louis Armstrong Fully Explained
   url: /2011/09/07/louis-armstrong-musical-style-explained/
   category: leisure
   image: /assets/images/blog/blog-29.webp
   lang: en
-- slug: music-and-politics-through-history
-  title: Music and Politics Through History Fully Explained
-  url: /2010/07/21/music-and-politics-through-history/
+- slug: billie-holiday-musical-style-explained
+  title: The Musical Style of Billie Holiday Fully Explained
+  url: /2012/02/07/billie-holiday-musical-style-explained/
   category: leisure
-  image: /assets/images/blog/blog-33.webp
+  image: /assets/images/blog/blog-18.webp
   lang: en
-- slug: louis-armstrong-influence-on-music
-  title: The Influence of Louis Armstrong on Modern Popular Music
-  url: /2011/10/07/louis-armstrong-influence-on-music/
+- slug: duke-ellington-influence-on-music
+  title: The Influence of Duke Ellington on Modern American Music
+  url: /2011/12/21/duke-ellington-influence-on-music/
   category: leisure
-  image: /assets/images/blog/blog-22.webp
+  image: /assets/images/blog/blog-74.webp
   lang: en
-- slug: louis-armstrong-greatest-recordings
-  title: The Greatest Recordings of Louis Armstrong Examined
-  url: /2011/09/21/louis-armstrong-greatest-recordings/
+paul-poiret-life-and-career:
+- slug: paul-poiret-design-style-explained
+  title: 'Poiret''s Method: Moving The Weight To The Shoulder'
+  url: /2010/04/09/paul-poiret-design-style-explained/
   category: leisure
-  image: /assets/images/blog/blog-39.webp
+  image: /assets/images/blog/blog-17.webp
+  lang: en
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: coco-chanel-influence-on-fashion
+  title: Coco Chanel's Influence, Traced Through The Market
+  url: /2011/08/09/coco-chanel-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-61.webp
+  lang: en
+- slug: hubert-de-givenchy-legacy-debate
+  title: 'Givenchy''s Standing: Designer, Or Dresser Of One Woman'
+  url: /2018/06/09/hubert-de-givenchy-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-98.webp
   lang: en
 what-months-does-amazon-hire:
 - slug: amazon-warehouse-near-me
@@ -29846,6 +29877,31 @@ history-of-rock-and-pop-music:
   url: /2010/04/21/history-of-soul-funk-and-hip-hop/
   category: leisure
   image: /assets/images/blog/blog-54.webp
+  lang: en
+paul-poiret-design-style-explained:
+- slug: paul-poiret-life-and-career
+  title: 'Paul Poiret: A Memoir That Outlived Its Own Archive'
+  url: /2010/03/23/paul-poiret-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-33.webp
+  lang: en
+- slug: christian-dior-design-style-explained
+  title: 'Christian Dior Design Style: The Engineering Underneath'
+  url: /2010/10/09/christian-dior-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-64.webp
+  lang: en
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: what-makes-a-fashion-designer-last
+  title: Why Some Fashion Designers Last And Others Disappear
+  url: /2015/08/09/what-makes-a-fashion-designer-last/
+  category: leisure
+  image: /assets/images/blog/blog-95.webp
   lang: en
 101st-amendment-gst-council-explained:
 - slug: gst-legislative-history-india
@@ -37547,6 +37603,12 @@ tcs-clarifies-rumor-on-demand-for-outsourcing-in-2011:
   image: /assets/images/blog/blog-32.webp
   lang: en
 coco-chanel-life-and-career:
+- slug: karl-lagerfeld-life-and-career
+  title: 'Karl Lagerfeld: The Life He Kept Rewriting In Public'
+  url: /2019/03/09/karl-lagerfeld-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
 - slug: coco-chanel-influence-on-fashion
   title: Coco Chanel's Influence, Traced Through The Market
   url: /2011/08/09/coco-chanel-influence-on-fashion/
@@ -37564,12 +37626,6 @@ coco-chanel-life-and-career:
   url: /2011/08/23/coco-chanel-legacy-debate/
   category: leisure
   image: /assets/images/blog/blog-34.webp
-  lang: en
-- slug: coco-chanel-design-style-explained
-  title: 'Coco Chanel Design Style: A Method Built On Removal'
-  url: /2011/07/09/coco-chanel-design-style-explained/
-  category: leisure
-  image: /assets/images/blog/blog-103.webp
   lang: en
 it-sector-national-delicacy-food-at-barbecue-nation:
 - slug: is-sector-5-ready
@@ -37977,11 +38033,11 @@ coco-chanel-signature-collections:
   category: leisure
   image: /assets/images/blog/blog-34.webp
   lang: en
-- slug: coco-chanel-design-style-explained
-  title: 'Coco Chanel Design Style: A Method Built On Removal'
-  url: /2011/07/09/coco-chanel-design-style-explained/
+- slug: karl-lagerfeld-design-style-explained
+  title: 'Lagerfeld''s Method: Quotation As A Design Technique'
+  url: /2019/03/23/karl-lagerfeld-design-style-explained/
   category: leisure
-  image: /assets/images/blog/blog-103.webp
+  image: /assets/images/blog/blog-96.webp
   lang: en
 tcs-itis-detailed-analysis:
 - slug: tcs-itis-pra-questions-and-answers
@@ -38990,6 +39046,12 @@ saladin-sultan-of-egypt:
   image: /assets/images/blog/blog-54.webp
   lang: en
 louis-armstrong-influence-on-music:
+- slug: billie-holiday-influence-on-music
+  title: The Influence of Billie Holiday on Popular Singing
+  url: /2012/03/07/billie-holiday-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
 - slug: louis-armstrong-greatest-recordings
   title: The Greatest Recordings of Louis Armstrong Examined
   url: /2011/09/21/louis-armstrong-greatest-recordings/
@@ -39007,12 +39069,6 @@ louis-armstrong-influence-on-music:
   url: /2011/10/21/louis-armstrong-legacy-debate/
   category: leisure
   image: /assets/images/blog/blog-63.webp
-  lang: en
-- slug: louis-armstrong-life-and-career
-  title: The Complete Life and Career of Louis Armstrong Told
-  url: /2011/08/21/louis-armstrong-life-and-career/
-  category: leisure
-  image: /assets/images/blog/blog-42.webp
   lang: en
 engineering-years-the-ideal-approach:
 - slug: does-computer-science-research-really-help-the-industry-in-india
@@ -39345,6 +39401,31 @@ saladin-and-the-crusades:
   category: leisure
   image: /assets/images/blog/blog-102.webp
   lang: en
+duke-ellington-life-and-career:
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
+- slug: duke-ellington-greatest-recordings
+  title: The Greatest Recordings of Duke Ellington Examined
+  url: /2011/12/07/duke-ellington-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: duke-ellington-legacy-debate
+  title: The Duke Ellington Legacy Debate and Where He Stands
+  url: /2012/01/07/duke-ellington-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: duke-ellington-influence-on-music
+  title: The Influence of Duke Ellington on Modern American Music
+  url: /2011/12/21/duke-ellington-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
+  lang: en
 class-structure-evidence:
 - slug: erik-olin-wright-class-analysis
   title: Erik Olin Wright and Class Analysis
@@ -39445,6 +39526,31 @@ what-do-you-need-to-get-hired-at-amazon:
   category: industry
   image: /assets/images/blog/blog-50.webp
   lang: en
+duke-ellington-musical-style-explained:
+- slug: duke-ellington-greatest-recordings
+  title: The Greatest Recordings of Duke Ellington Examined
+  url: /2011/12/07/duke-ellington-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: duke-ellington-life-and-career
+  title: The Complete Life and Career of Edward Duke Ellington
+  url: /2011/11/07/duke-ellington-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: duke-ellington-influence-on-music
+  title: The Influence of Duke Ellington on Modern American Music
+  url: /2011/12/21/duke-ellington-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
+  lang: en
+- slug: duke-ellington-legacy-debate
+  title: The Duke Ellington Legacy Debate and Where He Stands
+  url: /2012/01/07/duke-ellington-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
 epa-clean-air-act-rulemaking:
 - slug: massachusetts-v-epa-explained
   title: Massachusetts v. EPA and the Clean Air Act Doctrine
@@ -39544,6 +39650,31 @@ petty-bourgeoisie-and-middle-class:
   url: /2011/10/01/class-in-itself-and-for-itself/
   category: leisure
   image: /assets/images/blog/blog-61.webp
+  lang: en
+duke-ellington-greatest-recordings:
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
+- slug: duke-ellington-life-and-career
+  title: The Complete Life and Career of Edward Duke Ellington
+  url: /2011/11/07/duke-ellington-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: duke-ellington-legacy-debate
+  title: The Duke Ellington Legacy Debate and Where He Stands
+  url: /2012/01/07/duke-ellington-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: duke-ellington-influence-on-music
+  title: The Influence of Duke Ellington on Modern American Music
+  url: /2011/12/21/duke-ellington-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
   lang: en
 clean-air-act-vs-clean-water-act:
 - slug: clean-air-act-naaqs-explained
@@ -39650,6 +39781,31 @@ is-it-hard-to-apply-at-amazon:
   url: /2013/09/19/is-amazon-hard-to-get-hired/
   category: industry
   image: /assets/images/blog/blog-50.webp
+  lang: en
+duke-ellington-influence-on-music:
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
+- slug: duke-ellington-legacy-debate
+  title: The Duke Ellington Legacy Debate and Where He Stands
+  url: /2012/01/07/duke-ellington-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-92.webp
+  lang: en
+- slug: duke-ellington-greatest-recordings
+  title: The Greatest Recordings of Duke Ellington Examined
+  url: /2011/12/07/duke-ellington-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: duke-ellington-life-and-career
+  title: The Complete Life and Career of Edward Duke Ellington
+  url: /2011/11/07/duke-ellington-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
   lang: en
 citadel-of-cairo-history:
 - slug: legacy-of-saladin-in-egypt
@@ -39787,6 +39943,31 @@ hafiz-saeed-complete-profile:
   url: /2017/08/21/dhurandhar-villain-hafiz-saeed-parallel/
   category: industry
   image: /assets/images/blog/blog-47.webp
+  lang: en
+duke-ellington-legacy-debate:
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
+- slug: duke-ellington-life-and-career
+  title: The Complete Life and Career of Edward Duke Ellington
+  url: /2011/11/07/duke-ellington-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-46.webp
+  lang: en
+- slug: duke-ellington-greatest-recordings
+  title: The Greatest Recordings of Duke Ellington Examined
+  url: /2011/12/07/duke-ellington-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: duke-ellington-influence-on-music
+  title: The Influence of Duke Ellington on Modern American Music
+  url: /2011/12/21/duke-ellington-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-74.webp
   lang: en
 masood-azhar-complete-profile:
 - slug: jaish-e-mohammed-complete-guide
@@ -40050,6 +40231,31 @@ small-mistakes-get-hyped-no-mistakes-read-work-get-hyped-too:
   category: leisure
   image: /assets/images/blog/blog-65.webp
   lang: en
+billie-holiday-life-and-career:
+- slug: billie-holiday-influence-on-music
+  title: The Influence of Billie Holiday on Popular Singing
+  url: /2012/03/07/billie-holiday-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: billie-holiday-musical-style-explained
+  title: The Musical Style of Billie Holiday Fully Explained
+  url: /2012/02/07/billie-holiday-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-18.webp
+  lang: en
+- slug: billie-holiday-greatest-recordings
+  title: The Greatest Recordings of Billie Holiday Examined
+  url: /2012/02/21/billie-holiday-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: louis-armstrong-influence-on-music
+  title: The Influence of Louis Armstrong on Modern Popular Music
+  url: /2011/10/07/louis-armstrong-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-22.webp
+  lang: en
 team-work-and-the-odd-ones-out-in-it-sector:
 - slug: work-culture-in-the-it-sector
   title: Work culture in the IT sector
@@ -40250,6 +40456,31 @@ lashkar-e-taiba-complete-guide:
   category: industry
   image: /assets/images/blog/blog-43.webp
   lang: en
+billie-holiday-musical-style-explained:
+- slug: billie-holiday-influence-on-music
+  title: The Influence of Billie Holiday on Popular Singing
+  url: /2012/03/07/billie-holiday-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: billie-holiday-life-and-career
+  title: Billie Holiday Life and Career From Clubs to Carnegie
+  url: /2012/01/21/billie-holiday-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
+- slug: billie-holiday-greatest-recordings
+  title: The Greatest Recordings of Billie Holiday Examined
+  url: /2012/02/21/billie-holiday-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
+  lang: en
+- slug: duke-ellington-musical-style-explained
+  title: The Musical Style of Duke Ellington Fully Explained
+  url: /2011/11/21/duke-ellington-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-86.webp
+  lang: en
 jaish-e-mohammed-complete-guide:
 - slug: masood-azhar-complete-profile
   title: Masood Azhar Complete Profile
@@ -40405,6 +40636,31 @@ software-engineering-best-practices-we-do-not-follow-at-our-own-risk:
   url: /2012/01/19/small-mistakes-get-hyped-no-mistakes-read-work-get-hyped-too/
   category: leisure
   image: /assets/images/blog/blog-05.webp
+  lang: en
+billie-holiday-greatest-recordings:
+- slug: billie-holiday-life-and-career
+  title: Billie Holiday Life and Career From Clubs to Carnegie
+  url: /2012/01/21/billie-holiday-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
+- slug: billie-holiday-influence-on-music
+  title: The Influence of Billie Holiday on Popular Singing
+  url: /2012/03/07/billie-holiday-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-90.webp
+  lang: en
+- slug: billie-holiday-musical-style-explained
+  title: The Musical Style of Billie Holiday Fully Explained
+  url: /2012/02/07/billie-holiday-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-18.webp
+  lang: en
+- slug: louis-armstrong-greatest-recordings
+  title: The Greatest Recordings of Louis Armstrong Examined
+  url: /2011/09/21/louis-armstrong-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-39.webp
   lang: en
 jamaat-ud-dawa-front-explained:
 - slug: hafiz-saeed-complete-profile
@@ -40672,6 +40928,31 @@ al-badr-mujahideen-explained:
   url: /2012/03/23/isi-terror-nexus-explained/
   category: industry
   image: /assets/images/blog/blog-18.webp
+  lang: en
+billie-holiday-influence-on-music:
+- slug: billie-holiday-musical-style-explained
+  title: The Musical Style of Billie Holiday Fully Explained
+  url: /2012/02/07/billie-holiday-musical-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-18.webp
+  lang: en
+- slug: louis-armstrong-influence-on-music
+  title: The Influence of Louis Armstrong on Modern Popular Music
+  url: /2011/10/07/louis-armstrong-influence-on-music/
+  category: leisure
+  image: /assets/images/blog/blog-22.webp
+  lang: en
+- slug: billie-holiday-life-and-career
+  title: Billie Holiday Life and Career From Clubs to Carnegie
+  url: /2012/01/21/billie-holiday-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-56.webp
+  lang: en
+- slug: billie-holiday-greatest-recordings
+  title: The Greatest Recordings of Billie Holiday Examined
+  url: /2012/02/21/billie-holiday-greatest-recordings/
+  category: leisure
+  image: /assets/images/blog/blog-31.webp
   lang: en
 khalistan-commando-force-explained:
 - slug: khalistan-tiger-force-explained
@@ -52674,6 +52955,12 @@ history-of-fashion-design-explained:
   category: leisure
   image: /assets/images/blog/blog-12.webp
   lang: en
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
 - slug: hubert-de-givenchy-signature-collections
   title: 'Givenchy Collections: The House Catalogue And The Films'
   url: /2018/05/09/hubert-de-givenchy-signature-collections/
@@ -52685,12 +52972,6 @@ history-of-fashion-design-explained:
   url: /2018/04/09/hubert-de-givenchy-life-and-career/
   category: leisure
   image: /assets/images/blog/blog-23.webp
-  lang: en
-- slug: christian-dior-design-style-explained
-  title: 'Christian Dior Design Style: The Engineering Underneath'
-  url: /2010/10/09/christian-dior-design-style-explained/
-  category: leisure
-  image: /assets/images/blog/blog-64.webp
   lang: en
 complete-analysis-brave-new-world:
 - slug: themes-brave-new-world-technology
@@ -58501,23 +58782,23 @@ haute-couture-vs-ready-to-wear:
   category: leisure
   image: /assets/images/blog/blog-82.webp
   lang: en
-- slug: hubert-de-givenchy-signature-collections
-  title: 'Givenchy Collections: The House Catalogue And The Films'
-  url: /2018/05/09/hubert-de-givenchy-signature-collections/
+- slug: jean-paul-gaultier-signature-collections
+  title: 'Gaultier Collections: Fifty Years, And One Famous Error'
+  url: /2021/10/23/jean-paul-gaultier-signature-collections/
   category: leisure
-  image: /assets/images/blog/blog-107.webp
+  image: /assets/images/blog/blog-05.webp
   lang: en
-- slug: how-a-fashion-collection-is-made
-  title: How A Fashion Collection Is Made From Sketch To Store
-  url: /2015/08/23/how-a-fashion-collection-is-made/
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
   category: leisure
-  image: /assets/images/blog/blog-74.webp
+  image: /assets/images/blog/blog-57.webp
   lang: en
-- slug: hubert-de-givenchy-life-and-career
-  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
-  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
   category: leisure
-  image: /assets/images/blog/blog-23.webp
+  image: /assets/images/blog/blog-36.webp
   lang: en
 the-crusades-explained-complete-guide:
 - slug: saladin-and-the-crusades
@@ -59013,29 +59294,29 @@ the-renaissance-explained-complete:
   image: /assets/images/blog/blog-89.webp
   lang: en
 what-makes-a-fashion-designer-last:
+- slug: paul-poiret-design-style-explained
+  title: 'Poiret''s Method: Moving The Weight To The Shoulder'
+  url: /2010/04/09/paul-poiret-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-17.webp
+  lang: en
 - slug: christian-dior-influence-on-fashion
   title: How Christian Dior Changed What Designers Could Sell
   url: /2010/11/09/christian-dior-influence-on-fashion/
   category: leisure
   image: /assets/images/blog/blog-41.webp
   lang: en
+- slug: paul-poiret-life-and-career
+  title: 'Paul Poiret: A Memoir That Outlived Its Own Archive'
+  url: /2010/03/23/paul-poiret-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-33.webp
+  lang: en
 - slug: the-business-of-luxury-fashion
   title: How The Luxury Fashion Business Actually Makes Money
   url: /2018/01/09/the-business-of-luxury-fashion/
   category: leisure
   image: /assets/images/blog/blog-95.webp
-  lang: en
-- slug: christian-dior-signature-collections
-  title: 'Christian Dior Collections: A New Line Every Season'
-  url: /2010/10/23/christian-dior-signature-collections/
-  category: leisure
-  image: /assets/images/blog/blog-58.webp
-  lang: en
-- slug: how-fashion-houses-outlive-founders
-  title: How Fashion Houses Survive The Death Of Their Founder
-  url: /2015/12/09/how-fashion-houses-outlive-founders/
-  category: leisure
-  image: /assets/images/blog/blog-114.webp
   lang: en
 protestant-reformation-explained:
 - slug: napoleonic-wars-explained-complete
@@ -60943,6 +61224,12 @@ russian-revolution-1917-explained:
   image: /assets/images/blog/blog-66.webp
   lang: en
 how-fashion-houses-outlive-founders:
+- slug: karl-lagerfeld-influence-on-fashion
+  title: 'Lagerfeld''s Influence: He Invented A Job, Not A Look'
+  url: /2019/04/23/karl-lagerfeld-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
+  lang: en
 - slug: the-business-of-luxury-fashion
   title: How The Luxury Fashion Business Actually Makes Money
   url: /2018/01/09/the-business-of-luxury-fashion/
@@ -60960,12 +61247,6 @@ how-fashion-houses-outlive-founders:
   url: /2015/08/23/how-a-fashion-collection-is-made/
   category: leisure
   image: /assets/images/blog/blog-74.webp
-  lang: en
-- slug: history-of-fashion-design-explained
-  title: How Fashion Design Became A Global Industry From Paris
-  url: /2014/06/23/history-of-fashion-design-explained/
-  category: leisure
-  image: /assets/images/blog/blog-82.webp
   lang: en
 armenian-genocide-history-explained:
 - slug: rwandan-genocide-1994-explained
@@ -73413,17 +73694,17 @@ hubert-de-givenchy-life-and-career:
   category: leisure
   image: /assets/images/blog/blog-37.webp
   lang: en
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
 - slug: hubert-de-givenchy-signature-collections
   title: 'Givenchy Collections: The House Catalogue And The Films'
   url: /2018/05/09/hubert-de-givenchy-signature-collections/
   category: leisure
   image: /assets/images/blog/blog-107.webp
-  lang: en
-- slug: christian-dior-life-and-career
-  title: 'Christian Dior Biography: Ten Years That Remade Paris'
-  url: /2010/09/23/christian-dior-life-and-career/
-  category: leisure
-  image: /assets/images/blog/blog-14.webp
   lang: en
 trump-ceasefire-mediation-reality:
 - slug: us-role-india-pakistan-mediation
@@ -73923,11 +74204,11 @@ hubert-de-givenchy-signature-collections:
   category: leisure
   image: /assets/images/blog/blog-23.webp
   lang: en
-- slug: hubert-de-givenchy-design-style-explained
-  title: 'Givenchy Design Style: Separates, And Why They Worked'
-  url: /2018/04/23/hubert-de-givenchy-design-style-explained/
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
   category: leisure
-  image: /assets/images/blog/blog-14.webp
+  image: /assets/images/blog/blog-36.webp
   lang: en
 nuclear-signals-during-conflict:
 - slug: nuclear-powers-at-war-implications
@@ -74373,11 +74654,11 @@ hubert-de-givenchy-legacy-debate:
   category: leisure
   image: /assets/images/blog/blog-107.webp
   lang: en
-- slug: coco-chanel-influence-on-fashion
-  title: Coco Chanel's Influence, Traced Through The Market
-  url: /2011/08/09/coco-chanel-influence-on-fashion/
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
   category: leisure
-  image: /assets/images/blog/blog-61.webp
+  image: /assets/images/blog/blog-57.webp
   lang: en
 sensational-sequoia:
 - slug: immersing-in-the-mystery-of-dakota
@@ -78288,6 +78569,31 @@ nehru-foreign-policy-domestic-politics:
   category: industry
   image: /assets/images/blog/blog-09.webp
   lang: en
+karl-lagerfeld-life-and-career:
+- slug: karl-lagerfeld-design-style-explained
+  title: 'Lagerfeld''s Method: Quotation As A Design Technique'
+  url: /2019/03/23/karl-lagerfeld-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
+  lang: en
+- slug: karl-lagerfeld-legacy-debate
+  title: The Lagerfeld Debate That Began Before The Funeral
+  url: /2019/05/09/karl-lagerfeld-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-influence-on-fashion
+  title: 'Lagerfeld''s Influence: He Invented A Job, Not A Look'
+  url: /2019/04/23/karl-lagerfeld-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
+  lang: en
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-36.webp
+  lang: en
 1960s-food-crisis-indian-politics:
 - slug: after-nehru-1964-succession-question
   title: 'After Nehru: The 1964 Succession Question and the Syndicate'
@@ -78588,6 +78894,31 @@ indira-gandhi-personality-institution:
   category: leisure
   image: /assets/images/blog/blog-15.webp
   lang: bn
+karl-lagerfeld-design-style-explained:
+- slug: karl-lagerfeld-life-and-career
+  title: 'Karl Lagerfeld: The Life He Kept Rewriting In Public'
+  url: /2019/03/09/karl-lagerfeld-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-legacy-debate
+  title: The Lagerfeld Debate That Began Before The Funeral
+  url: /2019/05/09/karl-lagerfeld-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-influence-on-fashion
+  title: 'Lagerfeld''s Influence: He Invented A Job, Not A Look'
+  url: /2019/04/23/karl-lagerfeld-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
+  lang: en
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-36.webp
+  lang: en
 raw-sri-lanka-ltte:
 - slug: raw-covert-ops-pakistan-history
   title: RAW Operations Inside Pakistan
@@ -78888,6 +79219,31 @@ raw-covert-ops-pakistan-history:
   category: industry
   image: /assets/images/blog/blog-16.webp
   lang: en
+karl-lagerfeld-signature-collections:
+- slug: karl-lagerfeld-legacy-debate
+  title: The Lagerfeld Debate That Began Before The Funeral
+  url: /2019/05/09/karl-lagerfeld-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-design-style-explained
+  title: 'Lagerfeld''s Method: Quotation As A Design Technique'
+  url: /2019/03/23/karl-lagerfeld-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
+  lang: en
+- slug: karl-lagerfeld-influence-on-fashion
+  title: 'Lagerfeld''s Influence: He Invented A Job, Not A Look'
+  url: /2019/04/23/karl-lagerfeld-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
+  lang: en
+- slug: karl-lagerfeld-life-and-career
+  title: 'Karl Lagerfeld: The Life He Kept Rewriting In Public'
+  url: /2019/03/09/karl-lagerfeld-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
 1971-election-bangladesh-war-india:
 - slug: 1980-indira-return-power
   title: 'The 1980 Indira Return to Power: A Party Remade Around Her'
@@ -79175,6 +79531,31 @@ emergency-1975-1977-reanalysed:
   category: industry
   image: /assets/images/blog/blog-102.webp
   lang: en
+karl-lagerfeld-influence-on-fashion:
+- slug: karl-lagerfeld-legacy-debate
+  title: The Lagerfeld Debate That Began Before The Funeral
+  url: /2019/05/09/karl-lagerfeld-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-design-style-explained
+  title: 'Lagerfeld''s Method: Quotation As A Design Technique'
+  url: /2019/03/23/karl-lagerfeld-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
+  lang: en
+- slug: karl-lagerfeld-life-and-career
+  title: 'Karl Lagerfeld: The Life He Kept Rewriting In Public'
+  url: /2019/03/09/karl-lagerfeld-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-36.webp
+  lang: en
 tcs-nqt-in-center-vs-remote:
 - slug: how-can-i-check-my-tcs-nqt-results
   title: How can I check my TCS NQT Results?
@@ -79455,6 +79836,31 @@ oxford-vs-cambridge-student-life-accommodation:
   url: /2019/06/16/oxford-accommodation-freshers-what-to-expect/
   category: industry
   image: /assets/images/blog/blog-55.webp
+  lang: en
+karl-lagerfeld-legacy-debate:
+- slug: karl-lagerfeld-influence-on-fashion
+  title: 'Lagerfeld''s Influence: He Invented A Job, Not A Look'
+  url: /2019/04/23/karl-lagerfeld-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-68.webp
+  lang: en
+- slug: karl-lagerfeld-design-style-explained
+  title: 'Lagerfeld''s Method: Quotation As A Design Technique'
+  url: /2019/03/23/karl-lagerfeld-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-96.webp
+  lang: en
+- slug: karl-lagerfeld-life-and-career
+  title: 'Karl Lagerfeld: The Life He Kept Rewriting In Public'
+  url: /2019/03/09/karl-lagerfeld-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-66.webp
+  lang: en
+- slug: karl-lagerfeld-signature-collections
+  title: 'The Lagerfeld Catalogue: Too Large To Be A Catalogue'
+  url: /2019/04/09/karl-lagerfeld-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-36.webp
   lang: en
 operation-blue-star-1984-assassination:
 - slug: punjab-akali-politics-explained
@@ -93764,6 +94170,31 @@ infosys-springboard-guide:
   category: industry
   image: /assets/images/blog/blog-10.webp
   lang: en
+jean-paul-gaultier-life-and-career:
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: jean-paul-gaultier-signature-collections
+  title: 'Gaultier Collections: Fifty Years, And One Famous Error'
+  url: /2021/10/23/jean-paul-gaultier-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
+  lang: en
+- slug: jean-paul-gaultier-design-style-explained
+  title: 'Gaultier Design Style: The Method Of Turning It Outward'
+  url: /2021/10/09/jean-paul-gaultier-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
+  lang: en
+- slug: jean-paul-gaultier-influence-on-fashion
+  title: 'Gaultier''s Influence: An Experiment Still Being Run'
+  url: /2021/11/09/jean-paul-gaultier-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 citizenship-act-amendments-india:
 - slug: citizenship-amendment-act-2019-debate
   title: The Citizenship Amendment Act 2019 Debate Explained
@@ -93939,6 +94370,31 @@ infytq-preparation-guide:
   category: industry
   image: /assets/images/blog/blog-86.webp
   lang: en
+jean-paul-gaultier-design-style-explained:
+- slug: jean-paul-gaultier-signature-collections
+  title: 'Gaultier Collections: Fifty Years, And One Famous Error'
+  url: /2021/10/23/jean-paul-gaultier-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
+  lang: en
+- slug: jean-paul-gaultier-life-and-career
+  title: 'Jean Paul Gaultier: The Outsider Who Never Trained'
+  url: /2021/09/23/jean-paul-gaultier-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: jean-paul-gaultier-influence-on-fashion
+  title: 'Gaultier''s Influence: An Experiment Still Being Run'
+  url: /2021/11/09/jean-paul-gaultier-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
+  lang: en
 citizenship-amendment-act-2019-debate:
 - slug: citizenship-act-1955-explained
   title: 'Citizenship Act 1955 Explained: Five Routes, Loss, Assam'
@@ -94094,6 +94550,31 @@ infosys-ase-specialist-programmer:
   url: /2024/04/20/infosys-salary-structure-complete-guide/
   category: industry
   image: /assets/images/blog/blog-62.webp
+  lang: en
+jean-paul-gaultier-signature-collections:
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: haute-couture-vs-ready-to-wear
+  title: Haute Couture Versus Ready To Wear Explained Properly
+  url: /2015/07/09/haute-couture-vs-ready-to-wear/
+  category: leisure
+  image: /assets/images/blog/blog-12.webp
+  lang: en
+- slug: jean-paul-gaultier-design-style-explained
+  title: 'Gaultier Design Style: The Method Of Turning It Outward'
+  url: /2021/10/09/jean-paul-gaultier-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
+  lang: en
+- slug: jean-paul-gaultier-life-and-career
+  title: 'Jean Paul Gaultier: The Outsider Who Never Trained'
+  url: /2021/09/23/jean-paul-gaultier-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
   lang: en
 infosys-power-programmer-dse:
 - slug: infosys-power-programmer-dse-complete-guide
@@ -94294,6 +94775,31 @@ infosys-digital-careers-cloud-data-ai:
   url: /2021/05/10/infosys-to-product-company-gcc/
   category: industry
   image: /assets/images/blog/blog-50.webp
+  lang: en
+jean-paul-gaultier-influence-on-fashion:
+- slug: jean-paul-gaultier-legacy-debate
+  title: 'The Gaultier Debate: A Finished Body Of Work, Judged'
+  url: /2021/11/23/jean-paul-gaultier-legacy-debate/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: jean-paul-gaultier-life-and-career
+  title: 'Jean Paul Gaultier: The Outsider Who Never Trained'
+  url: /2021/09/23/jean-paul-gaultier-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-57.webp
+  lang: en
+- slug: jean-paul-gaultier-signature-collections
+  title: 'Gaultier Collections: Fifty Years, And One Famous Error'
+  url: /2021/10/23/jean-paul-gaultier-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
+  lang: en
+- slug: jean-paul-gaultier-design-style-explained
+  title: 'Gaultier Design Style: The Method Of Turning It Outward'
+  url: /2021/10/09/jean-paul-gaultier-design-style-explained/
+  category: leisure
+  image: /assets/images/blog/blog-115.webp
   lang: en
 tcs-nqt-syllabus:
 - slug: what-is-the-syllabus-of-tcs-nqt
@@ -94500,6 +95006,31 @@ infosys-work-culture-onsite-exit:
   url: /2026/03/28/it-sector-layoffs-2026-global-analysis/
   category: industry
   image: /assets/images/blog/blog-07.webp
+  lang: en
+jean-paul-gaultier-legacy-debate:
+- slug: jean-paul-gaultier-signature-collections
+  title: 'Gaultier Collections: Fifty Years, And One Famous Error'
+  url: /2021/10/23/jean-paul-gaultier-signature-collections/
+  category: leisure
+  image: /assets/images/blog/blog-05.webp
+  lang: en
+- slug: hubert-de-givenchy-life-and-career
+  title: 'Hubert de Givenchy: The Life Behind The Quietest House'
+  url: /2018/04/09/hubert-de-givenchy-life-and-career/
+  category: leisure
+  image: /assets/images/blog/blog-23.webp
+  lang: en
+- slug: history-of-fashion-design-explained
+  title: How Fashion Design Became A Global Industry From Paris
+  url: /2014/06/23/history-of-fashion-design-explained/
+  category: leisure
+  image: /assets/images/blog/blog-82.webp
+  lang: en
+- slug: jean-paul-gaultier-influence-on-fashion
+  title: 'Gaultier''s Influence: An Experiment Still Being Run'
+  url: /2021/11/09/jean-paul-gaultier-influence-on-fashion/
+  category: leisure
+  image: /assets/images/blog/blog-77.webp
   lang: en
 infosys-vs-wipro-vs-cognizant:
 - slug: infosys-vs-tcs-vs-wipro-comparison
@@ -140821,6 +141352,12 @@ nightjar-allowed-to-run-033:
   category: leisure
   image: /assets/images/blog/blog-61.webp
   lang: en
+- slug: nightjar-same-status-052
+  title: 'Nightjar: The Four Rows That Read Exactly Like Hers'
+  url: /2026/12/30/nightjar-same-status-052/
+  category: leisure
+  image: /assets/images/blog/blog-99.webp
+  lang: en
 - slug: nightjar-deliberate-loss-048
   title: 'Nightjar: The Object the Accord Destroyed By Itself'
   url: /2026/12/25/nightjar-deliberate-loss-048/
@@ -140830,12 +141367,6 @@ nightjar-allowed-to-run-033:
 - slug: nightjar-she-will-not-come-044
   title: 'Nightjar: The Woman Who Would Not Ever Come In At All'
   url: /2026/12/14/nightjar-she-will-not-come-044/
-  category: leisure
-  image: /assets/images/blog/blog-17.webp
-  lang: en
-- slug: nightjar-cornered-maker-038
-  title: 'Nightjar: The Cornered Maker and What He Says First'
-  url: /2026/12/08/nightjar-cornered-maker-038/
   category: leisure
   image: /assets/images/blog/blog-17.webp
   lang: en
@@ -142411,6 +142942,56 @@ how-ancient-proteins-identify-denisovans:
   url: /2026/11/19/how-optical-discs-work/
   category: technology
   image: /assets/images/blog/blog-62.webp
+  lang: en
+nightjar-same-status-052:
+- slug: nightjar-allowed-to-run-033
+  title: 'Nightjar: The Network That Somebody Is Letting Run'
+  url: /2026/12/03/nightjar-allowed-to-run-033/
+  category: leisure
+  image: /assets/images/blog/blog-108.webp
+  lang: en
+- slug: nightjar-last-outside-043
+  title: 'Nightjar: The Last Weigher Outside the Accord''s Walls'
+  url: /2026/12/13/nightjar-last-outside-043/
+  category: leisure
+  image: /assets/images/blog/blog-109.webp
+  lang: en
+- slug: nightjar-buyers-break-046
+  title: 'Nightjar: The Buyers Break and the Chain Does Not Break'
+  url: /2026/12/18/nightjar-buyers-break-046/
+  category: leisure
+  image: /assets/images/blog/blog-113.webp
+  lang: en
+- slug: nightjar-house-of-quiet-034
+  title: 'Nightjar: The House of Quiet and the Woman Inside It'
+  url: /2026/12/04/nightjar-house-of-quiet-034/
+  category: leisure
+  image: /assets/images/blog/blog-55.webp
+  lang: en
+how-christian-nubia-survived-makuria:
+- slug: apush-comparison-continuity-change
+  title: 'APUSH: Comparison and Continuity-Change'
+  url: /2006/07/29/apush-comparison-continuity-change/
+  category: industry
+  image: /assets/images/blog/blog-19.webp
+  lang: en
+- slug: ap-world-history-dbq-leq-saq-strategy
+  title: 'AP World History: DBQ, LEQ, SAQ Strategy'
+  url: /2007/08/07/ap-world-history-dbq-leq-saq-strategy/
+  category: industry
+  image: /assets/images/blog/blog-48.webp
+  lang: en
+- slug: ap-art-history-complete-guide
+  title: 'AP Art History Complete Guide: 250 Works'
+  url: /2007/07/20/ap-art-history-complete-guide/
+  category: industry
+  image: /assets/images/blog/blog-103.webp
+  lang: en
+- slug: india-pakistan-diplomatic-crisis-history
+  title: India Pakistan Diplomatic Crises History
+  url: /2012/10/03/india-pakistan-diplomatic-crisis-history/
+  category: industry
+  image: /assets/images/blog/blog-50.webp
   lang: en
 drones-over-poland-accident-or-probe:
 - slug: when-gray-zone-becomes-open-war

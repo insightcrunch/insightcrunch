@@ -9,7 +9,7 @@ excerpt: "Christian Nubia survived for a thousand years because the kingdom of M
 image: "/assets/images/blog/blog-114.webp"
 reading_time: 83
 author: "ryan-walsh"
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 lang: en
 ---
 Christian Nubia survived for a thousand years because its strongest kingdom, Makuria, turned a difficult frontier into a durable settlement with its northern neighbor and built a church administration capable of holding a long river kingdom together. Survival rested on negotiation and organization rather than isolation. Makuria survived not because it was remote, but because it converted geography into a negotiated order: the baqt made peace profitable for both sides of the frontier, and the church gave that order a literate administration reaching every cataract.

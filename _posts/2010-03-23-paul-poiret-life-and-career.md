@@ -9,10 +9,9 @@ excerpt: "A Paris couturier rose from a cloth merchant's household to lead fashi
 image: "/assets/images/blog/blog-33.webp"
 reading_time: 93
 author: "amanda-ross"
-last_updated: 2010-03-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## Clothes sold by the kilo
 

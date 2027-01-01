@@ -9,7 +9,7 @@ excerpt: "Duke Ellington influence travelled through arrangers and orchestrators
 image: "/assets/images/blog/blog-74.webp"
 reading_time: 85
 author: "chloe-martin"
-last_updated: 2011-12-21
+last_updated: 2027-01-01
 lang: en
 ---
 ---

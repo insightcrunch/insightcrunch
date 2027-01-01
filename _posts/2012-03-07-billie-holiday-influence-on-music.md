@@ -9,7 +9,7 @@ excerpt: "Billie Holiday influence moved through interpretation rather than imit
 image: "/assets/images/blog/blog-90.webp"
 reading_time: 85
 author: "diana-patel"
-last_updated: 2012-03-07
+last_updated: 2027-01-01
 lang: en
 ---
 Billie Holiday influence is the strangest inheritance in popular singing, because the singers who absorbed the most from her ended up sounding least like her. Frank Sinatra, the most commercially successful singer of the twentieth century, named Holiday, a singer whose records never approached his sales, as the greatest single musical influence on him. What he took was not her voice. He took her method: the right to treat a written melody as raw material, to delay a phrase behind the beat, to bend a line toward speech, and to make a familiar song sound as though it were being thought through for the first time. That distinction, between a sound that cannot be transferred and a method that can, explains the whole shape of her influence.

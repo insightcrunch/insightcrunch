@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T14:46:30Z",
+  "generated": "2027-01-01T14:44:50Z",
   "threshold": 50,
-  "totalPosts": 6075,
-  "flaggedPosts": 3463,
+  "totalPosts": 6098,
+  "flaggedPosts": 3469,
   "suppressedPosts": 13,
   "stalePosts": 0,
   "worstWord": "school",
@@ -70193,6 +70193,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-03-21-history-of-jazz-and-blues-music.md"
     },
     {
+      "filename": "2010-03-23-paul-poiret-life-and-career.md",
+      "slug": "paul-poiret-life-and-career",
+      "title": "Paul Poiret: A Memoir That Outlived Its Own Archive",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10801,
+      "topWord": "paris",
+      "topCount": 102,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-03-23-paul-poiret-life-and-career.md"
+    },
+    {
       "filename": "2010-03-24-what-months-does-amazon-hire.md",
       "slug": "what-months-does-amazon-hire",
       "title": "What months does Amazon hire?",
@@ -70681,6 +70699,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-04-07-history-of-rock-and-pop-music.md"
+    },
+    {
+      "filename": "2010-04-09-paul-poiret-design-style-explained.md",
+      "slug": "paul-poiret-design-style-explained",
+      "title": "Poiret's Method: Moving The Weight To The Shoulder",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10634,
+      "topWord": "garment",
+      "topCount": 171,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2010-04-09-paul-poiret-design-style-explained.md"
     },
     {
       "filename": "2010-04-15-101st-amendment-gst-council-explained.md",
@@ -93133,6 +93169,112 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-11-01-saladin-and-the-crusades.md"
     },
     {
+      "filename": "2011-11-07-duke-ellington-life-and-career.md",
+      "slug": "duke-ellington-life-and-career",
+      "title": "The Complete Life and Career of Edward Duke Ellington",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10743,
+      "topWord": "ellington",
+      "topCount": 228,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-11-07-duke-ellington-life-and-career.md",
+      "flaggedWords": [
+        {
+          "word": "ellington",
+          "count": 228
+        }
+      ],
+      "top20": [
+        {
+          "word": "ellington",
+          "count": 228
+        },
+        {
+          "word": "band",
+          "count": 188
+        },
+        {
+          "word": "orchestra",
+          "count": 94
+        },
+        {
+          "word": "music",
+          "count": 67
+        },
+        {
+          "word": "washington",
+          "count": 57
+        },
+        {
+          "word": "club",
+          "count": 57
+        },
+        {
+          "word": "black",
+          "count": 48
+        },
+        {
+          "word": "mills",
+          "count": 45
+        },
+        {
+          "word": "catalogue",
+          "count": 44
+        },
+        {
+          "word": "leader",
+          "count": 42
+        },
+        {
+          "word": "strayhorn",
+          "count": 42
+        },
+        {
+          "word": "cotton",
+          "count": 42
+        },
+        {
+          "word": "whose",
+          "count": 38
+        },
+        {
+          "word": "built",
+          "count": 38
+        },
+        {
+          "word": "inside",
+          "count": 37
+        },
+        {
+          "word": "biography",
+          "count": 36
+        },
+        {
+          "word": "composer",
+          "count": 34
+        },
+        {
+          "word": "harlem",
+          "count": 33
+        },
+        {
+          "word": "concert",
+          "count": 33
+        },
+        {
+          "word": "played",
+          "count": 32
+        }
+      ]
+    },
+    {
       "filename": "2011-11-15-class-structure-evidence.md",
       "slug": "class-structure-evidence",
       "title": "Class Structure and the Evidence",
@@ -93397,6 +93539,24 @@
       ]
     },
     {
+      "filename": "2011-11-21-duke-ellington-musical-style-explained.md",
+      "slug": "duke-ellington-musical-style-explained",
+      "title": "The Musical Style of Duke Ellington Fully Explained",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10371,
+      "topWord": "band",
+      "topCount": 144,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-11-21-duke-ellington-musical-style-explained.md"
+    },
+    {
       "filename": "2011-12-01-epa-clean-air-act-rulemaking.md",
       "slug": "epa-clean-air-act-rulemaking",
       "title": "How EPA Writes Clean Air Act Rules: Statute to Facility",
@@ -93555,6 +93715,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-12-01-petty-bourgeoisie-and-middle-class.md"
+    },
+    {
+      "filename": "2011-12-07-duke-ellington-greatest-recordings.md",
+      "slug": "duke-ellington-greatest-recordings",
+      "title": "The Greatest Recordings of Duke Ellington Examined",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10232,
+      "topWord": "band",
+      "topCount": 189,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-12-07-duke-ellington-greatest-recordings.md"
     },
     {
       "filename": "2011-12-15-clean-air-act-vs-clean-water-act.md",
@@ -93981,6 +94159,112 @@
       ]
     },
     {
+      "filename": "2011-12-21-duke-ellington-influence-on-music.md",
+      "slug": "duke-ellington-influence-on-music",
+      "title": "The Influence of Duke Ellington on Modern American Music",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10054,
+      "topWord": "ellington",
+      "topCount": 249,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2011-12-21-duke-ellington-influence-on-music.md",
+      "flaggedWords": [
+        {
+          "word": "ellington",
+          "count": 249
+        }
+      ],
+      "top20": [
+        {
+          "word": "ellington",
+          "count": 249
+        },
+        {
+          "word": "band",
+          "count": 111
+        },
+        {
+          "word": "jazz",
+          "count": 111
+        },
+        {
+          "word": "orchestra",
+          "count": 81
+        },
+        {
+          "word": "music",
+          "count": 75
+        },
+        {
+          "word": "influence",
+          "count": 71
+        },
+        {
+          "word": "writing",
+          "count": 64
+        },
+        {
+          "word": "arrangers",
+          "count": 51
+        },
+        {
+          "word": "repertory",
+          "count": 49
+        },
+        {
+          "word": "article",
+          "count": 47
+        },
+        {
+          "word": "composer",
+          "count": 45
+        },
+        {
+          "word": "scores",
+          "count": 44
+        },
+        {
+          "word": "method",
+          "count": 44
+        },
+        {
+          "word": "whose",
+          "count": 42
+        },
+        {
+          "word": "section",
+          "count": 41
+        },
+        {
+          "word": "evans",
+          "count": 41
+        },
+        {
+          "word": "players",
+          "count": 40
+        },
+        {
+          "word": "sound",
+          "count": 39
+        },
+        {
+          "word": "concert",
+          "count": 38
+        },
+        {
+          "word": "performance",
+          "count": 36
+        }
+      ]
+    },
+    {
       "filename": "2012-01-01-citadel-of-cairo-history.md",
       "slug": "citadel-of-cairo-history",
       "title": "The Citadel of Cairo: Seven Centuries of Egyptian Power",
@@ -94335,6 +94619,112 @@
       ]
     },
     {
+      "filename": "2012-01-07-duke-ellington-legacy-debate.md",
+      "slug": "duke-ellington-legacy-debate",
+      "title": "The Duke Ellington Legacy Debate and Where He Stands",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10307,
+      "topWord": "ellington",
+      "topCount": 238,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-01-07-duke-ellington-legacy-debate.md",
+      "flaggedWords": [
+        {
+          "word": "ellington",
+          "count": 238
+        }
+      ],
+      "top20": [
+        {
+          "word": "ellington",
+          "count": 238
+        },
+        {
+          "word": "strayhorn",
+          "count": 87
+        },
+        {
+          "word": "music",
+          "count": 79
+        },
+        {
+          "word": "band",
+          "count": 71
+        },
+        {
+          "word": "evidence",
+          "count": 65
+        },
+        {
+          "word": "composer",
+          "count": 62
+        },
+        {
+          "word": "works",
+          "count": 58
+        },
+        {
+          "word": "definition",
+          "count": 50
+        },
+        {
+          "word": "mills",
+          "count": 48
+        },
+        {
+          "word": "inside",
+          "count": 48
+        },
+        {
+          "word": "suites",
+          "count": 43
+        },
+        {
+          "word": "catalogue",
+          "count": 42
+        },
+        {
+          "word": "credits",
+          "count": 41
+        },
+        {
+          "word": "black",
+          "count": 40
+        },
+        {
+          "word": "orchestra",
+          "count": 39
+        },
+        {
+          "word": "credit",
+          "count": 38
+        },
+        {
+          "word": "charge",
+          "count": 36
+        },
+        {
+          "word": "whose",
+          "count": 35
+        },
+        {
+          "word": "built",
+          "count": 34
+        },
+        {
+          "word": "record",
+          "count": 32
+        }
+      ]
+    },
+    {
       "filename": "2012-01-11-masood-azhar-complete-profile.md",
       "slug": "masood-azhar-complete-profile",
       "title": "Masood Azhar Complete Profile",
@@ -94601,6 +94991,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-01-19-small-mistakes-get-hyped-no-mistakes-read-work-get-hyped-too.md"
+    },
+    {
+      "filename": "2012-01-21-billie-holiday-life-and-career.md",
+      "slug": "billie-holiday-life-and-career",
+      "title": "Billie Holiday Life and Career From Clubs to Carnegie",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10543,
+      "topWord": "record",
+      "topCount": 111,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-01-21-billie-holiday-life-and-career.md"
     },
     {
       "filename": "2012-01-22-team-work-and-the-odd-ones-out-in-it-sector.md",
@@ -95103,6 +95511,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-02-04-lashkar-e-taiba-complete-guide.md"
     },
     {
+      "filename": "2012-02-07-billie-holiday-musical-style-explained.md",
+      "slug": "billie-holiday-musical-style-explained",
+      "title": "The Musical Style of Billie Holiday Fully Explained",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9819,
+      "topWord": "method",
+      "topCount": 96,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-02-07-billie-holiday-musical-style-explained.md"
+    },
+    {
       "filename": "2012-02-10-jaish-e-mohammed-complete-guide.md",
       "slug": "jaish-e-mohammed-complete-guide",
       "title": "Jaish-e-Mohammed Complete Guide",
@@ -95477,6 +95903,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-02-16-software-engineering-best-practices-we-do-not-follow-at-our-own-risk.md"
+    },
+    {
+      "filename": "2012-02-21-billie-holiday-greatest-recordings.md",
+      "slug": "billie-holiday-greatest-recordings",
+      "title": "The Greatest Recordings of Billie Holiday Examined",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10334,
+      "topWord": "catalogue",
+      "topCount": 108,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-02-21-billie-holiday-greatest-recordings.md"
     },
     {
       "filename": "2012-02-22-jamaat-ud-dawa-front-explained.md",
@@ -96285,6 +96729,112 @@
         {
           "word": "armed",
           "count": 37
+        }
+      ]
+    },
+    {
+      "filename": "2012-03-07-billie-holiday-influence-on-music.md",
+      "slug": "billie-holiday-influence-on-music",
+      "title": "The Influence of Billie Holiday on Popular Singing",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9758,
+      "topWord": "holiday",
+      "topCount": 222,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2012-03-07-billie-holiday-influence-on-music.md",
+      "flaggedWords": [
+        {
+          "word": "holiday",
+          "count": 222
+        }
+      ],
+      "top20": [
+        {
+          "word": "holiday",
+          "count": 222
+        },
+        {
+          "word": "singer",
+          "count": 162
+        },
+        {
+          "word": "singers",
+          "count": 104
+        },
+        {
+          "word": "influence",
+          "count": 88
+        },
+        {
+          "word": "song",
+          "count": 65
+        },
+        {
+          "word": "jazz",
+          "count": 64
+        },
+        {
+          "word": "records",
+          "count": 57
+        },
+        {
+          "word": "singing",
+          "count": 47
+        },
+        {
+          "word": "sinatra",
+          "count": 46
+        },
+        {
+          "word": "method",
+          "count": 45
+        },
+        {
+          "word": "nineteen",
+          "count": 45
+        },
+        {
+          "word": "sound",
+          "count": 40
+        },
+        {
+          "word": "performance",
+          "count": 38
+        },
+        {
+          "word": "whose",
+          "count": 36
+        },
+        {
+          "word": "repertoire",
+          "count": 36
+        },
+        {
+          "word": "category",
+          "count": 35
+        },
+        {
+          "word": "recorded",
+          "count": 35
+        },
+        {
+          "word": "article",
+          "count": 34
+        },
+        {
+          "word": "lyric",
+          "count": 34
+        },
+        {
+          "word": "simone",
+          "count": 34
         }
       ]
     },
@@ -192227,6 +192777,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-03-04-nehru-foreign-policy-domestic-politics.md"
     },
     {
+      "filename": "2019-03-09-karl-lagerfeld-life-and-career.md",
+      "slug": "karl-lagerfeld-life-and-career",
+      "title": "Karl Lagerfeld: The Life He Kept Rewriting In Public",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10609,
+      "topWord": "record",
+      "topCount": 160,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-03-09-karl-lagerfeld-life-and-career.md"
+    },
+    {
       "filename": "2019-03-10-1960s-food-crisis-indian-politics.md",
       "slug": "1960s-food-crisis-indian-politics",
       "title": "The 1960s Food Crisis and Indian Politics: A State Tested",
@@ -192913,6 +193481,24 @@
           "count": 7
         }
       ]
+    },
+    {
+      "filename": "2019-03-23-karl-lagerfeld-design-style-explained.md",
+      "slug": "karl-lagerfeld-design-style-explained",
+      "title": "Lagerfeld's Method: Quotation As A Design Technique",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9354,
+      "topWord": "garment",
+      "topCount": 121,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-03-23-karl-lagerfeld-design-style-explained.md"
     },
     {
       "filename": "2019-03-25-raw-sri-lanka-ltte.md",
@@ -193947,6 +194533,24 @@
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-04-08-raw-covert-ops-pakistan-history.md"
     },
     {
+      "filename": "2019-04-09-karl-lagerfeld-signature-collections.md",
+      "slug": "karl-lagerfeld-signature-collections",
+      "title": "The Lagerfeld Catalogue: Too Large To Be A Catalogue",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 11428,
+      "topWord": "catalogue",
+      "topCount": 147,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-04-09-karl-lagerfeld-signature-collections.md"
+    },
+    {
       "filename": "2019-04-12-1971-election-bangladesh-war-india.md",
       "slug": "1971-election-bangladesh-war-india",
       "title": "The 1971 Election and the Bangladesh War as One Event",
@@ -194423,6 +195027,24 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-04-23-emergency-1975-1977-reanalysed.md"
+    },
+    {
+      "filename": "2019-04-23-karl-lagerfeld-influence-on-fashion.md",
+      "slug": "karl-lagerfeld-influence-on-fashion",
+      "title": "Lagerfeld's Influence: He Invented A Job, Not A Look",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 12532,
+      "topWord": "houses",
+      "topCount": 139,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-04-23-karl-lagerfeld-influence-on-fashion.md"
     },
     {
       "filename": "2019-04-24-tcs-nqt-in-center-vs-remote.md",
@@ -195353,6 +195975,24 @@
           "count": 27
         }
       ]
+    },
+    {
+      "filename": "2019-05-09-karl-lagerfeld-legacy-debate.md",
+      "slug": "karl-lagerfeld-legacy-debate",
+      "title": "The Lagerfeld Debate That Began Before The Funeral",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9803,
+      "topWord": "lagerfeld",
+      "topCount": 125,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2019-05-09-karl-lagerfeld-legacy-debate.md"
     },
     {
       "filename": "2019-05-09-operation-blue-star-1984-assassination.md",
@@ -234693,6 +235333,24 @@
       ]
     },
     {
+      "filename": "2021-09-23-jean-paul-gaultier-life-and-career.md",
+      "slug": "jean-paul-gaultier-life-and-career",
+      "title": "Jean Paul Gaultier: The Outsider Who Never Trained",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10712,
+      "topWord": "designer",
+      "topCount": 127,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-09-23-jean-paul-gaultier-life-and-career.md"
+    },
+    {
       "filename": "2021-10-01-citizenship-act-amendments-india.md",
       "slug": "citizenship-act-amendments-india",
       "title": "Citizenship Act Amendments: The Trail from 1986 to 2019",
@@ -235263,6 +235921,24 @@
       ]
     },
     {
+      "filename": "2021-10-09-jean-paul-gaultier-design-style-explained.md",
+      "slug": "jean-paul-gaultier-design-style-explained",
+      "title": "Gaultier Design Style: The Method Of Turning It Outward",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10021,
+      "topWord": "garment",
+      "topCount": 192,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-10-09-jean-paul-gaultier-design-style-explained.md"
+    },
+    {
       "filename": "2021-10-15-citizenship-amendment-act-2019-debate.md",
       "slug": "citizenship-amendment-act-2019-debate",
       "title": "The Citizenship Amendment Act 2019 Debate Explained",
@@ -235551,6 +236227,112 @@
         {
           "word": "assessment",
           "count": 50
+        }
+      ]
+    },
+    {
+      "filename": "2021-10-23-jean-paul-gaultier-signature-collections.md",
+      "slug": "jean-paul-gaultier-signature-collections",
+      "title": "Gaultier Collections: Fifty Years, And One Famous Error",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9534,
+      "topWord": "catalogue",
+      "topCount": 200,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-10-23-jean-paul-gaultier-signature-collections.md",
+      "flaggedWords": [
+        {
+          "word": "catalogue",
+          "count": 200
+        }
+      ],
+      "top20": [
+        {
+          "word": "catalogue",
+          "count": 200
+        },
+        {
+          "word": "garments",
+          "count": 114
+        },
+        {
+          "word": "garment",
+          "count": 107
+        },
+        {
+          "word": "collections",
+          "count": 103
+        },
+        {
+          "word": "tour",
+          "count": 91
+        },
+        {
+          "word": "couture",
+          "count": 91
+        },
+        {
+          "word": "collection",
+          "count": 87
+        },
+        {
+          "word": "records",
+          "count": 79
+        },
+        {
+          "word": "cone",
+          "count": 73
+        },
+        {
+          "word": "wardrobe",
+          "count": 71
+        },
+        {
+          "word": "record",
+          "count": 68
+        },
+        {
+          "word": "vocabulary",
+          "count": 60
+        },
+        {
+          "word": "corset",
+          "count": 54
+        },
+        {
+          "word": "designer",
+          "count": 53
+        },
+        {
+          "word": "article",
+          "count": 52
+        },
+        {
+          "word": "dated",
+          "count": 51
+        },
+        {
+          "word": "seasons",
+          "count": 51
+        },
+        {
+          "word": "single",
+          "count": 47
+        },
+        {
+          "word": "section",
+          "count": 47
+        },
+        {
+          "word": "season",
+          "count": 46
         }
       ]
     },
@@ -236173,6 +236955,24 @@
           "count": 40
         }
       ]
+    },
+    {
+      "filename": "2021-11-09-jean-paul-gaultier-influence-on-fashion.md",
+      "slug": "jean-paul-gaultier-influence-on-fashion",
+      "title": "Gaultier's Influence: An Experiment Still Being Run",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 9626,
+      "topWord": "trade",
+      "topCount": 87,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-11-09-jean-paul-gaultier-influence-on-fashion.md"
     },
     {
       "filename": "2021-11-09-tcs-nqt-syllabus.md",
@@ -236849,6 +237649,24 @@
           "count": 34
         }
       ]
+    },
+    {
+      "filename": "2021-11-23-jean-paul-gaultier-legacy-debate.md",
+      "slug": "jean-paul-gaultier-legacy-debate",
+      "title": "The Gaultier Debate: A Finished Body Of Work, Judged",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 10744,
+      "topWord": "evidence",
+      "topCount": 112,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2021-11-23-jean-paul-gaultier-legacy-debate.md"
     },
     {
       "filename": "2021-11-26-infosys-vs-wipro-vs-cognizant.md",
@@ -388197,6 +389015,130 @@
       "suppressSnapshot": null,
       "suppressStale": false,
       "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-29-how-ancient-proteins-identify-denisovans.md"
+    },
+    {
+      "filename": "2026-12-30-nightjar-same-status-052.md",
+      "slug": "nightjar-same-status-052",
+      "title": "Nightjar: The Four Rows That Read Exactly Like Hers",
+      "categories": [
+        "Leisure"
+      ],
+      "lang": "en",
+      "wordCount": 7726,
+      "topWord": "road",
+      "topCount": 170,
+      "flagged": true,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-30-nightjar-same-status-052.md",
+      "flaggedWords": [
+        {
+          "word": "road",
+          "count": 170
+        }
+      ],
+      "top20": [
+        {
+          "word": "road",
+          "count": 170
+        },
+        {
+          "word": "mira",
+          "count": 109
+        },
+        {
+          "word": "car",
+          "count": 104
+        },
+        {
+          "word": "four",
+          "count": 81
+        },
+        {
+          "word": "office",
+          "count": 72
+        },
+        {
+          "word": "reni",
+          "count": 67
+        },
+        {
+          "word": "read",
+          "count": 58
+        },
+        {
+          "word": "person",
+          "count": 54
+        },
+        {
+          "word": "standing",
+          "count": 53
+        },
+        {
+          "word": "report",
+          "count": 53
+        },
+        {
+          "word": "bag",
+          "count": 51
+        },
+        {
+          "word": "gateway",
+          "count": 51
+        },
+        {
+          "word": "room",
+          "count": 45
+        },
+        {
+          "word": "door",
+          "count": 44
+        },
+        {
+          "word": "booking",
+          "count": 43
+        },
+        {
+          "word": "rows",
+          "count": 42
+        },
+        {
+          "word": "hands",
+          "count": 41
+        },
+        {
+          "word": "stop",
+          "count": 41
+        },
+        {
+          "word": "harrow",
+          "count": 40
+        },
+        {
+          "word": "driver",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "filename": "2026-12-31-how-christian-nubia-survived-makuria.md",
+      "slug": "how-christian-nubia-survived-makuria",
+      "title": "How Christian Nubia Survived for Over a Thousand Years",
+      "categories": [
+        "Industry"
+      ],
+      "lang": "en",
+      "wordCount": 10172,
+      "topWord": "nubian",
+      "topCount": 138,
+      "flagged": false,
+      "suppressed": false,
+      "suppressReason": "",
+      "suppressSnapshot": null,
+      "suppressStale": false,
+      "editUrl": "https://github.com/insightcrunch/insightcrunch/edit/main/_posts/2026-12-31-how-christian-nubia-survived-makuria.md"
     },
     {
       "filename": "2027-01-01-drones-over-poland-accident-or-probe.md",

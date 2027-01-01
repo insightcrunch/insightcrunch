@@ -9,7 +9,7 @@ excerpt: "The Duke Ellington authorship debate weighs false credits, Strayhorn m
 image: "/assets/images/blog/blog-92.webp"
 reading_time: 87
 author: "diana-patel"
-last_updated: 2012-01-07
+last_updated: 2027-01-01
 lang: en
 ---
 ---

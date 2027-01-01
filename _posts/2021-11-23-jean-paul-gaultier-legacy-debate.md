@@ -9,10 +9,9 @@ excerpt: "A closed body of work and a living author make an unusual case: the cl
 image: "/assets/images/blog/blog-57.webp"
 reading_time: 97
 author: "diana-patel"
-last_updated: 2021-11-23
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## Two dates
 

@@ -9,7 +9,7 @@ excerpt: "Billie Holiday rose from Baltimore hardship to reshape jazz singing, t
 image: "/assets/images/blog/blog-56.webp"
 reading_time: 95
 author: "diana-patel"
-last_updated: 2012-01-21
+last_updated: 2027-01-01
 lang: en
 ---
 ## A permit, a concert hall and a closed door

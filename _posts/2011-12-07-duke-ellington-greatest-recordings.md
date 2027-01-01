@@ -9,7 +9,7 @@ excerpt: "Fifty years of Ellington recordings refuse any single ranking, because
 image: "/assets/images/blog/blog-108.webp"
 reading_time: 87
 author: "chloe-martin"
-last_updated: 2011-12-07
+last_updated: 2027-01-01
 lang: en
 ---
 One composition in the Ellington catalogue was committed to disc more than thirty times across four decades, each time by a recognisably different orchestra, and no single performance among those dozens can honestly be called the original of which the others are copies. Duke Ellington greatest recordings is therefore a misleading phrase if it is read as a shopping list of fixed objects. The pieces changed their clothes every time the personnel changed, because Ellington wrote for named players rather than for abstract instrumental chairs, and when a player left, the solo written for his sound either vanished from the book or was rebuilt around a successor with a different tone, a different attack and a different sense of time. A ranking that ignores that fact ranks paper. A ranking that respects it has to rank evenings, sessions and bands, which is a harder and far more interesting task.

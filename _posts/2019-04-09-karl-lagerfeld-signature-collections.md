@@ -9,10 +9,9 @@ excerpt: "Eight collections a year for one house alone made a garment by garment
 image: "/assets/images/blog/blog-36.webp"
 reading_time: 98
 author: "diana-patel"
-last_updated: 2019-04-09
+last_updated: 2027-01-01
 lang: en
 ---
-
 ---
 ## One year, counted
 
